@@ -1,4 +1,4 @@
-# Detector de oportunidades — 2026-11-28
+# Detector de oportunidades — 2026-11-30
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
@@ -11,40 +11,36 @@
 - Dólar CCL: 1751.3
 - Riesgo país (pb): 960.0
 - Inflación esperada mensual (%): 1.66
-- Devaluación A3500 último mes (%): 4.06
+- Devaluación A3500 último mes (%): 4.43
 
 ## Curva en pesos: inflación implícita
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 26.65% | X29E7 | -0.42% | 2.02% |
-| S29E7 | 27.81% | X29E7 | -0.42% | 2.1% |
-| S26F7 | 28.61% | X29E7 | -0.42% | 2.15% |
 | T30A7 | 32.0% | TZXA7 | 2.58% | 2.12% |
 | T31Y7 | 32.53% | TZXY7 | 3.8% | 2.06% |
-| T30J7 | 33.2% | TZX27 | 4.09% | 2.08% |
-| TY30P | 31.85% | TXMJ0 | 7.72% | 1.7% |
+| T30J7 | 33.2% | TZXY7 | 3.8% | 2.1% |
 
 ## Soberanos en dólares
 
-- AL30: TIR 17.63% · duration 1.65 · paridad 77.5% · precio USD 49.61
-- AL29: TIR 15.2% · duration 1.25 · paridad 84.6% · precio USD 50.75
-- GD30: TIR 14.89% · duration 1.68 · paridad 80.6% · precio USD 51.59
-- GD29: TIR 13.61% · duration 1.26 · paridad 86.1% · precio USD 51.65
-- AE38: TIR 15.51% · duration 4.0 · paridad 67.0% · precio USD 67.0
-- AL35: TIR 14.56% · duration 5.03 · paridad 64.0% · precio USD 64.04
-- AL41: TIR 14.36% · duration 5.18 · paridad 59.7% · precio USD 59.67
-- GD35: TIR 13.31% · duration 5.09 · paridad 67.7% · precio USD 67.7
-- GD38: TIR 13.01% · duration 4.19 · paridad 73.3% · precio USD 73.26
-- GD41: TIR 12.93% · duration 5.34 · paridad 63.8% · precio USD 63.76
-- GD46: TIR 12.2% · duration 5.66 · paridad 65.7% · precio USD 59.72
+- AL30: TIR 17.06% · duration 1.65 · paridad 78.2% · precio USD 50.05
+- AL29: TIR 14.84% · duration 1.25 · paridad 85.0% · precio USD 50.99
+- GD30: TIR 14.49% · duration 1.68 · paridad 81.1% · precio USD 51.93
+- AE38: TIR 15.51% · duration 3.99 · paridad 67.0% · precio USD 67.05
+- AL35: TIR 14.5% · duration 5.03 · paridad 64.3% · precio USD 64.26
+- AL41: TIR 14.16% · duration 5.19 · paridad 60.2% · precio USD 60.25
+- GD38: TIR 13.21% · duration 4.17 · paridad 72.8% · precio USD 72.77
+- GD35: TIR 13.2% · duration 5.09 · paridad 68.1% · precio USD 68.1
+- GD41: TIR 12.75% · duration 5.36 · paridad 64.3% · precio USD 64.35
+- GD29: TIR 12.7% · duration 1.26 · paridad 87.0% · precio USD 52.21
+- GD46: TIR 12.22% · duration 5.65 · paridad 65.7% · precio USD 59.72
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.06% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.3%.
 - Riesgo país 960 pb.
 
@@ -53,18 +49,18 @@ Propuesta para $ 200.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T30A7 | 56884 VN | $ 79.791 | $ 209 |
-| dollar_linked | D15E7 | 37 VN | $ 58.749 | $ 154 |
-| cer | TZXM7 | 16699 VN | $ 39.894 | $ 104 |
-| liquidez | CAUCION/FCI MM |  | $ 21.100 | $ 0 |
+| dollar_linked | D15E7 | 37 VN | $ 59.052 | $ 154 |
+| cer | TZXA7 | 30223 VN | $ 39.894 | $ 104 |
+| liquidez | CAUCION/FCI MM |  | $ 20.795 | $ 0 |
 
-Paper trading: valor $ 200.890 sobre $ 200.000 aportados (+0.44%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 201.704 sobre $ 200.000 aportados (+0.85%); mismos aportes en MEP: $ 190.683.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.06% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.3%.
 - Riesgo país 960 pb.
 
@@ -73,20 +69,20 @@ Propuesta para $ 200.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T30A7 | 42663 VN | $ 59.843 | $ 156 |
-| hard_dollar | AL30 | 48 VN | $ 39.456 | $ 103 |
-| cedears_etf | SPY | 1 acciones | $ 21.420 | $ 134 |
-| cedears_etf | EEM | 1 acciones | $ 20.540 | $ 128 |
-| cer | TZXM7 | 8349 VN | $ 19.946 | $ 52 |
-| liquidez | CAUCION/FCI MM |  | $ 38.221 | $ 0 |
+| hard_dollar | AL30 | 48 VN | $ 39.850 | $ 104 |
+| cedears_etf | SPY | 1 acciones | $ 21.400 | $ 134 |
+| cedears_etf | EEM | 1 acciones | $ 20.920 | $ 131 |
+| cer | TZXA7 | 15111 VN | $ 19.947 | $ 52 |
+| liquidez | CAUCION/FCI MM |  | $ 37.463 | $ 0 |
 
-Paper trading: valor $ 201.505 sobre $ 200.000 aportados (+0.75%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 201.973 sobre $ 200.000 aportados (+0.99%); mismos aportes en MEP: $ 190.683.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.06% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.3%.
 - Riesgo país 960 pb.
 
@@ -94,15 +90,43 @@ Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 23.420 | $ 146 |
-| cedears | XOM | 1 acciones | $ 28.400 | $ 177 |
-| cedears | WMT | 2 acciones | $ 25.940 | $ 162 |
+| cedears | CVX | 1 acciones | $ 23.500 | $ 147 |
+| cedears | XOM | 1 acciones | $ 28.300 | $ 177 |
+| cedears | SPY | 1 acciones | $ 21.400 | $ 134 |
 | tasa_fija | T30A7 | 21331 VN | $ 29.921 | $ 78 |
-| acciones_arg | GGAL | 5 acciones | $ 24.900 | $ 156 |
-| acciones_arg | BMA | 2 acciones | $ 18.440 | $ 115 |
-| liquidez | CAUCION/FCI MM |  | $ 48.144 | $ 0 |
+| acciones_arg | BMA | 2 acciones | $ 18.510 | $ 116 |
+| acciones_arg | GGAL | 5 acciones | $ 25.125 | $ 157 |
+| liquidez | CAUCION/FCI MM |  | $ 52.436 | $ 0 |
 
-Paper trading: valor $ 198.303 sobre $ 200.000 aportados (-0.85%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 198.532 sobre $ 200.000 aportados (-0.73%); mismos aportes en MEP: $ 190.683.
+
+## Alertas
+
+- [ALTA] NVDA · investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz
+- [ALTA] V · fraude / irregularidades contables: Card-not-present fraud is evolving. Is payment security keeping up? - Payments Dive
+- [ALTA] V · fraude / irregularidades contables: Visa Launches Threat Intelligence Platform to Strengthen Cyber and Fraud Defense - ANTARA News
+- [ALTA] V · fraude / irregularidades contables: ‘CAN’T BE TRUE’: Investigation reveals visa fraud in Texas as ghost offices are uncovered - News24
+- [ALTA] V · fraude / irregularidades contables: ‘ASLEEP AT THE WHEEL’: Prior US administrations let immigration fraud flourish as visa fraud is called out - News24
+- [ALTA] NVDA · investigación oficial: Trump, Vance golf in Florida before Nvidia intervention probe - Korea JoongAng Daily
+- [ALTA] NVDA · investigación oficial: Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach - Washington Times
+- [ALTA] V · fraude / irregularidades contables: FIA arrests suspect in Rs 700,000 Portugal work visa fraud case - | Associated Press Of Pakistan
+- [ALTA] WMT · fraude / irregularidades contables: Amazon, Walmart AI detect 'made in USA' fraud but do not flag it, study says - Awani International
+- [ALTA] V · fraude / irregularidades contables: Visa deploys AI bots to fight holiday fraud - cbs8.com
+- [ALTA] V · fraude / irregularidades contables: Inside Visa's innovation center, where AI battles bots to combat payment fraud - CBS News
+- [ALTA] NVDA · Salida o reemplazo del CEO (8-K ítem 5.02)
+- [ALTA] KO · Salida o reemplazo del CFO (8-K ítem 5.02)
+- [ALTA] V · Salida o reemplazo del CEO (8-K ítem 5.02)
+- [MEDIA] AAPL · demandas: OpenAI Countersues Apple over Trade Secret Theft Lawsuit, as Apple's Partner Disputes Repeat - https://economy.ac/
+- [MEDIA] NVDA · aranceles / sanciones: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs
+- [MEDIA] BABA · aranceles / sanciones: Asian stocks caught between U.S. export controls and China localisation
+- [MEDIA] BABA · demandas: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire
+- [MEDIA] BABA · demandas: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - PR Newswire
+- [MEDIA] MSFT · rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de
+- [MEDIA] GOOGL · demandas: GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire
+- [MEDIA] MSFT · rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de
+- [MEDIA] GOOGL · demandas: Class action lawsuit filed against Alphabet ove... - Pluang
+- [MEDIA] MSFT · rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com
+- [MEDIA] AMD · rebaja de analistas: Advanced Micro Devices downgraded by Erste Group - Quantisnow
 
 ## Empresas en las propuestas
 
@@ -111,20 +135,13 @@ Paper trading: valor $ 198.303 sobre $ 200.000 aportados (-0.85%); mismos aporte
 | BMA (Macro Bank Inc.) | 2024-12-31 20-F | – | 8% | – | último dato en la SEC: 2024-12-31 |
 | CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 15.7 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
-| WMT (Walmart Inc.) | 2026-07-31 10-Q | 3.0% | 22% | 48.3 | – |
 | XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.6 | – |
-- BMA: Banco Macro S.A. (BMA) anuncia los resultados del tercer trimestre de 2026 - TradingView (TradingView, 2026-11-25)
-- BMA: Banco Macro revierte su pérdida neta del 2025 pero sube la mora y ceden sus préstamos - Bloomberg Línea (Bloomberg Línea, 2026-11-26)
-- BMA: Banco Macro S A : anuncia Resultados del tercer trimestre del 2026 - MarketScreener España (MarketScreener España, 2026-11-25)
-- CVX: What's Going On With Chevron Stock On Friday? (Yahoo Finance, 2026-11-27)
-- CVX: Chevron Corporation (CVX) Is a Trending Stock: Facts to Know Before Betting on It (Yahoo Finance, 2026-11-27)
-- CVX: Chevron Stock Leads The Oil Price Shock Theme For Integrated Energy Investors (Yahoo Finance, 2026-11-27)
-- GGAL: Grupo Financiero Galicia vuelve al verde: ¿Cuánto bajó la mora en el tercer trimestre? - Bloomberg Línea (Bloomberg Línea, 2026-11-24)
-- GGAL: Grupo Financiero Galicia S.A.: precio objetivo a 12 meses baja a $61.47; potencial subida del 131% - TradingView (TradingView, 2026-11-24)
-- GGAL: Informe de resultados: Grupo Financiero Galicia SA ADR no alcanza el BPA del tercer trimestre de 2026 - Investing.com España (Investing.com España, 2026-11-25)
-- WMT: How AI is driving record holiday spending (Yahoo Finance, 2026-11-27)
-- WMT: Learn Why The Bull Case For Walmart (WMT) Could Change Following Earnings Beat (Yahoo Finance, 2026-11-28)
-- WMT: Walmart bets shoppers won't notice its holiday price increases (Yahoo Finance, 2026-11-28)
+- BMA: Gráfico y cotización de BMA: NYSE:BMA - TradingView (TradingView, 2026-11-26)
+- BMA: Banco Macro reinventa la relación con sus clientes: mientras más elegís Macro, más subís tu nivel, con mejores descuentos, límites, tasas y experiencias exclusivas - La Gaceta (La Gaceta, 2026-11-26)
+- CVX: Better Dividend Stock for Retirees: Chevron vs. Noble (Yahoo Finance, 2026-11-30)
+- CVX: Coca-Cola, Chevron and Caterpillar Keep Raising Dividends Through Different Economic Cycles (Yahoo Finance, 2026-11-30)
+- CVX: Trump’s Team Urged Iraq and Venezuela to Weigh Quitting OPEC. Exxon and Chevron Face “Really Bullish Crude Volatility” (Yahoo Finance, 2026-11-30)
+- GGAL: Galicia revela cuánto podría bajar la mora en 2027: el repunte que ve en préstamos - www.noticiasdebariloche.com.ar (www.noticiasdebariloche.com.ar, 2026-11-27)
 - XOM: How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks (Yahoo Finance, 2026-11-27)
 - XOM: XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery (Yahoo Finance, 2026-11-27)
 - XOM: ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know (Yahoo Finance, 2026-11-27)
@@ -168,7 +185,7 @@ Paper trading: valor $ 198.303 sobre $ 200.000 aportados (-0.85%); mismos aporte
 - bcra_a3500_serie: ok
 - bcra: ok
 - data912_mep: ok
-- calendario_balances: ok (nasdaq, 187 empresas)
+- calendario_balances: ok (nasdaq, 202 empresas)
 - data912_bonos: ok
 - data912_letras: ok
 - data912_ons: ok
@@ -176,5 +193,6 @@ Paper trading: valor $ 198.303 sobre $ 200.000 aportados (-0.85%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 28 con noticias)
+- sec_y_noticias: ok (30 balances, 27 con noticias)
+- alertas: ok (14 altas, 24 medias, 10 bajas)
 - bcra_badlar_serie: ok
