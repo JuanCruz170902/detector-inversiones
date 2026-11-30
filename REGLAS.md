@@ -119,7 +119,41 @@ Conclusiones:
 - En acciones argentinas, elegir por momentum fue mucho peor que tener la canasta. Por eso ahora se elige por liquidez y se diversifica.
 - Son 4 años de historia en un período muy particular (devaluación de 2023 y rally posterior). Tomarlo como evidencia débil, no como garantía.
 
-## 8. Limitaciones conocidas
+## 8. Sistema de alerta temprana
+
+Cuatro familias, cada una con nivel **alta / media / baja**.
+
+| Familia | Qué mira | Fuente | Ejemplos de alerta alta |
+|---|---|---|---|
+| Eventos | Hechos relevantes obligatorios (8-K) de los últimos 10 días | SEC EDGAR | Salida del CEO/CFO confirmada en el 8-K (se cita la oración), balances anteriores no confiables (4.02), quiebra (1.03), deslistado (3.01) |
+| Noticias | Titulares de 3 días que nombran a la empresa, clasificados por palabras de riesgo (inglés y español) | Google News, Yahoo Finance | Fraude o irregularidades contables, investigación oficial, quiebra/default, informe de vendedores en corto |
+| Balances | Deterioro en los últimos 12 meses vs los 12 anteriores | SEC EDGAR | Altman Z'' < 1,1 (riesgo financiero), EBIT que no cubre intereses |
+| Mercado y países | Termómetros de riesgo con exposición por instrumento (`config/exposicion.yaml`) | CBOE, BCE, ArgentinaDatos, BCRA | VIX > 30; devaluación > 6% en 5 ruedas (real, peso mexicano, yuan); riesgo país +20% en 5 ruedas; brecha > 25%; reservas −8% en un mes |
+
+**Balances, en detalle:**
+- **Altman Z''** (no aplica a bancos): `6,56·capital de trabajo/activo + 3,26·resultados acumulados/activo + 6,72·EBIT/activo + 1,05·PN/pasivo`. Debajo de 1,1 es zona de riesgo; entre 1,1 y 2,6, zona gris.
+- **Piotroski F** (0–9): rentabilidad, caja, endeudamiento, liquidez, dilución, margen bruto y rotación. 3 o menos es alerta media.
+- **Calidad de ganancias:** (resultado − flujo operativo)/activo > 10%.
+- **Créditos o inventarios** que crecen más de 20 pp por encima de las ventas.
+- **Cobertura de intereses** < 2x.
+- **Emisión de acciones** > 5% interanual.
+- **Caída del margen neto** > 5 pp.
+- Con datos de la SEC de más de 15 meses, las alertas de balance pasan a nivel bajo.
+
+**Qué hace el sistema con las alertas:**
+- **Altas propias de una empresa** (evento, noticia o balance): esa empresa no se propone (`alertas.excluir_niveles`).
+- **De país o mercado:** no excluyen solas; se muestran sobre cada instrumento expuesto.
+- **Aviso inmediato:** cada hora entre las 10 y las 18, lunes a viernes, se revisan eventos, noticias y mercado. Si hay alertas **nuevas** de nivel medio o alto, se abre un *issue* en el repo con mención al dueño, y GitHub lo manda por mail.
+- **Visualización:** el tablero las muestra arriba de todo y el mail de la mañana las comenta.
+
+**Criterios para no gritar "lobo":**
+- Una salida de CEO que solo aparece en noticias es media ("verificar"); es alta solo si la confirma el 8-K.
+- Los avisos de estudios jurídicos que buscan demandantes son de nivel bajo.
+- La noticia tiene que nombrar a la empresa, respetando mayúsculas ("Visa" no es "visa").
+
+**Límites:** ninguna regla anticipa lo imprevisible. Las alertas sirven para enterarse rápido y para no comprar justo lo que se está complicando, no para predecir caídas. Los eventos esperables (elecciones, datos de inflación, reuniones de la Fed, licitaciones) los cubre el mail de la mañana con búsqueda web.
+
+## 9. Limitaciones conocidas
 
 - **Flujos de los hard dollar:** cargados según las condiciones del canje 2020 para los seis bonos (29, 30, 35, 38, 41, 46). Se verificaron así:
   - **Pago del 9-ene-2026:** coinciden los seis (AL29 0,40% + 10 de amortización; AL30 0,30% + 8; AL35 2,06%; AE38 2,50%; AL41 1,75%; GD46 1,97% + 2,27).
@@ -129,7 +163,7 @@ Conclusiones:
 - **BYMA:** no responde desde los servidores de GitHub (fuera de Argentina), así que no se usa.
 - **Fuentes gratuitas:** pueden tener demoras o caídas, y el informe muestra el estado de cada una.
 
-## 9. Próximas mejoras propuestas
+## 10. Próximas mejoras propuestas
 
 1. **Noticias con sentimiento** como filtro: hoy solo se muestran y se comentan en el mail.
 1. **Balances de empresas argentinas sin ADR** (TXAR, ALUA, COME…) desde la CNV.

@@ -120,7 +120,7 @@ PALABRAS = [  # (patrón, nivel, etiqueta)
     (r"\b(SEC|DOJ|FTC|CNV)\b.{0,40}(probe|investigat|charges|subpoena|sanci)|investigaci[oó]n (penal|judicial|de la sec)|\bprobe\b|subpoena|indicted|imputad", "alta", "investigación oficial"),
     (r"bankrupt|chapter 11|quiebra|concurso preventivo|default|cesaci[oó]n de pagos|incumpl", "alta", "quiebra / default"),
     (r"short seller|short report|hindenburg|muddy waters", "alta", "informe de vendedores en corto"),
-    (r"\b(CEO|chief executive|presidente ejecutivo|CFO)\b.{0,40}(resign|ousted|fired|steps? down|departs?|leave|renuncia|despid|deja el cargo)|(resign|ousted|fired|renuncia).{0,40}\b(CEO|CFO)\b", "alta", "salida del CEO / CFO"),
+    (r"\b(CEO|chief executive|presidente ejecutivo|CFO)\b.{0,40}(resign|ousted|fired|steps? down|departs?|leave|renuncia|despid|deja el cargo)|(resign|ousted|fired|renuncia).{0,40}\b(CEO|CFO)\b", "media", "posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K)"),
     (r"guidance cut|cuts? (its )?(outlook|guidance|forecast)|lowers? (its )?(outlook|guidance|forecast)|profit warning|recorta (sus )?proyecciones|baja (su|sus) (pron[oó]stico|proyecci)", "media", "recorte de proyecciones"),
     (r"downgrade|rebaja (la )?calificaci|cut to (sell|underperform|neutral)|recomendaci[oó]n de venta", "media", "rebaja de analistas"),
     (r"lawsuit|class action|sued|demanda colectiva|demanda (millonaria|judicial)|juicio", "media", "demandas"),
@@ -163,7 +163,9 @@ def noticias_riesgo(tickers: list[str], titulares_previos: dict[str, list] | Non
         except Exception:  # noqa: BLE001
             pass
         corto = nombre.split()[0] if nombre else t
-        rx_nombre = re.compile(rf"\b({re.escape(corto)}|{re.escape(corto.upper())}|{re.escape(t_us or t)})\b")
+        variantes = {corto, corto.upper(), corto.capitalize(), (t_us or t)}
+        # sensible a mayúsculas a propósito: "Visa" (la empresa) no es "visa" (migratoria)
+        rx_nombre = re.compile(r"\b(" + "|".join(re.escape(v) for v in variantes) + r")\b")
         vistos = set()
         for n in titulares:
             if not rx_nombre.search(n.get("titulo", "")):   # la noticia tiene que nombrar a la empresa
