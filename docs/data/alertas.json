@@ -57,50 +57,109 @@
   "a13c15c24232": "2026-11-30T11:25-03:00",
   "49c3501d5cd4": "2026-11-30T11:25-03:00",
   "c9bf6b41591c": "2026-11-30T11:25-03:00",
-  "e505d5cea860": "2026-11-30T11:25-03:00"
+  "e505d5cea860": "2026-11-30T11:25-03:00",
+  "e918c1ad6c45": "2026-11-30T11:30-03:00",
+  "8c7653a0f299": "2026-11-30T11:30-03:00",
+  "8f616bdd95ba": "2026-11-30T11:30-03:00"
  },
  "actuales": [
   {
-   "id": "3bfeb1194c97",
+   "id": "07b0d3e93a1c",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "WMT",
-   "texto": "salida del CEO / CFO: Walmart’s Chris Nicholas to visit India as Flipkart CEO Krishnamurthy resigns - FlipItMoney",
-   "fuente": "FlipItMoney",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3V2S21iUGZ0UlAwLXZXR3Z6X2R0WnlkbkUyX1p4ZGxvcHB3SV96c2pJME14UWRJOXFKUmNkNFA0ZEszUjljREg5ckJxbkdyT19nWGVTVTFBb0ZoLVRrMFd3VHc3VXE4c2pMejlJSHlfUmdUUWFkVFdpV0ozejRDY2RWd3dONlN5YzJfdzVGb21malMxemUtbkhUNmVmOW1qZl9najlR?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "b804ed38613f",
-   "tipo": "noticia",
-   "nivel": "media",
    "sujeto": "NVDA",
-   "texto": "aranceles / sanciones: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-   "fuente": "Yahoo Finance",
+   "texto": "investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz",
+   "fuente": "Quartz",
    "fecha": "2026-11-30",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-announces-expanded-national-security-140000899.html?.tsrc=rss",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMVBLR0VPdTI2Q25XTmNXd0EtX0dKb0p6bWJaNW9BQ05oRnNNVHBEaFZ1N2oxWGJ1enE0MFplTDFTTVBMUlFqalVQM251T2FORXZMQ2NhY2FJUkRCQm9yNTB1STBkYkVybXc?oc=5",
    "afecta": [
     "NVDA"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "a13c15c24232",
+   "id": "97bf193c3eea",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach - Washington Times",
+   "fuente": "Washington Times",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "b6a8d283ba1e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Trump, Vance golf in Florida before Nvidia intervention probe - Korea JoongAng Daily",
+   "fuente": "Korea JoongAng Daily",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWERzbEJGSE5ia0Q2dExSSkdNMDJwaFBBTVdudkpXSGRabl9LMlluc3c3U2liZGZFMWNJV3ZlMDM1QWctd3BCQ0FsT25nVG81b1JCRTZuRWlqMG9uMEhhaXFhSXFDaUtCS1NhS2p5UkVMYmw3aXZ0R3NQMTk3ampOQmpHUHktY3NrSHBocU85dGVmc04xX21xTkVfM09nc1VRVDY1T1RkV2dwTnRMU2tz?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "8c7653a0f299",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "V",
+   "texto": "fraude / irregularidades contables: EFCC Arraigns Woman For Alleged N62.5million Hajj Visa Fraud In Kwara After Deceiving Pilgrims - Sahara Reporters",
+   "fuente": "Sahara Reporters",
+   "fecha": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDlJbVJrWnhHSm81QW9FOHptazllSkhQS2JUWVJJd0FoTFpaa2FwZzdWb2hKc3BSOGRGTmVvb3FzWG4wbjliWU13ang1TUlCUUR4MlMybGVTbEFHUzJZVTR1Z0NuSnNaQ0tJUkNoVEVpWEZlbTFyVExyNkNmNjVvXzd3Sl93UV9JSjlzUHNRTHpNSW5QZXhacG0yY2ZadU5KSl9VRzhMbExXaUNqM0VwOXZOallqM1YwQlBZQjhPck5qZ1E?oc=5",
+   "afecta": [
+    "V"
+   ],
+   "vista_desde": "2026-11-30T11:30-03:00"
+  },
+  {
+   "id": "954cdfff054a",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Walmart Sued Over Late-Night Marketing Texts - openclassactions.com",
-   "fuente": "openclassactions.com",
+   "sujeto": "AAPL",
+   "texto": "demandas: OpenAI Countersues Apple over Trade Secret Theft Lawsuit, as Apple's Partner Disputes Repeat - https://economy.ac/",
+   "fuente": "https://economy.ac/",
    "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRJZnVfMmk4aUs4TmZtLXVaWnFTd0FNTXdYbXhMUnBfenE2bFVHZkhDeVJtdC1oUXQ4dEpmS0N0TmNoQ3YyRUtpbFQxZUFuZVAyUzRSejFsZUdUNlRNRVlxcFVvbDBidlR4MENUbUNqd2FLeV9LZ0xzSlZURDdLb29xVXNfZ29rTzdHWl8tTENIVmRxME5PWUNDYk5DNFYyWlUyRkV6M3k?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05eTVoN2xBWkRtMzdabnI2YnMyMEFtODBNd0lHXzBFeG9INXBaS0ZWNUJTX2hIQzB6Q2lWcjlaR1NyV0g0Y2FDV1pnbFZlYWtVTU9sUThFbw?oc=5",
    "afecta": [
-    "WMT"
+    "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:25-03:00"
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "c0b8c4c2abdf",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de",
+   "fuente": "ad-hoc-news.de",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaV9KSlF0MUN6Q3RuZmdudG8zcGlIa2x3SmtFSGk5R3ZNaVkzUFpReWpBbENyU0QwdnlzNDF1T2FYaTM5YnNaOWFmWVE4SUN4TW1rQmYwbW5Ndl9PdFhTU1FLOWlUbDBtQWZ4cE1DNEplQm93Y004NVhpcWNkdzJRYU9QNzRqc3FhVHBYaHgzTUREVVdFSGtiX0p4NjQ1ZXpJd2JuN250NDByM3JZVEd6SnQ1NTFhb0ozdXZBbjRxVm43ZHFRS2NMQlpoaFRnSHR3aW1LXzJuX3hhVjl6bE1vT3M4aXpaaEJRSFI5d1YwTQ?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "a5d902601aea",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de",
+   "fuente": "ad-hoc-news.de",
+   "fecha": "2026-11-28",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVURBX2VSX3dRdU9vMUxxc1hWdi1tMlJKSXRRVWlKVUs2WEl4VW9lS1Q4ekctZzFwYWVRYWtEdENYcjhRWHJTb0h2anJ2WFEtTEpFRG1JT3lXbW9ycEozTlZzbzZiOXk5MjlfVTRraVlWM1ZLdmpneDJ6ZDhtTHFhUHp4NVVYcmxOd0h3NGNMOVZPR1FwRXdxODZFU3hDdTdjMjVUQXFvdDhtMklzOE95SzlnVlJEdTZaT0Q0amxwdnJzQVMwUWdXTDlHUzNsQUFvaUd6WnRpY0xLQ2lrQ1d4LXhkQlA4NC1Z?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
    "id": "061613d1bf49",
@@ -113,6 +172,48 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2ZkaW1jdzdhVkVBQ2taZXVnWEVyWUY1a2hOX0t1WEUwZDNvV2U4cXhvdTlfeGdLZWdyc1dyXzlDTl90ZHY4dXhGempxM3dMLTk4RlAyaVFJckRyOXBNdGU4NnZBZFFqMjFIeWxfYWFRdEp3UHdpZFFWQkdLVXJWcXVXSkd4ZUg0NmlpVnlMS1ZoSzBNTVZPbQ?oc=5",
    "afecta": [
     "GOOGL"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "156d9bb0b002",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
+   "fuente": "www.tokenpost.com",
+   "fecha": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "e918c1ad6c45",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
+   "fuente": "www.tokenpost.com",
+   "fecha": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-11-30T11:30-03:00"
+  },
+  {
+   "id": "9db3bd017ac4",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMD",
+   "texto": "rebaja de analistas: Advanced Micro Devices downgraded by Erste Group - Quantisnow",
+   "fuente": "Quantisnow",
+   "fecha": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGNRWlQwbHZuYTYzbWxBRlkzR0FPSk9URGdqSHp6ZXdXZV9Pb0hkME5IcUpjN2d4YmFJZDgtcWlkOU1CYTNLZk1zTERKWXRyenFWTjhlaTJRckxMdkFmS2FFUXNwVXpHREVWOHNEUjVpNW9UNnF6V3lmSm9xUmJ0T09ub19VLWVHVlVRbm0zSjdRV193VEE?oc=5",
+   "afecta": [
+    "AMD"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
   },
@@ -143,6 +244,20 @@
     "AMD"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "8f616bdd95ba",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "XOM",
+   "texto": "demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com",
+   "fuente": "EnergyNow.com",
+   "fecha": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRUxia1I0TnVPNTBvR09iT2U1R2tKekY1Ui1NWHN2N1hzUi1jWWQ1cDBLamNCSWlseHhsaVk3MC1WNk0weVM3ZWZucmtfYlY5SkNhUk5JX3FmQ2hUdC1PdlF2UlNrNm1QSDJWd0VmOFBWYjkzaVpGS0ZTUWNGYzJnRENmSk5EMThBcUVZZFdfVV8tNkExN2tqNVlxR0hlMUk4Y05od2QyMkw2VG4yTHFGY1hWSExNVS1RTW9nNGZKYzZ1Y1RVZTBwQ1pUeWt0emFLdE14STZTVHR1OWo5cFMybXhtX0paemM?oc=5",
+   "afecta": [
+    "XOM"
+   ],
+   "vista_desde": "2026-11-30T11:30-03:00"
   },
   {
    "id": "9036692b9288",
@@ -554,5 +669,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-11-30T11:25-03:00"
+ "actualizado": "2026-11-30T11:30-03:00"
 }
