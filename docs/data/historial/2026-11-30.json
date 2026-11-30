@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T14:30:44+00:00",
+ "generado": "2026-11-30T14:35:04+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -10,7 +10,7 @@
   "bcra_a3500_serie": "ok",
   "bcra": "ok",
   "data912_mep": "ok",
-  "calendario_balances": "ok (nasdaq, 201 empresas)",
+  "calendario_balances": "ok (nasdaq, 202 empresas)",
   "data912_bonos": "ok",
   "data912_letras": "ok",
   "data912_ons": "ok",
@@ -19,7 +19,7 @@
   "data912_historia": "ok",
   "data912_usa": "ok",
   "sec_y_noticias": "ok (30 balances, 26 con noticias)",
-  "alertas": "ok (4 altas, 24 medias, 15 bajas)",
+  "alertas": "ok (3 altas, 20 medias, 14 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -48,7 +48,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 2.04% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.3%.",
      "Riesgo país 960 pb."
     ],
@@ -86,14 +86,14 @@
       "bucket": "dollar_linked",
       "ticker": "D15E7",
       "monto": 60000.0,
-      "precio": 159600.0,
+      "precio": 159650.0,
       "score": null,
       "tir": null,
       "vencimiento": "2027-01-15",
       "cantidad": 37,
       "unidad": "VN",
-      "monto_bruto": 59052.0,
-      "costo": 154.42
+      "monto_bruto": 59070.5,
+      "costo": 154.47
      },
      {
       "bucket": "cer",
@@ -111,14 +111,14 @@
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 20795.05,
+      "monto_bruto": 20776.51,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 178737.55,
-    "liquidez": 20795.05,
-    "costos": 467.4
+    "invertido": 178756.05,
+    "liquidez": 20776.51,
+    "costos": 467.45
    },
    "candidatos": {
     "tasa_fija": [
@@ -361,32 +361,32 @@
      {
       "ticker": "D15E7",
       "tipo": "dollar_linked",
-      "precio": 159600.0,
-      "var_dia": 0.51,
-      "volumen": 812131.0,
-      "vol_ars": 1296161076.0,
+      "precio": 159650.0,
+      "var_dia": 0.54,
+      "volumen": 1812131.0,
+      "vol_ars": 2893067141.5,
       "vencimiento": "2027-01-15",
       "dias": 46.0,
       "liquido": true,
       "tea_fija_equiv": 26.65,
-      "a3500_breakeven": 1644.24,
-      "devaluacion_be_mensual": 1.76,
+      "a3500_breakeven": 1644.75,
+      "devaluacion_be_mensual": 1.78,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "D31M7",
       "tipo": "dollar_linked",
-      "precio": 159200.0,
-      "var_dia": 0.44,
-      "volumen": 27629.0,
-      "vol_ars": 43985368.0,
+      "precio": 159390.0,
+      "var_dia": 0.56,
+      "volumen": 38251.0,
+      "vol_ars": 60968268.9,
       "vencimiento": "2027-03-31",
       "dias": 121.0,
       "liquido": true,
       "tea_fija_equiv": 30.61,
-      "a3500_breakeven": 1739.36,
-      "devaluacion_be_mensual": 2.08,
+      "a3500_breakeven": 1741.44,
+      "devaluacion_be_mensual": 2.11,
       "apto": true,
       "motivo_descarte": ""
      },
@@ -430,7 +430,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 2.04% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.3%.",
      "Riesgo país 960 pb."
     ],
@@ -469,40 +469,40 @@
       "bucket": "hard_dollar",
       "ticker": "AL30",
       "monto": 40000.0,
-      "precio": 82880.0,
+      "precio": 82900.0,
       "score": null,
-      "tir": 17.29,
+      "tir": 17.27,
       "vencimiento": null,
       "cantidad": 48,
       "unidad": "VN",
-      "monto_bruto": 39782.4,
-      "costo": 104.03
+      "monto_bruto": 39792.0,
+      "costo": 104.06
      },
      {
       "bucket": "cedears_etf",
       "ticker": "SPY",
       "monto": 30000.0,
-      "precio": 21420.0,
+      "precio": 21460.0,
       "score": 0.2699,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 21420.0,
-      "costo": 133.77
+      "monto_bruto": 21460.0,
+      "costo": 134.02
      },
      {
       "bucket": "cedears_etf",
       "ticker": "EEM",
       "monto": 30000.0,
-      "precio": 20930.0,
+      "precio": 20900.0,
       "score": 0.2494,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 20930.0,
-      "costo": 130.71
+      "monto_bruto": 20900.0,
+      "costo": 130.52
      },
      {
       "bucket": "cer",
@@ -520,14 +520,14 @@
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 37500.53,
+      "monto_bruto": 37480.85,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 161922.31,
-    "liquidez": 37500.53,
-    "costos": 577.16
+    "invertido": 161941.91,
+    "liquidez": 37480.85,
+    "costos": 577.24
    },
    "candidatos": {
     "tasa_fija": [
@@ -769,23 +769,23 @@
     "hard_dollar": [
      {
       "ticker": "AL30",
-      "precio": 82880.0,
-      "vol_ars": 18922391644.8,
-      "tir": 17.29,
-      "precio_usd": 49.887,
+      "precio": 82900.0,
+      "vol_ars": 20460672521.0,
+      "tir": 17.27,
+      "precio_usd": 49.9,
       "duration": 1.64,
       "proximo_pago": "2027-01-09",
       "md": 1.4,
       "residual": 64.0,
-      "paridad": 77.9,
+      "paridad": 78.0,
       "monto_proximo_pago": 8.24,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "AL29",
-      "precio": 84770.0,
-      "vol_ars": 209608235.9,
+      "precio": 84920.0,
+      "vol_ars": 219046894.0,
       "tir": 14.73,
       "precio_usd": 51.05,
       "duration": 1.25,
@@ -799,23 +799,23 @@
      },
      {
       "ticker": "GD30",
-      "precio": 86100.0,
-      "vol_ars": 1642781973.0,
-      "tir": 14.65,
-      "precio_usd": 51.81,
+      "precio": 86020.0,
+      "vol_ars": 1662529184.8,
+      "tir": 14.66,
+      "precio_usd": 51.8,
       "duration": 1.67,
       "proximo_pago": "2027-01-09",
       "md": 1.46,
       "residual": 64.0,
-      "paridad": 81.0,
+      "paridad": 80.9,
       "monto_proximo_pago": 8.24,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "AE38",
-      "precio": 111150.0,
-      "vol_ars": 5316380082.0,
+      "precio": 111110.0,
+      "vol_ars": 5326822286.8,
       "tir": 15.57,
       "precio_usd": 66.9,
       "duration": 3.99,
@@ -829,61 +829,61 @@
      },
      {
       "ticker": "AL35",
-      "precio": 106580.0,
-      "vol_ars": 595029745.2,
-      "tir": 14.53,
-      "precio_usd": 64.18,
+      "precio": 106630.0,
+      "vol_ars": 606201146.7,
+      "tir": 14.55,
+      "precio_usd": 64.14,
       "duration": 5.03,
       "proximo_pago": "2027-01-09",
       "md": 4.39,
       "residual": 100.0,
-      "paridad": 64.2,
+      "paridad": 64.1,
       "monto_proximo_pago": 2.0625,
       "apto": false,
       "motivo_descarte": "duration > 3"
      },
      {
       "ticker": "AL41",
-      "precio": 99210.0,
-      "vol_ars": 101140626.6,
-      "tir": 14.37,
-      "precio_usd": 59.68,
-      "duration": 5.17,
+      "precio": 99380.0,
+      "vol_ars": 104234713.0,
+      "tir": 14.32,
+      "precio_usd": 59.82,
+      "duration": 5.18,
       "proximo_pago": "2027-01-09",
-      "md": 4.52,
+      "md": 4.53,
       "residual": 100.0,
-      "paridad": 59.7,
+      "paridad": 59.8,
       "monto_proximo_pago": 1.75,
       "apto": false,
       "motivo_descarte": "duration > 3"
      },
      {
+      "ticker": "GD38",
+      "precio": 120660.0,
+      "vol_ars": 1304912561.4,
+      "tir": 13.26,
+      "precio_usd": 72.64,
+      "duration": 4.16,
+      "proximo_pago": "2027-01-09",
+      "md": 3.67,
+      "residual": 100.0,
+      "paridad": 72.6,
+      "monto_proximo_pago": 2.5,
+      "apto": false,
+      "motivo_descarte": "duration > 3"
+     },
+     {
       "ticker": "GD35",
-      "precio": 112900.0,
-      "vol_ars": 5286945553.0,
+      "precio": 112940.0,
+      "vol_ars": 5363915890.0,
       "tir": 13.24,
-      "precio_usd": 67.96,
+      "precio_usd": 67.98,
       "duration": 5.08,
       "proximo_pago": "2027-01-09",
       "md": 4.49,
       "residual": 100.0,
       "paridad": 68.0,
       "monto_proximo_pago": 2.0625,
-      "apto": false,
-      "motivo_descarte": "duration > 3"
-     },
-     {
-      "ticker": "GD38",
-      "precio": 120730.0,
-      "vol_ars": 390198152.7,
-      "tir": 13.24,
-      "precio_usd": 72.71,
-      "duration": 4.16,
-      "proximo_pago": "2027-01-09",
-      "md": 3.68,
-      "residual": 100.0,
-      "paridad": 72.7,
-      "monto_proximo_pago": 2.5,
       "apto": false,
       "motivo_descarte": "duration > 3"
      }
@@ -908,8 +908,8 @@
      },
      {
       "ticker": "SPY",
-      "precio": 21420.0,
-      "volumen": 1240303680.0,
+      "precio": 21460.0,
+      "volumen": 1285475460.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0004666356,
@@ -926,7 +926,7 @@
      {
       "ticker": "QQQ",
       "precio": 57575.0,
-      "volumen": 283096275.0,
+      "volumen": 395425100.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0438779774,
@@ -942,8 +942,8 @@
      },
      {
       "ticker": "EEM",
-      "precio": 20930.0,
-      "volumen": 55422640.0,
+      "precio": 20900.0,
+      "volumen": 56095600.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0125,
@@ -959,8 +959,8 @@
      },
      {
       "ticker": "DIA",
-      "precio": 44700.0,
-      "volumen": 42554400.0,
+      "precio": 44740.0,
+      "volumen": 42860920.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0154897494,
@@ -976,8 +976,8 @@
      },
      {
       "ticker": "EWZ",
-      "precio": 29300.0,
-      "volumen": 174422900.0,
+      "precio": 29220.0,
+      "volumen": 175057020.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0125086866,
@@ -999,7 +999,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 2.02% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 2.04% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.3%.",
      "Riesgo país 960 pb."
     ],
@@ -1023,40 +1023,40 @@
       "bucket": "cedears",
       "ticker": "CVX",
       "monto": 30000.0,
-      "precio": 23490.0,
+      "precio": 23600.0,
       "score": 0.6586,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 23490.0,
-      "costo": 146.7
+      "monto_bruto": 23600.0,
+      "costo": 147.38
      },
      {
       "bucket": "cedears",
       "ticker": "XOM",
       "monto": 30000.0,
-      "precio": 28320.0,
+      "precio": 28620.0,
       "score": 0.635,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 28320.0,
-      "costo": 176.86
+      "monto_bruto": 28620.0,
+      "costo": 178.73
      },
      {
       "bucket": "cedears",
-      "ticker": "WMT",
+      "ticker": "PBR",
       "monto": 30000.0,
-      "precio": 12900.0,
-      "score": 0.5259,
+      "precio": 29660.0,
+      "score": 0.5797,
       "tir": null,
       "vencimiento": null,
-      "cantidad": 2,
+      "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 25800.0,
-      "costo": 161.12
+      "monto_bruto": 29660.0,
+      "costo": 185.23
      },
      {
       "bucket": "tasa_fija",
@@ -1075,39 +1075,39 @@
       "bucket": "acciones_arg",
       "ticker": "BMA",
       "monto": 26666.666666666668,
-      "precio": 9260.0,
-      "score": 1132173900.0,
+      "precio": 9360.0,
+      "score": 1382968080.0,
       "tir": null,
       "vencimiento": null,
       "cantidad": 2,
       "unidad": "acciones",
-      "monto_bruto": 18520.0,
-      "costo": 115.66
+      "monto_bruto": 18720.0,
+      "costo": 116.91
      },
      {
       "bucket": "acciones_arg",
       "ticker": "GGAL",
       "monto": 26666.666666666668,
-      "precio": 5015.0,
-      "score": 492788945.0,
+      "precio": 5065.0,
+      "score": 714985530.0,
       "tir": null,
       "vencimiento": null,
       "cantidad": 5,
       "unidad": "acciones",
-      "monto_bruto": 25075.0,
-      "costo": 156.59
+      "monto_bruto": 25325.0,
+      "costo": 158.15
      },
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 48038.84,
+      "monto_bruto": 43289.36,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 151125.99,
-    "liquidez": 48038.84,
-    "costos": 835.17
+    "invertido": 155845.99,
+    "liquidez": 43289.36,
+    "costos": 864.65
    },
    "candidatos": {
     "tasa_fija": [
@@ -1227,8 +1227,8 @@
     "cedears": [
      {
       "ticker": "JNJ",
-      "precio": 32280.0,
-      "volumen": 18819240.0,
+      "precio": 32260.0,
+      "volumen": 19775380.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0804289544,
@@ -1244,8 +1244,8 @@
      },
      {
       "ticker": "CVX",
-      "precio": 23490.0,
-      "volumen": 36644400.0,
+      "precio": 23600.0,
+      "volumen": 42008000.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0274086379,
@@ -1261,8 +1261,8 @@
      },
      {
       "ticker": "XOM",
-      "precio": 28320.0,
-      "volumen": 22854240.0,
+      "precio": 28620.0,
+      "volumen": 23697360.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0785204413,
@@ -1278,8 +1278,8 @@
      },
      {
       "ticker": "XLE",
-      "precio": 54550.0,
-      "volumen": 9873550.0,
+      "precio": 54625.0,
+      "volumen": 10324125.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0706940874,
@@ -1295,8 +1295,8 @@
      },
      {
       "ticker": "KO",
-      "precio": 34080.0,
-      "volumen": 168082560.0,
+      "precio": 34200.0,
+      "volumen": 171615600.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.1023166023,
@@ -1312,8 +1312,8 @@
      },
      {
       "ticker": "PBR",
-      "precio": 29760.0,
-      "volumen": 56395200.0,
+      "precio": 29660.0,
+      "volumen": 80793840.0,
       "balance": null,
       "alertas": "ventas -14% interanual; último dato en la SEC: 2025-06-30",
       "ret_1m": -0.2026455026,
@@ -1329,8 +1329,8 @@
      },
      {
       "ticker": "AAPL",
-      "precio": 31580.0,
-      "volumen": 128277960.0,
+      "precio": 31480.0,
+      "volumen": 129917960.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0915395284,
@@ -1346,8 +1346,8 @@
      },
      {
       "ticker": "WMT",
-      "precio": 12900.0,
-      "volumen": 58127400.0,
+      "precio": 12870.0,
+      "volumen": 69755400.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.1590705987,
@@ -1365,8 +1365,8 @@
     "acciones_arg": [
      {
       "ticker": "YPFD",
-      "precio": 5900.0,
-      "volumen": 3197794100.0,
+      "precio": 5865.0,
+      "volumen": 3402204390.0,
       "balance": null,
       "alertas": "pérdidas en los últimos 12 meses",
       "ret_1m": -0.2923728814,
@@ -1376,14 +1376,14 @@
       "rsi14": 25.3731343284,
       "sobre_sma200": false,
       "max_dd_6m": -0.3845315904,
-      "score": 3197794100.0,
+      "score": 3402204390.0,
       "apto": false,
       "motivo_descarte": "pérdidas en 12 meses"
      },
      {
       "ticker": "BMA",
-      "precio": 9260.0,
-      "volumen": 1132173900.0,
+      "precio": 9360.0,
+      "volumen": 1382968080.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
       "ret_1m": -0.1074540174,
@@ -1393,14 +1393,14 @@
       "rsi14": 32.3293172691,
       "sobre_sma200": false,
       "max_dd_6m": -0.4169381107,
-      "score": 1132173900.0,
+      "score": 1382968080.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "GGAL",
-      "precio": 5015.0,
-      "volumen": 492788945.0,
+      "precio": 5065.0,
+      "volumen": 714985530.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2025-03-31",
       "ret_1m": -0.1644295302,
@@ -1410,14 +1410,14 @@
       "rsi14": 44.0828402367,
       "sobre_sma200": false,
       "max_dd_6m": -0.4668621701,
-      "score": 492788945.0,
+      "score": 714985530.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "COME",
-      "precio": 34.75,
-      "volumen": 264973858.25,
+      "precio": 34.82,
+      "volumen": 291775687.26,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.1501535027,
@@ -1427,14 +1427,14 @@
       "rsi14": 41.727791361,
       "sobre_sma200": false,
       "max_dd_6m": -0.4600798403,
-      "score": 264973858.25,
+      "score": 291775687.26,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "VALO",
-      "precio": 504.0,
-      "volumen": 250069176.0,
+      "precio": 502.0,
+      "volumen": 249119006.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0235294118,
@@ -1444,14 +1444,14 @@
       "rsi14": 28.5714285714,
       "sobre_sma200": false,
       "max_dd_6m": -0.2724594993,
-      "score": 250069176.0,
+      "score": 249119006.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "PAMP",
-      "precio": 4500.0,
-      "volumen": 193279500.0,
+      "precio": 4505.0,
+      "volumen": 199125505.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
       "ret_1m": -0.1245136187,
@@ -1461,14 +1461,14 @@
       "rsi14": 56.334841629,
       "sobre_sma200": false,
       "max_dd_6m": -0.2723649247,
-      "score": 193279500.0,
+      "score": 199125505.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "BYMA",
-      "precio": 199.25,
-      "volumen": 138233473.25,
+      "precio": 199.75,
+      "volumen": 148816746.25,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.1808731809,
@@ -1478,24 +1478,24 @@
       "rsi14": 41.8918918919,
       "sobre_sma200": false,
       "max_dd_6m": -0.4204892966,
-      "score": 138233473.25,
+      "score": 148816746.25,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "TGSU2",
-      "precio": 7345.0,
-      "volumen": 78951405.0,
+      "ticker": "CEPU",
+      "precio": 1933.0,
+      "volumen": 81139608.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
-      "ret_1m": -0.1542857143,
-      "ret_3m": -0.1868131868,
-      "ret_6m": -0.1528334287,
-      "vol_anual": 0.4008369902,
-      "rsi14": 40.3225806452,
+      "ret_1m": -0.0328710837,
+      "ret_3m": -0.1433121019,
+      "ret_6m": -0.1282407407,
+      "vol_anual": 0.4178639194,
+      "rsi14": 67.4502712477,
       "sobre_sma200": false,
-      "max_dd_6m": -0.3248756219,
-      "score": 78951405.0,
+      "max_dd_6m": -0.315942029,
+      "score": 81139608.0,
       "apto": true,
       "motivo_descarte": ""
      }
@@ -1949,16 +1949,16 @@
    {
     "ticker": "D15E7",
     "tipo": "dollar_linked",
-    "precio": 159600.0,
-    "var_dia": 0.51,
-    "volumen": 812131.0,
-    "vol_ars": 1296161076.0,
+    "precio": 159650.0,
+    "var_dia": 0.54,
+    "volumen": 1812131.0,
+    "vol_ars": 2893067141.5,
     "vencimiento": "2027-01-15",
     "dias": 46.0,
     "liquido": true,
     "tea_fija_equiv": 26.65,
-    "a3500_breakeven": 1644.24,
-    "devaluacion_be_mensual": 1.76
+    "a3500_breakeven": 1644.75,
+    "devaluacion_be_mensual": 1.78
    },
    {
     "ticker": "D12M7",
@@ -1977,16 +1977,16 @@
    {
     "ticker": "D31M7",
     "tipo": "dollar_linked",
-    "precio": 159200.0,
-    "var_dia": 0.44,
-    "volumen": 27629.0,
-    "vol_ars": 43985368.0,
+    "precio": 159390.0,
+    "var_dia": 0.56,
+    "volumen": 38251.0,
+    "vol_ars": 60968268.9,
     "vencimiento": "2027-03-31",
     "dias": 121.0,
     "liquido": true,
     "tea_fija_equiv": 30.61,
-    "a3500_breakeven": 1739.36,
-    "devaluacion_be_mensual": 2.08
+    "a3500_breakeven": 1741.44,
+    "devaluacion_be_mensual": 2.11
    },
    {
     "ticker": "D10Y7",
@@ -2006,23 +2006,23 @@
   "hard_dollar": [
    {
     "ticker": "AL30",
-    "precio": 82880.0,
-    "vol_ars": 18922391644.8,
-    "tir": 17.29,
-    "precio_usd": 49.887,
+    "precio": 82900.0,
+    "vol_ars": 20460672521.0,
+    "tir": 17.27,
+    "precio_usd": 49.9,
     "duration": 1.64,
     "proximo_pago": "2027-01-09",
     "md": 1.4,
     "residual": 64.0,
-    "paridad": 77.9,
+    "paridad": 78.0,
     "monto_proximo_pago": 8.24,
     "apto": true,
     "motivo_descarte": ""
    },
    {
     "ticker": "AL29",
-    "precio": 84770.0,
-    "vol_ars": 209608235.9,
+    "precio": 84920.0,
+    "vol_ars": 219046894.0,
     "tir": 14.73,
     "precio_usd": 51.05,
     "duration": 1.25,
@@ -2036,23 +2036,23 @@
    },
    {
     "ticker": "GD30",
-    "precio": 86100.0,
-    "vol_ars": 1642781973.0,
-    "tir": 14.65,
-    "precio_usd": 51.81,
+    "precio": 86020.0,
+    "vol_ars": 1662529184.8,
+    "tir": 14.66,
+    "precio_usd": 51.8,
     "duration": 1.67,
     "proximo_pago": "2027-01-09",
     "md": 1.46,
     "residual": 64.0,
-    "paridad": 81.0,
+    "paridad": 80.9,
     "monto_proximo_pago": 8.24,
     "apto": true,
     "motivo_descarte": ""
    },
    {
     "ticker": "AE38",
-    "precio": 111150.0,
-    "vol_ars": 5316380082.0,
+    "precio": 111110.0,
+    "vol_ars": 5326822286.8,
     "tir": 15.57,
     "precio_usd": 66.9,
     "duration": 3.99,
@@ -2066,40 +2066,55 @@
    },
    {
     "ticker": "AL35",
-    "precio": 106580.0,
-    "vol_ars": 595029745.2,
-    "tir": 14.53,
-    "precio_usd": 64.18,
+    "precio": 106630.0,
+    "vol_ars": 606201146.7,
+    "tir": 14.55,
+    "precio_usd": 64.14,
     "duration": 5.03,
     "proximo_pago": "2027-01-09",
     "md": 4.39,
     "residual": 100.0,
-    "paridad": 64.2,
+    "paridad": 64.1,
     "monto_proximo_pago": 2.0625,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "AL41",
-    "precio": 99210.0,
-    "vol_ars": 101140626.6,
-    "tir": 14.37,
-    "precio_usd": 59.68,
-    "duration": 5.17,
+    "precio": 99380.0,
+    "vol_ars": 104234713.0,
+    "tir": 14.32,
+    "precio_usd": 59.82,
+    "duration": 5.18,
     "proximo_pago": "2027-01-09",
-    "md": 4.52,
+    "md": 4.53,
     "residual": 100.0,
-    "paridad": 59.7,
+    "paridad": 59.8,
     "monto_proximo_pago": 1.75,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
+    "ticker": "GD38",
+    "precio": 120660.0,
+    "vol_ars": 1304912561.4,
+    "tir": 13.26,
+    "precio_usd": 72.64,
+    "duration": 4.16,
+    "proximo_pago": "2027-01-09",
+    "md": 3.67,
+    "residual": 100.0,
+    "paridad": 72.6,
+    "monto_proximo_pago": 2.5,
+    "apto": false,
+    "motivo_descarte": "duration > 3"
+   },
+   {
     "ticker": "GD35",
-    "precio": 112900.0,
-    "vol_ars": 5286945553.0,
+    "precio": 112940.0,
+    "vol_ars": 5363915890.0,
     "tir": 13.24,
-    "precio_usd": 67.96,
+    "precio_usd": 67.98,
     "duration": 5.08,
     "proximo_pago": "2027-01-09",
     "md": 4.49,
@@ -2110,41 +2125,26 @@
     "motivo_descarte": "duration > 3"
    },
    {
-    "ticker": "GD38",
-    "precio": 120730.0,
-    "vol_ars": 390198152.7,
-    "tir": 13.24,
-    "precio_usd": 72.71,
-    "duration": 4.16,
-    "proximo_pago": "2027-01-09",
-    "md": 3.68,
-    "residual": 100.0,
-    "paridad": 72.7,
-    "monto_proximo_pago": 2.5,
-    "apto": false,
-    "motivo_descarte": "duration > 3"
-   },
-   {
     "ticker": "GD29",
-    "precio": 86310.0,
-    "vol_ars": 9207550.8,
-    "tir": 13.06,
-    "precio_usd": 52.0,
+    "precio": 86820.0,
+    "vol_ars": 10099770.6,
+    "tir": 12.89,
+    "precio_usd": 52.1,
     "duration": 1.26,
     "proximo_pago": "2027-01-09",
     "md": 1.12,
     "residual": 60.0,
-    "paridad": 86.7,
+    "paridad": 86.8,
     "monto_proximo_pago": 10.3,
     "apto": false,
     "motivo_descarte": "poca liquidez"
    },
    {
     "ticker": "GD41",
-    "precio": 106850.0,
-    "vol_ars": 1084250758.5,
-    "tir": 12.76,
-    "precio_usd": 64.3,
+    "precio": 106840.0,
+    "vol_ars": 1085102297.2,
+    "tir": 12.75,
+    "precio_usd": 64.33,
     "duration": 5.36,
     "proximo_pago": "2027-01-09",
     "md": 4.75,
@@ -2156,8 +2156,8 @@
    },
    {
     "ticker": "GD46",
-    "precio": 99550.0,
-    "vol_ars": 2929756.5,
+    "precio": 99080.0,
+    "vol_ars": 2955556.4,
     "tir": 11.92,
     "precio_usd": 60.63,
     "duration": 5.71,
@@ -2207,7 +2207,7 @@
     "prefiere": "tasa_fija"
    },
    "dl": {
-    "implicita_mensual": 2.02,
+    "implicita_mensual": 2.04,
     "reciente_mensual": 4.43,
     "estado": "barata"
    }
@@ -2243,8 +2243,8 @@
    "roe": 1.1792,
    "deuda_patrimonio": 2.61,
    "fcf_ttm": 136056000000.0,
-   "precio_usd": 359.6,
-   "pe": 40.0,
+   "precio_usd": 357.35,
+   "pe": 39.8,
    "salud": {
     "altman_z": 3.2,
     "altman_zona": "segura",
@@ -2314,8 +2314,8 @@
    "roe": 0.3031,
    "deuda_patrimonio": 0.66,
    "fcf_ttm": 59957000000.0,
-   "precio_usd": 492.83,
-   "pe": 25.7,
+   "precio_usd": 493.91,
+   "pe": 25.8,
    "salud": {
     "altman_z": 4.78,
     "altman_zona": "segura",
@@ -2385,8 +2385,8 @@
    "roe": 0.3479,
    "deuda_patrimonio": 0.48,
    "fcf_ttm": 19747000000.0,
-   "precio_usd": 280.0,
-   "pe": 14.6,
+   "precio_usd": 281.06,
+   "pe": 14.7,
    "salud": {
     "altman_z": 6.48,
     "altman_zona": "segura",
@@ -2455,7 +2455,7 @@
    "roe": 0.2197,
    "deuda_patrimonio": 1.03,
    "fcf_ttm": 160883000000.0,
-   "precio_usd": 256.28,
+   "precio_usd": 256.57,
    "pe": 20.7,
    "salud": {
     "altman_z": 2.53,
@@ -2531,8 +2531,8 @@
    "roe": 0.8423,
    "deuda_patrimonio": 0.4,
    "fcf_ttm": 134090265000.0,
-   "precio_usd": 147.41,
-   "pe": 18.6,
+   "precio_usd": 149.92,
+   "pe": 19.0,
    "salud": {
     "altman_z": 12.17,
     "altman_zona": "segura",
@@ -2616,8 +2616,8 @@
    "roe": 0.2763,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 28649000000.0,
-   "precio_usd": 629.8,
-   "pe": 21.5,
+   "precio_usd": 632.07,
+   "pe": 21.6,
    "salud": {
     "altman_z": 4.4,
     "altman_zona": "segura",
@@ -2690,8 +2690,8 @@
    "roe": 0.0367,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 3303000000.0,
-   "precio_usd": 415.09,
-   "pe": 456.1,
+   "precio_usd": 411.1,
+   "pe": 451.8,
    "salud": {
     "altman_z": 3.64,
     "altman_zona": "segura",
@@ -2765,8 +2765,8 @@
    "roe": 0.1114,
    "deuda_patrimonio": 0.39,
    "fcf_ttm": 7056000000.0,
-   "precio_usd": 432.94,
-   "pe": 93.9,
+   "precio_usd": 432.22,
+   "pe": 93.8,
    "salud": {
     "altman_z": 5.25,
     "altman_zona": "segura",
@@ -2837,8 +2837,8 @@
    "roe": 0.2305,
    "deuda_patrimonio": 5.98,
    "fcf_ttm": 13165000000.0,
-   "precio_usd": 1534.17,
-   "pe": 41.2,
+   "precio_usd": 1528.91,
+   "pe": 41.0,
    "salud": {
     "altman_z": 1.68,
     "altman_zona": "gris",
@@ -2908,8 +2908,8 @@
    "roe": 0.3914,
    "deuda_patrimonio": 1.89,
    "fcf_ttm": 14282000000.0,
-   "precio_usd": 97.1,
-   "pe": 28.6,
+   "precio_usd": 97.33,
+   "pe": 28.7,
    "salud": {
     "altman_z": 4.66,
     "altman_zona": "segura",
@@ -2978,7 +2978,7 @@
    "roe": 0.1974,
    "deuda_patrimonio": 1.42,
    "fcf_ttm": 20590000000.0,
-   "precio_usd": 275.29,
+   "precio_usd": 274.86,
    "pe": 41.8,
    "salud": {
     "altman_z": 4.29,
@@ -3052,7 +3052,7 @@
    "margen_neto": 0.3245,
    "roe": 0.1771,
    "fcf_ttm": -84159000000.0,
-   "precio_usd": 323.97,
+   "precio_usd": 325.26,
    "pe": 13.6,
    "salud": {
     "piotroski_f": 5,
@@ -3177,8 +3177,8 @@
    "roe": 0.2247,
    "deuda_patrimonio": 1.99,
    "fcf_ttm": 13509000000.0,
-   "precio_usd": 132.7,
-   "pe": 48.1,
+   "precio_usd": 131.7,
+   "pe": 47.7,
    "salud": {
     "altman_z": 1.81,
     "altman_zona": "gris",
@@ -3248,8 +3248,8 @@
    "roe": 0.1528,
    "deuda_patrimonio": 0.75,
    "fcf_ttm": 42964000000.0,
-   "precio_usd": 161.7,
-   "pe": 16.6,
+   "precio_usd": 162.59,
+   "pe": 16.7,
    "salud": {
     "piotroski_f": 8,
     "piotroski_n": 8,
@@ -3314,8 +3314,8 @@
    "roe": 0.1388,
    "deuda_patrimonio": 0.69,
    "fcf_ttm": 51950000000.0,
-   "precio_usd": 213.91,
-   "pe": 15.7,
+   "precio_usd": 215.2,
+   "pe": 15.8,
    "salud": {
     "piotroski_f": 8,
     "piotroski_n": 8,
@@ -3701,27 +3701,15 @@
    ],
    "noticias": [
     {
-     "titulo": "Banco Macro revierte su pérdida neta del 2025 pero sube la mora y ceden sus préstamos - Bloomberg Línea",
-     "fuente": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbVpWckRRbGNYZjhsTUoyQVJsQldLN2hZTlNoYml1ZXdCSnpuTXFhUVZEamRNOTFvZy1vU0kyeEdENVpFcjdVSWN0MkVyNnVQdXp0MlVVZW9tUFZkQTJBUmI4eVprUXk5emlLVkNKbWdONFF3dWdPalJFQllCQ1h5dWdLMU8waEN6dEkzOTY3b2QxT3p6YzJqSWdlRm1rTmo0UW9ZMmd5VUhyYlNxVVVQYng2aTUxc0drbXdvY1RtbWlSelBHSnZKWEtpN1FOd0JnYzZqSms3XznSAewBQVVfeXFMTTNoeFlqcHhaLUVJLXAyem1TN2V1eWJvSGlOSVphMHFzVTc1eWtucktLTFk1Q3pLX3lnaVpLX2g1NVFjZkx0OWRqUWFzenZOSGdNQ2hVcGFTbEQ3OXNVMlYtamQ4YnVRQkdOeGJyNDlWRElkbFBOSkw0R25uRGtaWnVqbndlX295LTBzQ2M3VkFna1dtMVNRcnBDc0FUX2lVSU9OdmZ3alU0YjZnSmdNOWxxWjgzck1rU19KNFQwMHNBMWlCT05mMVVWV0pLUXpIZGpzc2YzTlZFby02OC1PNEF2Tll4SWdkajNSdTk?oc=5",
-     "fecha": "2026-11-26"
-    },
-    {
-     "titulo": "Banco Macro reinventa la relación con sus clientes - El Diario de la República",
-     "fuente": "El Diario de la República",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGhiWGhCSjliOHYtSDRjU0NMb0hmSS1obkRKYjhJQzFvUnYyVk5QclQzdS1yelM3SVV4em9relVhZ0lhQk9laFpGMXlnQ3dhUHFSbUNQV2xDdjd3VXc1TmNRY0RFWW1PNEt6Ym9ZVFNPSEZaU2RJLUJMdXJTUkh0dlN5V3ZUM3BKdVpaUUpEWDdGNm80MDQ2VG1SNlU1alBVREZwVVRpbFVGN0tPYVplcm53?oc=5",
-     "fecha": "2026-11-26"
-    },
-    {
-     "titulo": "Banco Macro S.A.: precio objetivo a 12 meses baja a $103.74; potencial subida del 106% - TradingView",
+     "titulo": "Gráfico y cotización de BMA: NYSE:BMA - TradingView",
      "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnJmRUF1M2hNT0NYWHVlQW9FOFJ3LVU0Smg1OWxrNXJHX0NGdUVxX0NmUnVyZ0J3TENRVGp2ZnF1RUs0WmRLWGd4dS0yMk9teFJHSHExWEhSaktsNGYwbEVGd1dYVG5HOHVCdA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrbG92SFNGVFhGX1FkWG96U2dzMUUwY3hxcEVYSkp5ek5xN0gtWFZzMzM4NkFES3J6c2RBVjAyYldTU1hTbGZRNEhkOHhLdmRsSUZVcWVNWQ?oc=5",
      "fecha": "2026-11-26"
     },
     {
-     "titulo": "Banco Macro S.A.: precio objetivo a 12 meses baja a $106.43; potencial subida del 111% - TradingView",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejBZNVEzZ21GYmNPd0xkWTlwTVJXel85eWNjeC16MmJfZmhPTjdBVFBrWUtFYVc1Z0htaFpIMU9iNHUwU1VJSWtDeUZGcjV3UEVVVzVEenhRX2tZUHY1OEpwZGpSai1PYkxoS1MxaFVkSEJCUG44YUg1VDVfdmt2YVozS0RhZEk?oc=5",
+     "titulo": "Banco Macro reinventa la relación con sus clientes: mientras más elegís Macro, más subís tu nivel, con mejores descuentos, límites, tasas y experiencias exclusivas - La Gaceta",
+     "fuente": "La Gaceta",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOOUQxWTFLbUI1ZDV6emowQnVLazlZYTNpUHBPN3FTZ2Q0UDBhNGo4LVJoUEhUUzlya1hxdExkUUxpVGl3RUlzQXh4SEVjZjZXV1Z3cUVkQ3lKSUQ5bUh4OURtRGlRRGVack9FZHpaLW15SE0zYU5aNktySjlfbzB3MDBhY2lISmdmWTQteUdESjJER2VUekxad3JrdGkxeUZOY2w1SE4xQzlDOTZERUMxdDRoMDRkTEFqVE5NTHU5anY1dVVPR3QwcmNMWlRKOVF5M3FobUNaODZwUGRwbXRrUHhONkwzeHdKZ3hiZ3RlU2dMRVk1WGhMbkMwWGZndXRlcnJGajJJa1NIa1U0T3ZIM0ktMmt0aUxXZGtzS3F1d0FYbE9WclBLZnhKWDQxWUJXckd5WdIBugJBVV95cUxOYkVsMUdlN2pEX0lMbDJ5cU9YMks3NGtpazYwQmt4em5UaUdQUzlHRWtnal95T0N6MEs2eGpqWGtNNTc0dk1vNGZuV0RfN3NETm1zN3Y3Q3NYaGRTdDc3amp5U2F5dXpIVEdOUUp3VnBzSzZjd3JSLWJKM21uTFRoUlRidHdhSUp4VDgybHkzS1RLUXB0NUhpNHNfQzRWN1lsNGdDT01Ha0M3QnAydVF5ZElqTmwyT1RqN3c4czBtcktIa2lpR1BWREEzU0J3d1BQVGlJR19HaVBGU2JVajFkeEVia0tfNHBseFBPdTdwSUtqRUFPU1ZFV1FEUTdMRzJsUEFpVnhweHJ0RmxmTExrbVJJV2cycXAwbXlfd1htaUFsUHhqWkZjdVFSQ0xVaTBtNzZYOWx5SjZJUQ?oc=5",
      "fecha": "2026-11-26"
     }
    ]
@@ -4069,6 +4057,12 @@
    "ticker": "XLE",
    "noticias": [
     {
+     "titulo": "Sector Update: Energy Stocks Edge Higher Pre-Bell Monday",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html?.tsrc=rss",
+     "fecha": "2026-11-30"
+    },
+    {
      "titulo": "What Winter Gas Demand Means For Funds With Oil And Gas Exposure",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html?.tsrc=rss",
@@ -4084,12 +4078,6 @@
      "titulo": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-172712881.html?.tsrc=rss",
-     "fecha": "2026-11-27"
-    },
-    {
-     "titulo": "Sector Update: Energy Stocks Advance Premarket Friday",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142412429.html?.tsrc=rss",
      "fecha": "2026-11-27"
     }
    ]
@@ -4116,10 +4104,10 @@
      "fecha": "2026-11-27"
     },
     {
-     "titulo": "Why JPMorgan Chase Fans May Look To ETFs Right Now",
+     "titulo": "Sector Update: Financial Stocks Lean Lower Pre-Bell Monday",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/options/articles/why-jpmorgan-chase-fans-may-211349086.html?.tsrc=rss",
-     "fecha": "2026-11-27"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lean-lower-142013452.html?.tsrc=rss",
+     "fecha": "2026-11-30"
     }
    ]
   },
@@ -4147,6 +4135,12 @@
      "fuente": "El Debate",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmRYWVUwS3h4Rzdfc0QydkUwU0FQQXRQNmE3dHU5Q1JQcUsyMHVhMkpCMHhVbEtWWHVqTFVJZUNVZ1Vfc2tzVk9wV2M5NU5WZUpUWngzOXIzdW9Zc2pzYkJiZ3E4RFZrSWdhSGNPY1NVTHVjSkotUVpWdHFWYkt1ZFUxbUUzdDd2RHBJMkNkQW1RQ0RlT3h6b3U0bGlLdi1EaFVtdk1MWVZzdjFBQUgwSXpHM0hOZU1UaUswclAtamNNX3Z2RGtrdGNKd3hvZVpna3fSAdcBQVVfeXFMT3VDOV9xTEhYSmlkbmF4SGVsYmFIcFd6VFoyTDl6WUdWbFhiUUo2RUNRLXlDdFlQWjFsdWJXZ3RXX3BXcTBFQVJjVGFONG9fR3lBWG9RU1Q5LUVKR0lGS0pnejVmTjhNS0szUTJTWDh3VFNsVXctNHAxTVFkMlJBc3dCQVdJQ0FoS3VRZDZ2V3FyQ3ZTNHFfNHZTV2NTSjlnM2pjVmNnQ0RjREF0RFJzb0xOYVJHamlpOVFZaURZMFVENnJRRUpCelVLTVZFckRTVHJHc1ZjVHM?oc=5",
      "fecha": "2026-11-29"
+    },
+    {
+     "titulo": "Come Sure Group (Holdings) Limited presenta sus resultados del semestre finalizado el 30 de septiembre de 2026 - MarketScreener España",
+     "fuente": "MarketScreener España",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc0lkeGoyUDJNMDFOYTZOekhXQkltLXJrV05rOERja2dkZ2toQnpkRTh4R2JTVlBJQlhFZ1NmVkQ5ZmRQRWw4dEFMUGJhdG8yY3lqU3lhdmNRSkVDVTllZ0x3MjJZVjdJUHphWDBzcF9ZLWxHRVBlZDQ4UUgweHd4QmNTZmFZd3NUdjFIRktVaFFzMW1Kc2x2TTJDeFVjeVhTcVgwTkJwaDNLeW5MSDdWZm5Lb1dvTFdTT0FQODhlaUF0ZXhXTmJ6NTAtQlQ3MzZWaExYTlNWalNQbTFKSEo1Rk5MWVJXLWdqYmc?oc=5",
+     "fecha": "2026-11-30"
     }
    ]
   },
@@ -4232,20 +4226,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "8c7653a0f299",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: EFCC Arraigns Woman For Alleged N62.5million Hajj Visa Fraud In Kwara After Deceiving Pilgrims - Sahara Reporters",
-   "fuente": "Sahara Reporters",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDlJbVJrWnhHSm81QW9FOHptazllSkhQS2JUWVJJd0FoTFpaa2FwZzdWb2hKc3BSOGRGTmVvb3FzWG4wbjliWU13ang1TUlCUUR4MlMybGVTbEFHUzJZVTR1Z0NuSnNaQ0tJUkNoVEVpWEZlbTFyVExyNkNmNjVvXzd3Sl93UV9JSjlzUHNRTHpNSW5QZXhacG0yY2ZadU5KSl9VRzhMbExXaUNqM0VwOXZOallqM1YwQlBZQjhPck5qZ1E?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:30-03:00"
-  },
-  {
    "id": "954cdfff054a",
    "tipo": "noticia",
    "nivel": "media",
@@ -4256,34 +4236,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05eTVoN2xBWkRtMzdabnI2YnMyMEFtODBNd0lHXzBFeG9INXBaS0ZWNUJTX2hIQzB6Q2lWcjlaR1NyV0g0Y2FDV1pnbFZlYWtVTU9sUThFbw?oc=5",
    "afecta": [
     "AAPL"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "c0b8c4c2abdf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaV9KSlF0MUN6Q3RuZmdudG8zcGlIa2x3SmtFSGk5R3ZNaVkzUFpReWpBbENyU0QwdnlzNDF1T2FYaTM5YnNaOWFmWVE4SUN4TW1rQmYwbW5Ndl9PdFhTU1FLOWlUbDBtQWZ4cE1DNEplQm93Y004NVhpcWNkdzJRYU9QNzRqc3FhVHBYaHgzTUREVVdFSGtiX0p4NjQ1ZXpJd2JuN250NDByM3JZVEd6SnQ1NTFhb0ozdXZBbjRxVm43ZHFRS2NMQlpoaFRnSHR3aW1LXzJuX3hhVjl6bE1vT3M4aXpaaEJRSFI5d1YwTQ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "a5d902601aea",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVURBX2VSX3dRdU9vMUxxc1hWdi1tMlJKSXRRVWlKVUs2WEl4VW9lS1Q4ekctZzFwYWVRYWtEdENYcjhRWHJTb0h2anJ2WFEtTEpFRG1JT3lXbW9ycEozTlZzbzZiOXk5MjlfVTRraVlWM1ZLdmpneDJ6ZDhtTHFhUHp4NVVYcmxOd0h3NGNMOVZPR1FwRXdxODZFU3hDdTdjMjVUQXFvdDhtMklzOE95SzlnVlJEdTZaT0Q0amxwdnJzQVMwUWdXTDlHUzNsQUFvaUd6WnRpY0xLQ2lrQ1d4LXhkQlA4NC1Z?oc=5",
-   "afecta": [
-    "MSFT"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
   },
@@ -4300,34 +4252,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "156d9bb0b002",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
-   "fuente": "www.tokenpost.com",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "e918c1ad6c45",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
-   "fuente": "www.tokenpost.com",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-11-30T11:30-03:00"
   },
   {
    "id": "9db3bd017ac4",
@@ -4604,20 +4528,6 @@
    "fuente": "PR Newswire",
    "fecha": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxONVpzNm4wbUhiVGZ2dzFwNnV3RGN4SG1fdHc4Z0R4RkZRXzlYaDd2eG1aOGd6MllIbHFGaTFKZDY5UkdUN2JMNEdjOThOQXBrY09BQUN5STlwcWktRTl4V0JrMHVXX0UzY09xTGctYWU4S0NRVUIyZjRvZGhLVEVDb0FvRnpURWZTWFd1SUxVUUdLRWEtV1p2aFI0MlVPeHVtVktKUXlIZW51NmswY2NFc2pHbEExQjN5a1dhQ05mc2hYQjd0MFNEajNwT1VlVFV6V0JGSFM2NS14S3VLb1pDbWlhU1Z3MmVuaEpEdXpWSWs1bEVELVRodzcxX19RWGZVQ1BxNFNJYmpwWU13OWdsbHRyYi10bWlKamd2LUNFdVdOOW96Nl9uaGlGZEpoTk5kVlVPWkJB?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "c9bf6b41591c",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19 - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbnZ5cWtwMHZqSmg3TEpvNjhBNnY3Y0gyZWV0bWRGclhHWWRYR3htSERQcEszSDZHa1dBOHRfZ3FBZ1FPbjNXd2V0UnhRZTM5XzE4QzRVOE1tQy1EWVVTU0RUTHhwY3h4UUZOaGNfaFRnNTZLQmYyclpXUHl5eU9CM2xkM3MxZEhGdG95bkFsaEJpTmV0RExBUzZUOXpWcV95eFZDaXp0Q1NsZmF1TlpXRGVnMS1jeVNjdVZ3Qll4M1FvRk9MVXVfR3FPekhVWTZYSFRpQlhKcHhiWFppb2VJcGRUOF9SamZyZXhGUFJtRXduMl8wbmNWTUNiNUFnVzFEeUhzUw?oc=5",
    "afecta": [
     "BABA"
    ],
