@@ -23,17 +23,17 @@
 
 ## Soberanos en dólares
 
-- AL30: TIR 17.06% · duration 1.65 · paridad 78.2% · precio USD 50.05
-- AL29: TIR 14.84% · duration 1.25 · paridad 85.0% · precio USD 50.99
-- GD30: TIR 14.49% · duration 1.68 · paridad 81.1% · precio USD 51.93
-- AE38: TIR 15.51% · duration 3.99 · paridad 67.0% · precio USD 67.05
-- AL35: TIR 14.5% · duration 5.03 · paridad 64.3% · precio USD 64.26
-- AL41: TIR 14.16% · duration 5.19 · paridad 60.2% · precio USD 60.25
-- GD38: TIR 13.21% · duration 4.17 · paridad 72.8% · precio USD 72.77
-- GD35: TIR 13.2% · duration 5.09 · paridad 68.1% · precio USD 68.1
+- AL30: TIR 17.2% · duration 1.65 · paridad 78.1% · precio USD 49.954
+- AL29: TIR 14.8% · duration 1.25 · paridad 85.0% · precio USD 51.01
+- GD30: TIR 14.6% · duration 1.67 · paridad 81.0% · precio USD 51.85
+- AE38: TIR 15.55% · duration 3.99 · paridad 67.0% · precio USD 66.96
+- AL35: TIR 14.51% · duration 5.03 · paridad 64.2% · precio USD 64.24
+- AL41: TIR 14.24% · duration 5.19 · paridad 60.0% · precio USD 60.05
+- GD38: TIR 13.23% · duration 4.16 · paridad 72.7% · precio USD 72.73
+- GD35: TIR 13.21% · duration 5.09 · paridad 68.1% · precio USD 68.06
 - GD41: TIR 12.75% · duration 5.36 · paridad 64.3% · precio USD 64.35
-- GD29: TIR 12.7% · duration 1.26 · paridad 87.0% · precio USD 52.21
-- GD46: TIR 12.22% · duration 5.65 · paridad 65.7% · precio USD 59.72
+- GD29: TIR 12.31% · duration 1.27 · paridad 87.4% · precio USD 52.44
+- GD46: TIR 11.94% · duration 5.71 · paridad 66.6% · precio USD 60.58
 
 ## Perfil conservador
 
@@ -49,11 +49,11 @@ Propuesta para $ 200.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T30A7 | 56884 VN | $ 79.791 | $ 209 |
-| dollar_linked | D15E7 | 37 VN | $ 59.052 | $ 154 |
+| dollar_linked | D15E7 | 37 VN | $ 59.045 | $ 154 |
 | cer | TZXA7 | 30223 VN | $ 39.894 | $ 104 |
-| liquidez | CAUCION/FCI MM |  | $ 20.795 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 20.802 | $ 0 |
 
-Paper trading: valor $ 201.704 sobre $ 200.000 aportados (+0.85%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 201.697 sobre $ 200.000 aportados (+0.85%); mismos aportes en MEP: $ 190.683.
 
 ## Perfil moderado
 
@@ -69,13 +69,13 @@ Propuesta para $ 200.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T30A7 | 42663 VN | $ 59.843 | $ 156 |
-| hard_dollar | AL30 | 48 VN | $ 39.850 | $ 104 |
-| cedears_etf | SPY | 1 acciones | $ 21.400 | $ 134 |
-| cedears_etf | EEM | 1 acciones | $ 20.920 | $ 131 |
+| hard_dollar | AL30 | 48 VN | $ 39.802 | $ 104 |
+| cedears_etf | SPY | 1 acciones | $ 21.410 | $ 134 |
+| cedears_etf | EEM | 1 acciones | $ 20.880 | $ 130 |
 | cer | TZXA7 | 15111 VN | $ 19.947 | $ 52 |
-| liquidez | CAUCION/FCI MM |  | $ 37.463 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 37.542 | $ 0 |
 
-Paper trading: valor $ 201.973 sobre $ 200.000 aportados (+0.99%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 201.944 sobre $ 200.000 aportados (+0.97%); mismos aportes en MEP: $ 190.683.
 
 ## Perfil riesgoso
 
@@ -90,43 +90,38 @@ Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 23.500 | $ 147 |
+| cedears | CVX | 1 acciones | $ 23.420 | $ 146 |
 | cedears | XOM | 1 acciones | $ 28.300 | $ 177 |
-| cedears | SPY | 1 acciones | $ 21.400 | $ 134 |
+| cedears | SPY | 1 acciones | $ 21.410 | $ 134 |
 | tasa_fija | T30A7 | 21331 VN | $ 29.921 | $ 78 |
-| acciones_arg | BMA | 2 acciones | $ 18.510 | $ 116 |
-| acciones_arg | GGAL | 5 acciones | $ 25.125 | $ 157 |
-| liquidez | CAUCION/FCI MM |  | $ 52.436 | $ 0 |
+| acciones_arg | BMA | 2 acciones | $ 18.520 | $ 116 |
+| acciones_arg | GGAL | 5 acciones | $ 25.200 | $ 157 |
+| liquidez | CAUCION/FCI MM |  | $ 52.421 | $ 0 |
 
-Paper trading: valor $ 198.532 sobre $ 200.000 aportados (-0.73%); mismos aportes en MEP: $ 190.683.
+Paper trading: valor $ 198.374 sobre $ 200.000 aportados (-0.81%); mismos aportes en MEP: $ 190.683.
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz
-- [ALTA] V · fraude / irregularidades contables: Card-not-present fraud is evolving. Is payment security keeping up? - Payments Dive
-- [ALTA] V · fraude / irregularidades contables: Visa Launches Threat Intelligence Platform to Strengthen Cyber and Fraud Defense - ANTARA News
-- [ALTA] V · fraude / irregularidades contables: ‘CAN’T BE TRUE’: Investigation reveals visa fraud in Texas as ghost offices are uncovered - News24
-- [ALTA] V · fraude / irregularidades contables: ‘ASLEEP AT THE WHEEL’: Prior US administrations let immigration fraud flourish as visa fraud is called out - News24
-- [ALTA] NVDA · investigación oficial: Trump, Vance golf in Florida before Nvidia intervention probe - Korea JoongAng Daily
-- [ALTA] NVDA · investigación oficial: Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach - Washington Times
-- [ALTA] V · fraude / irregularidades contables: FIA arrests suspect in Rs 700,000 Portugal work visa fraud case - | Associated Press Of Pakistan
-- [ALTA] WMT · fraude / irregularidades contables: Amazon, Walmart AI detect 'made in USA' fraud but do not flag it, study says - Awani International
-- [ALTA] V · fraude / irregularidades contables: Visa deploys AI bots to fight holiday fraud - cbs8.com
-- [ALTA] V · fraude / irregularidades contables: Inside Visa's innovation center, where AI battles bots to combat payment fraud - CBS News
-- [ALTA] NVDA · Salida o reemplazo del CEO (8-K ítem 5.02)
-- [ALTA] KO · Salida o reemplazo del CFO (8-K ítem 5.02)
-- [ALTA] V · Salida o reemplazo del CEO (8-K ítem 5.02)
-- [MEDIA] AAPL · demandas: OpenAI Countersues Apple over Trade Secret Theft Lawsuit, as Apple's Partner Disputes Repeat - https://economy.ac/
+- [ALTA] WMT · salida del CEO / CFO: Walmart’s Chris Nicholas to visit India as Flipkart CEO Krishnamurthy resigns - FlipItMoney
 - [MEDIA] NVDA · aranceles / sanciones: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs
-- [MEDIA] BABA · aranceles / sanciones: Asian stocks caught between U.S. export controls and China localisation
-- [MEDIA] BABA · demandas: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire
-- [MEDIA] BABA · demandas: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - PR Newswire
-- [MEDIA] MSFT · rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de
-- [MEDIA] GOOGL · demandas: GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire
-- [MEDIA] MSFT · rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de
+- [MEDIA] WMT · demandas: Walmart Sued Over Late-Night Marketing Texts - openclassactions.com
 - [MEDIA] GOOGL · demandas: Class action lawsuit filed against Alphabet ove... - Pluang
-- [MEDIA] MSFT · rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com
-- [MEDIA] AMD · rebaja de analistas: Advanced Micro Devices downgraded by Erste Group - Quantisnow
+- [MEDIA] AMD · rebaja de analistas: AMD Share Price Jumps to $424.54 Despite Valuation Downgrade - JournalArta
+- [MEDIA] AMD · rebaja de analistas: AMD stock hit with major Wall Street downgrade - Finbold
+- [MEDIA] NVDA · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
+- [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
+- [MEDIA] V · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
+- [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
+- [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
+- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] TSLA · emitió acciones: +19% en circulación
+- [MEDIA] JNJ · margen neto cae 11.1 pp interanual
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 43 pp más que las ventas
+- [MEDIA] NVDA · inventarios crecen 28 pp más que las ventas
+- [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] YPFD · cobertura de intereses baja (1.6x)
+- [MEDIA] YPFD · margen neto cae 16.6 pp interanual
 
 ## Empresas en las propuestas
 
@@ -141,7 +136,6 @@ Paper trading: valor $ 198.532 sobre $ 200.000 aportados (-0.73%); mismos aporte
 - CVX: Better Dividend Stock for Retirees: Chevron vs. Noble (Yahoo Finance, 2026-11-30)
 - CVX: Coca-Cola, Chevron and Caterpillar Keep Raising Dividends Through Different Economic Cycles (Yahoo Finance, 2026-11-30)
 - CVX: Trump’s Team Urged Iraq and Venezuela to Weigh Quitting OPEC. Exxon and Chevron Face “Really Bullish Crude Volatility” (Yahoo Finance, 2026-11-30)
-- GGAL: Galicia revela cuánto podría bajar la mora en 2027: el repunte que ve en préstamos - www.noticiasdebariloche.com.ar (www.noticiasdebariloche.com.ar, 2026-11-27)
 - XOM: How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks (Yahoo Finance, 2026-11-27)
 - XOM: XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery (Yahoo Finance, 2026-11-27)
 - XOM: ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know (Yahoo Finance, 2026-11-27)
@@ -193,6 +187,6 @@ Paper trading: valor $ 198.532 sobre $ 200.000 aportados (-0.73%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (14 altas, 24 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 25 con noticias); 1 errores
+- alertas: ok (1 altas, 19 medias, 15 bajas)
 - bcra_badlar_serie: ok

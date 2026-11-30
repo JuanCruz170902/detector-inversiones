@@ -47,218 +47,32 @@
   "92f1577c8ffa": "2026-11-30T11:19-03:00",
   "eb66d95e264a": "2026-11-30T11:19-03:00",
   "6e3f5cfd52e1": "2026-11-30T11:19-03:00",
-  "1908c383e6e6": "2026-11-30T11:19-03:00"
+  "1908c383e6e6": "2026-11-30T11:19-03:00",
+  "9036692b9288": "2026-11-30T11:25-03:00",
+  "c174a0468d6b": "2026-11-30T11:25-03:00",
+  "80098b35df13": "2026-11-30T11:25-03:00",
+  "a0a8d0bd1de8": "2026-11-30T11:25-03:00",
+  "53cb1dda600f": "2026-11-30T11:25-03:00",
+  "3bfeb1194c97": "2026-11-30T11:25-03:00",
+  "a13c15c24232": "2026-11-30T11:25-03:00",
+  "49c3501d5cd4": "2026-11-30T11:25-03:00",
+  "c9bf6b41591c": "2026-11-30T11:25-03:00",
+  "e505d5cea860": "2026-11-30T11:25-03:00"
  },
  "actuales": [
   {
-   "id": "07b0d3e93a1c",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz",
-   "fuente": "Quartz",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMVBLR0VPdTI2Q25XTmNXd0EtX0dKb0p6bWJaNW9BQ05oRnNNVHBEaFZ1N2oxWGJ1enE0MFplTDFTTVBMUlFqalVQM251T2FORXZMQ2NhY2FJUkRCQm9yNTB1STBkYkVybXc?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "79ddbac2766b",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: Card-not-present fraud is evolving. Is payment security keeping up? - Payments Dive",
-   "fuente": "Payments Dive",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGh6SVFoaTMyam5BQXBFSE9lSV8wbHhadWNtcnk0cmVtTVp5OENGQXpuRzB4Y25EYmVacmtQWFB1RnNZMVc3NFMtamRVR3p1blhDdFVjazB0YUwybTRsSEVZN19uLVpjdzA3VFpYV1k5dlVSTnUxbExTaG4wLUdQbXNHZmRvWWxiSkRWRzBPQVA0U25NR1Q4MlAxMlRaYktBalhvb21TVW43ci1j?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "33822dde1012",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: Visa Launches Threat Intelligence Platform to Strengthen Cyber and Fraud Defense - ANTARA News",
-   "fuente": "ANTARA News",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHd4dnFjVkRFMjl3UVhaeXBpa045blJNMlB0bnItVjd5VmFyaGE4MVJva0MzUHVqMGVSWFFYaGJJLVV2cFhKWDZ4YlR6VTJBc1NidWNpcHlLUUNZVGdvLVMxVlBKeGVmZnhyMmZ1cnVxbDNlajJmZWU2RHRWQ1RSX1kybzlDMGlhVzFCU3pNUGdUSWJMTG9ydlFvbEdYcFFpeDBxLVJPSWt6a3dvVG04Y3FaSG9RMTZma2c?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "d1303697470f",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: ‘CAN’T BE TRUE’: Investigation reveals visa fraud in Texas as ghost offices are uncovered - News24",
-   "fuente": "News24",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLVhTd3lzMnZ3NEY0WTJYN2dsckR4Z3hzc1J5cmhHQ3dsazFYWTRoN3RjWTlzaXBSdnVhUGM2cUNoLTNyRURFcnJzZGEyR2cwRE4xUXQ2T3RURzB6SWF3ajNnSFNxWm1QTFY3eG81S2dkS2dZXy1Yb2hES21TZVllVkhvdXVuaTVyMHNGTlpPWkxQTW1DWDdlTm1SUUtZcjVnbl9aOERuTTZmZ3RHVTFhakxlNmpGYmw5MlQtZjZzMi1DZlRQOW5XWFVzaXZrY2NtR2lEMk5GaERVZnV3SXY1R0pXV1VXZHAwUVZzUlNoajNuWWUyajZ3RC1meFZZUlXSAYQCQVVfeXFMUGo3SlpzZkxiWlpmRjZVblFxRFgybnJoV0NxMkZJbkZ3dGdJUlZFNDlzc3NJdmlhMl96SWpyYkxKN0tSREtkLS15bkJzOVVhcml1UExlYjVfckJyVk5hQ2NJSlBzQ2lfaDlmS1lyb2FVc01veFpCY1FKNmpmbHFvTVBuRkkwOTExeE1vN0FJTGlEVzBMV2VHUW8yclhUREFJZENuT3BkNUMyZlVxcThqQ3NXYUlLVGlDUGFtZXpfS0ZjV1R5VGpIbTNnUEw0em1Od1h4RmpPczFnczR3UHJEZUhWaDlnallrbU9aenVEejBhWjV3bF9fSUdMNzlMRlR2eW1PcEY?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "bf4af34102c6",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: ‘ASLEEP AT THE WHEEL’: Prior US administrations let immigration fraud flourish as visa fraud is called out - News24",
-   "fuente": "News24",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOS1pjUjlpNV9OUzE0R3ZPSjRFWkJ1djFsZ1ZUalhUNC1WNmdWSlhtZVR3TzN4WUg3c1B5WkQwaThha2x4QkgxUUF4UnhncFJuY05waFdneFdldFA4Smt2Q2tPRWM0Q0l3UFdjdlRhRnNJZGFjSnFTanYzQWNYdHVyM05pdUthZGM2TVVHSTY3NS1RVjhrMzg2NUtfeFZiMXd3NkNfeVkzV2g2dk41aDM2S3BZb0haN0F5V1o5QXFYUVNSN1ZOblFnRC0xTERfSjlBNzBlVDA5S1BrWGR0VXF0d3pscC14SnNWbTBxcE9WeHVOWk1FZG5mNW9XSWNkWlRxUExJUHJidFhkanJJMXczSEhXMU0zVVlu0gGeAkFVX3lxTE84cUJLekVZN1BpelpXQm1fX2ozdXdFRHhqMFdvaG1qNjFJLU8tSXJPMFAzSy0yR2pxQlhxdnJDWUxBUFJyR01vRnNVZDRncnVnZk43VEY2SzNyeXJYZ0lqckRkaHhoQnphbzB4aVVIdXdfRzlOeGxxRGUyOXV0UVJxN1ZuOEpMRVh0U1NyS1pVNFBpZVJHVkllcHcxeThMbWtsZ0NXMTdacTJ1dUVOZGVrWUJWdE1xeS14YkdBY0lNd1ZXUzZlaTJEczYtQU52amdNbzhvNm1ZVF82Y19ORUFRTFllYjVRSTJHUUJPZjZyWW1KdFRQY2ZxT0dfcC1VZzVSYl82bmt4Z0VIUTlNRnlFS3Nlck9fM3dNaTZmUHc?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "b6a8d283ba1e",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Trump, Vance golf in Florida before Nvidia intervention probe - Korea JoongAng Daily",
-   "fuente": "Korea JoongAng Daily",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWERzbEJGSE5ia0Q2dExSSkdNMDJwaFBBTVdudkpXSGRabl9LMlluc3c3U2liZGZFMWNJV3ZlMDM1QWctd3BCQ0FsT25nVG81b1JCRTZuRWlqMG9uMEhhaXFhSXFDaUtCS1NhS2p5UkVMYmw3aXZ0R3NQMTk3ampOQmpHUHktY3NrSHBocU85dGVmc04xX21xTkVfM09nc1VRVDY1T1RkV2dwTnRMU2tz?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "97bf193c3eea",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach - Washington Times",
-   "fuente": "Washington Times",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "4b594328c774",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: FIA arrests suspect in Rs 700,000 Portugal work visa fraud case - | Associated Press Of Pakistan",
-   "fuente": "| Associated Press Of Pakistan",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjYtMmJVcHhNSi1leGZPSkhLcUZxSWxvc2tDSkhvcTg1bWM2a044UlQ1MGlwTHF6QWJUT3ppcFhMSUpSSzB1dDRiNl9SaEd0cXE1cHJzcUMwalYzR3R3NUJqV0gwcTlKb0V2ZnNrYjVpV0pQRDFFMDRRMVo0T3BISUU5d3MyaFJWRUNxaTR4TmwtY3RpcTNteWZ4dw?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "2ce89e090cfb",
+   "id": "3bfeb1194c97",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "WMT",
-   "texto": "fraude / irregularidades contables: Amazon, Walmart AI detect 'made in USA' fraud but do not flag it, study says - Awani International",
-   "fuente": "Awani International",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjhCMVlydS10WWpPR2t1NHVlSWRPald2LWhXdFhKTUt2SGhOWGNFVFh0a3NSbzA2VC0tME5hWHI3aE91dGpoRjk2MnVhY1AyVHRVNENtMnlGNU4xTU8tNVExOF9EcnhzdVR2QnhBendDRjVyMTVQNnJieFZGdmZob250Ty1BMHo2c2RJWlRoVzdtc1R6YkVJR3NZUHBYenJKOFJfanRPSGl3Z2lvaUQ4c3ZNdUw?oc=5",
+   "texto": "salida del CEO / CFO: Walmart’s Chris Nicholas to visit India as Flipkart CEO Krishnamurthy resigns - FlipItMoney",
+   "fuente": "FlipItMoney",
+   "fecha": "2026-11-28",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3V2S21iUGZ0UlAwLXZXR3Z6X2R0WnlkbkUyX1p4ZGxvcHB3SV96c2pJME14UWRJOXFKUmNkNFA0ZEszUjljREg5ckJxbkdyT19nWGVTVTFBb0ZoLVRrMFd3VHc3VXE4c2pMejlJSHlfUmdUUWFkVFdpV0ozejRDY2RWd3dONlN5YzJfdzVGb21malMxemUtbkhUNmVmOW1qZl9najlR?oc=5",
    "afecta": [
     "WMT"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "c0321b90c1bf",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: Visa deploys AI bots to fight holiday fraud - cbs8.com",
-   "fuente": "cbs8.com",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmJleE5EVEZMT1Mxc0JsQV9hUWJEdUxhM21ua2FjeVJ3ZWNrZkNkelVTZFpXb2ZVY1RJNklwdE44UEtkUjdlM2xpRWlNNkd0S01hMnF6NWdJMmw5b1MzT0JKV0FZcEdlUHVOOW1HNzFuNGhzM193aWM2U1diV0pGalZlLTd0NHluNlN6Z1c5MEljX2dhdGJfRVlIWWtQV2d2OXZNdE0xOFR2T2daNm9KbDJ1RzBDT2M?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "adfd3e98a86e",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "fraude / irregularidades contables: Inside Visa's innovation center, where AI battles bots to combat payment fraud - CBS News",
-   "fuente": "CBS News",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT20zdEZ6eEU5ZnBfTWgyWE9tS2xSX3dHc0RMSUNwVjktUjhQVTFUZWRKWGJMdmVpaXZ5WC16WUpIRk1SbmRjZVVhbVZ2Q254WE9QbUpyRUVNdVN0YnA5T3F2dzNPM0xWdnJFd19adjlrZUFEZ2RkS1p6SGFEQ3dzMVNMdTVMNWtVNFR5b3ZEVmNkWTZIMWY0LUNVZ3VGamZuMkRkV0pXeHpOdEJlZlNmNTVDOA?oc=5",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "312ed265a876",
-   "tipo": "evento",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "Salida o reemplazo del CEO (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-11-23",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "e4eea1c4a92a",
-   "tipo": "evento",
-   "nivel": "alta",
-   "sujeto": "KO",
-   "texto": "Salida o reemplazo del CFO (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-11-23",
-   "link": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm",
-   "afecta": [
-    "KO"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "16073ae8721b",
-   "tipo": "evento",
-   "nivel": "alta",
-   "sujeto": "V",
-   "texto": "Salida o reemplazo del CEO (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-11-23",
-   "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm",
-   "afecta": [
-    "V"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "954cdfff054a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: OpenAI Countersues Apple over Trade Secret Theft Lawsuit, as Apple's Partner Disputes Repeat - https://economy.ac/",
-   "fuente": "https://economy.ac/",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05eTVoN2xBWkRtMzdabnI2YnMyMEFtODBNd0lHXzBFeG9INXBaS0ZWNUJTX2hIQzB6Q2lWcjlaR1NyV0g0Y2FDV1pnbFZlYWtVTU9sUThFbw?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-11-30T11:25-03:00"
   },
   {
    "id": "b804ed38613f",
@@ -275,88 +89,18 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "290effbf4937",
+   "id": "a13c15c24232",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "aranceles / sanciones: Asian stocks caught between U.S. export controls and China localisation",
-   "fuente": "Yahoo Finance",
+   "sujeto": "WMT",
+   "texto": "demandas: Walmart Sued Over Late-Night Marketing Texts - openclassactions.com",
+   "fuente": "openclassactions.com",
    "fecha": "2026-11-30",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html?.tsrc=rss",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRJZnVfMmk4aUs4TmZtLXVaWnFTd0FNTXdYbXhMUnBfenE2bFVHZkhDeVJtdC1oUXQ4dEpmS0N0TmNoQ3YyRUtpbFQxZUFuZVAyUzRSejFsZUdUNlRNRVlxcFVvbDBidlR4MENUbUNqd2FLeV9LZ0xzSlZURDdLb29xVXNfZ29rTzdHWl8tTENIVmRxME5PWUNDYk5DNFYyWlUyRkV6M3k?oc=5",
    "afecta": [
-    "BABA"
+    "WMT"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "cb718ebbe08d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxONVpzNm4wbUhiVGZ2dzFwNnV3RGN4SG1fdHc4Z0R4RkZRXzlYaDd2eG1aOGd6MllIbHFGaTFKZDY5UkdUN2JMNEdjOThOQXBrY09BQUN5STlwcWktRTl4V0JrMHVXX0UzY09xTGctYWU4S0NRVUIyZjRvZGhLVEVDb0FvRnpURWZTWFd1SUxVUUdLRWEtV1p2aFI0MlVPeHVtVktKUXlIZW51NmswY2NFc2pHbEExQjN5a1dhQ05mc2hYQjd0MFNEajNwT1VlVFV6V0JGSFM2NS14S3VLb1pDbWlhU1Z3MmVuaEpEdXpWSWs1bEVELVRodzcxX19RWGZVQ1BxNFNJYmpwWU13OWdsbHRyYi10bWlKamd2LUNFdVdOOW96Nl9uaGlGZEpoTk5kVlVPWkJB?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "93d880652d30",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "c0b8c4c2abdf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaV9KSlF0MUN6Q3RuZmdudG8zcGlIa2x3SmtFSGk5R3ZNaVkzUFpReWpBbENyU0QwdnlzNDF1T2FYaTM5YnNaOWFmWVE4SUN4TW1rQmYwbW5Ndl9PdFhTU1FLOWlUbDBtQWZ4cE1DNEplQm93Y004NVhpcWNkdzJRYU9QNzRqc3FhVHBYaHgzTUREVVdFSGtiX0p4NjQ1ZXpJd2JuN250NDByM3JZVEd6SnQ1NTFhb0ozdXZBbjRxVm43ZHFRS2NMQlpoaFRnSHR3aW1LXzJuX3hhVjl6bE1vT3M4aXpaaEJRSFI5d1YwTQ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "aefd19e27778",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "demandas: GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "a5d902601aea",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVURBX2VSX3dRdU9vMUxxc1hWdi1tMlJKSXRRVWlKVUs2WEl4VW9lS1Q4ekctZzFwYWVRYWtEdENYcjhRWHJTb0h2anJ2WFEtTEpFRG1JT3lXbW9ycEozTlZzbzZiOXk5MjlfVTRraVlWM1ZLdmpneDJ6ZDhtTHFhUHp4NVVYcmxOd0h3NGNMOVZPR1FwRXdxODZFU3hDdTdjMjVUQXFvdDhtMklzOE95SzlnVlJEdTZaT0Q0amxwdnJzQVMwUWdXTDlHUzNsQUFvaUd6WnRpY0xLQ2lrQ1d4LXhkQlA4NC1Z?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-11-30T11:25-03:00"
   },
   {
    "id": "061613d1bf49",
@@ -369,34 +113,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2ZkaW1jdzdhVkVBQ2taZXVnWEVyWUY1a2hOX0t1WEUwZDNvV2U4cXhvdTlfeGdLZWdyc1dyXzlDTl90ZHY4dXhGempxM3dMLTk4RlAyaVFJckRyOXBNdGU4NnZBZFFqMjFIeWxfYWFRdEp3UHdpZFFWQkdLVXJWcXVXSkd4ZUg0NmlpVnlMS1ZoSzBNTVZPbQ?oc=5",
    "afecta": [
     "GOOGL"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "156d9bb0b002",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
-   "fuente": "www.tokenpost.com",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "9db3bd017ac4",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "rebaja de analistas: Advanced Micro Devices downgraded by Erste Group - Quantisnow",
-   "fuente": "Quantisnow",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGNRWlQwbHZuYTYzbWxBRlkzR0FPSk9URGdqSHp6ZXdXZV9Pb0hkME5IcUpjN2d4YmFJZDgtcWlkOU1CYTNLZk1zTERKWXRyenFWTjhlaTJRckxMdkFmS2FFUXNwVXpHREVWOHNEUjVpNW9UNnF6V3lmSm9xUmJ0T09ub19VLWVHVlVRbm0zSjdRV193VEE?oc=5",
-   "afecta": [
-    "AMD"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
   },
@@ -427,6 +143,48 @@
     "AMD"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "9036692b9288",
+   "tipo": "evento",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
+   "fuente": "SEC EDGAR",
+   "fecha": "2026-11-23",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "c174a0468d6b",
+   "tipo": "evento",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
+   "fuente": "SEC EDGAR",
+   "fecha": "2026-11-23",
+   "link": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "80098b35df13",
+   "tipo": "evento",
+   "nivel": "media",
+   "sujeto": "V",
+   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
+   "fuente": "SEC EDGAR",
+   "fecha": "2026-11-23",
+   "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm",
+   "afecta": [
+    "V"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
   },
   {
    "id": "39b51afa2ae1",
@@ -583,6 +341,62 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "a0a8d0bd1de8",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alphabet, Inc. (NASDAQ: GOOG) SHAREHOLDER ALERT: - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQN1NGX09icWlCeUVUOWcwYk9vNnd1TnlOVlc5SVdORjVFSHdraG5SUkFjS2VidWVGTDdGcFljdmZ2aTh0YXhlRUNucjFqaXRLSTVERGM0emZpaVNYb2JYdWoxRjJuWU83Q3ZBX2hVYXczYk1pSnZRQjBieHU3clVkR2RTT0VEZVpnNklYR2dhX0dGMk9kTk1IU2Rkdm9hQmdneHZwWXVDQ2t2UUt2ektuVFNmWktRQWFfS3J4cF82N0x3aUtiWUhRbDktbzloMEUxME1UaDlla0lPbnJtZjk4anRIR0JrRlpFLXNUUmRuMFJQc2txZHdZQ0tVbmVwYUNwWmQ1anpZSmI5U05WTHdzNWFhUjFmMExDNWJfWmJiTEhhblNPQXVDTkE0b1k3LV92Wm83eGZzdmxhamtvcE9sZm9kWGRDdDhVU3gteXBTWQ?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "49c3501d5cd4",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxONVpzNm4wbUhiVGZ2dzFwNnV3RGN4SG1fdHc4Z0R4RkZRXzlYaDd2eG1aOGd6MllIbHFGaTFKZDY5UkdUN2JMNEdjOThOQXBrY09BQUN5STlwcWktRTl4V0JrMHVXX0UzY09xTGctYWU4S0NRVUIyZjRvZGhLVEVDb0FvRnpURWZTWFd1SUxVUUdLRWEtV1p2aFI0MlVPeHVtVktKUXlIZW51NmswY2NFc2pHbEExQjN5a1dhQ05mc2hYQjd0MFNEajNwT1VlVFV6V0JGSFM2NS14S3VLb1pDbWlhU1Z3MmVuaEpEdXpWSWs1bEVELVRodzcxX19RWGZVQ1BxNFNJYmpwWU13OWdsbHRyYi10bWlKamd2LUNFdVdOOW96Nl9uaGlGZEpoTk5kVlVPWkJB?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "c9bf6b41591c",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19 - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbnZ5cWtwMHZqSmg3TEpvNjhBNnY3Y0gyZWV0bWRGclhHWWRYR3htSERQcEszSDZHa1dBOHRfZ3FBZ1FPbjNXd2V0UnhRZTM5XzE4QzRVOE1tQy1EWVVTU0RUTHhwY3h4UUZOaGNfaFRnNTZLQmYyclpXUHl5eU9CM2xkM3MxZEhGdG95bkFsaEJpTmV0RExBUzZUOXpWcV95eFZDaXp0Q1NsZmF1TlpXRGVnMS1jeVNjdVZ3Qll4M1FvRk9MVXVfR3FPekhVWTZYSFRpQlhKcHhiWFppb2VJcGRUOF9SamZyZXhGUFJtRXduMl8wbmNWTUNiNUFnVzFEeUhzUw?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "e505d5cea860",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
    "id": "1908c383e6e6",
    "tipo": "pais",
    "nivel": "baja",
@@ -598,6 +412,20 @@
     "PBR"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "53cb1dda600f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
   },
   {
    "id": "74ce31695b62",
@@ -726,5 +554,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-11-30T11:19-03:00"
+ "actualizado": "2026-11-30T11:25-03:00"
 }
