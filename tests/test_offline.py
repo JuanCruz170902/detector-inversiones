@@ -177,6 +177,13 @@ def test_ttm():
     assert EMP._ttm(e[:1]) == (100.0, "2025-12-31")
 
 
+def test_no_deja_aviso(monkeypatch):
+    falsos(monkeypatch)
+    (MAIN.RAIZ / "aviso.md").unlink(missing_ok=True)
+    MAIN.correr(200000, guardar=False)
+    assert not (MAIN.RAIZ / "aviso.md").exists()
+
+
 def test_alertas_unidades():
     from src import alertas as AL
     from src import empresas as EMP

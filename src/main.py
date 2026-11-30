@@ -242,7 +242,7 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
             expo = AL.exposicion()
             est_al, primeras = AL.registrar(crudas, expo)
             aviso = AL.texto_aviso(primeras)
-            if aviso:
+            if aviso and guardar and not solo_perfil:      # nunca desde tests ni propuestas puntuales
                 (RAIZ / "aviso.md").write_text(aviso, encoding="utf-8")
             alertas_hoy = est_al["actuales"]
             por_tk = AL.por_ticker(alertas_hoy, expo)
