@@ -17,6 +17,7 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
+from . import alertas as AL
 from . import backtest as BT
 from . import balances as BAL
 from . import curva as C
@@ -223,6 +224,31 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
             reg.estado["sec_y_noticias"] = f"ok ({con_bal} balances, {con_not} con noticias)" + (
                 f"; {len(rel['errores'])} errores" if rel["errores"] else "")
 
+    # ---- sistema de alerta temprana ----
+    alertas_hoy, por_tk = [], {}
+    if con_historia:
+        def _todas():
+            tick = AL.tickers_seguidos()
+            nots = {t: e.get("noticias") for t, e in emp.items()}
+            rp = F._get(F.ARGDATOS + "/finanzas/indices/riesgo-pais")[-30:]
+            try:
+                reservas = F.bcra_serie(1, 45)
+            except Exception:  # noqa: BLE001
+                reservas = None
+            return (AL.eventos_sec(tick) + AL.noticias_riesgo(tick, nots) + AL.contables(emp)
+                    + AL.mercado(macro, rp, reservas))
+        crudas = reg.tomar("alertas", _todas)
+        if crudas is not None:
+            expo = AL.exposicion()
+            est_al, primeras = AL.registrar(crudas, expo)
+            aviso = AL.texto_aviso(primeras)
+            if aviso:
+                (RAIZ / "aviso.md").write_text(aviso, encoding="utf-8")
+            alertas_hoy = est_al["actuales"]
+            por_tk = AL.por_ticker(alertas_hoy, expo)
+            n = {k: sum(1 for a in alertas_hoy if a["nivel"] == k) for k in ("alta", "media", "baja")}
+            reg.estado["alertas"] = f"ok ({n['alta']} altas, {n['media']} medias, {n['baja']} bajas)"
+
     # ---- por perfil ----
     resultado = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                  "fuentes": reg.estado, "macro": macro, "perfiles": {}, "monto": monto,
@@ -243,8 +269,10 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
         for k in rv:
             rv[k] = filtrar_balances(rv[k], balances)
             rv[k] = filtrar_calidad(rv[k], emp, perfiles.get("filtro_calidad", {}))
+            rv[k] = filtrar_alertas(rv[k], por_tk, perfiles.get("alertas", {}))
         if perfiles.get("modo_por_bucket", {}).get("acciones_arg") == "liquidez":
-            rv["acciones_arg"] = filtrar_calidad(por_liquidez(rv["acciones_arg"], cfg_s), emp, perfiles.get("filtro_calidad", {}))
+            rv["acciones_arg"] = filtrar_alertas(filtrar_calidad(por_liquidez(rv["acciones_arg"], cfg_s), emp, perfiles.get("filtro_calidad", {})),
+                                                 por_tk, perfiles.get("alertas", {}))
         candidatos = {**rank_rf, "hard_dollar": hd, **rv}
         prop = motor.proponer(nombre, p, buckets, candidatos, monto, perfiles["broker"])
         resultado["perfiles"][nombre] = {
@@ -255,6 +283,7 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
         }
 
     resultado["empresas"] = emp
+    resultado["alertas"] = alertas_hoy
     if con_historia and not solo_perfil:
         badlar = reg.tomar("bcra_badlar_serie", F.bcra_serie, 7, 1600)
         tasa = pd.Series({pd.Timestamp(x["fecha"]): x["valor"] for x in badlar}).sort_index() if badlar else None
@@ -275,6 +304,22 @@ def filtrar_balances(df: pd.DataFrame, balances: dict[str, str]) -> pd.DataFrame
     d.loc[hay, "apto"] = False
     d.loc[hay, "motivo_descarte"] = [", ".join(x for x in (m, f"balance el {f}") if x)
                                      for m, f in zip(d.loc[hay, "motivo_descarte"], fechas[hay])]
+    return d
+
+
+def filtrar_alertas(df: pd.DataFrame, por_tk: dict, cfg: dict) -> pd.DataFrame:
+    """Excluye papeles con alertas del nivel configurado (por defecto: alta) de eventos, noticias o balances."""
+    if df is None or df.empty or not por_tk:
+        return df
+    niveles = set(cfg.get("excluir_niveles", ["alta"]))
+    tipos = set(cfg.get("excluir_tipos", ["evento", "noticia", "contable"]))
+    d = df.copy()
+    motivo = d["ticker"].map(lambda t: next((a["texto"] for a in por_tk.get(t, [])
+                                              if a["nivel"] in niveles and a["tipo"] in tipos), None))
+    hay = motivo.notna()
+    d.loc[hay, "apto"] = False
+    d.loc[hay, "motivo_descarte"] = [", ".join(x for x in (m, f"alerta: {a[:60]}") if x)
+                                     for m, a in zip(d.loc[hay, "motivo_descarte"], motivo[hay])]
     return d
 
 
@@ -426,6 +471,12 @@ def reporte_md(res: dict, estado: dict) -> str:
             u = h[-1]
             L.append(f"\nPaper trading: valor {fmt_ars(u['valor'])} sobre {fmt_ars(u['aportado'])} aportados "
                      f"({u['rend']:+.2%}); mismos aportes en MEP: {fmt_ars(u['bench_mep'])}.")
+    al = res.get("alertas") or []
+    if al:
+        L += ["", "## Alertas", ""]
+        for a in [a for a in al if a["nivel"] in ("alta", "media")][:25]:
+            af = ", ".join(a.get("afecta") or [])
+            L.append(f"- [{a['nivel'].upper()}] {a['sujeto']} · {a['texto']}" + (f" (afecta: {af})" if af and af != a["sujeto"] else ""))
     E = res.get("empresas") or {}
     en_prop = {x["ticker"] for p in res["perfiles"].values() for x in p["propuesta"]["posiciones"] if x.get("ticker") in E}
     if en_prop:

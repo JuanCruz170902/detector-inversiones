@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: corrida-diaria
@@ -36,6 +37,11 @@ jobs:
       - name: Prueba semanal (valuación al cierre)
         if: github.event_name == 'schedule'
         run: python -m src.prueba valuar || true
+      - name: Avisar alertas nuevas por issue
+        if: hashFiles('aviso.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/avisar.sh "corrida de cierre"
       - name: Guardar resultados
         run: |
           git config user.name "detector-bot"

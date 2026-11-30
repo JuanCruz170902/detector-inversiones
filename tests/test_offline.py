@@ -81,6 +81,20 @@ def falsos(monkeypatch=None):
         monkeypatch.setattr(EMP, "relevar", fake_emp)
     else:
         EMP.relevar = fake_emp
+    from src import alertas as AL
+    import tempfile
+    al_fakes = {
+        "eventos_sec": lambda tick, dias=10: [AL.alerta("evento", "alta", "KO", "Salida o reemplazo del CEO (8-K ítem 5.02)")],
+        "noticias_riesgo": lambda tick, prev=None, dias=3: [AL.alerta("noticia", "media", "SPY", "rebaja de analistas: x")],
+        "mercado": lambda macro=None, rp=None, res=None: [AL.alerta("pais", "media", "BR", "El real brasileño se debilita")],
+        "RUTA": Path(tempfile.mkdtemp()) / "alertas.json",
+    }
+    for k, val in al_fakes.items():
+        if monkeypatch:
+            monkeypatch.setattr(AL, k, val)
+        else:
+            setattr(AL, k, val)
+    set_("_get", lambda url, params=None, verify=True, intentos=3: [])
     set_("historia", lambda tipo, t: barras(hash(t) % 1000, 0.002 if t in ("SPY", "AAPL", "GGAL") else -0.0005))
 
 
@@ -103,6 +117,10 @@ def test_punta_a_punta(monkeypatch):
     for p in res["perfiles"].values():
         assert not any(x["ticker"] == "SPY" and x["bucket"] != "cedears_etf" for x in p["propuesta"]["posiciones"])
     assert res["empresas"]["YPFD"]["noticias"]
+    # alerta alta propia (salida del CEO de KO) excluye; la de país (BR) solo se informa
+    for p in res["perfiles"].values():
+        assert not any(x["ticker"] == "KO" for x in p["propuesta"]["posiciones"])
+    assert any(a["sujeto"] == "BR" and "PBR" in a["afecta"] for a in res["alertas"])
     # balances próximos: AAPL y GGAL no pueden aparecer en ninguna propuesta
     for p in res["perfiles"].values():
         assert not any(x["ticker"] in ("AAPL", "GGAL") for x in p["propuesta"]["posiciones"])
@@ -157,6 +175,22 @@ def test_ttm():
     ]
     assert EMP._ttm(e) == (120.0, "2026-09-30")
     assert EMP._ttm(e[:1]) == (100.0, "2025-12-31")
+
+
+def test_alertas_unidades():
+    from src import alertas as AL
+    from src import empresas as EMP
+    assert AL.clasificar_titular("Nvidia CEO Jensen Huang steps down amid probe")[0] == "alta"
+    assert AL.clasificar_titular("Galicia: la CNV abre una investigación judicial")[0] == "alta"
+    assert AL.clasificar_titular("Apple cuts guidance for holiday quarter")[1] == "recorte de proyecciones"
+    assert AL.clasificar_titular("Coca-Cola launches new flavor") is None
+    f = {"activo": 100, "activo_corriente": 20, "pasivo_corriente": 40, "resultados_acumulados": -30, "ebit_ttm": -5,
+         "patrimonio": 10, "pasivo": 90, "resultado_ttm": 2, "flujo_operativo_ttm": -15, "intereses_ttm": 8,
+         "acciones": 110, "acciones_prev": 100, "ventas_ttm": 50, "ventas_ttm_prev": 60, "resultado_ttm_prev": 6}
+    sc = EMP.salud_contable(f)
+    textos = " ".join(x["texto"] for x in sc["senales"])
+    assert sc["altman_zona"] == "riesgo" and "no cubre intereses" in textos and "emitió acciones" in textos
+    assert "poca caja" in textos
 
 
 def test_vencimientos():

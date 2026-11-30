@@ -36,6 +36,13 @@ details summary{cursor:pointer;color:var(--ink2);font-size:13px;margin-top:8px}
   <div class="disc">Herramienta personal de análisis con datos gratuitos (data912, ArgentinaDatos, BCRA). No es asesoramiento financiero.</div>
   <div class="tiles" id="tiles"></div>
 
+  <h2>Alertas</h2>
+  <div class="card">
+    <div class="sub">Eventos oficiales (SEC 8-K), noticias de riesgo, deterioro contable y señales de mercado/país. Las altas propias de una empresa la excluyen de las propuestas. Las nuevas medias y altas también llegan por mail (issue en GitHub) en el día.</div>
+    <div class="tabs" id="tabsAl" style="margin:8px 0"></div>
+    <div id="listaAl"></div>
+  </div>
+
   <div id="secPrueba" style="display:none">
     <h2>Prueba semanal: $200.000 por perfil</h2>
     <div class="sub" id="pruebaInfo"></div>
@@ -123,7 +130,7 @@ async function cargar() {
 
   document.getElementById("fuentes").innerHTML = Object.entries(d.fuentes).map(([k, v]) =>
     `<li class="${v === "ok" ? "ok" : "err"}">${k}: <span class="sub">${v}</span></li>`).join("");
-  curvas(d); backtest(d); empresas(d);
+  curvas(d); backtest(d); empresas(d); alertas(d);
   if (p) grafico(p);
 }
 
@@ -282,11 +289,34 @@ function empresas(d) {
     ["ROE", r => r.roe != null ? pct(r.roe, 0) : "–", "n"],
     ["Pasivo/PN", r => r.deuda_patrimonio != null ? num(r.deuda_patrimonio, 1) : "–", "n"],
     ["P/E", r => r.pe != null ? num(r.pe, 1) : "–", "n"],
-    ["Alertas", r => r.alertas && r.alertas.length ? `<span style="color:var(--bad)">▲</span> ${r.alertas.join("; ")}` : `<span class="ok"></span>`, "wrap"]
+    ["Altman Z''", r => r.salud && r.salud.altman_z != null ? num(r.salud.altman_z, 1) + ` <span class="sub">${r.salud.altman_zona}</span>` : "–", "n"],
+    ["Piotroski", r => r.salud && r.salud.piotroski_f != null ? r.salud.piotroski_f + "/" + r.salud.piotroski_n : "–", "n"],
+    ["Alertas", r => { const x = [...(r.alertas || []), ...((r.salud && r.salud.senales) || []).map(s => s.texto)];
+      return x.length ? `<span style="color:var(--bad)">▲</span> ${x.join("; ")}` : `<span class="ok"></span>`; }, "wrap"]
   ], filas) : "<div class=sub>Sin datos todavía</div>";
   const conNot = [...interes].map(t => E[t]).filter(e => e && e.noticias && e.noticias.length);
   document.getElementById("noticiasEmp").innerHTML = conNot.map(e => `<details><summary><b>${e.ticker}</b> · ${e.noticias.length} titular${e.noticias.length > 1 ? "es" : ""} reciente${e.noticias.length > 1 ? "s" : ""}</summary><ul style="margin:6px 0 4px 0;padding-left:18px">` +
     e.noticias.map(n => `<li style="margin:3px 0"><a href="${n.link}" target="_blank" rel="noopener" style="color:var(--ink)">${n.titulo.replace(/</g, "&lt;")}</a> <span class="sub">· ${n.fuente}${n.fecha ? " · " + n.fecha : ""}</span></li>`).join("") + "</ul></details>").join("");
+}
+
+function alertas(d) {
+  const A = d.alertas || [];
+  const tipos = {todas: "Todas", evento: "Eventos SEC", noticia: "Noticias", contable: "Balances", pais: "Países", mercado: "Mercado"};
+  const ic = {alta: "🔴", media: "🟠", baja: "⚪"};
+  const tabs = document.getElementById("tabsAl");
+  const cnt = t => A.filter(a => (t === "todas" || a.tipo === t) && a.nivel !== "baja").length;
+  tabs.innerHTML = Object.entries(tipos).map(([k, v], i) => `<button aria-selected="${i === 0}" data-t="${k}">${v} <span class="sub">${cnt(k)}</span></button>`).join("");
+  const ver = (t, todas) => {
+    const L = A.filter(a => t === "todas" || a.tipo === t).filter(a => todas || a.nivel !== "baja");
+    document.getElementById("listaAl").innerHTML = (L.length ? `<ul style="list-style:none;padding:0;margin:0">` + L.slice(0, 60).map(a =>
+      `<li style="padding:7px 0;border-bottom:1px solid var(--grid)">${ic[a.nivel]} <b>${a.sujeto}</b> · ${a.texto.replace(/</g, "&lt;")}` +
+      `<div class="sub">${a.fuente || ""}${a.fecha ? " · " + a.fecha : ""}${a.afecta && a.afecta.length && a.afecta[0] !== a.sujeto ? " · afecta: " + a.afecta.slice(0, 10).join(", ") : ""}${a.link ? ` · <a href="${a.link}" target="_blank" rel="noopener" style="color:var(--ink2)">ver fuente</a>` : ""}</div></li>`).join("") + "</ul>"
+      : `<div class="sub">Sin alertas medias o altas.</div>`) +
+      (!todas && A.some(a => (t === "todas" || a.tipo === t) && a.nivel === "baja") ? `<div style="margin-top:6px"><a href="#" id="verBajas" class="sub">Mostrar también las de nivel bajo</a></div>` : "");
+    const vb = document.getElementById("verBajas"); if (vb) vb.onclick = e => { e.preventDefault(); ver(t, true); };
+  };
+  tabs.onclick = e => { const x = e.target.closest("button"); if (!x) return; tabs.querySelectorAll("button").forEach(y => y.setAttribute("aria-selected", y === x)); ver(x.dataset.t); };
+  ver("todas");
 }
 
 function grafico(p) {

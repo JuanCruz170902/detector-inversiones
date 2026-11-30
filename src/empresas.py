@@ -37,8 +37,26 @@ CONCEPTOS = {
     "flujo_operativo": [("us-gaap", "NetCashProvidedByUsedInOperatingActivities"), ("ifrs-full", "CashFlowsFromUsedInOperatingActivities")],
     "capex": [("us-gaap", "PaymentsToAcquirePropertyPlantAndEquipment"), ("ifrs-full", "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities")],
     "bpa": [("us-gaap", "EarningsPerShareDiluted"), ("us-gaap", "EarningsPerShareBasic")],
+    # para las alertas contables
+    "ebit": [("us-gaap", "OperatingIncomeLoss"), ("ifrs-full", "ProfitLossFromOperatingActivities")],
+    "bruto": [("us-gaap", "GrossProfit"), ("ifrs-full", "GrossProfit")],
+    "intereses": [("us-gaap", "InterestExpense"), ("us-gaap", "InterestExpenseNonoperating"), ("us-gaap", "InterestExpenseDebt"),
+                  ("ifrs-full", "FinanceCosts"), ("ifrs-full", "InterestExpense")],
+    "activo": [("us-gaap", "Assets"), ("ifrs-full", "Assets")],
+    "activo_corriente": [("us-gaap", "AssetsCurrent"), ("ifrs-full", "CurrentAssets")],
+    "pasivo_corriente": [("us-gaap", "LiabilitiesCurrent"), ("ifrs-full", "CurrentLiabilities")],
+    "resultados_acumulados": [("us-gaap", "RetainedEarningsAccumulatedDeficit"), ("ifrs-full", "RetainedEarnings")],
+    "creditos": [("us-gaap", "AccountsReceivableNetCurrent"), ("ifrs-full", "TradeAndOtherCurrentReceivables"),
+                 ("ifrs-full", "CurrentTradeReceivables")],
+    "inventario": [("us-gaap", "InventoryNet"), ("ifrs-full", "Inventories")],
+    "deuda_lp": [("us-gaap", "LongTermDebtNoncurrent"), ("us-gaap", "LongTermDebt"), ("ifrs-full", "NoncurrentPortionOfNoncurrentBorrowings"),
+                 ("ifrs-full", "LongtermBorrowings")],
+    "acciones": [("dei", "EntityCommonStockSharesOutstanding"), ("us-gaap", "CommonStockSharesOutstanding")],
 }
-STOCK = {"patrimonio", "pasivo"}
+STOCK = {"patrimonio", "pasivo", "activo", "activo_corriente", "pasivo_corriente", "resultados_acumulados", "creditos",
+         "inventario", "deuda_lp", "acciones"}
+OCULTAS = {"ebit", "bruto", "intereses", "activo", "activo_corriente", "pasivo_corriente", "resultados_acumulados",
+           "creditos", "inventario", "deuda_lp", "acciones"}   # se usan para calcular, no se muestran sueltas
 FORMULARIOS = ("10-K", "10-Q", "20-F", "6-K", "40-F")            # saldos (a una fecha), no flujos
 # entidades que cambiaron de registrante en la SEC: se suma la historia de la anterior
 CIK_ANTERIOR = {"XOM": 34088}      # Exxon Mobil Corp → Exxonmobil Holdings Corp (2026)
@@ -126,6 +144,12 @@ def _ttm_hace_un_anio(entradas: list[dict], fin: str) -> float | None:
     return r[0] if r and abs((date.fromisoformat(r[1]) - objetivo).days) <= 15 else None
 
 
+def _saldo_hace_un_anio(entradas: list[dict], fin: str) -> float | None:
+    objetivo = date.fromisoformat(fin) - timedelta(days=365)
+    s = [e for e in entradas if "start" not in e and abs((date.fromisoformat(e["end"]) - objetivo).days) <= 20]
+    return float(max(s, key=lambda e: e.get("filed", ""))["val"]) if s else None
+
+
 def _saldo(entradas: list[dict]) -> tuple[float, str] | None:
     s = [e for e in entradas if "start" not in e]
     if not s:
@@ -169,14 +193,21 @@ def fundamentals(ticker_local: str, precios_usd: dict[str, float] | None = None)
         if not candidatos:
             continue
         fin, valor, entradas, unidad, tax = max(candidatos, key=lambda c: c[0])   # el dato más reciente
-        out.setdefault("moneda", unidad.split("/")[0])
-        out.setdefault("norma", "US-GAAP" if tax == "us-gaap" else "IFRS")
+        if clave not in ("acciones", "bpa"):
+            out.setdefault("moneda", unidad.split("/")[0])
+            out.setdefault("norma", "US-GAAP" if tax == "us-gaap" else "IFRS")
         for e in entradas:
             if e.get("form", "").startswith(FORMULARIOS) and e.get("filed", "") > ultimo_filed and e["end"] == fin:
                 ultimo_filed, ultimo_form = e["filed"], e["form"]
         if clave in STOCK:
             out[clave] = valor
+            prev = _saldo_hace_un_anio(entradas, fin)
+            if prev is not None:
+                out[clave + "_prev"] = prev
         else:
+            prev_ttm = _ttm_hace_un_anio(entradas, fin)
+            if prev_ttm is not None:
+                out[clave + "_ttm_prev"] = prev_ttm
             out[clave + "_ttm"] = valor
             out["periodo_hasta"] = max(out.get("periodo_hasta", ""), fin)
             if clave == "ventas":
@@ -209,7 +240,107 @@ def fundamentals(ticker_local: str, precios_usd: dict[str, float] | None = None)
             out["pe"] = round(px / out["bpa_ttm"], 1)
     if out.get("moneda") != "USD":
         out.pop("ventas_crec_interanual", None)     # en pesos el crecimiento nominal no es comparable
+    out["salud"] = salud_contable(out, financiera=t_us in FINANCIERAS)
     out["alertas"] = alertas(out)
+    for k in [k for k in out if k.split("_ttm")[0].split("_prev")[0] in OCULTAS]:
+        out.pop(k)
+    return out
+
+
+def _div(a, b):
+    try:
+        return a / b if a is not None and b not in (None, 0) else None
+    except TypeError:
+        return None
+
+
+def salud_contable(f: dict, financiera: bool = False) -> dict:
+    """Indicadores de deterioro contable con datos de los últimos 12 meses vs los 12 anteriores.
+
+    - Altman Z'' (versión para no manufactureras y emergentes; no aplica a bancos):
+      6,56·CT/A + 3,26·RA/A + 6,72·EBIT/A + 1,05·PN/P. < 1,1 zona de riesgo; 1,1–2,6 zona gris.
+    - Piotroski F (0 a 9): rentabilidad, caja, endeudamiento, liquidez, dilución, margen y rotación.
+      0–3 débil, 7–9 sólida. Se informa sobre cuántos de los 9 criterios hubo datos.
+    - Calidad de ganancias (accruals): (resultado − flujo operativo) / activo. > 10% = ganancias con poca caja.
+    - Créditos o inventarios que crecen 20 pp más que las ventas (posible venta forzada o stock que no rota).
+    - Cobertura de intereses: EBIT / intereses.
+    - Dilución: acciones en circulación +5% interanual.
+    """
+    g = lambda k: f.get(k)  # noqa: E731
+    out, senales = {}, []
+    A, P, PN = g("activo"), g("pasivo"), g("patrimonio")
+    if not financiera and A:
+        ct = (g("activo_corriente") - g("pasivo_corriente")) if g("activo_corriente") is not None and g("pasivo_corriente") is not None else None
+        partes = [_div(ct, A), _div(g("resultados_acumulados"), A), _div(g("ebit_ttm"), A), _div(PN, P)]
+        if all(x is not None for x in partes):
+            z = 6.56 * partes[0] + 3.26 * partes[1] + 6.72 * partes[2] + 1.05 * partes[3]
+            out["altman_z"] = round(z, 2)
+            out["altman_zona"] = "riesgo" if z < 1.1 else ("gris" if z < 2.6 else "segura")
+    # Piotroski
+    crit, n = 0, 0
+    roa, roa_p = _div(g("resultado_ttm"), A), _div(g("resultado_ttm_prev"), g("activo_prev"))
+    cfo = g("flujo_operativo_ttm")
+    pruebas = [
+        roa is not None and roa > 0 if roa is not None else None,
+        cfo > 0 if cfo is not None else None,
+        roa > roa_p if roa is not None and roa_p is not None else None,
+        cfo > g("resultado_ttm") if cfo is not None and g("resultado_ttm") is not None else None,
+        (_div(g("deuda_lp"), A) or 0) <= (_div(g("deuda_lp_prev"), g("activo_prev")) or 0)
+        if g("deuda_lp") is not None and g("deuda_lp_prev") is not None and g("activo_prev") else None,
+        _div(g("activo_corriente"), g("pasivo_corriente")) >= _div(g("activo_corriente_prev"), g("pasivo_corriente_prev"))
+        if None not in (_div(g("activo_corriente"), g("pasivo_corriente")), _div(g("activo_corriente_prev"), g("pasivo_corriente_prev"))) else None,
+        g("acciones") <= g("acciones_prev") * 1.005 if g("acciones") and g("acciones_prev") else None,
+        _div(g("bruto_ttm"), g("ventas_ttm")) >= _div(g("bruto_ttm_prev"), g("ventas_ttm_prev"))
+        if None not in (_div(g("bruto_ttm"), g("ventas_ttm")), _div(g("bruto_ttm_prev"), g("ventas_ttm_prev"))) else None,
+        _div(g("ventas_ttm"), A) >= _div(g("ventas_ttm_prev"), g("activo_prev"))
+        if None not in (_div(g("ventas_ttm"), A), _div(g("ventas_ttm_prev"), g("activo_prev"))) else None,
+    ]
+    for p in pruebas:
+        if p is not None:
+            n += 1
+            crit += int(bool(p))
+    if n >= 6:
+        out["piotroski_f"], out["piotroski_n"] = crit, n
+    # accruals
+    acc = _div((g("resultado_ttm") or 0) - cfo, A) if cfo is not None and g("resultado_ttm") is not None else None
+    if acc is not None:
+        out["accruals"] = round(acc, 3)
+    # créditos / inventario vs ventas
+    cv = _div(g("ventas_ttm"), g("ventas_ttm_prev"))
+    for k, nombre in (("creditos", "créditos por ventas"), ("inventario", "inventarios")):
+        ck = _div(g(k), g(k + "_prev"))
+        if cv and ck and g(k) and g(k) > 0.05 * (A or 1e30):
+            out[f"crec_{k}_vs_ventas"] = round((ck - cv) * 100, 1)
+    cob = _div(g("ebit_ttm"), abs(g("intereses_ttm")) if g("intereses_ttm") else None)
+    if cob is not None and not financiera:
+        out["cobertura_intereses"] = round(cob, 1)
+    dil = _div(g("acciones"), g("acciones_prev"))
+    if dil:
+        out["dilucion"] = round(dil - 1, 4)
+    mp = _div(g("resultado_ttm_prev"), g("ventas_ttm_prev"))
+    mn = _div(g("resultado_ttm"), g("ventas_ttm"))
+    if mp is not None and mn is not None:
+        out["cambio_margen_pp"] = round((mn - mp) * 100, 1)
+    # señales con gravedad
+    if out.get("altman_zona") == "riesgo":
+        senales.append(("alta", f"Altman Z'' {out['altman_z']}: zona de riesgo financiero"))
+    if "piotroski_f" in out and out["piotroski_f"] <= 3:
+        senales.append(("media", f"Piotroski F {out['piotroski_f']}/{out['piotroski_n']}: fundamentos en deterioro"))
+    if (out.get("accruals") or 0) > 0.10:
+        senales.append(("media", f"ganancias con poca caja (accruals {out['accruals']:.0%} del activo)"))
+    for k, nombre in (("creditos", "créditos por ventas"), ("inventario", "inventarios")):
+        if (out.get(f"crec_{k}_vs_ventas") or 0) > 20:
+            senales.append(("media", f"{nombre} crecen {out[f'crec_{k}_vs_ventas']:.0f} pp más que las ventas"))
+    if out.get("cobertura_intereses") is not None:
+        if out["cobertura_intereses"] < 1:
+            senales.append(("alta", f"no cubre intereses (EBIT/intereses {out['cobertura_intereses']})"))
+        elif out["cobertura_intereses"] < 2:
+            senales.append(("media", f"cobertura de intereses baja ({out['cobertura_intereses']}x)"))
+    if (out.get("dilucion") or 0) > 0.05:
+        senales.append(("media", f"emitió acciones: +{out['dilucion']:.0%} en circulación"))
+    if (out.get("cambio_margen_pp") or 0) < -5:
+        senales.append(("media", f"margen neto cae {abs(out['cambio_margen_pp']):.1f} pp interanual"))
+    out["senales"] = [{"nivel": n_, "texto": t} for n_, t in senales]
     return out
 
 
