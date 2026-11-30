@@ -185,6 +185,8 @@ def test_alertas_unidades():
     assert AL.clasificar_titular("Apple cuts guidance for holiday quarter")[1] == "recorte de proyecciones"
     assert AL.clasificar_titular("Coca-Cola launches new flavor") is None
     assert AL.clasificar_titular("Visa deploys AI bots to fight holiday fraud") is None
+    assert not AL.AMBIGUOS["V"].search("EFCC Arraigns Woman For Alleged Hajj Visa Fraud")
+    assert AL.AMBIGUOS["V"].search("Visa Inc shares fall after DOJ probe")
     assert AL.clasificar_titular("Nvidia accused of accounting fraud by short seller")[0] == "alta"
     assert AL.clasificar_titular("INVESTOR ALERT: Alibaba investors may seek to lead class action lawsuit")[0] == "baja"
     f = {"activo": 100, "activo_corriente": 20, "pasivo_corriente": 40, "resultados_acumulados": -30, "ebit_ttm": -5,

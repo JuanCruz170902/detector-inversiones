@@ -133,6 +133,11 @@ PALABRAS = [  # (patrón, nivel, etiqueta)
 ]
 PALABRAS_C = [(re.compile(p, re.I), n, e) for p, n, e in PALABRAS]
 # estudios jurídicos que salen a buscar demandantes después de una caída: es ruido, no un hecho nuevo
+# empresas cuyo nombre es una palabra común: la noticia tiene que referirse claramente a la empresa
+AMBIGUOS = {
+    "V": re.compile(r"Visa (Inc|Inc\.|Inc,|shares|stock|CEO|CFO|earnings|revenue|network|and Mastercard)|Visa's|NYSE: ?V\b|\(V\)|Mastercard and Visa", re.I),
+    "META": re.compile(r"Meta (Platforms|shares|stock|CEO|earnings)|Meta's|Zuckerberg|Facebook|Instagram|WhatsApp|NASDAQ: ?META|\(META\)", re.I),
+}
 RE_ABOGADOS = re.compile(r"lead plaintiff|reminds investors|investor alert|shareholder alert|class action (lawsuit )?deadline|"
                          r"faruqi|rosen law|pomerantz|levi & korsinsky|bragar|claimsfiler|kessler topaz|bernstein liebhard|"
                          r"glancy|robbins geller|investors who lost|with losses", re.I)
@@ -169,6 +174,8 @@ def noticias_riesgo(tickers: list[str], titulares_previos: dict[str, list] | Non
         vistos = set()
         for n in titulares:
             if not rx_nombre.search(n.get("titulo", "")):   # la noticia tiene que nombrar a la empresa
+                continue
+            if t_us in AMBIGUOS and not AMBIGUOS[t_us].search(n.get("titulo", "")):
                 continue
             c = clasificar_titular(n.get("titulo", ""))
             clave = n.get("titulo", "")[:60]
