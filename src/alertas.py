@@ -92,18 +92,23 @@ def eventos_sec(tickers: list[str], dias: int = 10) -> list[dict]:
 
 
 def _detalle_502(url: str, nivel: str, texto: str) -> tuple[str, str]:
-    """Lee el 8-K para ver si se va el CEO o el CFO (eso sí es una alerta alta)."""
+    """Lee el 8-K: si en una MISMA oración se habla de la salida del CEO o del CFO, es alerta alta.
+    Un nombramiento o una salida de un director es media/baja."""
     try:
         r = requests.get(url, headers=EMP.UA_SEC, timeout=20)
         txt = re.sub(r"<[^>]+>", " ", r.text)
         txt = re.sub(r"\s+", " ", txt)
-        m = re.search(r"Item\s*5\.02(.{0,3000})", txt, re.I)
-        tramo = m.group(1) if m else txt[:4000]
-        if RE_CEO.search(tramo) and RE_SALIDA.search(tramo):
-            cargo = "CEO" if re.search(r"chief executive officer|\bCEO\b", tramo, re.I) else "CFO"
-            return "alta", f"Salida o reemplazo del {cargo}"
-        if RE_SALIDA.search(tramo):
+        m = re.search(r"Item\s*5\.02(.{0,4000})", txt, re.I)
+        tramo = m.group(1) if m else txt[:5000]
+        oraciones = re.split(r"(?<=[.;])\s+", tramo)
+        for o in oraciones:
+            if RE_CEO.search(o) and RE_SALIDA.search(o) and not re.search(r"\bformer\b|\bprior\b|previously", o, re.I):
+                cargo = "CEO" if re.search(r"chief executive officer|\bCEO\b", o, re.I) else "CFO"
+                return "alta", f"Salida o reemplazo del {cargo} según el 8-K: «{o[:160].strip()}…»"
+        if any(RE_SALIDA.search(o) for o in oraciones):
             return "media", "Renuncia o salida de un director o ejecutivo"
+        if any(re.search(r"appoint|elected|named", o, re.I) for o in oraciones):
+            return "baja", "Nombramiento de director o ejecutivo"
     except Exception:  # noqa: BLE001
         pass
     return nivel, texto
@@ -111,7 +116,7 @@ def _detalle_502(url: str, nivel: str, texto: str) -> tuple[str, str]:
 
 # ---------------------------------------------------------------- 2. noticias de riesgo
 PALABRAS = [  # (patrón, nivel, etiqueta)
-    (r"\bfraud|fraude|accounting irregular|irregularidades contables|restat", "alta", "fraude / irregularidades contables"),
+    (r"(accus|alleg|charg|indict|securities|accounting|imputad|acusad|denuncia).{0,30}(fraud|fraude)|fraud.{0,20}(charges|probe|investigation|allegations|scheme)|fraude contable|irregularidades contables|accounting irregular|restate[sd]? (its )?(financial|earnings|results)", "alta", "fraude / irregularidades contables"),
     (r"\b(SEC|DOJ|FTC|CNV)\b.{0,40}(probe|investigat|charges|subpoena|sanci)|investigaci[oó]n (penal|judicial|de la sec)|\bprobe\b|subpoena|indicted|imputad", "alta", "investigación oficial"),
     (r"bankrupt|chapter 11|quiebra|concurso preventivo|default|cesaci[oó]n de pagos|incumpl", "alta", "quiebra / default"),
     (r"short seller|short report|hindenburg|muddy waters", "alta", "informe de vendedores en corto"),
@@ -127,9 +132,15 @@ PALABRAS = [  # (patrón, nivel, etiqueta)
     (r"plunge|plummet|tumble|crash|se desploma|se derrumba|cae m[aá]s de", "baja", "caída fuerte de precio"),
 ]
 PALABRAS_C = [(re.compile(p, re.I), n, e) for p, n, e in PALABRAS]
+# estudios jurídicos que salen a buscar demandantes después de una caída: es ruido, no un hecho nuevo
+RE_ABOGADOS = re.compile(r"lead plaintiff|reminds investors|investor alert|shareholder alert|class action (lawsuit )?deadline|"
+                         r"faruqi|rosen law|pomerantz|levi & korsinsky|bragar|claimsfiler|kessler topaz|bernstein liebhard|"
+                         r"glancy|robbins geller|investors who lost|with losses", re.I)
 
 
 def clasificar_titular(titulo: str) -> tuple[str, str] | None:
+    if RE_ABOGADOS.search(titulo):
+        return ("baja", "estudios jurídicos buscan demandantes (suele seguir a una caída)")
     mejor = None
     for rx, nivel, etiqueta in PALABRAS_C:
         if rx.search(titulo) and (mejor is None or NIVELES[nivel] > NIVELES[mejor[0]]):
@@ -151,8 +162,12 @@ def noticias_riesgo(tickers: list[str], titulares_previos: dict[str, list] | Non
             titulares += EMP._rss(f"https://news.google.com/rss/search?q={requests.utils.quote(q)}&hl={hl}", 8, dias)
         except Exception:  # noqa: BLE001
             pass
+        corto = nombre.split()[0] if nombre else t
+        rx_nombre = re.compile(rf"\b({re.escape(corto)}|{re.escape(corto.upper())}|{re.escape(t_us or t)})\b")
         vistos = set()
         for n in titulares:
+            if not rx_nombre.search(n.get("titulo", "")):   # la noticia tiene que nombrar a la empresa
+                continue
             c = clasificar_titular(n.get("titulo", ""))
             clave = n.get("titulo", "")[:60]
             if c and clave not in vistos:
