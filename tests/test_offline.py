@@ -1,6 +1,7 @@
 """Prueba de punta a punta con datos sintéticos (no usa internet).
 Correr con: python -m pytest -q  (o python tests/test_offline.py)"""
 import math
+import zlib
 import random
 import sys
 from datetime import date, timedelta
@@ -75,7 +76,8 @@ def falsos(monkeypatch=None):
     set_("usa_precios", lambda: {"AAPL": 270.0, "KO": 70.0})
     from src import empresas as EMP
     fake_emp = lambda tick, usa=None, nots=None: {"empresas": {  # noqa: E731
-        "SPY": {"ticker": "SPY", "resultado_ttm": -5.0, "alertas": ["pérdidas en los últimos 12 meses"]},
+        "SPY": {"ticker": "SPY", "resultado_ttm": -5.0, "periodo_hasta": date.today().isoformat(),
+                "alertas": ["pérdidas en los últimos 12 meses"]},
         "YPFD": {"ticker": "YPFD", "resultado_ttm": 10.0, "alertas": [], "noticias": [{"titulo": "x"}]}}, "errores": []}
     if monkeypatch:
         monkeypatch.setattr(EMP, "relevar", fake_emp)
@@ -95,7 +97,7 @@ def falsos(monkeypatch=None):
         else:
             setattr(AL, k, val)
     set_("_get", lambda url, params=None, verify=True, intentos=3: [])
-    set_("historia", lambda tipo, t: barras(hash(t) % 1000, 0.002 if t in ("SPY", "AAPL", "GGAL") else -0.0005))
+    set_("historia", lambda tipo, t: barras(zlib.crc32(t.encode()) % 1000, 0.002 if t in ("SPY", "AAPL", "GGAL") else -0.0005))
 
 
 def test_punta_a_punta(monkeypatch):
