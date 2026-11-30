@@ -61,7 +61,8 @@
   "e918c1ad6c45": "2026-11-30T11:30-03:00",
   "8c7653a0f299": "2026-11-30T11:30-03:00",
   "8f616bdd95ba": "2026-11-30T11:30-03:00",
-  "83fd093a2db2": "2026-11-30T11:36-03:00"
+  "83fd093a2db2": "2026-11-30T11:36-03:00",
+  "4601eac2d7a7": "2026-11-30T11:42-03:00"
  },
  "actuales": [
   {
@@ -79,18 +80,18 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "97bf193c3eea",
+   "id": "4601eac2d7a7",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach - Washington Times",
-   "fuente": "Washington Times",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVRLZ2E1dldHbjJfYW5heENIZ0c4TkhmT3JTTHNvekdMaXNfMTNKWFNxMnppT21LSG9qbTRWQkFCMUZhOWw1OHhER1ViMXdvck5pYTNTX2ZNNkhPRUdQdnF4SFZleERoMUcyamV0OTF6d3BITGFmbHVfeGJLZl9qNG44eVJ3UmNweWp0UDJRUHdlV3ljOTBBXzFoZnByNktteklLdnhSWVF2NHROVUZ4eU5PZ2lYYl9ZeVo0?oc=5",
+   "texto": "investigación oficial: Nvidia Expands Export Controls After Congressional Probe - The Tech Buzz",
+   "fuente": "The Tech Buzz",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGhUcDJmOWRKQ0pmZGl1dXkwd1M0SC05MUY5R2VPZXgwWVFULXBGdmFuUncxUnBBcm1xanlTMzZxVzk5dEJYRnlLTHdfYlhMbWlHam5YNjFZMmotbG9PZkZZemJKb0pVU1RHQkprUWxJZUVuMnhTWEFZZk9DRGpzSkhDUjNoeGhDdV9lMVRoTWZrUm8?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-11-30T11:42-03:00"
   },
   {
    "id": "b6a8d283ba1e",
@@ -121,48 +122,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "a13c15c24232",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Walmart Sued Over Late-Night Marketing Texts - openclassactions.com",
-   "fuente": "openclassactions.com",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRJZnVfMmk4aUs4TmZtLXVaWnFTd0FNTXdYbXhMUnBfenE2bFVHZkhDeVJtdC1oUXQ4dEpmS0N0TmNoQ3YyRUtpbFQxZUFuZVAyUzRSejFsZUdUNlRNRVlxcFVvbDBidlR4MENUbUNqd2FLeV9LZ0xzSlZURDdLb29xVXNfZ29rTzdHWl8tTENIVmRxME5PWUNDYk5DNFYyWlUyRkV6M3k?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "c0b8c4c2abdf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's 3.8% Rebound Comes With a Downgrade, a Microsoft Milestone and a Firmware Headache - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaV9KSlF0MUN6Q3RuZmdudG8zcGlIa2x3SmtFSGk5R3ZNaVkzUFpReWpBbENyU0QwdnlzNDF1T2FYaTM5YnNaOWFmWVE4SUN4TW1rQmYwbW5Ndl9PdFhTU1FLOWlUbDBtQWZ4cE1DNEplQm93Y004NVhpcWNkdzJRYU9QNzRqc3FhVHBYaHgzTUREVVdFSGtiX0p4NjQ1ZXpJd2JuN250NDByM3JZVEd6SnQ1NTFhb0ozdXZBbjRxVm43ZHFRS2NMQlpoaFRnSHR3aW1LXzJuX3hhVjl6bE1vT3M4aXpaaEJRSFI5d1YwTQ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "a5d902601aea",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVURBX2VSX3dRdU9vMUxxc1hWdi1tMlJKSXRRVWlKVUs2WEl4VW9lS1Q4ekctZzFwYWVRYWtEdENYcjhRWHJTb0h2anJ2WFEtTEpFRG1JT3lXbW9ycEozTlZzbzZiOXk5MjlfVTRraVlWM1ZLdmpneDJ6ZDhtTHFhUHp4NVVYcmxOd0h3NGNMOVZPR1FwRXdxODZFU3hDdTdjMjVUQXFvdDhtMklzOE95SzlnVlJEdTZaT0Q0amxwdnJzQVMwUWdXTDlHUzNsQUFvaUd6WnRpY0xLQ2lrQ1d4LXhkQlA4NC1Z?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
    "id": "061613d1bf49",
    "tipo": "noticia",
    "nivel": "media",
@@ -177,32 +136,18 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "83fd093a2db2",
+   "id": "e918c1ad6c45",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K): Walmart’s Chris Nicholas to visit India as Flipkart CEO Krishnamurthy resigns - FlipItMoney",
-   "fuente": "FlipItMoney",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3V2S21iUGZ0UlAwLXZXR3Z6X2R0WnlkbkUyX1p4ZGxvcHB3SV96c2pJME14UWRJOXFKUmNkNFA0ZEszUjljREg5ckJxbkdyT19nWGVTVTFBb0ZoLVRrMFd3VHc3VXE4c2pMejlJSHlfUmdUUWFkVFdpV0ozejRDY2RWd3dONlN5YzJfdzVGb21malMxemUtbkhUNmVmOW1qZl9najlR?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-11-30T11:36-03:00"
-  },
-  {
-   "id": "156d9bb0b002",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
+   "sujeto": "GOOGL",
    "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
    "fuente": "www.tokenpost.com",
    "fecha": "2026-11-27",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
    "afecta": [
-    "MSFT"
+    "GOOGL"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-11-30T11:30-03:00"
   },
   {
    "id": "9db3bd017ac4",
@@ -471,20 +416,6 @@
    "vista_desde": "2026-11-30T11:25-03:00"
   },
   {
-   "id": "c9bf6b41591c",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19 - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbnZ5cWtwMHZqSmg3TEpvNjhBNnY3Y0gyZWV0bWRGclhHWWRYR3htSERQcEszSDZHa1dBOHRfZ3FBZ1FPbjNXd2V0UnhRZTM5XzE4QzRVOE1tQy1EWVVTU0RUTHhwY3h4UUZOaGNfaFRnNTZLQmYyclpXUHl5eU9CM2xkM3MxZEhGdG95bkFsaEJpTmV0RExBUzZUOXpWcV95eFZDaXp0Q1NsZmF1TlpXRGVnMS1jeVNjdVZ3Qll4M1FvRk9MVXVfR3FPekhVWTZYSFRpQlhKcHhiWFppb2VJcGRUOF9SamZyZXhGUFJtRXduMl8wbmNWTUNiNUFnVzFEeUhzUw?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
    "id": "e505d5cea860",
    "tipo": "noticia",
    "nivel": "baja",
@@ -656,5 +587,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-11-30T11:36-03:00"
+ "actualizado": "2026-11-30T11:42-03:00"
 }
