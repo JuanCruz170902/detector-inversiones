@@ -26,17 +26,17 @@
 
 ## Soberanos en dólares
 
-- AL30: TIR 18.4% · duration 1.63 · paridad 76.8% · precio USD 49.151
-- AL29: TIR 15.86% · duration 1.24 · paridad 84.1% · precio USD 50.45
-- GD30: TIR 15.85% · duration 1.66 · paridad 79.6% · precio USD 50.94
-- GD29: TIR 14.12% · duration 1.25 · paridad 85.7% · precio USD 51.41
-- AE38: TIR 16.35% · duration 3.93 · paridad 65.2% · precio USD 65.19
-- AL35: TIR 15.25% · duration 4.99 · paridad 62.2% · precio USD 62.22
-- AL41: TIR 14.83% · duration 5.12 · paridad 58.5% · precio USD 58.5
-- GD35: TIR 14.11% · duration 5.04 · paridad 65.4% · precio USD 65.41
+- AL30: TIR 18.46% · duration 1.63 · paridad 76.7% · precio USD 49.107
+- AL29: TIR 15.92% · duration 1.24 · paridad 84.0% · precio USD 50.42
+- GD30: TIR 15.88% · duration 1.66 · paridad 79.6% · precio USD 50.92
+- GD29: TIR 14.18% · duration 1.25 · paridad 85.6% · precio USD 51.38
+- AE38: TIR 16.4% · duration 3.92 · paridad 65.1% · precio USD 65.08
+- AL35: TIR 15.27% · duration 4.99 · paridad 62.2% · precio USD 62.17
+- AL41: TIR 14.83% · duration 5.11 · paridad 58.5% · precio USD 58.49
+- GD35: TIR 14.14% · duration 5.04 · paridad 65.3% · precio USD 65.32
 - GD38: TIR 14.11% · duration 4.09 · paridad 70.5% · precio USD 70.47
 - GD41: TIR 13.58% · duration 5.26 · paridad 61.9% · precio USD 61.9
-- GD46: TIR 12.54% · duration 5.58 · paridad 64.6% · precio USD 58.77
+- GD46: TIR 12.54% · duration 5.58 · paridad 64.7% · precio USD 58.78
 
 ## Perfil conservador
 
@@ -56,7 +56,7 @@ Propuesta para $ 200.000:
 | dollar_linked | D15E7 | 37 VN | $ 59.300 | $ 155 |
 | liquidez | CAUCION/FCI MM |  | $ 10.546 | $ 0 |
 
-Paper trading: valor $ 401.612 sobre $ 400.000 aportados (+0.40%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 401.727 sobre $ 400.000 aportados (+0.43%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil moderado
 
@@ -74,11 +74,11 @@ Propuesta para $ 200.000:
 | cer | X29E7 | 37331 VN | $ 39.896 | $ 104 |
 | tasa_fija | T30A7 | 28280 VN | $ 39.895 | $ 104 |
 | hard_dollar | AL30 | 49 VN | $ 39.788 | $ 104 |
-| cedears_etf | EEM | 1 acciones | $ 21.150 | $ 132 |
+| cedears_etf | EEM | 1 acciones | $ 21.130 | $ 132 |
 | cedears_etf | SPY | 1 acciones | $ 21.520 | $ 134 |
-| liquidez | CAUCION/FCI MM |  | $ 37.173 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 37.193 | $ 0 |
 
-Paper trading: valor $ 400.679 sobre $ 400.000 aportados (+0.17%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 400.620 sobre $ 400.000 aportados (+0.15%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil riesgoso
 
@@ -93,15 +93,15 @@ Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 23.510 | $ 147 |
-| cedears | XOM | 1 acciones | $ 28.600 | $ 179 |
-| cedears | PBR | 1 acciones | $ 29.700 | $ 185 |
+| cedears | CVX | 1 acciones | $ 23.450 | $ 146 |
+| cedears | XOM | 1 acciones | $ 28.460 | $ 178 |
+| cedears | PBR | 1 acciones | $ 29.660 | $ 185 |
 | tasa_fija | T30A7 | 21210 VN | $ 29.921 | $ 78 |
-| acciones_arg | GGAL | 5 acciones | $ 24.850 | $ 155 |
+| acciones_arg | GGAL | 5 acciones | $ 24.900 | $ 156 |
 | acciones_arg | BMA | 2 acciones | $ 18.880 | $ 118 |
-| liquidez | CAUCION/FCI MM |  | $ 43.677 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 43.868 | $ 0 |
 
-Paper trading: valor $ 393.695 sobre $ 400.000 aportados (-1.58%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 393.287 sobre $ 400.000 aportados (-1.68%); mismos aportes en MEP: $ 392.211.
 
 ## Especialistas de IEB vs detector
 
@@ -109,7 +109,7 @@ Paper trading: valor $ 393.695 sobre $ 400.000 aportados (-1.58%); mismos aporte
 |---|---|---|---|
 | S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +29% | sí |
 | Petróleo | neutral: WTI en 82,46 (2026-11-27) | en la propuesta (XOM, CVX, PBR); momentum 12m +60% | parcial |
-| Bonos soberanos | cautela: El contexto internacional golpeó a la deuda soberana (2026-11-27) | en la propuesta moderada (AL30, TIR 18.4%) | **no** |
+| Bonos soberanos | cautela: El contexto internacional golpeó a la deuda soberana (2026-11-27) | en la propuesta moderada (AL30, TIR 18.46%) | **no** |
 | Dólar (tipo de cambio) | alcista: Presión sobre el tipo de cambio por el contexto internacional (2026-11-27) | cobertura barata: el detector suma dollar linked | sí |
 | Merval USD (CCL) | rebote: Frenó la caída en 1.232,3 USD y rebotó en la semana (2026-11-30) | en la propuesta del perfil riesgoso (BMA, GGAL) | sí |
 | Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +29% | sí |

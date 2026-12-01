@@ -510,20 +510,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "287393a964c9",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "GOOGL",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL CLASS ACTION DEADLINE TONIGHT: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026 - Morningstar",
-   "fuente": "Morningstar",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNVUtMbVlYRUVxVXZBbmNlWFdldEtFZUJNYTlIcE1YR1BKQW52eDRtLWRVajJVWVVYV05fcUZlTHBKV3JCWWp4UGRUUnM2ankyNnN4aG5hSmdBOUpsSGlYUnkzX3dUVGs4d2hJWWRZMFpoZFBUcGhvdjZ6UENDbnF0bkg1UE1wdzZaMS15TkV6Y3hSdXJVeWoybzlERG1RX1hXT196V1hGazBZUzhneVgyX1dCcjZCcVNJb3I4MGZuQUEwS1Z5WDBzRnNqWFczNWx2aHluM2JCZk05Tkk0SVFrOUMxemJzam1uOG9lRDhBTHNJUVg5RTB1OTVnSWczUGtmcUxRcEthQlliWTE5ZVlQTWNNZjZfSnk2d09pZjRWREZ6UHh6NTRnUm9PSzV6dw?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-12-01T13:06-03:00"
-  },
-  {
    "id": "ed09d157917f",
    "tipo": "noticia",
    "nivel": "baja",
@@ -593,6 +579,20 @@
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
    "afecta": [
     "BABA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "53cb1dda600f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
+   "afecta": [
+    "GOOGL"
    ],
    "vista_desde": "2026-11-30T11:25-03:00"
   },
@@ -723,5 +723,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-01T13:06-03:00"
+ "actualizado": "2026-12-01T13:09-03:00"
 }
