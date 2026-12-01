@@ -4,19 +4,23 @@
   "conservador": {
    "posiciones": {
     "TZXA7": {
-     "cantidad": 76311,
+     "cantidad": 106534,
      "bucket": "cer"
     },
     "D15E7": {
-     "cantidad": 25,
+     "cantidad": 62,
      "bucket": "dollar_linked"
     },
     "T15E7": {
      "cantidad": 19247,
      "bucket": "tasa_fija"
+    },
+    "T30A7": {
+     "cantidad": 56884,
+     "bucket": "tasa_fija"
     }
    },
-   "liquidez": 30400.63520966552,
+   "liquidez": 51083.12500832256,
    "aportes": [
     {
      "mes": "2026-11",
@@ -24,6 +28,13 @@
      "monto": 200000,
      "mep": 1743.1,
      "costos": 442.61
+    },
+    {
+     "mes": "2026-12",
+     "fecha": "2026-12-01",
+     "monto": 200000,
+     "mep": 1661.9,
+     "costos": 467.74
     }
    ],
    "historial": [
@@ -68,12 +79,20 @@
      "aportado": 200000,
      "rend": 0.0086,
      "bench_mep": 190683.27
+    },
+    {
+     "fecha": "2026-12-01",
+     "valor": 401490.04,
+     "aportado": 400000,
+     "rend": 0.0037,
+     "bench_mep": 390683.27
     }
    ],
    "ultimo_precio": {
-    "TZXA7": 132.7,
-    "D15E7": 159650.0,
-    "T15E7": 156.567
+    "TZXA7": 132.2,
+    "D15E7": 159950.0,
+    "T15E7": 156.67,
+    "T30A7": 141.069
    }
   },
   "moderado": {
@@ -83,7 +102,7 @@
      "bucket": "cedears_etf"
     },
     "TZXA7": {
-     "cantidad": 30524,
+     "cantidad": 45635,
      "bucket": "cer"
     },
     "T15E7": {
@@ -93,9 +112,25 @@
     "AL29": {
      "cantidad": 48,
      "bucket": "hard_dollar"
+    },
+    "T30A7": {
+     "cantidad": 42663,
+     "bucket": "tasa_fija"
+    },
+    "AL30": {
+     "cantidad": 48,
+     "bucket": "hard_dollar"
+    },
+    "EEM": {
+     "cantidad": 1,
+     "bucket": "cedears_etf"
+    },
+    "SPY": {
+     "cantidad": 1,
+     "bucket": "cedears_etf"
     }
    },
-   "liquidez": 30372.399437404292,
+   "liquidez": 68319.82319606419,
    "aportes": [
     {
      "mes": "2026-11",
@@ -103,6 +138,13 @@
      "monto": 200000,
      "mep": 1743.1,
      "costos": 623.81
+    },
+    {
+     "mes": "2026-12",
+     "fecha": "2026-12-01",
+     "monto": 200000,
+     "mep": 1661.9,
+     "costos": 576.72
     }
    ],
    "historial": [
@@ -147,13 +189,24 @@
      "aportado": 200000,
      "rend": 0.0103,
      "bench_mep": 190683.27
+    },
+    {
+     "fecha": "2026-12-01",
+     "valor": 401183.82,
+     "aportado": 400000,
+     "rend": 0.003,
+     "bench_mep": 390683.27
     }
    ],
    "ultimo_precio": {
-    "XLF": 50200.0,
-    "TZXA7": 132.7,
-    "T15E7": 156.567,
-    "AL29": 85000.0
+    "XLF": 49940.0,
+    "TZXA7": 132.2,
+    "T15E7": 156.67,
+    "AL29": 84380.0,
+    "T30A7": 141.069,
+    "AL30": 81590.0,
+    "EEM": 21060.0,
+    "SPY": 21480.0
    }
   },
   "riesgoso": {
@@ -167,7 +220,7 @@
      "bucket": "cedears"
     },
     "CVX": {
-     "cantidad": 1,
+     "cantidad": 2,
      "bucket": "cedears"
     },
     "WMT": {
@@ -177,9 +230,29 @@
     "T15E7": {
      "cantidad": 19247,
      "bucket": "tasa_fija"
+    },
+    "XOM": {
+     "cantidad": 1,
+     "bucket": "cedears"
+    },
+    "PBR": {
+     "cantidad": 1,
+     "bucket": "cedears"
+    },
+    "T30A7": {
+     "cantidad": 21331,
+     "bucket": "tasa_fija"
+    },
+    "GGAL": {
+     "cantidad": 5,
+     "bucket": "acciones_arg"
+    },
+    "TRAN": {
+     "cantidad": 9,
+     "bucket": "acciones_arg"
     }
    },
-   "liquidez": 10673.523276112344,
+   "liquidez": 48902.50662303481,
    "aportes": [
     {
      "mes": "2026-11",
@@ -187,6 +260,13 @@
      "monto": 200000,
      "mep": 1743.1,
      "costos": 1067.29
+    },
+    {
+     "mes": "2026-12",
+     "fecha": "2026-12-01",
+     "monto": 200000,
+     "mep": 1661.9,
+     "costos": 896.09
     }
    ],
    "historial": [
@@ -231,14 +311,26 @@
      "aportado": 200000,
      "rend": -0.012,
      "bench_mep": 190683.27
+    },
+    {
+     "fecha": "2026-12-01",
+     "valor": 394396.21,
+     "aportado": 400000,
+     "rend": -0.014,
+     "bench_mep": 390683.27
     }
    ],
    "ultimo_precio": {
-    "TXAR": 706.0,
-    "MSFT": 28820.0,
-    "CVX": 23530.0,
-    "WMT": 12690.0,
-    "T15E7": 156.567
+    "TXAR": 689.0,
+    "MSFT": 28420.0,
+    "CVX": 23400.0,
+    "WMT": 12650.0,
+    "T15E7": 156.67,
+    "XOM": 28300.0,
+    "PBR": 29540.0,
+    "T30A7": 141.069,
+    "GGAL": 5120.0,
+    "TRAN": 2680.0
    }
   }
  }
