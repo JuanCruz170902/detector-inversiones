@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["src/**", "config/**", "tests/**", ".github/workflows/diario.yml"]
+    paths: ["src/**", "config/**", "tests/**", ".github/workflows/diario.yml", "docs/data/ieb_research.json"]
 
 permissions:
   contents: write

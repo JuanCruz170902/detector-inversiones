@@ -43,6 +43,15 @@ details summary{cursor:pointer;color:var(--ink2);font-size:13px;margin-top:8px}
     <div id="listaAl"></div>
   </div>
 
+  <div id="secIEB" style="display:none">
+    <h2>Especialistas de IEB vs detector</h2>
+    <div class="card">
+      <div class="sub" id="iebInfo"></div>
+      <div id="tablaIEB"></div>
+      <div id="informesIEB" style="margin-top:10px"></div>
+    </div>
+  </div>
+
   <div id="secPrueba" style="display:none">
     <h2>Prueba semanal: $200.000 por perfil</h2>
     <div class="sub" id="pruebaInfo"></div>
@@ -130,7 +139,7 @@ async function cargar() {
 
   document.getElementById("fuentes").innerHTML = Object.entries(d.fuentes).map(([k, v]) =>
     `<li class="${v === "ok" ? "ok" : "err"}">${k}: <span class="sub">${v}</span></li>`).join("");
-  curvas(d); backtest(d); empresas(d); alertas(d);
+  curvas(d); backtest(d); empresas(d); alertas(d); iebVista(d);
   if (p) grafico(p);
 }
 
@@ -317,6 +326,20 @@ function alertas(d) {
   };
   tabs.onclick = e => { const x = e.target.closest("button"); if (!x) return; tabs.querySelectorAll("button").forEach(y => y.setAttribute("aria-selected", y === x)); ver(x.dataset.t); };
   ver("todas");
+}
+
+function iebVista(d) {
+  const I = d.ieb; if (!I || !I.comparacion || !I.comparacion.length) return;
+  document.getElementById("secIEB").style.display = "";
+  document.getElementById("iebInfo").textContent = `Resúmenes del Research de IEB+ (leídos de tu cuenta, últimos 10 días). Actualizado ${I.actualizado || "–"}. Una coincidencia no es una recomendación: es una segunda opinión.`;
+  const col = {"sí": "var(--good)", "no": "var(--bad)", "parcial": "var(--ink2)"};
+  document.getElementById("tablaIEB").innerHTML = tablaHTML([
+    ["Activo", r => `<b>${r.activo}</b>`],
+    ["IEB", r => `<span class="chip">${r.sesgo}</span> ${r.texto} <span class="sub">· ${r.fecha}</span>`, "wrap"],
+    ["Detector", r => r.detector, "wrap"],
+    ["¿Coinciden?", r => `<b style="color:${col[r.coincide] || "var(--ink2)"}">${r.coincide || "–"}</b>`]
+  ], I.comparacion);
+  document.getElementById("informesIEB").innerHTML = (I.informes || []).map(i => `<details><summary><b>${i.titulo}</b> · ${i.fecha} · <span class="sub">${i.autor || ""}</span></summary><div style="margin:6px 0 8px 0">${i.resumen}</div></details>`).join("");
 }
 
 function grafico(p) {

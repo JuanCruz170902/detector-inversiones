@@ -24,6 +24,7 @@ from . import curva as C
 from . import empresas as EMP
 from . import fuentes as F
 from . import hard_dollar as HD
+from . import ieb as IEB
 from . import metricas as M
 from . import motor
 from . import paper
@@ -284,6 +285,10 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
 
     resultado["empresas"] = emp
     resultado["alertas"] = alertas_hoy
+    try:
+        resultado["ieb"] = IEB.comparar(resultado)
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
     if con_historia and not solo_perfil:
         badlar = reg.tomar("bcra_badlar_serie", F.bcra_serie, 7, 1600)
         tasa = pd.Series({pd.Timestamp(x["fecha"]): x["valor"] for x in badlar}).sort_index() if badlar else None
@@ -403,7 +408,7 @@ def tabla(df: pd.DataFrame | None, n: int = 8) -> list[dict]:
                         "tea_fija_equiv", "a3500_breakeven", "devaluacion_be_mensual", "md", "residual", "paridad",
                         "monto_proximo_pago", "balance", "alertas",
                         "fija", "cer", "tea_fija", "tir_real_cer", "inflacion_be_anual", "inflacion_be_mensual",
-                        "ret_1m", "ret_3m", "ret_6m", "vol_anual", "rsi14", "sobre_sma200", "max_dd_6m",
+                        "ret_1m", "ret_3m", "ret_6m", "ret_12m", "vol_anual", "rsi14", "sobre_sma200", "max_dd_6m",
                         "score", "apto", "motivo_descarte") if c in df.columns]
     out = df[cols].head(n).copy()
     if "vencimiento" in out:
@@ -471,6 +476,12 @@ def reporte_md(res: dict, estado: dict) -> str:
             u = h[-1]
             L.append(f"\nPaper trading: valor {fmt_ars(u['valor'])} sobre {fmt_ars(u['aportado'])} aportados "
                      f"({u['rend']:+.2%}); mismos aportes en MEP: {fmt_ars(u['bench_mep'])}.")
+    ieb = res.get("ieb") or {}
+    if ieb.get("comparacion"):
+        L += ["", "## Especialistas de IEB vs detector", "", "| Activo | IEB | Detector | ¿Coinciden? |", "|---|---|---|---|"]
+        for c in ieb["comparacion"]:
+            co = {"no": "**no**"}.get(c["coincide"], c["coincide"] or "–")
+            L.append(f"| {c['activo']} | {c['sesgo']}: {c['texto']} ({c['fecha']}) | {c['detector']} | {co} |")
     al = res.get("alertas") or []
     if al:
         L += ["", "## Alertas", ""]

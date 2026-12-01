@@ -1,0 +1,43 @@
+{
+ "actualizado": "2026-12-01T13:05-03:00",
+ "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
+ "informes": [
+  {
+   "fecha": "2026-11-30",
+   "tipo": "Informes",
+   "titulo": "Análisis Técnico Mercado Argentino y Globales",
+   "autor": "Rubén J. Ullúa (analista técnico)",
+   "resumen": "El Merval en dólares (CCL) detuvo la caída en 1.232,3 y rebotó la última semana; en pesos frenó en 77.027 puntos. El S&P 500 agudizó la baja desde máximos de 7.844 hasta 6.882 y desde ahí muestra una fuerte recuperación; el Nasdaq 100 frenó en 24.910 (máximo 31.360) y rebota.",
+   "pdf": "Reporte Análisis Técnico IEB+ - 301126.pdf",
+   "vistas": [
+    {"activo": "Merval USD (CCL)", "sesgo": "rebote", "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"},
+    {"activo": "S&P 500", "sesgo": "rebote", "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"},
+    {"activo": "Nasdaq 100", "sesgo": "rebote", "texto": "Frenó en 24.910 (máximo 31.360) y rebota"}
+   ]
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "Informes",
+   "titulo": "Estrategia Internacional",
+   "autor": "Germán Fermo",
+   "resumen": "¿Bear market o bull market? Petróleo 82,46; tasa a 2 años 4,61% y a 30 años 5,26%; breakevens de inflación a 2 años 1,98% y a 30 años 2,10%; oro 3.512; plata 39,80; VIX 30,60.",
+   "pdf": "Reporte de Estrategia 25-11-26_compressed.pdf",
+   "vistas": [
+    {"activo": "S&P 500", "sesgo": "cautela", "texto": "Plantea la duda bear vs bull market con VIX en 30,6"},
+    {"activo": "Petróleo", "sesgo": "neutral", "texto": "WTI en 82,46"}
+   ]
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "Informes",
+   "titulo": "Argentina Weekly",
+   "autor": "Research Grupo IEB",
+   "resumen": "El Índice de Confianza en el Gobierno (UTDT) subió 4,1% en noviembre y muestra un gobierno competitivo para las presidenciales, pero los mercados lucen menos alentadores: el contexto internacional pegó en la deuda soberana y el tipo de cambio.",
+   "pdf": "AW271126_compressed.pdf",
+   "vistas": [
+    {"activo": "Bonos soberanos", "sesgo": "cautela", "texto": "El contexto internacional golpeó a la deuda soberana"},
+    {"activo": "Dólar (tipo de cambio)", "sesgo": "alcista", "texto": "Presión sobre el tipo de cambio por el contexto internacional"}
+   ]
+  }
+ ]
+}

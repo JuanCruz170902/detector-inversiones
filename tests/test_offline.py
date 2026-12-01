@@ -207,6 +207,21 @@ def test_alertas_unidades():
     assert "poca caja" in textos
 
 
+def test_ieb_comparacion(tmp_path, monkeypatch):
+    import json as _j
+    from src import ieb as IEB
+    hoy = date.today().isoformat()
+    ruta = tmp_path / "ieb.json"
+    ruta.write_text(_j.dumps({"informes": [{"fecha": hoy, "titulo": "AT", "vistas": [
+        {"activo": "S&P 500", "sesgo": "bajista", "texto": "x"}, {"activo": "Dólar", "sesgo": "alcista", "texto": "y"}]}]}))
+    monkeypatch.setattr(IEB, "RUTA", ruta)
+    res = {"perfiles": {"m": {"propuesta": {"posiciones": [{"ticker": "SPY", "bucket": "cedears_etf"}]},
+                              "candidatos": {"cedears_etf": [{"ticker": "SPY", "apto": True, "ret_12m": 0.2}]}}},
+           "curvas": {"senales": {"dl": {"estado": "barata"}}}, "alertas": []}
+    c = {x["activo"]: x["coincide"] for x in IEB.comparar(res)["comparacion"]}
+    assert c == {"S&P 500": "no", "Dólar": "sí"}
+
+
 def test_vencimientos():
     assert M.vencimiento_desde_ticker("S30A7") == date(2027, 4, 30)
     assert M.clasificar_renta_fija("TZXM7") == "cer"

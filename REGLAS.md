@@ -153,6 +153,17 @@ Cuatro familias, cada una con nivel **alta / media / baja**.
 
 **Límites:** ninguna regla anticipa lo imprevisible. Las alertas sirven para enterarse rápido y para no comprar justo lo que se está complicando, no para predecir caídas. Los eventos esperables (elecciones, datos de inflación, reuniones de la Fed, licitaciones) los cubre el mail de la mañana con búsqueda web.
 
+### Especialistas de IEB como segunda opinión
+
+Una tarea programada en la computadora del usuario lee con el navegador de Claude los resúmenes de la sección Research de IEB+. Es solo lectura: nunca opera ni toca la cuenta. Los informes semanales son Análisis Técnico, Estrategia Internacional y Argentina Weekly.
+
+De cada informe se registra la visión por activo (alcista, rebote, bajista, neutral o cautela) en `docs/data/ieb_research.json`. El detector la cruza con su propia postura:
+- **Favorable:** el activo está en la propuesta.
+- **Neutral:** está apto pero no se propone.
+- **Desfavorable:** está descartado.
+
+El resultado, coinciden / no / parcial, aparece en el tablero y en el mail. **No cambia la propuesta**: es contexto para decidir. Los PDF completos no se leen porque bajarlos requiere un permiso de descarga aparte.
+
 ## 9. Limitaciones conocidas
 
 - **Flujos de los hard dollar:** cargados según las condiciones del canje 2020 para los seis bonos (29, 30, 35, 38, 41, 46). Se verificaron así:
