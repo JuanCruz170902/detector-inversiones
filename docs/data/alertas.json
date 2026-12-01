@@ -77,64 +77,38 @@
   "22bc0687a54a": "2026-12-01T06:37-03:00",
   "f06f2d732420": "2026-12-01T06:37-03:00",
   "ffebdf03cd5e": "2026-12-01T06:37-03:00",
-  "2e0048df3ff1": "2026-12-01T06:37-03:00"
+  "2e0048df3ff1": "2026-12-01T06:37-03:00",
+  "efe022b2ad72": "2026-12-01T09:02-03:00",
+  "d681841eb721": "2026-12-01T09:02-03:00"
  },
  "actuales": [
   {
-   "id": "54df2f9b0bd7",
+   "id": "efe022b2ad72",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN",
-   "fuente": "CNN",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Shareholder Notice: Alibaba Investors that Suffered Losses are Reminded of the January 19 Deadline in the Pending Securities Fraud Class Action - PR Newswire",
+   "fuente": "PR Newswire",
    "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUQydHh3cERYU0lPVEZiYy1FS29ib0JQQVVxNnRWMkVGdGRFMzVMRnQyblU2cVNXMWVEc3ktMGliblVBTmE1eTlZdGJuOFdhUmZUY0NueFlFSExhX0N5Z1RDMTJOaUJDZGdNaTNwMnhkMU5LR3ByTWg3NjFSQjdqT3FDQklQWkNxWEVJQ3d1OFp1bDVpMVpVWFRxZGE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZUlYV0hKNHA2YjRrWHlSMFhBMlgzTW50YWRyVzFMbGFsN2dPcnNNLXdfNk9sUG0xMjZ3SUxZTWRlZjlBUG5UUmc2ck5tN0lxT2M3c1RpNUhRMUQ3ZkYxQkgzdVZ1YU9MYWlaazF1dW5BNjNZSXVpS2o2eHlYcXFsZF9zUkNpdGUxTEkzSF9WV0M4djVaUTZoeWtUUk9lLWcxbFB5Smk2VXlJVFhUaG9TMjd3Qk9LTy1oRzNSVVlXVV9tX1ZwcmJET3VLV01oQTlVUFFEVENTVG5MWW43QnAwZjdsSTFVWVEycklpQTl3dFJYMTFma21sME5NZUhvZHJzeFgtU0lQckNhZEJZRkRDb3VRZjR2QWQtQWxsdXpEMnBDSDNFT3N3akxNWQ?oc=5",
    "afecta": [
-    "NVDA"
+    "BABA"
    ],
-   "vista_desde": "2026-12-01T01:45-03:00"
+   "vista_desde": "2026-12-01T09:02-03:00"
   },
   {
-   "id": "22bc0687a54a",
+   "id": "d681841eb721",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat - Benzinga",
-   "fuente": "Benzinga",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Megaspeed's $13.3-bn AI trail: China links, Alibaba deals, Nvidia chips and a widening US probe - The Times of India",
+   "fuente": "The Times of India",
    "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQkNZdXp1c2tPb05FQVZFUjc1U2dEOHFQVEExdXduOEg1eTllTXNVejN0WFpubUhnRktUVl81c2J1cENmWUE4S0hVTmhOejQxVEFFSXpmU0pyNUpNYmoxTkZOeHVMOWNEaW9FaS1iSmo0bGdNSS12djc1T2tyT2plMzlaY3BEQjZzUFNtVnR4bWFpdXowNGduTDZiUUVpZThsVE9nMlJyeHdqUmlrOFIyWkJDLUdCWnMwZFluUFZLSzhXMlR5NlNOcEg2QXNqck9SbFRuUVE5UHRVcTQ1anZiZ2p0c1BNMlFwMWM3TEhWSG50Yi1CUzl5aVU0STRrTXJRdlEzWFdDU2NUalkxTk9SZDl5cE9QTTdZZU9FRS1RLTVUejhsNGtpWTdZLW8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdVpkSVNPME4zR0xkLVByQmpZV0tCMzhfd2hBY0Z0S29zdzctUFFBWmxHRVlNZFRKdUZEZDN3Uk11LVptWTlCb1RQY0t0U0lyLUFsTmstUlpxZ1ZONVdObG1zNmhycmhvcTFTT2pWdmFWTHpPQURmczJQQ2N4TUFDSDJtTW10YjhWY3g1a1VjTG9rTkUxbWF4MHNwSlprdFZiZ2lkc2xMNmRCandhRlFsc3pmN2xkM2lramluZFJZYTV1RUhoV2N4WTVTZWRuVkFWU2N2dHJIdENYZVpmTUYxd1NFV01JdDBfUE1OR3F1aHUweDlZaHJMeU1tSGpqUHl0RnfSAYcCQVVfeXFMT3VGamJEdkFNSHRKQ055M0JfdHpHOUJKNGF4ODUtaW1Xd193azJJYU04MWQyX1FBcXhVVmdpWEdjajlIbUpIbURBV25QVDR3S0RTaEFwRWhfaHFxaWlwZmQzOENXVi1weUxZQVJQUk1fOEROT1dCaS0teVRTMkxra3RmaTg4cnUyOHdQS05PdjlrVnVzaHVUSzZHZzBVNmJKaHpnYkpUUkN2Uk41NW5NaTZyTGxLbEVxLWlJWkRQb1hSLWw3enkwRVhtQU1jV0lZSXJWcndaMjdHLUcxRERucUlTdkdLRFRrazdvYTkwcmlMSE9HdF9QQjZxY0JNUVlPS1JHX3B1MzA?oc=5",
    "afecta": [
-    "NVDA"
+    "BABA"
    ],
-   "vista_desde": "2026-12-01T06:37-03:00"
-  },
-  {
-   "id": "ffebdf03cd5e",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Sen. Chuck Schumer demands answers on Nvidia-Trump ties and chip probe ahead of Huang’s congressional testimony - ANI News",
-   "fuente": "ANI News",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSlFuNDB3SEtOQ2s4b0xDMG9LN0RhUUxPYXE0YkpMTXpjWGhpc1QzOE5JREtNenBHZXBleHpMemU3NERRRGtmNVl3YjRDZF94cWtLWEh0M3dYM3JweFM2M0dUcmlpaEltbVNodGRfTjJ1aFoxSmw5SkFac0doSDROcVVleWRVNmdiOWk5cjl2Mmw2TG4tOVFxTURyajRvMUViMFc1WWxJRFhhQV9DU1U5OWV1T2plUldDUktjMnN3dXJPYzJSZ05jektTOU5SUlVDS1V4enQwLWRydFdocXQ2cC1IN3p4V3Jqbk1GVkxMZ3FpM3lTZ2tR?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-01T06:37-03:00"
-  },
-  {
-   "id": "07b0d3e93a1c",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz",
-   "fuente": "Quartz",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMVBLR0VPdTI2Q25XTmNXd0EtX0dKb0p6bWJaNW9BQ05oRnNNVHBEaFZ1N2oxWGJ1enE0MFplTDFTTVBMUlFqalVQM251T2FORXZMQ2NhY2FJUkRCQm9yNTB1STBkYkVybXc?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T09:02-03:00"
   },
   {
    "id": "08f40b9077c2",
@@ -193,6 +167,20 @@
    "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
+   "id": "3dd8ce66a6bf",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3ZXaHNJcXRmOEpyRWc4MEZCVjQ1QmE1YmNGY0RXcW56QXRZZmlXYXFqUllkLTZuN0YzSXhaZ3ppU2lJVTEzS1luM3hvS1JHSDFXc3B6WGJYNk5CU1JaVXRJUzZMMkg4eWV4Nkp5eUc4ODFDdWlsSms0SzdUdktmLVotcVdBdFFpVFlpQmRTdGpCeWFQbEREdzkweWlIN2Etak9Pa0lWMERzalppYWRnRE9jY3BGdGZyR25PenExelRCa1pf?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
    "id": "3fb3ecc07c5f",
    "tipo": "noticia",
    "nivel": "media",
@@ -219,34 +207,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-01T01:45-03:00"
-  },
-  {
-   "id": "4cc8a49adc70",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC",
-   "fuente": "WTOC",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV19PdnhsblNDLTdLNVZadjg3dnRaOU9DZmJaRk9CZGM1T2dKQUZSbkdNc09SanNuZ1Y3MEtldDk5NjhmcExVTTdFdUkzaFotc0tJSjR0bkw4ZE9INXZHakZuVDlaVDVndlJrSG5nRUJkeXI4WlRDRWhEdWVpeFVjR0pPNXdVVDlraFgtT0RuZG42X3ozOTVUcTFZTk5felNrMk5wNFIzRjJlMGNGVWNUQXNCX1owTHM?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-12-01T01:45-03:00"
-  },
-  {
-   "id": "a5d902601aea",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de",
-   "fuente": "ad-hoc-news.de",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVURBX2VSX3dRdU9vMUxxc1hWdi1tMlJKSXRRVWlKVUs2WEl4VW9lS1Q4ekctZzFwYWVRYWtEdENYcjhRWHJTb0h2anJ2WFEtTEpFRG1JT3lXbW9ycEozTlZzbzZiOXk5MjlfVTRraVlWM1ZLdmpneDJ6ZDhtTHFhUHp4NVVYcmxOd0h3NGNMOVZPR1FwRXdxODZFU3hDdTdjMjVUQXFvdDhtMklzOE95SzlnVlJEdTZaT0Q0amxwdnJzQVMwUWdXTDlHUzNsQUFvaUd6WnRpY0xLQ2lrQ1d4LXhkQlA4NC1Z?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
    "id": "9036692b9288",
@@ -476,48 +436,6 @@
    "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "471a66140cbe",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "GOOGL",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026 - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeVJBQlFMc0x5Z1dGeWwzR3E4Vk1DLXktYkhDRFN0cWRGOXdLZXkxVnpuVTBESFBxUXk1VEd3S1gzMjk3N3RjWmdaX1FUU252QlM2LU9qb0M5ZGFRbDA5eVk3TWo5Yi1FUTNjaFFaS29oNGVmV2dIaFQ4THRrX1NsalFhQXhyV1B3TWU1RUl4MXNTZEVTakZlTU9ad1VFY244TENwclFsR3JkZ2MwTURoWGp1bmU4TVdybWR3QkRnVTJvbzk1ek9xcE1NaktzYzJYelRyMmVuNlZKWmdnYjM2dkx2RWNVeDBTdVRobkJiMDV0QlRZcDczVnFfZHprVWtJUTZnT3dNZmZpOVJQRTZ0VDg1dHVFakdHcC00TVdxbUp4RUtrOS1Za1ljdmM?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-12-01T06:37-03:00"
-  },
-  {
-   "id": "f06f2d732420",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "NVDA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline - Morningstar",
-   "fuente": "Morningstar",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbUcwMnpjUFRzalFzamQ2b0dsNGNYOEZuZGh2NlJkVUVwRExTSExVT2h5cldlWExuc3I5cU5uZDd2QjI3RjBIbVBKVHlGVDlpLUE4bndTWUI2U0NMOWcwM0hqV3FsdUd4amhBNFQ4aUQzVWJUN1ZDSG1NdmtsVXEyeFZSYmJQa05Edkh5NzFWNVhnSGpoNzZsY2E0WXhlOHNqRzkwMHdFd1ZUVTFUdTlFQ2FXVnFrYWRhWmdocjlUbk8zN0ZHSkZaN2FxWHpfdkw2STl3c1BteHBLZ0c2a3pkUzZXS3dSbFZSdmJyRWdIdExma1VQX0Y5ZW0zYnVEYzZwdmkwVEhZeGszSURBdVRybm9zRDJpRHRybk1JM2ZfZ1dIaG5ISmVHOGZzZGhtYzFPa1ZfQkl2YWdXSEVlUnRlY1NnMXY?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-01T06:37-03:00"
-  },
-  {
-   "id": "2e0048df3ff1",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Securities Fraud Class Action Filed Against Alibaba Group Holding Limited: Glancy Prongay Wolke & Rotter LLP Announces Lead Plaintiff Deadline - TMCnet",
-   "fuente": "TMCnet",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUW5uOUtGQVFKbDFJa0lQa3MzY0x1OTBlNjhUNENhMUdYZWNyeGZ1NG0xVm5yQ1VvdDNvSXhoRWpLaGF1RnFfb3dKMUk1d3c0cEg4SThNQk03ejI1RkZQaW9kYjk1UmhrR1lWZlhlVUJmb0dwYUQ0c3kxak9Vd1NvUUdyX0lXOUtEZXh2N1BELUFfM3BtajZqQ3AyNTk4aFpZb3pKODJ4SHVrQWVSRXNuYXh0aHE?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-01T06:37-03:00"
-  },
-  {
    "id": "49c3501d5cd4",
    "tipo": "noticia",
    "nivel": "baja",
@@ -542,6 +460,20 @@
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
    "afecta": [
     "BABA"
+   ],
+   "vista_desde": "2026-11-30T11:25-03:00"
+  },
+  {
+   "id": "53cb1dda600f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
+   "afecta": [
+    "GOOGL"
    ],
    "vista_desde": "2026-11-30T11:25-03:00"
   },
@@ -672,5 +604,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-01T06:37-03:00"
+ "actualizado": "2026-12-01T09:02-03:00"
 }

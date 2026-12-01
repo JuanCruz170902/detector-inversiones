@@ -6,10 +6,10 @@
 
 - Inflación último mes (%): 2.2
 - TNA plazo fijo prom. (%): 20.62
-- Dólar oficial: 1625.0
-- Dólar MEP: 1661.9
-- Dólar CCL: 1751.3
-- Riesgo país (pb): 960.0
+- Dólar oficial: 1630.0
+- Dólar MEP: 1668.4
+- Dólar CCL: 1752.6
+- Riesgo país (pb): 985.0
 - Inflación esperada mensual (%): 1.66
 - Devaluación A3500 último mes (%): 4.43
 
@@ -17,9 +17,12 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T30A7 | 32.0% | TZXA7 | 2.58% | 2.12% |
-| T31Y7 | 32.53% | TZXY7 | 3.8% | 2.06% |
-| T30J7 | 33.2% | TZXY7 | 3.8% | 2.1% |
+| T15E7 | 25.4% | X29E7 | -0.09% | 1.91% |
+| S29E7 | 26.51% | X29E7 | -0.09% | 1.99% |
+| S16F7 | 0.4% | X29E7 | -0.09% | 0.04% |
+| S26F7 | 27.61% | X29E7 | -0.09% | 2.06% |
+| T30A7 | 30.42% | TZXA7 | 2.71% | 2.01% |
+| T31Y7 | 31.14% | TZXA7 | 2.71% | 2.06% |
 
 ## Soberanos en dólares
 
@@ -39,52 +42,52 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.43% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.3%.
-- Riesgo país 960 pb.
+- Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Brecha MEP/oficial 2.4%.
+- Riesgo país 985 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T30A7 | 56884 VN | $ 79.791 | $ 209 |
+| cer | X29E7 | 65329 VN | $ 69.817 | $ 183 |
+| tasa_fija | T30A7 | 42421 VN | $ 59.843 | $ 156 |
 | dollar_linked | D15E7 | 37 VN | $ 59.182 | $ 155 |
-| cer | TZXA7 | 30223 VN | $ 39.894 | $ 104 |
-| liquidez | CAUCION/FCI MM |  | $ 20.665 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 10.664 | $ 0 |
 
-Paper trading: valor $ 401.490 sobre $ 400.000 aportados (+0.37%); mismos aportes en MEP: $ 390.683.
+Paper trading: valor $ 401.490 sobre $ 400.000 aportados (+0.37%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.43% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.3%.
-- Riesgo país 960 pb.
+- Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Brecha MEP/oficial 2.4%.
+- Riesgo país 985 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T30A7 | 42663 VN | $ 59.843 | $ 156 |
+| cer | X29E7 | 37331 VN | $ 39.896 | $ 104 |
+| tasa_fija | T30A7 | 28280 VN | $ 39.895 | $ 104 |
 | hard_dollar | AL30 | 48 VN | $ 39.163 | $ 102 |
 | cedears_etf | EEM | 1 acciones | $ 21.060 | $ 132 |
 | cedears_etf | SPY | 1 acciones | $ 21.480 | $ 134 |
-| cer | TZXA7 | 15111 VN | $ 19.947 | $ 52 |
 | liquidez | CAUCION/FCI MM |  | $ 37.930 | $ 0 |
 
-Paper trading: valor $ 401.184 sobre $ 400.000 aportados (+0.30%); mismos aportes en MEP: $ 390.683.
+Paper trading: valor $ 401.184 sobre $ 400.000 aportados (+0.30%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.09% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.43% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.3%.
-- Riesgo país 960 pb.
+- Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Brecha MEP/oficial 2.4%.
+- Riesgo país 985 pb.
 
 Propuesta para $ 200.000:
 
@@ -93,27 +96,24 @@ Propuesta para $ 200.000:
 | cedears | CVX | 1 acciones | $ 23.400 | $ 146 |
 | cedears | XOM | 1 acciones | $ 28.300 | $ 177 |
 | cedears | PBR | 1 acciones | $ 29.540 | $ 184 |
-| tasa_fija | T30A7 | 21331 VN | $ 29.921 | $ 78 |
+| tasa_fija | T30A7 | 21210 VN | $ 29.921 | $ 78 |
 | acciones_arg | GGAL | 5 acciones | $ 25.600 | $ 160 |
 | acciones_arg | TRAN | 9 acciones | $ 24.120 | $ 151 |
 | liquidez | CAUCION/FCI MM |  | $ 38.223 | $ 0 |
 
-Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aportes en MEP: $ 390.683.
+Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aportes en MEP: $ 392.211.
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN
-- [ALTA] NVDA · investigación oficial: Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat - Benzinga
-- [ALTA] NVDA · investigación oficial: Sen. Chuck Schumer demands answers on Nvidia-Trump ties and chip probe ahead of Huang’s congressional testimony - ANI News
-- [ALTA] NVDA · investigación oficial: Rep. Jim Himes wants Nvidia probe to focus on Alice Huang - Quartz
+- [ALTA] BABA · fraude / irregularidades contables: BABA Shareholder Notice: Alibaba Investors that Suffered Losses are Reminded of the January 19 Deadline in the Pending Securities Fraud Class Action - PR Newswire
+- [ALTA] BABA · investigación oficial: Megaspeed's $13.3-bn AI trail: China links, Alibaba deals, Nvidia chips and a widening US probe - The Times of India
 - [MEDIA] AAPL · demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant
 - [MEDIA] AAPL · demandas: Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets - Unite.AI
 - [MEDIA] AAPL · demandas: Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving - 9to5Mac
 - [MEDIA] AAPL · demandas: OpenAI Files California Lawsuit Against Apple Over Trade Secret Theft And Supplier Blocking: 9 outlets compared - NewsCord
+- [MEDIA] AAPL · demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions
 - [MEDIA] AMZN · demandas: Amazon Toread Steam Sauna Lawsuit Alleges Defective Device Caused Severe Second-Degree Burns - AboutLawsuits.com
 - [MEDIA] TSLA · demandas: Tesla, Hertz and Uber sued over US$4.2 billion EV deal - Drive Tesla Canada
-- [MEDIA] WMT · demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC
-- [MEDIA] MSFT · rebaja de analistas: AMD's Dual Narrative: A 3.8% Rebound, a Downgrade, and Microsoft's Helios Endorsement - ad-hoc-news.de
 - [MEDIA] NVDA · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 - [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 - [MEDIA] V · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
@@ -127,6 +127,7 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 - [MEDIA] NVDA · inventarios crecen 28 pp más que las ventas
 - [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
 - [MEDIA] YPFD · cobertura de intereses baja (1.6x)
+- [MEDIA] YPFD · margen neto cae 16.6 pp interanual
 
 ## Empresas en las propuestas
 
@@ -135,17 +136,12 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 | CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 15.6 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PBR (Petrobras - Petroleo Brasileiro Sa) | 2025-06-30 20-F | 16.0% | 19% | – | ventas -14% interanual; último dato en la SEC: 2025-06-30 |
-| TRAN () | –  | – | – | – | – |
 | XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.6 | – |
+- CVX: The Oil Glut “Is in the Forecast,” Not the Data, Says Jeff Currie. Good News for Exxon and Chevron (Yahoo Finance, 2026-12-01)
 - CVX: Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia (Yahoo Finance, 2026-12-01)
 - CVX: Commencement of Drilling Operations on PEL 90 (Yahoo Finance, 2026-12-01)
-- CVX: 4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement (Yahoo Finance, 2026-11-30)
-- GGAL: Galicia revela cuánto podría bajar la mora en 2027: el repunte que ve en préstamos - Bloomberg Línea (Bloomberg Línea, 2026-11-27)
 - PBR: The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings (Yahoo Finance, 2026-11-30)
 - PBR: Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares (Yahoo Finance, 2026-11-30)
-- TRAN: De un plan a 100 años a un crecimiento de dos dígitos: la fuerza impulsora detrás del gran avance de Ciudad Ho Chi Minh. - Vietnam.vn (Vietnam.vn, 2026-11-29)
-- TRAN: Tran Cam Tu, miembro permanente del Comité Central del Partido, se reunió con el primer ministro laosiano Saleumxay Kommasith. - Vietnam.vn (Vietnam.vn, 2026-11-28)
-- TRAN: Vietnam lidera la inversión extranjera en Laos, siendo el segundo mayor inversor en el país. - Vietnam.vn (Vietnam.vn, 2026-11-28)
 - XOM: How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks (Yahoo Finance, 2026-11-27)
 - XOM: XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery (Yahoo Finance, 2026-11-27)
 - XOM: Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets (Yahoo Finance, 2026-11-30)
@@ -197,6 +193,6 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 26 con noticias)
-- alertas: ok (4 altas, 22 medias, 16 bajas)
+- sec_y_noticias: ok (30 balances, 23 con noticias); 7 errores
+- alertas: ok (2 altas, 21 medias, 14 bajas)
 - bcra_badlar_serie: ok
