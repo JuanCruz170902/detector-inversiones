@@ -26,24 +26,24 @@
 
 ## Soberanos en dólares
 
-- AL30: TIR 18.25% · duration 1.63 · paridad 77.0% · precio USD 49.25
-- GD30: TIR 16.81% · duration 1.65 · paridad 78.5% · precio USD 50.25
-- AL29: TIR 15.29% · duration 1.25 · paridad 84.6% · precio USD 50.76
-- GD29: TIR 11.07% · duration 1.27 · paridad 88.7% · precio USD 53.2
-- AE38: TIR 15.8% · duration 3.97 · paridad 66.4% · precio USD 66.4
-- AL35: TIR 14.97% · duration 5.01 · paridad 63.0% · precio USD 63.0
-- AL41: TIR 14.4% · duration 5.16 · paridad 59.6% · precio USD 59.64
-- GD35: TIR 13.58% · duration 5.07 · paridad 67.0% · precio USD 66.98
-- GD38: TIR 13.49% · duration 4.14 · paridad 72.1% · precio USD 72.06
-- GD41: TIR 13.27% · duration 5.3 · paridad 62.8% · precio USD 62.81
-- GD46: TIR 12.21% · duration 5.65 · paridad 65.7% · precio USD 59.75
+- AL30: TIR 18.4% · duration 1.63 · paridad 76.8% · precio USD 49.151
+- AL29: TIR 15.86% · duration 1.24 · paridad 84.1% · precio USD 50.45
+- GD30: TIR 15.85% · duration 1.66 · paridad 79.6% · precio USD 50.94
+- GD29: TIR 14.12% · duration 1.25 · paridad 85.7% · precio USD 51.41
+- AE38: TIR 16.35% · duration 3.93 · paridad 65.2% · precio USD 65.19
+- AL35: TIR 15.25% · duration 4.99 · paridad 62.2% · precio USD 62.22
+- AL41: TIR 14.83% · duration 5.12 · paridad 58.5% · precio USD 58.5
+- GD35: TIR 14.11% · duration 5.04 · paridad 65.4% · precio USD 65.41
+- GD38: TIR 14.11% · duration 4.09 · paridad 70.5% · precio USD 70.47
+- GD41: TIR 13.58% · duration 5.26 · paridad 61.9% · precio USD 61.9
+- GD46: TIR 12.54% · duration 5.58 · paridad 64.6% · precio USD 58.77
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.4%.
 - Riesgo país 985 pb.
 
@@ -53,17 +53,17 @@ Propuesta para $ 200.000:
 |---|---|---|---|---|
 | cer | X29E7 | 65329 VN | $ 69.817 | $ 183 |
 | tasa_fija | T30A7 | 42421 VN | $ 59.843 | $ 156 |
-| dollar_linked | D15E7 | 37 VN | $ 59.182 | $ 155 |
-| liquidez | CAUCION/FCI MM |  | $ 10.664 | $ 0 |
+| dollar_linked | D15E7 | 37 VN | $ 59.300 | $ 155 |
+| liquidez | CAUCION/FCI MM |  | $ 10.546 | $ 0 |
 
-Paper trading: valor $ 401.490 sobre $ 400.000 aportados (+0.37%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 401.612 sobre $ 400.000 aportados (+0.40%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.4%.
 - Riesgo país 985 pb.
 
@@ -73,19 +73,19 @@ Propuesta para $ 200.000:
 |---|---|---|---|---|
 | cer | X29E7 | 37331 VN | $ 39.896 | $ 104 |
 | tasa_fija | T30A7 | 28280 VN | $ 39.895 | $ 104 |
-| hard_dollar | AL30 | 48 VN | $ 39.163 | $ 102 |
-| cedears_etf | EEM | 1 acciones | $ 21.060 | $ 132 |
-| cedears_etf | SPY | 1 acciones | $ 21.480 | $ 134 |
-| liquidez | CAUCION/FCI MM |  | $ 37.930 | $ 0 |
+| hard_dollar | AL30 | 49 VN | $ 39.788 | $ 104 |
+| cedears_etf | EEM | 1 acciones | $ 21.150 | $ 132 |
+| cedears_etf | SPY | 1 acciones | $ 21.520 | $ 134 |
+| liquidez | CAUCION/FCI MM |  | $ 37.173 | $ 0 |
 
-Paper trading: valor $ 401.184 sobre $ 400.000 aportados (+0.30%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 400.679 sobre $ 400.000 aportados (+0.17%); mismos aportes en MEP: $ 392.211.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.
 - Brecha MEP/oficial 2.4%.
 - Riesgo país 985 pb.
 
@@ -93,27 +93,45 @@ Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 23.400 | $ 146 |
-| cedears | XOM | 1 acciones | $ 28.300 | $ 177 |
-| cedears | PBR | 1 acciones | $ 29.540 | $ 184 |
+| cedears | CVX | 1 acciones | $ 23.510 | $ 147 |
+| cedears | XOM | 1 acciones | $ 28.600 | $ 179 |
+| cedears | PBR | 1 acciones | $ 29.700 | $ 185 |
 | tasa_fija | T30A7 | 21210 VN | $ 29.921 | $ 78 |
-| acciones_arg | GGAL | 5 acciones | $ 25.600 | $ 160 |
-| acciones_arg | TRAN | 9 acciones | $ 24.120 | $ 151 |
-| liquidez | CAUCION/FCI MM |  | $ 38.223 | $ 0 |
+| acciones_arg | GGAL | 5 acciones | $ 24.850 | $ 155 |
+| acciones_arg | BMA | 2 acciones | $ 18.880 | $ 118 |
+| liquidez | CAUCION/FCI MM |  | $ 43.677 | $ 0 |
 
-Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aportes en MEP: $ 392.211.
+Paper trading: valor $ 393.695 sobre $ 400.000 aportados (-1.58%); mismos aportes en MEP: $ 392.211.
+
+## Especialistas de IEB vs detector
+
+| Activo | IEB | Detector | ¿Coinciden? |
+|---|---|---|---|
+| S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +29% | sí |
+| Petróleo | neutral: WTI en 82,46 (2026-11-27) | en la propuesta (XOM, CVX, PBR); momentum 12m +60% | parcial |
+| Bonos soberanos | cautela: El contexto internacional golpeó a la deuda soberana (2026-11-27) | en la propuesta moderada (AL30, TIR 18.4%) | **no** |
+| Dólar (tipo de cambio) | alcista: Presión sobre el tipo de cambio por el contexto internacional (2026-11-27) | cobertura barata: el detector suma dollar linked | sí |
+| Merval USD (CCL) | rebote: Frenó la caída en 1.232,3 USD y rebotó en la semana (2026-11-30) | en la propuesta del perfil riesgoso (BMA, GGAL) | sí |
+| Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +29% | sí |
 
 ## Alertas
 
+- [ALTA] NVDA · investigación oficial: California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang - CBS News
+- [ALTA] NVDA · investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN
+- [ALTA] NVDA · investigación oficial: Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat - Benzinga
 - [ALTA] BABA · fraude / irregularidades contables: BABA Shareholder Notice: Alibaba Investors that Suffered Losses are Reminded of the January 19 Deadline in the Pending Securities Fraud Class Action - PR Newswire
 - [ALTA] BABA · investigación oficial: Megaspeed's $13.3-bn AI trail: China links, Alibaba deals, Nvidia chips and a widening US probe - The Times of India
-- [MEDIA] AAPL · demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant
+- [MEDIA] AAPL · demandas: Apple’s OpenAI Lawsuit Now Cites 481 Trade Secrets - shattered.io
 - [MEDIA] AAPL · demandas: Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets - Unite.AI
+- [MEDIA] AAPL · demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant
+- [MEDIA] AMZN · demandas: Electric Heating Pad Lawsuit Alleges Amazon Sold Defective Product That Caused Third-Degree Burns - AboutLawsuits.com
 - [MEDIA] AAPL · demandas: Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving - 9to5Mac
 - [MEDIA] AAPL · demandas: OpenAI Files California Lawsuit Against Apple Over Trade Secret Theft And Supplier Blocking: 9 outlets compared - NewsCord
-- [MEDIA] AAPL · demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions
+- [MEDIA] AAPL · demandas: Apple escalates OpenAI lawsuit, alleges former executive copied his work Mac - Mezha.net
 - [MEDIA] AMZN · demandas: Amazon Toread Steam Sauna Lawsuit Alleges Defective Device Caused Severe Second-Degree Burns - AboutLawsuits.com
 - [MEDIA] TSLA · demandas: Tesla, Hertz and Uber sued over US$4.2 billion EV deal - Drive Tesla Canada
+- [MEDIA] WMT · demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC
+- [MEDIA] AMZN · demandas: Amazon’s $309.5 million lawsuit filing deadline is near - here’s who qualifies - Yahoo
 - [MEDIA] NVDA · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 - [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 - [MEDIA] V · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
@@ -123,27 +141,26 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 - [MEDIA] TSLA · emitió acciones: +19% en circulación
 - [MEDIA] JNJ · margen neto cae 11.1 pp interanual
 - [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
-- [MEDIA] NVDA · créditos por ventas crecen 43 pp más que las ventas
-- [MEDIA] NVDA · inventarios crecen 28 pp más que las ventas
-- [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
-- [MEDIA] YPFD · cobertura de intereses baja (1.6x)
-- [MEDIA] YPFD · margen neto cae 16.6 pp interanual
 
 ## Empresas en las propuestas
 
 | Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
 |---|---|---|---|---|---|
-| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 15.6 | – |
+| BMA (Macro Bank Inc.) | 2024-12-31 20-F | – | 8% | – | último dato en la SEC: 2024-12-31 |
+| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 15.8 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PBR (Petrobras - Petroleo Brasileiro Sa) | 2025-06-30 20-F | 16.0% | 19% | – | ventas -14% interanual; último dato en la SEC: 2025-06-30 |
-| XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.6 | – |
+| XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.8 | – |
+- BMA: Datos clave: Los préstamos de Banco Macro caen un 3%; recompra acciones y cierra sucursales - TradingView (TradingView, 2026-12-01)
+- BMA: Informe de resultados de Banco Macro: el beneficio del tercer trimestre cae, pero las acciones suben - Investing.com España (Investing.com España, 2026-11-30)
+- CVX: Chevron Starts Drilling in Namibia as Offshore Activity Surges (Yahoo Finance, 2026-12-01)
+- CVX: PEL 90, Namibia: Chevron Commences Drilling of Nabba-1X (Yahoo Finance, 2026-12-01)
 - CVX: The Oil Glut “Is in the Forecast,” Not the Data, Says Jeff Currie. Good News for Exxon and Chevron (Yahoo Finance, 2026-12-01)
-- CVX: Sintana Energy confirms Chevron has begun drilling Nabba-1X well offshore Namibia (Yahoo Finance, 2026-12-01)
-- CVX: Commencement of Drilling Operations on PEL 90 (Yahoo Finance, 2026-12-01)
+- PBR: Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand (Yahoo Finance, 2026-12-01)
 - PBR: The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings (Yahoo Finance, 2026-11-30)
 - PBR: Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares (Yahoo Finance, 2026-11-30)
-- XOM: How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks (Yahoo Finance, 2026-11-27)
-- XOM: XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery (Yahoo Finance, 2026-11-27)
+- XOM: Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative? (Yahoo Finance, 2026-12-01)
+- XOM: ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap? (Yahoo Finance, 2026-12-01)
 - XOM: Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets (Yahoo Finance, 2026-11-30)
 
 ## Backtest de la regla de renta variable
@@ -185,7 +202,7 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 - bcra_a3500_serie: ok
 - bcra: ok
 - data912_mep: ok
-- calendario_balances: ok (nasdaq, 208 empresas)
+- calendario_balances: ok (nasdaq, 209 empresas)
 - data912_bonos: ok
 - data912_letras: ok
 - data912_ons: ok
@@ -193,6 +210,6 @@ Paper trading: valor $ 394.396 sobre $ 400.000 aportados (-1.40%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 23 con noticias); 7 errores
-- alertas: ok (2 altas, 21 medias, 14 bajas)
+- sec_y_noticias: ok (30 balances, 26 con noticias)
+- alertas: ok (5 altas, 25 medias, 15 bajas)
 - bcra_badlar_serie: ok

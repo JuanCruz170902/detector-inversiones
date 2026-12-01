@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:02:05+00:00",
+ "generado": "2026-12-01T16:06:20+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -10,7 +10,7 @@
   "bcra_a3500_serie": "ok",
   "bcra": "ok",
   "data912_mep": "ok",
-  "calendario_balances": "ok (nasdaq, 208 empresas)",
+  "calendario_balances": "ok (nasdaq, 209 empresas)",
   "data912_bonos": "ok",
   "data912_letras": "ok",
   "data912_ons": "ok",
@@ -18,8 +18,8 @@
   "data912_cedears": "ok",
   "data912_historia": "ok",
   "data912_usa": "ok",
-  "sec_y_noticias": "ok (30 balances, 23 con noticias); 7 errores",
-  "alertas": "ok (2 altas, 21 medias, 14 bajas)",
+  "sec_y_noticias": "ok (30 balances, 26 con noticias)",
+  "alertas": "ok (5 altas, 25 medias, 15 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -48,7 +48,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.4%.",
      "Riesgo país 985 pb."
     ],
@@ -99,26 +99,26 @@
       "bucket": "dollar_linked",
       "ticker": "D15E7",
       "monto": 60000.0,
-      "precio": 159950.0,
+      "precio": 160270.0,
       "score": null,
       "tir": null,
       "vencimiento": "2027-01-15",
       "cantidad": 37,
       "unidad": "VN",
-      "monto_bruto": 59181.5,
-      "costo": 154.76
+      "monto_bruto": 59299.9,
+      "costo": 155.07
      },
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 10664.27,
+      "monto_bruto": 10545.56,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 188841.91,
-    "liquidez": 10664.27,
-    "costos": 493.82
+    "invertido": 188960.31,
+    "liquidez": 10545.56,
+    "costos": 494.13
    },
    "candidatos": {
     "tasa_fija": [
@@ -377,64 +377,64 @@
      {
       "ticker": "D15E7",
       "tipo": "dollar_linked",
-      "precio": 159950.0,
-      "var_dia": 0.74,
-      "volumen": 135980552.0,
-      "vol_ars": 217500892924.0,
+      "precio": 160270.0,
+      "var_dia": 0.2,
+      "volumen": 108028632.0,
+      "vol_ars": 173137488506.4,
       "vencimiento": "2027-01-15",
       "dias": 45.0,
       "liquido": true,
       "tea_fija_equiv": 25.4,
-      "a3500_breakeven": 1644.76,
-      "devaluacion_be_mensual": 1.5,
+      "a3500_breakeven": 1648.05,
+      "devaluacion_be_mensual": 1.63,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "D29E7",
       "tipo": "dollar_linked",
-      "precio": 159690.0,
-      "var_dia": 0.56,
-      "volumen": 129423896.0,
-      "vol_ars": 206677019522.4,
+      "precio": 160000.0,
+      "var_dia": 0.19,
+      "volumen": 125960978.0,
+      "vol_ars": 201537564800.0,
       "vencimiento": "2027-01-29",
       "dias": 59.0,
       "liquido": true,
       "tea_fija_equiv": 26.51,
-      "a3500_breakeven": 1658.77,
-      "devaluacion_be_mensual": 1.58,
+      "a3500_breakeven": 1661.99,
+      "devaluacion_be_mensual": 1.68,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "D12M7",
       "tipo": "dollar_linked",
-      "precio": 159000.0,
-      "var_dia": 0.0,
-      "volumen": 2314564.0,
-      "vol_ars": 3680156760.0,
+      "precio": 160000.0,
+      "var_dia": 0.62,
+      "volumen": 22632.0,
+      "vol_ars": 36211200.0,
       "vencimiento": "2027-03-12",
       "dias": 101.0,
       "liquido": true,
       "tea_fija_equiv": 28.38,
-      "a3500_breakeven": 1703.8,
-      "devaluacion_be_mensual": 1.73,
+      "a3500_breakeven": 1714.52,
+      "devaluacion_be_mensual": 1.91,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "D31M7",
       "tipo": "dollar_linked",
-      "precio": 159500.0,
-      "var_dia": 0.63,
-      "volumen": 2357634.0,
-      "vol_ars": 3760426230.0,
+      "precio": 160250.0,
+      "var_dia": 0.47,
+      "volumen": 291909.0,
+      "vol_ars": 467784172.5,
       "vencimiento": "2027-03-31",
       "dias": 120.0,
       "liquido": true,
       "tea_fija_equiv": 29.27,
-      "a3500_breakeven": 1735.47,
-      "devaluacion_be_mensual": 1.92,
+      "a3500_breakeven": 1743.63,
+      "devaluacion_be_mensual": 2.04,
       "apto": true,
       "motivo_descarte": ""
      },
@@ -443,16 +443,16 @@
       "tipo": "dollar_linked",
       "precio": 160000.0,
       "var_dia": 0.0,
-      "volumen": 126152.0,
-      "vol_ars": 201843200.0,
+      "volumen": 1953.0,
+      "vol_ars": 3124800.0,
       "vencimiento": "2027-05-10",
       "dias": 160.0,
-      "liquido": true,
+      "liquido": false,
       "tea_fija_equiv": 30.67,
       "a3500_breakeven": 1799.05,
       "devaluacion_be_mensual": 2.12,
-      "apto": true,
-      "motivo_descarte": ""
+      "apto": false,
+      "motivo_descarte": "poca liquidez"
      }
     ]
    }
@@ -462,7 +462,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.4%.",
      "Riesgo país 985 pb."
     ],
@@ -514,52 +514,52 @@
       "bucket": "hard_dollar",
       "ticker": "AL30",
       "monto": 40000.0,
-      "precio": 81590.0,
+      "precio": 81200.0,
       "score": null,
-      "tir": 18.25,
+      "tir": 18.4,
       "vencimiento": null,
-      "cantidad": 48,
+      "cantidad": 49,
       "unidad": "VN",
-      "monto_bruto": 39163.2,
-      "costo": 102.41
+      "monto_bruto": 39788.0,
+      "costo": 104.05
      },
      {
       "bucket": "cedears_etf",
       "ticker": "EEM",
       "monto": 30000.0,
-      "precio": 21060.0,
+      "precio": 21150.0,
       "score": 0.2904,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 21060.0,
-      "costo": 131.52
+      "monto_bruto": 21150.0,
+      "costo": 132.08
      },
      {
       "bucket": "cedears_etf",
       "ticker": "SPY",
       "monto": 30000.0,
-      "precio": 21480.0,
+      "precio": 21520.0,
       "score": 0.2881,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 21480.0,
-      "costo": 134.14
+      "monto_bruto": 21520.0,
+      "costo": 134.39
      },
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 37929.84,
+      "monto_bruto": 37172.59,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 161493.44,
-    "liquidez": 37929.84,
-    "costos": 576.73
+    "invertido": 162248.24,
+    "liquidez": 37172.59,
+    "costos": 579.17
    },
    "candidatos": {
     "tasa_fija": [
@@ -817,120 +817,120 @@
     "hard_dollar": [
      {
       "ticker": "AL30",
-      "precio": 81590.0,
-      "vol_ars": 230217608415.9,
-      "tir": 18.25,
-      "precio_usd": 49.25,
+      "precio": 81200.0,
+      "vol_ars": 93277302300.0,
+      "tir": 18.4,
+      "precio_usd": 49.151,
       "duration": 1.63,
       "proximo_pago": "2027-01-09",
       "md": 1.38,
       "residual": 64.0,
-      "paridad": 77.0,
-      "monto_proximo_pago": 8.24,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "GD30",
-      "precio": 84450.0,
-      "vol_ars": 11136494127.0,
-      "tir": 16.81,
-      "precio_usd": 50.25,
-      "duration": 1.65,
-      "proximo_pago": "2027-01-09",
-      "md": 1.41,
-      "residual": 64.0,
-      "paridad": 78.5,
+      "paridad": 76.8,
       "monto_proximo_pago": 8.24,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "AL29",
-      "precio": 84380.0,
-      "vol_ars": 1196603749.4,
-      "tir": 15.29,
-      "precio_usd": 50.76,
-      "duration": 1.25,
+      "precio": 83460.0,
+      "vol_ars": 1641130732.8,
+      "tir": 15.86,
+      "precio_usd": 50.45,
+      "duration": 1.24,
       "proximo_pago": "2027-01-09",
-      "md": 1.08,
+      "md": 1.07,
       "residual": 60.0,
-      "paridad": 84.6,
+      "paridad": 84.1,
       "monto_proximo_pago": 10.3,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "GD29",
-      "precio": 88140.0,
-      "vol_ars": 719979522.6,
-      "tir": 11.07,
-      "precio_usd": 53.2,
-      "duration": 1.27,
+      "ticker": "GD30",
+      "precio": 84170.0,
+      "vol_ars": 4008237685.8,
+      "tir": 15.85,
+      "precio_usd": 50.94,
+      "duration": 1.66,
       "proximo_pago": "2027-01-09",
-      "md": 1.15,
+      "md": 1.43,
+      "residual": 64.0,
+      "paridad": 79.6,
+      "monto_proximo_pago": 8.24,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "GD29",
+      "precio": 85010.0,
+      "vol_ars": 276727102.3,
+      "tir": 14.12,
+      "precio_usd": 51.41,
+      "duration": 1.25,
+      "proximo_pago": "2027-01-09",
+      "md": 1.1,
       "residual": 60.0,
-      "paridad": 88.7,
+      "paridad": 85.7,
       "monto_proximo_pago": 10.3,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "AE38",
-      "precio": 109300.0,
-      "vol_ars": 8882469984.0,
-      "tir": 15.8,
-      "precio_usd": 66.4,
-      "duration": 3.97,
+      "precio": 107860.0,
+      "vol_ars": 5118695841.0,
+      "tir": 16.35,
+      "precio_usd": 65.19,
+      "duration": 3.93,
       "proximo_pago": "2027-01-09",
-      "md": 3.42,
+      "md": 3.37,
       "residual": 100.0,
-      "paridad": 66.4,
+      "paridad": 65.2,
       "monto_proximo_pago": 2.5,
       "apto": false,
       "motivo_descarte": "duration > 3"
      },
      {
       "ticker": "AL35",
-      "precio": 104600.0,
-      "vol_ars": 6441374692.0,
-      "tir": 14.97,
-      "precio_usd": 63.0,
-      "duration": 5.01,
+      "precio": 102860.0,
+      "vol_ars": 2484399180.6,
+      "tir": 15.25,
+      "precio_usd": 62.22,
+      "duration": 4.99,
       "proximo_pago": "2027-01-09",
-      "md": 4.35,
+      "md": 4.33,
       "residual": 100.0,
-      "paridad": 63.0,
+      "paridad": 62.2,
       "monto_proximo_pago": 2.0625,
       "apto": false,
       "motivo_descarte": "duration > 3"
      },
      {
       "ticker": "AL41",
-      "precio": 98590.0,
-      "vol_ars": 1732349537.5,
-      "tir": 14.4,
-      "precio_usd": 59.64,
-      "duration": 5.16,
+      "precio": 96690.0,
+      "vol_ars": 1591981512.0,
+      "tir": 14.83,
+      "precio_usd": 58.5,
+      "duration": 5.12,
       "proximo_pago": "2027-01-09",
-      "md": 4.51,
+      "md": 4.45,
       "residual": 100.0,
-      "paridad": 59.6,
+      "paridad": 58.5,
       "monto_proximo_pago": 1.75,
       "apto": false,
       "motivo_descarte": "duration > 3"
      },
      {
       "ticker": "GD35",
-      "precio": 110250.0,
-      "vol_ars": 13600742085.0,
-      "tir": 13.58,
-      "precio_usd": 66.98,
-      "duration": 5.07,
+      "precio": 108230.0,
+      "vol_ars": 11215922521.2,
+      "tir": 14.11,
+      "precio_usd": 65.41,
+      "duration": 5.04,
       "proximo_pago": "2027-01-09",
-      "md": 4.46,
+      "md": 4.42,
       "residual": 100.0,
-      "paridad": 67.0,
+      "paridad": 65.4,
       "monto_proximo_pago": 2.0625,
       "apto": false,
       "motivo_descarte": "duration > 3"
@@ -939,13 +939,14 @@
     "cedears_etf": [
      {
       "ticker": "IWM",
-      "precio": 48040.0,
-      "volumen": 210799520.0,
+      "precio": 48160.0,
+      "volumen": 311209920.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0371329879,
       "ret_3m": 0.0012505211,
       "ret_6m": 0.1177291764,
+      "ret_12m": 0.3663253697,
       "vol_anual": 0.2688017535,
       "rsi14": 62.3946037099,
       "sobre_sma200": true,
@@ -956,13 +957,14 @@
      },
      {
       "ticker": "EEM",
-      "precio": 21060.0,
-      "volumen": 431751060.0,
+      "precio": 21150.0,
+      "volumen": 138680550.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.015918958,
       "ret_3m": -0.028597786,
       "ret_6m": 0.0369276219,
+      "ret_12m": 0.2904411765,
       "vol_anual": 0.2851973322,
       "rsi14": 64.8956356736,
       "sobre_sma200": true,
@@ -973,13 +975,14 @@
      },
      {
       "ticker": "SPY",
-      "precio": 21480.0,
-      "volumen": 13113174840.0,
+      "precio": 21520.0,
+      "volumen": 5285936080.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0103480715,
       "ret_3m": 0.0427184466,
       "ret_6m": 0.1521905298,
+      "ret_12m": 0.2880555039,
       "vol_anual": 0.1833913154,
       "rsi14": 67.0289855072,
       "sobre_sma200": true,
@@ -990,13 +993,14 @@
      },
      {
       "ticker": "QQQ",
-      "precio": 57875.0,
-      "volumen": 5307195375.0,
+      "precio": 58325.0,
+      "volumen": 1442552225.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0313807531,
       "ret_3m": 0.0004321521,
       "ret_6m": 0.071263304,
+      "ret_12m": 0.2866829702,
       "vol_anual": 0.2719567009,
       "rsi14": 63.0769230769,
       "sobre_sma200": true,
@@ -1007,13 +1011,14 @@
      },
      {
       "ticker": "DIA",
-      "precio": 44300.0,
-      "volumen": 461251600.0,
+      "precio": 44560.0,
+      "volumen": 177571600.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0221504384,
       "ret_3m": 0.0311918063,
       "ret_6m": 0.1813333333,
+      "ret_12m": 0.2606715993,
       "vol_anual": 0.1987503867,
       "rsi14": 59.133126935,
       "sobre_sma200": true,
@@ -1024,13 +1029,14 @@
      },
      {
       "ticker": "EWZ",
-      "precio": 29200.0,
-      "volumen": 4216158800.0,
+      "precio": 28880.0,
+      "volumen": 457228160.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0238429173,
       "ret_3m": 0.0174216028,
       "ret_6m": 0.0895522388,
+      "ret_12m": 0.1952517397,
       "vol_anual": 0.5095029732,
       "rsi14": 69.340974212,
       "sobre_sma200": true,
@@ -1047,7 +1053,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.68% mensual vs esperada 1.66%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.77% mensual vs 4.43% del último mes → cobertura barata.",
+     "Dollar linked: devaluación implícita 1.88% mensual vs 4.43% del último mes → cobertura barata.",
      "Brecha MEP/oficial 2.4%.",
      "Riesgo país 985 pb."
     ],
@@ -1071,40 +1077,40 @@
       "bucket": "cedears",
       "ticker": "CVX",
       "monto": 30000.0,
-      "precio": 23400.0,
+      "precio": 23510.0,
       "score": 0.6341,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 23400.0,
-      "costo": 146.13
+      "monto_bruto": 23510.0,
+      "costo": 146.82
      },
      {
       "bucket": "cedears",
       "ticker": "XOM",
       "monto": 30000.0,
-      "precio": 28300.0,
+      "precio": 28600.0,
       "score": 0.608,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 28300.0,
-      "costo": 176.73
+      "monto_bruto": 28600.0,
+      "costo": 178.61
      },
      {
       "bucket": "cedears",
       "ticker": "PBR",
       "monto": 30000.0,
-      "precio": 29540.0,
+      "precio": 29700.0,
       "score": 0.5274,
       "tir": null,
       "vencimiento": null,
       "cantidad": 1,
       "unidad": "acciones",
-      "monto_bruto": 29540.0,
-      "costo": 184.48
+      "monto_bruto": 29700.0,
+      "costo": 185.48
      },
      {
       "bucket": "tasa_fija",
@@ -1123,39 +1129,39 @@
       "bucket": "acciones_arg",
       "ticker": "GGAL",
       "monto": 26666.666666666668,
-      "precio": 5120.0,
-      "score": 15837721600.0,
+      "precio": 4970.0,
+      "score": 6443460870.0,
       "tir": null,
       "vencimiento": null,
       "cantidad": 5,
       "unidad": "acciones",
-      "monto_bruto": 25600.0,
-      "costo": 159.87
+      "monto_bruto": 24850.0,
+      "costo": 155.19
      },
      {
       "bucket": "acciones_arg",
-      "ticker": "TRAN",
+      "ticker": "BMA",
       "monto": 26666.666666666668,
-      "precio": 2680.0,
-      "score": 6595579160.0,
+      "precio": 9440.0,
+      "score": 2602136000.0,
       "tir": null,
       "vencimiento": null,
-      "cantidad": 9,
+      "cantidad": 2,
       "unidad": "acciones",
-      "monto_bruto": 24120.0,
-      "costo": 150.63
+      "monto_bruto": 18880.0,
+      "costo": 117.91
      },
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 38222.96,
+      "monto_bruto": 43676.81,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 160880.95,
-    "liquidez": 38222.96,
-    "costos": 896.09
+    "invertido": 155460.95,
+    "liquidez": 43676.81,
+    "costos": 862.24
    },
    "candidatos": {
     "tasa_fija": [
@@ -1291,13 +1297,14 @@
     "cedears": [
      {
       "ticker": "JNJ",
-      "precio": 31780.0,
-      "volumen": 224525700.0,
+      "precio": 31400.0,
+      "volumen": 79975800.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.070754717,
       "ret_3m": 0.1158707865,
       "ret_6m": 0.3877729258,
+      "ret_12m": 0.6474857439,
       "vol_anual": 0.2726159535,
       "rsi14": 60.3260869565,
       "sobre_sma200": true,
@@ -1308,13 +1315,14 @@
      },
      {
       "ticker": "CVX",
-      "precio": 23400.0,
-      "volumen": 225248400.0,
+      "precio": 23510.0,
+      "volumen": 95144970.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0097333898,
       "ret_3m": 0.1729323308,
       "ret_6m": 0.3846153846,
+      "ret_12m": 0.6340782123,
       "vol_anual": 0.3104097428,
       "rsi14": 70.4761904762,
       "sobre_sma200": true,
@@ -1325,13 +1333,14 @@
      },
      {
       "ticker": "XLE",
-      "precio": 54500.0,
-      "volumen": 599881500.0,
+      "precio": 55525.0,
+      "volumen": 136758075.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0341160833,
       "ret_3m": 0.09,
       "ret_6m": 0.2933080209,
+      "ret_12m": 0.6214109652,
       "vol_anual": 0.2788890339,
       "rsi14": 67.2897196262,
       "sobre_sma200": true,
@@ -1342,13 +1351,14 @@
      },
      {
       "ticker": "XOM",
-      "precio": 28300.0,
-      "volumen": 167054900.0,
+      "precio": 28600.0,
+      "volumen": 107164200.0,
       "balance": null,
       "alertas": "",
       "ret_1m": -0.0413279133,
       "ret_3m": 0.1283891547,
       "ret_6m": 0.2922374429,
+      "ret_12m": 0.6079545455,
       "vol_anual": 0.3031262299,
       "rsi14": 53.5256410256,
       "sobre_sma200": true,
@@ -1359,13 +1369,14 @@
      },
      {
       "ticker": "KO",
-      "precio": 33780.0,
-      "volumen": 1895024220.0,
+      "precio": 33020.0,
+      "volumen": 1159266160.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.1155878468,
       "ret_3m": 0.1811188811,
       "ret_6m": 0.3970223325,
+      "ret_12m": 0.5994318182,
       "vol_anual": 0.2088147106,
       "rsi14": 64.0939597315,
       "sobre_sma200": true,
@@ -1376,13 +1387,14 @@
      },
      {
       "ticker": "AAPL",
-      "precio": 31080.0,
-      "volumen": 1552850040.0,
+      "precio": 30700.0,
+      "volumen": 863928700.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.0844382415,
       "ret_3m": 0.2323552736,
       "ret_6m": 0.3489583333,
+      "ret_12m": 0.533300444,
       "vol_anual": 0.2474483468,
       "rsi14": 72.7941176471,
       "sobre_sma200": true,
@@ -1393,13 +1405,14 @@
      },
      {
       "ticker": "PBR",
-      "precio": 29540.0,
-      "volumen": 1710720480.0,
+      "precio": 29700.0,
+      "volumen": 207276300.0,
       "balance": null,
       "alertas": "ventas -14% interanual; último dato en la SEC: 2025-06-30",
       "ret_1m": -0.1994579946,
       "ret_3m": 0.0116438356,
       "ret_6m": 0.0512455516,
+      "ret_12m": 0.5274043433,
       "vol_anual": 0.5080316682,
       "rsi14": 39.2996108949,
       "sobre_sma200": false,
@@ -1410,13 +1423,14 @@
      },
      {
       "ticker": "V",
-      "precio": 42000.0,
-      "volumen": 691278000.0,
+      "precio": 41440.0,
+      "volumen": 190541120.0,
       "balance": null,
       "alertas": "",
       "ret_1m": 0.1413043478,
       "ret_3m": 0.244813278,
       "ret_6m": 0.5555555556,
+      "ret_12m": 0.5075376884,
       "vol_anual": 0.2332578303,
       "rsi14": 69.8895027624,
       "sobre_sma200": true,
@@ -1429,137 +1443,145 @@
     "acciones_arg": [
      {
       "ticker": "YPFD",
-      "precio": 5840.0,
-      "volumen": 22063403200.0,
+      "precio": 6140.0,
+      "volumen": 16711268700.0,
       "balance": null,
       "alertas": "pérdidas en los últimos 12 meses",
       "ret_1m": -0.2727272727,
       "ret_3m": -0.2807881773,
       "ret_6m": -0.2179789656,
+      "ret_12m": 0.0863770864,
       "vol_anual": 0.4208250121,
       "rsi14": 32.4250681199,
       "sobre_sma200": false,
       "max_dd_6m": -0.3845315904,
-      "score": 22063403200.0,
+      "score": 16711268700.0,
       "apto": false,
       "motivo_descarte": "pérdidas en 12 meses"
      },
      {
       "ticker": "GGAL",
-      "precio": 5120.0,
-      "volumen": 15837721600.0,
+      "precio": 4970.0,
+      "volumen": 6443460870.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2025-03-31",
       "ret_1m": -0.1225364182,
       "ret_3m": -0.2568940493,
       "ret_6m": -0.2834149755,
+      "ret_12m": -0.3452685422,
       "vol_anual": 0.3929517731,
       "rsi14": 53.9634146341,
       "sobre_sma200": false,
       "max_dd_6m": -0.4668621701,
-      "score": 15837721600.0,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TRAN",
-      "precio": 2680.0,
-      "volumen": 6595579160.0,
-      "balance": null,
-      "alertas": "",
-      "ret_1m": 0.1884700665,
-      "ret_3m": -0.2853333333,
-      "ret_6m": -0.3083870968,
-      "vol_anual": 0.5669027344,
-      "rsi14": 81.4848762603,
-      "sobre_sma200": false,
-      "max_dd_6m": -0.5457875458,
-      "score": 6595579160.0,
+      "score": 6443460870.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "BMA",
-      "precio": 9700.0,
-      "volumen": 5940493400.0,
+      "precio": 9440.0,
+      "volumen": 2602136000.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
       "ret_1m": -0.0518084066,
       "ret_3m": -0.2133008921,
       "ret_6m": -0.2356185973,
+      "ret_12m": -0.199669967,
       "vol_anual": 0.3552193509,
       "rsi14": 47.680890538,
       "sobre_sma200": false,
       "max_dd_6m": -0.4169381107,
-      "score": 5940493400.0,
+      "score": 2602136000.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "PAMP",
-      "precio": 4555.0,
-      "volumen": 4962900250.0,
+      "precio": 4585.0,
+      "volumen": 2392585965.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
       "ret_1m": -0.0885442721,
       "ret_3m": -0.127394636,
       "ret_6m": -0.0825780463,
+      "ret_12m": -0.1155339806,
       "vol_anual": 0.3175052307,
       "rsi14": 62.1559633028,
       "sobre_sma200": false,
       "max_dd_6m": -0.2723649247,
-      "score": 4962900250.0,
+      "score": 2392585965.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "CEPU",
-      "precio": 1950.0,
-      "volumen": 3033246450.0,
+      "ticker": "TRAN",
+      "precio": 2750.0,
+      "volumen": 1447190250.0,
       "balance": null,
-      "alertas": "último dato en la SEC: 2024-12-31",
-      "ret_1m": 0.0295670539,
-      "ret_3m": -0.1030358786,
-      "ret_6m": -0.1484716157,
-      "vol_anual": 0.4241808909,
-      "rsi14": 75.6013745704,
+      "alertas": "",
+      "ret_1m": 0.1884700665,
+      "ret_3m": -0.2853333333,
+      "ret_6m": -0.3083870968,
+      "ret_12m": -0.1702786378,
+      "vol_anual": 0.5669027344,
+      "rsi14": 81.4848762603,
       "sobre_sma200": false,
-      "max_dd_6m": -0.315942029,
-      "score": 3033246450.0,
+      "max_dd_6m": -0.5457875458,
+      "score": 1447190250.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "TGSU2",
-      "precio": 7400.0,
-      "volumen": 2199938600.0,
+      "ticker": "SUPV",
+      "precio": 1779.0,
+      "volumen": 600115407.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
-      "ret_1m": -0.1195716835,
-      "ret_3m": -0.1877058178,
-      "ret_6m": -0.1782343143,
-      "vol_anual": 0.4007977376,
-      "rsi14": 51.4705882353,
+      "ret_1m": -0.2012037833,
+      "ret_3m": -0.3162833487,
+      "ret_6m": -0.3181651376,
+      "ret_12m": -0.4296239447,
+      "vol_anual": 0.4920556924,
+      "rsi14": 47.9338842975,
       "sobre_sma200": false,
-      "max_dd_6m": -0.3248756219,
-      "score": 2199938600.0,
+      "max_dd_6m": -0.5296187683,
+      "score": 600115407.0,
       "apto": true,
       "motivo_descarte": ""
      },
      {
       "ticker": "EDN",
-      "precio": 1205.0,
-      "volumen": 1728089295.0,
+      "precio": 1174.0,
+      "volumen": 393150294.0,
       "balance": null,
       "alertas": "último dato en la SEC: 2024-12-31",
       "ret_1m": -0.1643550624,
       "ret_3m": -0.3624338624,
       "ret_6m": -0.3836317136,
+      "ret_12m": -0.4839400428,
       "vol_anual": 0.4350540712,
       "rsi14": 52.736318408,
       "sobre_sma200": false,
       "max_dd_6m": -0.5098039216,
-      "score": 1728089295.0,
+      "score": 393150294.0,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "BBAR",
+      "precio": 5420.0,
+      "volumen": 386803720.0,
+      "balance": null,
+      "alertas": "último dato en la SEC: 2024-12-31",
+      "ret_1m": -0.1639465875,
+      "ret_3m": -0.2771007056,
+      "ret_6m": -0.3447674419,
+      "ret_12m": -0.2395411606,
+      "vol_anual": 0.4354718499,
+      "rsi14": 41.6873449132,
+      "sobre_sma200": false,
+      "max_dd_6m": -0.5240471869,
+      "score": 386803720.0,
       "apto": true,
       "motivo_descarte": ""
      }
@@ -2041,69 +2063,69 @@
    {
     "ticker": "D15E7",
     "tipo": "dollar_linked",
-    "precio": 159950.0,
-    "var_dia": 0.74,
-    "volumen": 135980552.0,
-    "vol_ars": 217500892924.0,
+    "precio": 160270.0,
+    "var_dia": 0.2,
+    "volumen": 108028632.0,
+    "vol_ars": 173137488506.4,
     "vencimiento": "2027-01-15",
     "dias": 45.0,
     "liquido": true,
     "tea_fija_equiv": 25.4,
-    "a3500_breakeven": 1644.76,
-    "devaluacion_be_mensual": 1.5
+    "a3500_breakeven": 1648.05,
+    "devaluacion_be_mensual": 1.63
    },
    {
     "ticker": "D29E7",
     "tipo": "dollar_linked",
-    "precio": 159690.0,
-    "var_dia": 0.56,
-    "volumen": 129423896.0,
-    "vol_ars": 206677019522.4,
+    "precio": 160000.0,
+    "var_dia": 0.19,
+    "volumen": 125960978.0,
+    "vol_ars": 201537564800.0,
     "vencimiento": "2027-01-29",
     "dias": 59.0,
     "liquido": true,
     "tea_fija_equiv": 26.51,
-    "a3500_breakeven": 1658.77,
-    "devaluacion_be_mensual": 1.58
+    "a3500_breakeven": 1661.99,
+    "devaluacion_be_mensual": 1.68
    },
    {
     "ticker": "D12M7",
     "tipo": "dollar_linked",
-    "precio": 159000.0,
-    "var_dia": 0.0,
-    "volumen": 2314564.0,
-    "vol_ars": 3680156760.0,
+    "precio": 160000.0,
+    "var_dia": 0.62,
+    "volumen": 22632.0,
+    "vol_ars": 36211200.0,
     "vencimiento": "2027-03-12",
     "dias": 101.0,
     "liquido": true,
     "tea_fija_equiv": 28.38,
-    "a3500_breakeven": 1703.8,
-    "devaluacion_be_mensual": 1.73
+    "a3500_breakeven": 1714.52,
+    "devaluacion_be_mensual": 1.91
    },
    {
     "ticker": "D31M7",
     "tipo": "dollar_linked",
-    "precio": 159500.0,
-    "var_dia": 0.63,
-    "volumen": 2357634.0,
-    "vol_ars": 3760426230.0,
+    "precio": 160250.0,
+    "var_dia": 0.47,
+    "volumen": 291909.0,
+    "vol_ars": 467784172.5,
     "vencimiento": "2027-03-31",
     "dias": 120.0,
     "liquido": true,
     "tea_fija_equiv": 29.27,
-    "a3500_breakeven": 1735.47,
-    "devaluacion_be_mensual": 1.92
+    "a3500_breakeven": 1743.63,
+    "devaluacion_be_mensual": 2.04
    },
    {
     "ticker": "D10Y7",
     "tipo": "dollar_linked",
     "precio": 160000.0,
     "var_dia": 0.0,
-    "volumen": 126152.0,
-    "vol_ars": 201843200.0,
+    "volumen": 1953.0,
+    "vol_ars": 3124800.0,
     "vencimiento": "2027-05-10",
     "dias": 160.0,
-    "liquido": true,
+    "liquido": false,
     "tea_fija_equiv": 30.67,
     "a3500_breakeven": 1799.05,
     "devaluacion_be_mensual": 2.12
@@ -2112,168 +2134,168 @@
   "hard_dollar": [
    {
     "ticker": "AL30",
-    "precio": 81590.0,
-    "vol_ars": 230217608415.9,
-    "tir": 18.25,
-    "precio_usd": 49.25,
+    "precio": 81200.0,
+    "vol_ars": 93277302300.0,
+    "tir": 18.4,
+    "precio_usd": 49.151,
     "duration": 1.63,
     "proximo_pago": "2027-01-09",
     "md": 1.38,
     "residual": 64.0,
-    "paridad": 77.0,
-    "monto_proximo_pago": 8.24,
-    "apto": true,
-    "motivo_descarte": ""
-   },
-   {
-    "ticker": "GD30",
-    "precio": 84450.0,
-    "vol_ars": 11136494127.0,
-    "tir": 16.81,
-    "precio_usd": 50.25,
-    "duration": 1.65,
-    "proximo_pago": "2027-01-09",
-    "md": 1.41,
-    "residual": 64.0,
-    "paridad": 78.5,
+    "paridad": 76.8,
     "monto_proximo_pago": 8.24,
     "apto": true,
     "motivo_descarte": ""
    },
    {
     "ticker": "AL29",
-    "precio": 84380.0,
-    "vol_ars": 1196603749.4,
-    "tir": 15.29,
-    "precio_usd": 50.76,
-    "duration": 1.25,
+    "precio": 83460.0,
+    "vol_ars": 1641130732.8,
+    "tir": 15.86,
+    "precio_usd": 50.45,
+    "duration": 1.24,
     "proximo_pago": "2027-01-09",
-    "md": 1.08,
+    "md": 1.07,
     "residual": 60.0,
-    "paridad": 84.6,
+    "paridad": 84.1,
     "monto_proximo_pago": 10.3,
     "apto": true,
     "motivo_descarte": ""
    },
    {
-    "ticker": "GD29",
-    "precio": 88140.0,
-    "vol_ars": 719979522.6,
-    "tir": 11.07,
-    "precio_usd": 53.2,
-    "duration": 1.27,
+    "ticker": "GD30",
+    "precio": 84170.0,
+    "vol_ars": 4008237685.8,
+    "tir": 15.85,
+    "precio_usd": 50.94,
+    "duration": 1.66,
     "proximo_pago": "2027-01-09",
-    "md": 1.15,
+    "md": 1.43,
+    "residual": 64.0,
+    "paridad": 79.6,
+    "monto_proximo_pago": 8.24,
+    "apto": true,
+    "motivo_descarte": ""
+   },
+   {
+    "ticker": "GD29",
+    "precio": 85010.0,
+    "vol_ars": 276727102.3,
+    "tir": 14.12,
+    "precio_usd": 51.41,
+    "duration": 1.25,
+    "proximo_pago": "2027-01-09",
+    "md": 1.1,
     "residual": 60.0,
-    "paridad": 88.7,
+    "paridad": 85.7,
     "monto_proximo_pago": 10.3,
     "apto": true,
     "motivo_descarte": ""
    },
    {
     "ticker": "AE38",
-    "precio": 109300.0,
-    "vol_ars": 8882469984.0,
-    "tir": 15.8,
-    "precio_usd": 66.4,
-    "duration": 3.97,
+    "precio": 107860.0,
+    "vol_ars": 5118695841.0,
+    "tir": 16.35,
+    "precio_usd": 65.19,
+    "duration": 3.93,
     "proximo_pago": "2027-01-09",
-    "md": 3.42,
+    "md": 3.37,
     "residual": 100.0,
-    "paridad": 66.4,
+    "paridad": 65.2,
     "monto_proximo_pago": 2.5,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "AL35",
-    "precio": 104600.0,
-    "vol_ars": 6441374692.0,
-    "tir": 14.97,
-    "precio_usd": 63.0,
-    "duration": 5.01,
+    "precio": 102860.0,
+    "vol_ars": 2484399180.6,
+    "tir": 15.25,
+    "precio_usd": 62.22,
+    "duration": 4.99,
     "proximo_pago": "2027-01-09",
-    "md": 4.35,
+    "md": 4.33,
     "residual": 100.0,
-    "paridad": 63.0,
+    "paridad": 62.2,
     "monto_proximo_pago": 2.0625,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "AL41",
-    "precio": 98590.0,
-    "vol_ars": 1732349537.5,
-    "tir": 14.4,
-    "precio_usd": 59.64,
-    "duration": 5.16,
+    "precio": 96690.0,
+    "vol_ars": 1591981512.0,
+    "tir": 14.83,
+    "precio_usd": 58.5,
+    "duration": 5.12,
     "proximo_pago": "2027-01-09",
-    "md": 4.51,
+    "md": 4.45,
     "residual": 100.0,
-    "paridad": 59.6,
+    "paridad": 58.5,
     "monto_proximo_pago": 1.75,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "GD35",
-    "precio": 110250.0,
-    "vol_ars": 13600742085.0,
-    "tir": 13.58,
-    "precio_usd": 66.98,
-    "duration": 5.07,
+    "precio": 108230.0,
+    "vol_ars": 11215922521.2,
+    "tir": 14.11,
+    "precio_usd": 65.41,
+    "duration": 5.04,
     "proximo_pago": "2027-01-09",
-    "md": 4.46,
+    "md": 4.42,
     "residual": 100.0,
-    "paridad": 67.0,
+    "paridad": 65.4,
     "monto_proximo_pago": 2.0625,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "GD38",
-    "precio": 119340.0,
-    "vol_ars": 2990376370.8,
-    "tir": 13.49,
-    "precio_usd": 72.06,
-    "duration": 4.14,
+    "precio": 116560.0,
+    "vol_ars": 329076854.4,
+    "tir": 14.11,
+    "precio_usd": 70.47,
+    "duration": 4.09,
     "proximo_pago": "2027-01-09",
-    "md": 3.65,
+    "md": 3.59,
     "residual": 100.0,
-    "paridad": 72.1,
+    "paridad": 70.5,
     "monto_proximo_pago": 2.5,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "GD41",
-    "precio": 104340.0,
-    "vol_ars": 4106965345.8,
-    "tir": 13.27,
-    "precio_usd": 62.81,
-    "duration": 5.3,
+    "precio": 102390.0,
+    "vol_ars": 3462517510.5,
+    "tir": 13.58,
+    "precio_usd": 61.9,
+    "duration": 5.26,
     "proximo_pago": "2027-01-09",
-    "md": 4.68,
+    "md": 4.63,
     "residual": 100.0,
-    "paridad": 62.8,
+    "paridad": 61.9,
     "monto_proximo_pago": 1.75,
     "apto": false,
     "motivo_descarte": "duration > 3"
    },
    {
     "ticker": "GD46",
-    "precio": 98000.0,
-    "vol_ars": 8162420.0,
-    "tir": 12.21,
-    "precio_usd": 59.75,
-    "duration": 5.65,
+    "precio": 97230.0,
+    "vol_ars": 20937508.2,
+    "tir": 12.54,
+    "precio_usd": 58.77,
+    "duration": 5.58,
     "proximo_pago": "2027-01-09",
-    "md": 5.03,
+    "md": 4.96,
     "residual": 90.91,
-    "paridad": 65.7,
+    "paridad": 64.6,
     "monto_proximo_pago": 4.1477,
     "apto": false,
-    "motivo_descarte": "poca liquidez, duration > 3"
+    "motivo_descarte": "duration > 3"
    }
   ],
   "breakevens": [
@@ -2340,7 +2362,7 @@
     "prefiere": "neutral"
    },
    "dl": {
-    "implicita_mensual": 1.77,
+    "implicita_mensual": 1.88,
     "reciente_mensual": 4.43,
     "estado": "barata"
    }
@@ -2376,8 +2398,8 @@
    "roe": 1.1792,
    "deuda_patrimonio": 2.61,
    "fcf_ttm": 136056000000.0,
-   "precio_usd": 353.57,
-   "pe": 39.4,
+   "precio_usd": 351.06,
+   "pe": 39.1,
    "salud": {
     "altman_z": 3.2,
     "altman_zona": "segura",
@@ -2393,27 +2415,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Apple Stock Faces Fresh Scrutiny After Major Insider Sale",
+     "titulo": "Insider Alert: Apple COO Sabih Khan Dumps Nearly $39 Million in Stock",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-faces-fresh-scrutiny-112901720.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/insider-alert-apple-coo-sabih-152112472.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+     "titulo": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+     "titulo": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
+     "titulo": "Apple Says OpenAI Took at Least 481 Trade Secrets, and That’s “the Tip of the Iceberg”",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/apple-says-openai-took-at-least-481-trade-secrets-and-thats-the-tip-of-the-iceberg/?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2447,8 +2469,8 @@
    "roe": 0.3031,
    "deuda_patrimonio": 0.66,
    "fcf_ttm": 59957000000.0,
-   "precio_usd": 487.155,
-   "pe": 25.4,
+   "precio_usd": 478.52,
+   "pe": 25.0,
    "salud": {
     "altman_z": 4.78,
     "altman_zona": "segura",
@@ -2464,27 +2486,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Is oversupply contributing to rising GPU prices, falling token costs?",
+     "titulo": "Microsoft Stock Is Approaching a Potential 2027 Breakout",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
-     "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "Anthropic CEO Drops Bold Proposal That Could Reshape AI",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-bold-proposal-112048735.html?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/microsoft-stock-is-approaching-a-potential-2027-breakout/?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/persistent-launches-forward-deployed-engineering-100900410.html?.tsrc=rss",
+     "titulo": "Global Document AI Market Report",
+     "fuente": "2026 Edition: Size, Share, Trends and Forecast to 2030 Featuring Profiles of ABBYY, Tungsten Automation, Hyperscience, Rossum, UiPath, Microsoft, Google, AWS",
+     "link": "https://finance.yahoo.com/technology/ai/articles/global-document-ai-market-report-145900728.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+     "titulo": "Artificial Intelligence (AI) for Customer Service Market Report 2026 | Capture the $51.21B Market by 2030 as Microsoft, IBM, Oracle, Salesforce and ServiceNow Scale Generative AI",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-customer-market-142800267.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2518,8 +2540,8 @@
    "roe": 0.3479,
    "deuda_patrimonio": 0.48,
    "fcf_ttm": 19747000000.0,
-   "precio_usd": 295.28,
-   "pe": 15.4,
+   "precio_usd": 298.14,
+   "pe": 15.6,
    "salud": {
     "altman_z": 6.48,
     "altman_zona": "segura",
@@ -2535,27 +2557,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
+     "titulo": "Google has an AI problem Wall Street can't ignore: Rising credit risk and falling profit estimates",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-113131385.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/article/google-has-an-ai-problem-wall-street-cant-ignore-rising-credit-risk-and-falling-profit-estimates-150542644.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Jefferies Doubles Down on Google Stock After Major AI Win",
+     "titulo": "Ken Fisher and 9 Other Big Funds Bought Hilton Worldwide Last Quarter, While 5 Sold. Who’s Right?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/jefferies-doubles-down-google-stock-113016609.html?.tsrc=rss",
+     "link": "https://www.tikr.com/blog/ken-fisher-and-9-other-big-funds-bought-hilton-worldwide-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261201-48j6cq9j&.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Who Signed Google's $561 Billion Of Cloud Contracts?",
+     "titulo": "Why the market hasn’t plunged despite AI worries",
      "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/googl/articles/629444/who-signed-google-s-561-billion-of-cloud-contracts/2026-12-01?.tsrc=rss",
+     "link": "https://finance.yahoo.com/video/why-the-market-hasnt-plunged-despite-ai-worries-154509217.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Anthropic CEO Drops Bold Proposal That Could Reshape AI",
+     "titulo": "No Turnaround For Netflix",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-bold-proposal-112048735.html?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/no-turnaround-for-netflix/?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2588,8 +2610,8 @@
    "roe": 0.2197,
    "deuda_patrimonio": 1.03,
    "fcf_ttm": 160883000000.0,
-   "precio_usd": 258.9,
-   "pe": 20.9,
+   "precio_usd": 257.36,
+   "pe": 20.8,
    "salud": {
     "altman_z": 2.53,
     "altman_zona": "gris",
@@ -2610,27 +2632,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Amazon drones take off in Mt. Juliet, Hermitage and Lebanon",
+     "titulo": "Quest Nutrition Breaks New Ground with its First-Ever Sweet Protein Chips in Collaboration with Cinnabon®",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tennessean.com/story/money/tech/2026/12/01/amazon-prime-drones-delivering-nashville-mt-juliet-hermitage-lebanon/93019564007/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/small-business/articles/quest-nutrition-breaks-ground-first-150000096.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
+     "titulo": "Amazon vs. Shopify after Cyber Monday: valuation and earnings momentum compared",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-shopify-cyber-monday-142330873.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "'We Won't Let Amazon Play Us for Fools': Zohran Mamdani Takes Hardline Stand as Proposed New York City Delivery Law Nears Vote",
+     "titulo": "iCXeed Deepens AWS Specialisation with Four Major Accreditations in 2026",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/economy/policy/articles/wont-let-amazon-play-us-060606555.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/icxeed-deepens-aws-specialisation-four-140000710.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+     "titulo": "SUSE Announces Enterprise Virtualization Modernization Initiative in Collaboration with AWS and Kyndryl",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/articles/suse-announces-enterprise-virtualization-modernization-140000305.html?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2664,8 +2686,8 @@
    "roe": 0.8423,
    "deuda_patrimonio": 0.4,
    "fcf_ttm": 134090265000.0,
-   "precio_usd": 152.52,
-   "pe": 19.3,
+   "precio_usd": 158.9,
+   "pe": 20.1,
    "salud": {
     "altman_z": 12.17,
     "altman_zona": "segura",
@@ -2695,27 +2717,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga",
+     "titulo": "3 reasons why Nvidia's board is so hard to shake up",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/video/3-reasons-why-nvidias-board-is-so-hard-to-shake-up-155853971.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance",
+     "titulo": "The Founder Discount: When a founder becomes a company's biggest risk",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss",
+     "link": "https://finance.yahoo.com/video/the-founder-discount-when-a-founder-becomes-a-companys-biggest-risk-151909334.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Tech Recovery Extends on Wall Street Pre-Bell; Asia, Europe Up",
+     "titulo": "ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X for Agentic AI at NVIDIA GTC Washington, D.C. 2026",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tech-recovery-extends-wall-street-113626468.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/asus-unveils-nvidia-vera-rtx-154600078.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks",
+     "titulo": "Abdul El-Sayed wants to pause AI and tax AI stocks — Anthropic staff sent his fundraising committee $87,800",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/01/the-stock-market-is-signaling-a-warning-for-just-the-5th-time-this-century-and-history-is-crystal-clear-about-what-happens-next-for-stocks/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/abdul-el-sayed-wants-pause-154500546.html?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2749,8 +2771,8 @@
    "roe": 0.2763,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 28649000000.0,
-   "precio_usd": 633.6,
-   "pe": 21.6,
+   "precio_usd": 649.4,
+   "pe": 22.2,
    "salud": {
     "altman_z": 4.4,
     "altman_zona": "segura",
@@ -2769,28 +2791,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
+     "titulo": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/trump-media-rises-9-after-retiring-883-5-million-in-notes-ahead-of-tae-merger-vote-rumble-gains-4-meta-holds-steady/?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Canada's Data Center Boom Is Finally Here. But the Rules Are Changing",
+     "titulo": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
      "fuente": "Yahoo Finance",
-     "link": "https://www.bisnow.com/news/national/data-center-development/canadas-data-center-boom-is-finally-here-but-the-rules-are-changing?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
+     "titulo": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Which ETFs Give You Meta As Its AI Usage Surprises?",
+     "titulo": "SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-meta-ai-usage-surprises-190956505.html?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting?.tsrc=rss",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -2823,8 +2845,8 @@
    "roe": 0.0367,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 3303000000.0,
-   "precio_usd": 414.83,
-   "pe": 455.9,
+   "precio_usd": 421.46,
+   "pe": 463.1,
    "salud": {
     "altman_z": 3.64,
     "altman_zona": "segura",
@@ -2845,27 +2867,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Elon Musk moves closer to consolidating his AI business empire",
+     "titulo": "YF's Tesla Cybercab test ride was nearly flawless — besides one hiccup",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/video/yfs-tesla-cybercab-test-ride-was-nearly-flawless--besides-one-hiccup-145343786.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Tesla’s November Registrations Rise 478.9% in France as Denmark and Sweden Record Gains but Norway Declines",
+     "titulo": "Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenues and Earnings’",
      "fuente": "Yahoo Finance",
-     "link": "https://investorshub.advfn.com/market-news/article/40950/teslas-november-registrations-rise-478-9-in-france-as-denmark-and-sweden-record-gains-but-norway-declines?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
+     "titulo": "SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-082500960.html?.tsrc=rss",
+     "link": "https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of Shareholder Vote – TSLA Stock Faces Worst Year Since 2022",
+     "titulo": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3?.tsrc=rss",
+     "link": "https://finance.yahoo.com/m/873d0f29-87c7-3d8e-a572-83036b0d42bd/will-tesla-stock-hit-%24500-in.html?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -2898,8 +2920,8 @@
    "roe": 0.1114,
    "deuda_patrimonio": 0.39,
    "fcf_ttm": 7056000000.0,
-   "precio_usd": 427.83,
-   "pe": 92.8,
+   "precio_usd": 458.68,
+   "pe": 99.5,
    "salud": {
     "altman_z": 5.25,
     "altman_zona": "segura",
@@ -2916,28 +2938,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "How AI Design Gains Will Impact AMD Stock Investors",
+     "titulo": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year.",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2026/12/01/not-nvidia-not-amd-2-chip-stocks-id-buy-before-the-end-of-the-year/?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+     "titulo": "Graphics Processing Unit (GPU) for Artificial Intelligence Market Global Report 2026 | Capitalize on 16.4% CAGR in Edge and Generative AI with NVIDIA, AMD, Intel, Biren and MetaX",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/coverage/better-buy/2026/11/30/advanced-micro-devices-vs-nvidia-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/technology/ai/articles/graphics-processing-unit-gpu-artificial-143300761.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Greg Brockman Says OpenAI’s Model Gave AMD “a Year’s Worth” of Gains in Five Months. That’s a Huge Warning for Nvidia",
+     "titulo": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/greg-brockman-says-openais-model-gave-amd-a-years-worth-of-gains-in-five-months-thats-a-huge-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261130-qcvwh737&.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "AMD Stock Faces New China Questions From Hunterbrook. How to Play Shares Here.",
+     "titulo": "Global Discrete Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on AI and Data Center Demand as NVIDIA, AMD, Intel, and ASUSTeK Drive a $52.34 Billion Market by 2030",
      "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9062209/amd-stock-faces-new-china-questions-from-hunterbrook-how-to-play-shares-here?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/technology/articles/global-discrete-graphics-processing-unit-142300713.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -2970,8 +2992,8 @@
    "roe": 0.2305,
    "deuda_patrimonio": 5.98,
    "fcf_ttm": 13165000000.0,
-   "precio_usd": 1541.06,
-   "pe": 41.3,
+   "precio_usd": 1543.03,
+   "pe": 41.4,
    "salud": {
     "altman_z": 1.68,
     "altman_zona": "gris",
@@ -2987,6 +3009,12 @@
     "endeudamiento alto (pasivo/patrimonio 5.98)"
    ],
    "noticias": [
+    {
+     "titulo": "MercadoLibre's Low-Price Shipping Economics Reach a Turning Point",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibres-low-price-shipping-economics-123400145.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
     {
      "titulo": "Etsy vs. MercadoLibre: Which Consumer Stock Is a Better Buy for 2027?",
      "fuente": "Yahoo Finance",
@@ -3004,12 +3032,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/mercadolibre-stock-big-funds-bought-sold?ref=yahoofinance&tlnk=yf-261130-3gm42r23&.tsrc=rss",
      "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "MercadoLibre (MELI) Rebound Puts Undervalued Narrative Back In Focus",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-meli-rebound-puts-undervalued-150852180.html?.tsrc=rss",
-     "fecha": "2026-11-29"
     }
    ]
   },
@@ -3041,8 +3063,8 @@
    "roe": 0.3914,
    "deuda_patrimonio": 1.89,
    "fcf_ttm": 14282000000.0,
-   "precio_usd": 96.31,
-   "pe": 28.4,
+   "precio_usd": 94.54,
+   "pe": 27.9,
    "salud": {
     "altman_z": 4.66,
     "altman_zona": "segura",
@@ -3057,28 +3079,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "What Could Derail Coca-Cola Stock From Here?",
+     "titulo": "Coca-Cola's Price/Mix Growth Slows: Is Pricing Power Fading?",
      "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/ko/articles/629692/what-could-derail-coca-cola-stock-from-here/2026-11-30?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-colas-price-mix-growth-140000334.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Coca-Cola’s New CEO Just Filed to Sell $9 Million of Stock Near Its High",
+     "titulo": "Here’s How Many Shares of Coca-Cola You’d Need for $2,000 a Month in Dividends. (Spoiler: It’s a Lot.)",
      "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/11/30/coca-colas-new-ceo-just-filed-to-sell-9-million-of-stock-near-its-high/?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://www.fool.com/investing/2026/12/01/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd2-000-a-month-in-dividends-spoiler-it-s-a-lot/?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends",
+     "titulo": "2027 stock picks: 5 set and forget names for durable growth",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/11/30/warren-buffett-paid-13-billion-coca-cola-stock-what-now-pays-berkshire-hathaway-yearly-dividends/?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/2027-stock-picks-5-set-131317335.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+     "titulo": "The 1 Warren Buffett Dividend Stock I'd Buy With $1,000 and Hold for the Next 20 Years",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/11/30/id-put-usd1000-into-this-dividend-king-to-start-december-and-never-sell/?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://www.fool.com/investing/2026/12/01/the-1-warren-buffett-dividend-stock-id-buy-with-1000-and-hold-for-the-next-20-years/?.tsrc=rss",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -3111,8 +3133,8 @@
    "roe": 0.1974,
    "deuda_patrimonio": 1.42,
    "fcf_ttm": 20590000000.0,
-   "precio_usd": 271.47,
-   "pe": 41.3,
+   "precio_usd": 269.1,
+   "pe": 40.9,
    "salud": {
     "altman_z": 4.29,
     "altman_zona": "segura",
@@ -3134,28 +3156,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+     "titulo": "What Wes Moss’s Retire Sooner Method Says About Living Off Dividends",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-announces-manufacturing-r-114500556.html?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/what-wes-mosss-retire-sooner-method-says-about-living-off-dividends/?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "J&J’s bispecific secures Phase II eczema win as competition mounts",
+     "titulo": "Veterinary Endoscopy Systems Market Intelligence Report 2026-2030: Capitalize on 8.7% CAGR with Johnson & Johnson, Medtronic, Fujifilm, Stryker, and Boston Scientific",
      "fuente": "Yahoo Finance",
-     "link": "https://www.clinicaltrialsarena.com/news/jandj-bispecific-jnj7528-eczema-ad-phase-ii/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/healthcare/articles/veterinary-endoscopy-systems-market-intelligence-143700876.html?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "J&J's experimental eczema drug delivers promising trial results",
+     "titulo": "Johnson & Johnson Reports ICOTYDE Meets Primary Endpoint in Phase 2b Crohn’s Disease Trial as Phase 3 Enrolment Begins",
      "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/investing/stocks/jnj-johnson-johnson-eczema-drug-jnj-7528-significantly-reduces-disease-severity-in-mid-stage-trial?.tsrc=rss",
+     "link": "https://investorshub.advfn.com/market-news/article/41013/johnson-johnson-reports-icotyde-meets-primary-endpoint-in-phase-2b-crohns-disease-trial-as-phase-3-enrolment-begins?.tsrc=rss",
      "fecha": "2026-12-01"
     },
     {
-     "titulo": "J&J bolsters PFA arsenal on Varipulse Pro FDA approval",
+     "titulo": "Protagonist Therapeutics Announces Positive Topline Results from Phase 2b ICONIC-CD Study of ICOTYDE (icotrokinra) in Crohn’s Disease",
      "fuente": "Yahoo Finance",
-     "link": "https://www.medicaldevice-network.com/news/jj-pfa-varipulse-pro-atrial-fibrillation-fda-approval/?.tsrc=rss",
-     "fecha": "2026-11-30"
+     "link": "https://finance.yahoo.com/healthcare/articles/protagonist-therapeutics-announces-positive-topline-131500510.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -3185,7 +3207,7 @@
    "margen_neto": 0.3245,
    "roe": 0.1771,
    "fcf_ttm": -84159000000.0,
-   "precio_usd": 323.375,
+   "precio_usd": 324.18,
    "pe": 13.6,
    "salud": {
     "piotroski_f": 5,
@@ -3198,27 +3220,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261201-585v4wgf&.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "JPMorgan, BofA and Citi have a warning about AI and your money",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "J.P. Morgan Asset Management Debuts Insights IQ, an AI-Powered Tool for Financial Advisors",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-asset-management-140000630.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "J.P. Morgan names top European software picks as ’SaaSpocalypse’ theme fades",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html?.tsrc=rss",
-     "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "J.P. Morgan starts bullish Savills coverage on Eastdil earnings potential",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/real-estate/articles/j-p-morgan-starts-bullish-103809010.html?.tsrc=rss",
-     "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-lufthansa-sees-maersk-085620720.html?.tsrc=rss",
-     "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "JP Morgan picks top 7 EU telecom stocks for 2027",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-picks-top-7-064358972.html?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -3257,6 +3279,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Visa Completes Acquisition of BioCatch",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/visa-completes-acquisition-biocatch-133000574.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "Visa Report: AI-Enabled Fraud and Third-Party Attacks Are Scaling Globally as New Threats Emerge in Canada",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/visa-report-ai-enabled-fraud-130000824.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "What Does Visa (V) 90% Jump In AI Cyberattacks Mean For Merchants?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/does-visa-v-90-jump-020841702.html?.tsrc=rss",
@@ -3267,18 +3301,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/media-advertising/articles/visa-unveils-visa-marketing-360-020000519.html?.tsrc=rss",
      "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "Visa Has Huge, Unusual Call Options Activity",
-     "fuente": "Will a Rate Hike Spoil Christmas or Is V Stock Too Cheap?",
-     "link": "https://www.barchart.com/story/news/9061860/visa-has-huge-unusual-call-options-activity-will-a-rate-hike-spoil-christmas-or-is-v-stock-too-cheap?.tsrc=rss",
-     "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "Billionaire John Armitage’s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/11/30/billionaire-john-armitages-egerton-held-4-08-million-visa-shares-14-9-of-its-portfolio/?.tsrc=rss",
-     "fecha": "2026-11-30"
     }
    ]
   },
@@ -3310,8 +3332,8 @@
    "roe": 0.2083,
    "deuda_patrimonio": 2.11,
    "fcf_ttm": 12913000000.0,
-   "precio_usd": 129.98,
-   "pe": 49.6,
+   "precio_usd": 127.5,
+   "pe": 48.7,
    "salud": {
     "altman_z": 1.84,
     "altman_zona": "gris",
@@ -3327,7 +3349,7 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Amazon, Walmart, and Target face a troubling theft problem",
+     "titulo": "Amazon, Walmart, and Target's theft problem hits consumers hard",
      "fuente": "Yahoo Finance",
      "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem?.tsrc=rss",
      "fecha": "2026-12-01"
@@ -3381,8 +3403,8 @@
    "roe": 0.1528,
    "deuda_patrimonio": 0.75,
    "fcf_ttm": 42964000000.0,
-   "precio_usd": 161.82,
-   "pe": 16.6,
+   "precio_usd": 163.17,
+   "pe": 16.8,
    "salud": {
     "piotroski_f": 8,
     "piotroski_n": 8,
@@ -3395,16 +3417,16 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks",
+     "titulo": "Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?",
      "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks?.tsrc=rss",
-     "fecha": "2026-11-27"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
-     "titulo": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery",
+     "titulo": "ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html?.tsrc=rss",
-     "fecha": "2026-11-27"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-gains-oil-141231270.html?.tsrc=rss",
+     "fecha": "2026-12-01"
     },
     {
      "titulo": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
@@ -3413,9 +3435,9 @@
      "fecha": "2026-11-30"
     },
     {
-     "titulo": "This 3 Stock Combination Pays Dividends Nearly Every Month",
+     "titulo": "Forget Big Tech. These 3 S&P 500 Heavyweights Keep Paying Retirees Dividends",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-stock-combination-pays-dividends-001100706.html?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/01/forget-big-tech-these-3-sp-500-heavyweights-keep-paying-retirees-dividends/?.tsrc=rss",
      "fecha": "2026-12-01"
     }
    ]
@@ -3447,8 +3469,8 @@
    "roe": 0.1388,
    "deuda_patrimonio": 0.69,
    "fcf_ttm": 51950000000.0,
-   "precio_usd": 212.93,
-   "pe": 15.6,
+   "precio_usd": 215.12,
+   "pe": 15.8,
    "salud": {
     "piotroski_f": 8,
     "piotroski_n": 8,
@@ -3466,6 +3488,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/chevron-starts-drilling-namibia-offshore-141800511.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "PEL 90, Namibia: Chevron Commences Drilling of Nabba-1X",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/pel-90-namibia-chevron-commences-120000391.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "The Oil Glut “Is in the Forecast,” Not the Data, Says Jeff Currie. Good News for Exxon and Chevron",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/the-oil-glut-is-in-the-forecast-not-the-data-says-jeff-currie-good-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261201-4fvp3pqq&.tsrc=rss",
@@ -3476,18 +3510,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://www.proactiveinvestors.com/companies/news/1102702/sintana-energy-confirms-chevron-has-begun-drilling-nabba-1x-well-offshore-namibia-1102702.html?.tsrc=rss",
      "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "Commencement of Drilling Operations on PEL 90",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/commencement-drilling-operations-pel-90-065500239.html?.tsrc=rss",
-     "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/11/30/4-rock-solid-energy-dividend-stocks-built-to-fund-your-retirement/?.tsrc=rss",
-     "fecha": "2026-11-30"
     }
    ]
   },
@@ -3568,6 +3590,12 @@
    ],
    "noticias": [
     {
+     "titulo": "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/petrobras-eyes-logistics-expansion-tap-141600884.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/the-3-highest-yielding-dividend-stocks-in-bridgewaters-top-holdings?ref=yahoofinancedividend&tlnk=yf-261130-3gp3mv5w&.tsrc=rss",
@@ -3624,6 +3652,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "PDD Holdings Is Up 12% in a Month Despite Flat Sales. Bernstein Calls It a “Vote for Defensive Growth”",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/pdd-holdings-is-up-12-in-a-month-despite-flat-sales-bernstein-calls-it-a-vote-for-defensive-growth?ref=yahoofinance&tlnk=yf-261201-5gjrrwhv&.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "Update: Market Chatter: Nvidia, Megaspeed Record Over $13 Billion in Deals With Alibaba Subsidiary",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-megaspeed-record-143249738.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "Is Jensen Huang's week in Washington a clearing event?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
@@ -3634,18 +3674,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html?.tsrc=rss",
      "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "Why Is Alibaba Group Holding (BABA) In Focus After Beijing's Market Support?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-alibaba-group-holding-baba-140550285.html?.tsrc=rss",
-     "fecha": "2026-11-29"
-    },
-    {
-     "titulo": "Alibaba Soars 11% in a Week Even as the U.S. Blacklists Its Singapore Unit. Is the Bottom In?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/alibaba-soars-11-in-a-week-even-as-the-u-s-blacklists-its-singapore-unit-is-the-bottom-in?ref=yahoofinance&tlnk=yf-261128-p8hcxg7q&.tsrc=rss",
-     "fecha": "2026-11-28"
     }
    ]
   },
@@ -3671,7 +3699,8 @@
    },
    "alertas": [
     "último dato en la SEC: 2025-03-31"
-   ]
+   ],
+   "noticias": []
   },
   "YPFD": {
    "ticker": "YPFD",
@@ -3723,6 +3752,32 @@
    },
    "alertas": [
     "pérdidas en los últimos 12 meses"
+   ],
+   "noticias": [
+    {
+     "titulo": "La acción de YPF se desplomó un 28% desde que se vende por la app de la empresa - Letra P",
+     "fuente": "Letra P",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGQ5MDNKaXJPYlowbXhWVEVPYi1TM3Y5RGFCamdRamxxQjREcGx4RGNMZG9RbncxeWJ2ZFl0d2VPUE11bzNrRVdWX0tmZTZlUHltR0YzMjlVdDBDLWxFQ0xsOXo4Y1ExdElHSWFMNzJQUTdQODV3UkRvR0pEMk5LQXhYazJaRXBkUnRDbG9wQ3F3LUN2cWNDOWtJV3J1SThRdDNYVWlKWDhVeEE2cG9iQVVwclc5NExVZWJQX1J0WQ?oc=5",
+     "fecha": "2026-11-28"
+    },
+    {
+     "titulo": "Gráfico interactivo de acciones de YPF Dec 2026 40.000 call (YPF261218C00040000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0ajkyWmQ0N3lTOHpxeXZ3aC1KVjNNX01oRF9sakR1alNPWVhveURmUGRsMExQQ1kyRVkzbFExMjRFNzFCRGdrZ2RaVjNSRkJUOUdteF90c1FKd1pRTzI2eGU3Q2VwLXY1R0RENWdvZzZjZw?oc=5",
+     "fecha": "2026-11-29"
+    },
+    {
+     "titulo": "YPF selló la mayor inversión privada de la historia argentina - Bardeo.news",
+     "fuente": "Bardeo.news",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONERGUTNrUzhTUFFwaDFLRU1TMHk1ZWliOXRhelVYMW1Vc28ydVFxNHp6My03RGVSLTh5Q2ltellwbVlldnJ0OGRNMXpjNU55cjhJa2gxUlBEaUJ4ZzVFcURzWTdMVUJjTXpPT2x3T19UR2dwem5yVUlVaThYdklQYzQ3ckMwMHlZbGpGTEpwcE9HcEhGLUQ3ZjlXMzVPTWRCTTJSZ3R2Yi1vTV9XWmZTdHBndnM4VnfSAcYBQVVfeXFMUFJlaGx2Z0FTU2QzTFZpZHN1dVhzRk9qOHN1MFFwR29mTzhPUUNfdnR2REJrLXZQdVVBQkg0UXJWQU43ay03NFNJVDFwYVFXNTJGNFh5dm5RMW4tZ2lUbks0OU96d3FXWGY3MnFnbnZyaEc1UExZb3R2NnB4c0tQeXh2bnNVMFlWV210TkFuOWFOYkY5QTAwVF9TZVMzZm45VlJNa1l6Nmw3Q0YtLWkxVC03SVhidU9XVmV1NG55UmdHX01kc19B?oc=5",
+     "fecha": "2026-11-30"
+    },
+    {
+     "titulo": "Datos y precios históricos de acciones de YPF Mar 2027 30.000 call (YPF270319C00030000) - Yahoo",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SV9mNEUyTEJvbmlWNjkwNkdHMHkyM1lyRXdCUWFRRjN1Z1ZsMG5iTmpDeUVFWmZsMDdGMlMyYjlfUnlFU05BVWZ0Y3Bhdlpwbi1VLU81M3BkMnF4aTRuSHp3NlNmT3RBaGt5LUExaw?oc=5",
+     "fecha": "2026-11-30"
+    }
    ]
   },
   "PAMP": {
@@ -3899,7 +3954,8 @@
    },
    "alertas": [
     "último dato en la SEC: 2024-12-31"
-   ]
+   ],
+   "noticias": []
   },
   "TGSU2": {
    "ticker": "TGSU2",
@@ -3939,7 +3995,20 @@
    "alertas": [
     "último dato en la SEC: 2024-12-31"
    ],
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos - Diario Neuquino",
+     "fuente": "Diario Neuquino",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQk9TengzQlNWLWNGZ3M5N2pUWkhIMFJfaFhtd3l6ZkJXYjlUUzEyTWZwQzdtM3ZZcG9CbnkxZ21OMWNuRFFjWmdRUW44YkJtbEVJTE9oTjQtRXBiTnpMcVJ6R1h2N1JFU2d2NEh2bVFqcl9nMUlJOFVxclE3THRPdk5jTTJvaTVkYXFHTU9HNkxib3U4YXN4dVJ4azBJMG1HaWIxLWQ0YjROX2NsUWw4R0FMTF81MF9VYU5yUWdqU1N3c3BMUHd0LXNlTQ?oc=5",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "El riesgo país volvió a superar los 1000 puntos y el dólar oficial alcanzó los $1635 - Nexofin",
+     "fuente": "Nexofin",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHlqbUZ2S3VmTm5FRHo4UGl2LUU3VVlESjNoRVFfdVQ0a09hMTZrVVhCQnA3WUNTMjlackJHTmNRRDVtVllaZm55VC0zMklvVXpkcDg1aGtCbGNva3lOd3FjSUZnaThzbTlqRUMyd0pmWlloZmFiX2hIVUhjY051THFaZ1BYQ3RJZnpReU5LZG9id3lrZjZtMTViWDVQTW1hSjhRU3JhNllPRklQQVhjdWVMUzZPN0ZyU0kxV19xMjJPYlHSAcgBQVVfeXFMTmRSWVFVRVVacnprYmNZRjVPVG5KbHVyTW0wVEplV1lWTm03Z09iN3JUZTg4NFRva0J2NXh3MVh6VVZQSUUzVlhMX0NGZThYaDhRbmNfTmNlV3gxbVBfS3VyQ2RvNjVXS1pWUmxIaFk1Nkwzd2dLSnBEMW94TVIwSGRNWm9iOTU5LXZLbk14LUk4SnJldVNrV29wMnBYREVEZDc5VDJIUlF4YTh6bFB0Z1RsVEZQZy0yeXVWdnBTenhJdW5WUjNfcjM?oc=5",
+     "fecha": "2026-12-01"
+    }
+   ]
   },
   "LOMA": {
    "ticker": "LOMA",
@@ -3990,7 +4059,8 @@
    },
    "alertas": [
     "último dato en la SEC: 2024-12-31"
-   ]
+   ],
+   "noticias": []
   },
   "CRES": {
    "ticker": "CRES",
@@ -4040,7 +4110,8 @@
    },
    "alertas": [
     "último dato en la SEC: 2025-06-30"
-   ]
+   ],
+   "noticias": []
   },
   "EDN": {
    "ticker": "EDN",
@@ -4128,11 +4199,24 @@
    },
    "alertas": [
     "último dato en la SEC: 2024-12-31"
-   ]
+   ],
+   "noticias": []
   },
   "XLE": {
    "ticker": "XLE",
    "noticias": [
+    {
+     "titulo": "Sector Update: Energy Stocks Advance Pre-Bell Tuesday",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
+    {
+     "titulo": "ConocoPhillips Stock: Is COP Outperforming the Energy Sector?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.barchart.com/story/news/9069718/conocophillips-stock-is-cop-outperforming-the-energy-sector?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
     {
      "titulo": "Sector Update: Energy Stocks Rise Monday Afternoon",
      "fuente": "Yahoo Finance",
@@ -4144,24 +4228,18 @@
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html?.tsrc=rss",
      "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "What Winter Gas Demand Means For Funds With Oil And Gas Exposure",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/winter-gas-demand-means-funds-141137467.html?.tsrc=rss",
-     "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "Sector Update: Energy Stocks Rise Friday Afternoon",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-friday-174441830.html?.tsrc=rss",
-     "fecha": "2026-11-27"
     }
    ]
   },
   "XLF": {
    "ticker": "XLF",
    "noticias": [
+    {
+     "titulo": "Morgan Stanley Stock: Is MS Underperforming the Finance Sector?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.barchart.com/story/news/9070700/morgan-stanley-stock-is-ms-underperforming-the-finance-sector?.tsrc=rss",
+     "fecha": "2026-12-01"
+    },
     {
      "titulo": "Sector Update: Financial Stocks Ease Monday Afternoon",
      "fuente": "Yahoo Finance",
@@ -4178,12 +4256,6 @@
      "titulo": "Visa Stock: Is V Outperforming the Financial Sector?",
      "fuente": "Yahoo Finance",
      "link": "https://www.barchart.com/story/news/9035667/visa-stock-is-v-outperforming-the-financial-sector?.tsrc=rss",
-     "fecha": "2026-11-27"
-    },
-    {
-     "titulo": "Sector Update: Financial Stocks Rise Premarket Friday",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-premarket-142037937.html?.tsrc=rss",
      "fecha": "2026-11-27"
     }
    ]
@@ -4221,6 +4293,35 @@
     }
    ]
   },
+  "TRAN": {
+   "ticker": "TRAN",
+   "noticias": [
+    {
+     "titulo": "Premier de Laos confía en que vínculos con Vietnam se fortalecerán - Thông tấn xã Việt Nam",
+     "fuente": "Thông tấn xã Việt Nam",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEFKdHpOVzlzR3N5cUhZTkZpTkNXenBYU1pEbkhJazdSSXlJM254TndsSnMzZFFpUUFVcEREUkhuaS1LUl9ZcmZPV2lXOGRzNE1HNWRnNFJCd3M5R2pydnJPSlZXTi1UTUJJMHFfd1YxdlpvVXhudl8wUFYyelZJM0h5bVN6YjF2bzQzYzJNWmZLX1VuTk1ydVREV2l1UTVSSng0WGRnckVNNGF0d0ZhQVhoTTN2S2pjb3RNbQ?oc=5",
+     "fecha": "2026-11-28"
+    },
+    {
+     "titulo": "Tran Cam Tu, miembro permanente del Comité Central del Partido, se reunió con el primer ministro laosiano Saleumxay Kommasith. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1BDVFF1emJkT0ZkcG52VVBXWDFPTDhSRXFTUV9VaGlmZ2hvdVc5LUU1SzlVYkliLVd2djBYZVlCbTNXZ0RIckVYdTZxN1RiOHc3NEtqMzJVaXBlNVRlZXNmLVY0QUhWUzdncmhwQjJiTlVLZWQwNmZnQXJXOEFNMUZHM0stWU9UN1NFRmhad3BJM2RPNFZSdldzUTRSNkdpeVZsX1ZB?oc=5",
+     "fecha": "2026-11-28"
+    },
+    {
+     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, se reunió con el primer ministro de Vanuatu, Jotham Napat. - شبكة تواصل الإخبارية",
+     "fuente": "شبكة تواصل الإخبارية",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjS092S1hHclIwVTBRM0dvZFFLMTQ1OVRXTmZZcUlQR2NJZFQ1NmZFZF9kY2EyOWppaVVyYWpIZXZ2anZGNmRKLW50dUhIdDlzZFo0?oc=5",
+     "fecha": "2026-11-30"
+    },
+    {
+     "titulo": "La ministra de Cultura, Deportes y Turismo, Lam Thi Phuong Thanh, se reunió con sus electores tras la segunda sesión de la XVI Asamblea Nacional. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcDFqVDMya2ZlT2xIMzYxNURwV0Z1ZzdUU2pvb0h2dFdadHBteHAtMUdkS28zc1prS0laZk1nTHFvMkFSd3JGZWlXdzRNclFRUGxSN2Q2a2FFVmNjSU04MzBYczJpbmJMOTFqY3FDUUFudzl2WEt1c0VjY2Q5STI3VXlmaXVoS3NxOVl2WVJnZ2xHUl9iazAzODRVSWRxSzA1QzJmRVNMWU5QU1hZT0pVQllfUlZOcDRIcjdrZVE4Y3FLTjFPSThvZ2VveEhLZVpn?oc=5",
+     "fecha": "2026-11-30"
+    }
+   ]
+  },
   "VALO": {
    "ticker": "VALO",
    "noticias": []
@@ -4231,6 +4332,48 @@
   }
  },
  "alertas": [
+  {
+   "id": "0beb9a059dca",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang - CBS News",
+   "fuente": "CBS News",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01hY2pqdGtxbzNGaTgtX1NPbGdTU0txOWNtUTI2SGxWV2hKaGFlaDBvbWltVDFtaEZSNnVMSXNCYkhxcmV6ZDF6eG14VXFYMjJnZzQ0T25pUjN2MTVPS1RCUVVNX09MYlpUai1vRkFPa210TGFMdzR3YzZyaHc2RjF1anhCMWgwYTNFUzRQb2ptNURkS2RBQw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
+   "id": "54df2f9b0bd7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN",
+   "fuente": "CNN",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUQydHh3cERYU0lPVEZiYy1FS29ib0JQQVVxNnRWMkVGdGRFMzVMRnQyblU2cVNXMWVEc3ktMGliblVBTmE1eTlZdGJuOFdhUmZUY0NueFlFSExhX0N5Z1RDMTJOaUJDZGdNaTNwMnhkMU5LR3ByTWg3NjFSQjdqT3FDQklQWkNxWEVJQ3d1OFp1bDVpMVpVWFRxZGE?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "22bc0687a54a",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat - Benzinga",
+   "fuente": "Benzinga",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQkNZdXp1c2tPb05FQVZFUjc1U2dEOHFQVEExdXduOEg1eTllTXNVejN0WFpubUhnRktUVl81c2J1cENmWUE4S0hVTmhOejQxVEFFSXpmU0pyNUpNYmoxTkZOeHVMOWNEaW9FaS1iSmo0bGdNSS12djc1T2tyT2plMzlaY3BEQjZzUFNtVnR4bWFpdXowNGduTDZiUUVpZThsVE9nMlJyeHdqUmlrOFIyWkJDLUdCWnMwZFluUFZLSzhXMlR5NlNOcEg2QXNqck9SbFRuUVE5UHRVcTQ1anZiZ2p0c1BNMlFwMWM3TEhWSG50Yi1CUzl5aVU0STRrTXJRdlEzWFdDU2NUalkxTk9SZDl5cE9QTTdZZU9FRS1RLTVUejhsNGtpWTdZLW8?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T06:37-03:00"
+  },
   {
    "id": "efe022b2ad72",
    "tipo": "noticia",
@@ -4260,18 +4403,18 @@
    "vista_desde": "2026-12-01T09:02-03:00"
   },
   {
-   "id": "08f40b9077c2",
+   "id": "6e9ce413dd48",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
-   "fuente": "The Defiant",
+   "texto": "demandas: Apple’s OpenAI Lawsuit Now Cites 481 Trade Secrets - shattered.io",
+   "fuente": "shattered.io",
    "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm0tb3ZkODlKY2ViX0F5Zm11OGN6N19ZS0J0cU0yMDZRZUNMTEtuQThUZTExS25fVkJzYWplclZZbFV2SkZFOFZMX25ST3p3ai1KWDBnMWM2emlkdkRiWTJsYi14TkQ4bm1mTDVJakZ3T2xzRnVIMDJ4Z1JOaDV4MA?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-01T01:45-03:00"
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "301edab44e01",
@@ -4286,6 +4429,34 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "08f40b9077c2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
+   "fuente": "The Defiant",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "7854a1782e1e",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Electric Heating Pad Lawsuit Alleges Amazon Sold Defective Product That Caused Third-Degree Burns - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tXb2lMRGdrZUxTb0I3TkdESHJlVXprcGRpcWRSVEpTSXpCOHU3ZTE5aTBOSl9xUGxUeFJGQWlURW5rX3BGblE3UVA5ZW1MSkZEbnE1N0JRZGVWeFlmT3NSOGw3LXF4UHM1clRVYzMxMEx4RWo2MWgwM0sybVNxcG9pQVdLc0l1UWpGVVdGaW9zalZRVjc4cFNleno2RHBpWU5tVE5R?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "1abe4ed5800e",
@@ -4316,18 +4487,18 @@
    "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "3dd8ce66a6bf",
+   "id": "09e310e87687",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions",
-   "fuente": "Top Class Actions",
+   "texto": "demandas: Apple escalates OpenAI lawsuit, alleges former executive copied his work Mac - Mezha.net",
+   "fuente": "Mezha.net",
    "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3ZXaHNJcXRmOEpyRWc4MEZCVjQ1QmE1YmNGY0RXcW56QXRZZmlXYXFqUllkLTZuN0YzSXhaZ3ppU2lJVTEzS1luM3hvS1JHSDFXc3B6WGJYNk5CU1JaVXRJUzZMMkg4eWV4Nkp5eUc4ODFDdWlsSms0SzdUdktmLVotcVdBdFFpVFlpQmRTdGpCeWFQbEREdzkweWlIN2Etak9Pa0lWMERzalppYWRnRE9jY3BGdGZyR25PenExelRCa1pf?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUi1rSnlIU1lfcW95WmVVV0N6cTF1dWNuMVQ4cmtfQXlyajFyY3Nzc3VMYm01WEkxZDU5RmgyaGE0V0tfRnlRYW1mdDhjOFFmQm9EQjRQQ2JmZFFuUFFRQ2ZVYjI0dVVXUkFRRVpuSEVsTHJTN18ydTU5emRXd1dlcFppYWw4THBy?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-01T01:45-03:00"
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "3fb3ecc07c5f",
@@ -4356,6 +4527,34 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "4cc8a49adc70",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC",
+   "fuente": "WTOC",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV19PdnhsblNDLTdLNVZadjg3dnRaOU9DZmJaRk9CZGM1T2dKQUZSbkdNc09SanNuZ1Y3MEtldDk5NjhmcExVTTdFdUkzaFotc0tJSjR0bkw4ZE9INXZHakZuVDlaVDVndlJrSG5nRUJkeXI4WlRDRWhEdWVpeFVjR0pPNXdVVDlraFgtT0RuZG42X3ozOTVUcTFZTk5felNrMk5wNFIzRjJlMGNGVWNUQXNCX1owTHM?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "27a39f76a57d",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon’s $309.5 million lawsuit filing deadline is near - here’s who qualifies - Yahoo",
+   "fuente": "Yahoo",
+   "fecha": "2026-11-28",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWp4aXJpQ3dhXzctTklHNGZSenlLSlk1RmxxUFZJSXkzYVhMMW95aFdJMFEyYjllazZtdjJ2UU94V2daQ2xVamlJVlJQZUZhNXpqMVhNaUk5NTZ4Qlh5ZF9FQ1c4VERZRU5wWXc4Nmh3eHhyUkt6a0tYRE92M2I2bDhnZTZQZ3lLRlE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "9036692b9288",
@@ -4554,11 +4753,39 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "287393a964c9",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL CLASS ACTION DEADLINE TONIGHT: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026 - Morningstar",
+   "fuente": "Morningstar",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNVUtMbVlYRUVxVXZBbmNlWFdldEtFZUJNYTlIcE1YR1BKQW52eDRtLWRVajJVWVVYV05fcUZlTHBKV3JCWWp4UGRUUnM2ankyNnN4aG5hSmdBOUpsSGlYUnkzX3dUVGs4d2hJWWRZMFpoZFBUcGhvdjZ6UENDbnF0bkg1UE1wdzZaMS15TkV6Y3hSdXJVeWoybzlERG1RX1hXT196V1hGazBZUzhneVgyX1dCcjZCcVNJb3I4MGZuQUEwS1Z5WDBzRnNqWFczNWx2aHluM2JCZk05Tkk0SVFrOUMxemJzam1uOG9lRDhBTHNJUVg5RTB1OTVnSWczUGtmcUxRcEthQlliWTE5ZVlQTWNNZjZfSnk2d09pZjRWREZ6UHh6NTRnUm9PSzV6dw?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
+   "id": "ed09d157917f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): FinancialContent - BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt - FinancialContent",
+   "fuente": "FinancialContent",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnBuUUtuX2I0V2xQOXJFdVhySkRYRVAwSnV6RE9HNU9lY21ibGgwR2Fvb1pHNHA5a2gxUW1MbzBGanJCT3JmcjQ0Y1VDYVNyRHByRDZqZm14WDN5T0UzZ2tBdGFfZlZjaE5RUHFaQnlrRm5GRkVWUmppUFBhX2RTMkVqX3lfZXhJODd0anJUcGdveXdqd2Ffa2g3M3QySER3NVdWSk9aWkVGdjI2dFhsTUxNbHFKdVRSZjZCa0FzcndXdTN1X1dSOWVxSXpHTFcwT0pQd1pnaWVzUlVUVTB1UXNEbjFNTjMzM1Q5NFlyS1ZIWElkdS1RTGQ2TWhzWHhQcm0xckdjMFBzM1BOYzNHTUxfeDZ5WGtZWmFFbEI4cElCUQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
    "id": "1908c383e6e6",
    "tipo": "pais",
    "nivel": "baja",
    "sujeto": "BR",
-   "texto": "El real brasileño se aprecia fuerte: -7.3% en 5 ruedas",
+   "texto": "El real brasileño se aprecia fuerte: -5.3% en 5 ruedas",
    "fuente": "BCE (Frankfurter)",
    "fecha": "2026-12-01",
    "link": null,
@@ -4609,20 +4836,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
    "afecta": [
     "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "53cb1dda600f",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "GOOGL",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
-   "afecta": [
-    "GOOGL"
    ],
    "vista_desde": "2026-11-30T11:25-03:00"
   },
@@ -4753,6 +4966,132 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
+ "ieb": {
+  "actualizado": "2026-12-01T13:05-03:00",
+  "informes": [
+   {
+    "fecha": "2026-11-30",
+    "tipo": "Informes",
+    "titulo": "Análisis Técnico Mercado Argentino y Globales",
+    "autor": "Rubén J. Ullúa (analista técnico)",
+    "resumen": "El Merval en dólares (CCL) detuvo la caída en 1.232,3 y rebotó la última semana; en pesos frenó en 77.027 puntos. El S&P 500 agudizó la baja desde máximos de 7.844 hasta 6.882 y desde ahí muestra una fuerte recuperación; el Nasdaq 100 frenó en 24.910 (máximo 31.360) y rebota.",
+    "pdf": "Reporte Análisis Técnico IEB+ - 301126.pdf",
+    "vistas": [
+     {
+      "activo": "Merval USD (CCL)",
+      "sesgo": "rebote",
+      "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"
+     },
+     {
+      "activo": "S&P 500",
+      "sesgo": "rebote",
+      "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"
+     },
+     {
+      "activo": "Nasdaq 100",
+      "sesgo": "rebote",
+      "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
+     }
+    ]
+   },
+   {
+    "fecha": "2026-11-27",
+    "tipo": "Informes",
+    "titulo": "Estrategia Internacional",
+    "autor": "Germán Fermo",
+    "resumen": "¿Bear market o bull market? Petróleo 82,46; tasa a 2 años 4,61% y a 30 años 5,26%; breakevens de inflación a 2 años 1,98% y a 30 años 2,10%; oro 3.512; plata 39,80; VIX 30,60.",
+    "pdf": "Reporte de Estrategia 25-11-26_compressed.pdf",
+    "vistas": [
+     {
+      "activo": "S&P 500",
+      "sesgo": "cautela",
+      "texto": "Plantea la duda bear vs bull market con VIX en 30,6"
+     },
+     {
+      "activo": "Petróleo",
+      "sesgo": "neutral",
+      "texto": "WTI en 82,46"
+     }
+    ]
+   },
+   {
+    "fecha": "2026-11-27",
+    "tipo": "Informes",
+    "titulo": "Argentina Weekly",
+    "autor": "Research Grupo IEB",
+    "resumen": "El Índice de Confianza en el Gobierno (UTDT) subió 4,1% en noviembre y muestra un gobierno competitivo para las presidenciales, pero los mercados lucen menos alentadores: el contexto internacional pegó en la deuda soberana y el tipo de cambio.",
+    "pdf": "AW271126_compressed.pdf",
+    "vistas": [
+     {
+      "activo": "Bonos soberanos",
+      "sesgo": "cautela",
+      "texto": "El contexto internacional golpeó a la deuda soberana"
+     },
+     {
+      "activo": "Dólar (tipo de cambio)",
+      "sesgo": "alcista",
+      "texto": "Presión sobre el tipo de cambio por el contexto internacional"
+     }
+    ]
+   }
+  ],
+  "comparacion": [
+   {
+    "activo": "S&P 500",
+    "sesgo": "rebote",
+    "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso",
+    "fecha": "2026-11-30",
+    "informe": "Análisis Técnico Mercado Argentino y Globales",
+    "detector": "en la propuesta (SPY); momentum 12m +29%",
+    "coincide": "sí"
+   },
+   {
+    "activo": "Petróleo",
+    "sesgo": "neutral",
+    "texto": "WTI en 82,46",
+    "fecha": "2026-11-27",
+    "informe": "Estrategia Internacional",
+    "detector": "en la propuesta (XOM, CVX, PBR); momentum 12m +60%",
+    "coincide": "parcial"
+   },
+   {
+    "activo": "Bonos soberanos",
+    "sesgo": "cautela",
+    "texto": "El contexto internacional golpeó a la deuda soberana",
+    "fecha": "2026-11-27",
+    "informe": "Argentina Weekly",
+    "detector": "en la propuesta moderada (AL30, TIR 18.4%)",
+    "coincide": "no"
+   },
+   {
+    "activo": "Dólar (tipo de cambio)",
+    "sesgo": "alcista",
+    "texto": "Presión sobre el tipo de cambio por el contexto internacional",
+    "fecha": "2026-11-27",
+    "informe": "Argentina Weekly",
+    "detector": "cobertura barata: el detector suma dollar linked",
+    "coincide": "sí"
+   },
+   {
+    "activo": "Merval USD (CCL)",
+    "sesgo": "rebote",
+    "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana",
+    "fecha": "2026-11-30",
+    "informe": "Análisis Técnico Mercado Argentino y Globales",
+    "detector": "en la propuesta del perfil riesgoso (BMA, GGAL)",
+    "coincide": "sí"
+   },
+   {
+    "activo": "Nasdaq 100",
+    "sesgo": "rebote",
+    "texto": "Frenó en 24.910 (máximo 31.360) y rebota",
+    "fecha": "2026-11-30",
+    "informe": "Análisis Técnico Mercado Argentino y Globales",
+    "detector": "apto pero no propuesto; momentum 12m +29%",
+    "coincide": "sí"
+   }
+  ]
+ },
  "backtest": {
   "_variantes": [
    {

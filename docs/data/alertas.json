@@ -79,9 +79,58 @@
   "ffebdf03cd5e": "2026-12-01T06:37-03:00",
   "2e0048df3ff1": "2026-12-01T06:37-03:00",
   "efe022b2ad72": "2026-12-01T09:02-03:00",
-  "d681841eb721": "2026-12-01T09:02-03:00"
+  "d681841eb721": "2026-12-01T09:02-03:00",
+  "6e9ce413dd48": "2026-12-01T13:06-03:00",
+  "09e310e87687": "2026-12-01T13:06-03:00",
+  "287393a964c9": "2026-12-01T13:06-03:00",
+  "7854a1782e1e": "2026-12-01T13:06-03:00",
+  "27a39f76a57d": "2026-12-01T13:06-03:00",
+  "0beb9a059dca": "2026-12-01T13:06-03:00",
+  "ed09d157917f": "2026-12-01T13:06-03:00"
  },
  "actuales": [
+  {
+   "id": "0beb9a059dca",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang - CBS News",
+   "fuente": "CBS News",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01hY2pqdGtxbzNGaTgtX1NPbGdTU0txOWNtUTI2SGxWV2hKaGFlaDBvbWltVDFtaEZSNnVMSXNCYkhxcmV6ZDF6eG14VXFYMjJnZzQ0T25pUjN2MTVPS1RCUVVNX09MYlpUai1vRkFPa210TGFMdzR3YzZyaHc2RjF1anhCMWgwYTNFUzRQb2ptNURkS2RBQw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
+   "id": "54df2f9b0bd7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN",
+   "fuente": "CNN",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUQydHh3cERYU0lPVEZiYy1FS29ib0JQQVVxNnRWMkVGdGRFMzVMRnQyblU2cVNXMWVEc3ktMGliblVBTmE1eTlZdGJuOFdhUmZUY0NueFlFSExhX0N5Z1RDMTJOaUJDZGdNaTNwMnhkMU5LR3ByTWg3NjFSQjdqT3FDQklQWkNxWEVJQ3d1OFp1bDVpMVpVWFRxZGE?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "22bc0687a54a",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat - Benzinga",
+   "fuente": "Benzinga",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQkNZdXp1c2tPb05FQVZFUjc1U2dEOHFQVEExdXduOEg1eTllTXNVejN0WFpubUhnRktUVl81c2J1cENmWUE4S0hVTmhOejQxVEFFSXpmU0pyNUpNYmoxTkZOeHVMOWNEaW9FaS1iSmo0bGdNSS12djc1T2tyT2plMzlaY3BEQjZzUFNtVnR4bWFpdXowNGduTDZiUUVpZThsVE9nMlJyeHdqUmlrOFIyWkJDLUdCWnMwZFluUFZLSzhXMlR5NlNOcEg2QXNqck9SbFRuUVE5UHRVcTQ1anZiZ2p0c1BNMlFwMWM3TEhWSG50Yi1CUzl5aVU0STRrTXJRdlEzWFdDU2NUalkxTk9SZDl5cE9QTTdZZU9FRS1RLTVUejhsNGtpWTdZLW8?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T06:37-03:00"
+  },
   {
    "id": "efe022b2ad72",
    "tipo": "noticia",
@@ -111,18 +160,18 @@
    "vista_desde": "2026-12-01T09:02-03:00"
   },
   {
-   "id": "08f40b9077c2",
+   "id": "6e9ce413dd48",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
-   "fuente": "The Defiant",
+   "texto": "demandas: Apple’s OpenAI Lawsuit Now Cites 481 Trade Secrets - shattered.io",
+   "fuente": "shattered.io",
    "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm0tb3ZkODlKY2ViX0F5Zm11OGN6N19ZS0J0cU0yMDZRZUNMTEtuQThUZTExS25fVkJzYWplclZZbFV2SkZFOFZMX25ST3p3ai1KWDBnMWM2emlkdkRiWTJsYi14TkQ4bm1mTDVJakZ3T2xzRnVIMDJ4Z1JOaDV4MA?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-01T01:45-03:00"
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "301edab44e01",
@@ -137,6 +186,34 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "08f40b9077c2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
+   "fuente": "The Defiant",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "7854a1782e1e",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Electric Heating Pad Lawsuit Alleges Amazon Sold Defective Product That Caused Third-Degree Burns - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tXb2lMRGdrZUxTb0I3TkdESHJlVXprcGRpcWRSVEpTSXpCOHU3ZTE5aTBOSl9xUGxUeFJGQWlURW5rX3BGblE3UVA5ZW1MSkZEbnE1N0JRZGVWeFlmT3NSOGw3LXF4UHM1clRVYzMxMEx4RWo2MWgwM0sybVNxcG9pQVdLc0l1UWpGVVdGaW9zalZRVjc4cFNleno2RHBpWU5tVE5R?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "1abe4ed5800e",
@@ -167,18 +244,18 @@
    "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "3dd8ce66a6bf",
+   "id": "09e310e87687",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions",
-   "fuente": "Top Class Actions",
+   "texto": "demandas: Apple escalates OpenAI lawsuit, alleges former executive copied his work Mac - Mezha.net",
+   "fuente": "Mezha.net",
    "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3ZXaHNJcXRmOEpyRWc4MEZCVjQ1QmE1YmNGY0RXcW56QXRZZmlXYXFqUllkLTZuN0YzSXhaZ3ppU2lJVTEzS1luM3hvS1JHSDFXc3B6WGJYNk5CU1JaVXRJUzZMMkg4eWV4Nkp5eUc4ODFDdWlsSms0SzdUdktmLVotcVdBdFFpVFlpQmRTdGpCeWFQbEREdzkweWlIN2Etak9Pa0lWMERzalppYWRnRE9jY3BGdGZyR25PenExelRCa1pf?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUi1rSnlIU1lfcW95WmVVV0N6cTF1dWNuMVQ4cmtfQXlyajFyY3Nzc3VMYm01WEkxZDU5RmgyaGE0V0tfRnlRYW1mdDhjOFFmQm9EQjRQQ2JmZFFuUFFRQ2ZVYjI0dVVXUkFRRVpuSEVsTHJTN18ydTU5emRXd1dlcFppYWw4THBy?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-01T01:45-03:00"
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "3fb3ecc07c5f",
@@ -207,6 +284,34 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "4cc8a49adc70",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC",
+   "fuente": "WTOC",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV19PdnhsblNDLTdLNVZadjg3dnRaOU9DZmJaRk9CZGM1T2dKQUZSbkdNc09SanNuZ1Y3MEtldDk5NjhmcExVTTdFdUkzaFotc0tJSjR0bkw4ZE9INXZHakZuVDlaVDVndlJrSG5nRUJkeXI4WlRDRWhEdWVpeFVjR0pPNXdVVDlraFgtT0RuZG42X3ozOTVUcTFZTk5felNrMk5wNFIzRjJlMGNGVWNUQXNCX1owTHM?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "27a39f76a57d",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon’s $309.5 million lawsuit filing deadline is near - here’s who qualifies - Yahoo",
+   "fuente": "Yahoo",
+   "fecha": "2026-11-28",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWp4aXJpQ3dhXzctTklHNGZSenlLSlk1RmxxUFZJSXkzYVhMMW95aFdJMFEyYjllazZtdjJ2UU94V2daQ2xVamlJVlJQZUZhNXpqMVhNaUk5NTZ4Qlh5ZF9FQ1c4VERZRU5wWXc4Nmh3eHhyUkt6a0tYRE92M2I2bDhnZTZQZ3lLRlE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "9036692b9288",
@@ -405,11 +510,39 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "287393a964c9",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "GOOGL",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL CLASS ACTION DEADLINE TONIGHT: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026 - Morningstar",
+   "fuente": "Morningstar",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNVUtMbVlYRUVxVXZBbmNlWFdldEtFZUJNYTlIcE1YR1BKQW52eDRtLWRVajJVWVVYV05fcUZlTHBKV3JCWWp4UGRUUnM2ankyNnN4aG5hSmdBOUpsSGlYUnkzX3dUVGs4d2hJWWRZMFpoZFBUcGhvdjZ6UENDbnF0bkg1UE1wdzZaMS15TkV6Y3hSdXJVeWoybzlERG1RX1hXT196V1hGazBZUzhneVgyX1dCcjZCcVNJb3I4MGZuQUEwS1Z5WDBzRnNqWFczNWx2aHluM2JCZk05Tkk0SVFrOUMxemJzam1uOG9lRDhBTHNJUVg5RTB1OTVnSWczUGtmcUxRcEthQlliWTE5ZVlQTWNNZjZfSnk2d09pZjRWREZ6UHh6NTRnUm9PSzV6dw?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
+   "id": "ed09d157917f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): FinancialContent - BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt - FinancialContent",
+   "fuente": "FinancialContent",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnBuUUtuX2I0V2xQOXJFdVhySkRYRVAwSnV6RE9HNU9lY21ibGgwR2Fvb1pHNHA5a2gxUW1MbzBGanJCT3JmcjQ0Y1VDYVNyRHByRDZqZm14WDN5T0UzZ2tBdGFfZlZjaE5RUHFaQnlrRm5GRkVWUmppUFBhX2RTMkVqX3lfZXhJODd0anJUcGdveXdqd2Ffa2g3M3QySER3NVdWSk9aWkVGdjI2dFhsTUxNbHFKdVRSZjZCa0FzcndXdTN1X1dSOWVxSXpHTFcwT0pQd1pnaWVzUlVUVTB1UXNEbjFNTjMzM1Q5NFlyS1ZIWElkdS1RTGQ2TWhzWHhQcm0xckdjMFBzM1BOYzNHTUxfeDZ5WGtZWmFFbEI4cElCUQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
    "id": "1908c383e6e6",
    "tipo": "pais",
    "nivel": "baja",
    "sujeto": "BR",
-   "texto": "El real brasileño se aprecia fuerte: -7.3% en 5 ruedas",
+   "texto": "El real brasileño se aprecia fuerte: -5.3% en 5 ruedas",
    "fuente": "BCE (Frankfurter)",
    "fecha": "2026-12-01",
    "link": null,
@@ -460,20 +593,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcUVOa3RteUc0YVNyMFYwSnZaQm5vTVZteV9TS3l5SjQ5SlpBUjJsRVhXU1R1aUZjbHFCeEhVTkFjZEZ5R1ljbVE2bHFNT1ZpX3JNZWJ1UGszRHlFVXNXY3QwYWtCSkt5MUFEaHBqcDh3c2FEbURaNmJHdjZRa280UzFFbEVPM2l3aGRIZ0lGMm1CQzU4WUxhUDJoVDkwUnVWR1RUTlAzQml6bUtuTTRDTTBkN1NtMXpSb1A0YWFzYUZmZl9fTTl2a1Z1a05Ed1liSHp1bU53T3dvOWkyaGNsRmRFMzNHWkgtWGRBdERKT1pEZHNoSl9CWkRsUkJaSGxzN1NSbnp4WE1WVllWSmFwOTBXN2ZtMFJScTdyNExZN3Rwc2RxOFU1al80LVVoVmpndkxUc210dndEN0xtRl8xN1dvMkVHWXVtSHNhMFVRcWdmYUpxMFViQ2FqTHMtVXZkRzdIbg?oc=5",
    "afecta": [
     "BABA"
-   ],
-   "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "53cb1dda600f",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "GOOGL",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5",
-   "afecta": [
-    "GOOGL"
    ],
    "vista_desde": "2026-11-30T11:25-03:00"
   },
@@ -604,5 +723,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-01T09:02-03:00"
+ "actualizado": "2026-12-01T13:06-03:00"
 }
