@@ -62,9 +62,33 @@
   "8c7653a0f299": "2026-11-30T11:30-03:00",
   "8f616bdd95ba": "2026-11-30T11:30-03:00",
   "83fd093a2db2": "2026-11-30T11:36-03:00",
-  "4601eac2d7a7": "2026-11-30T11:42-03:00"
+  "4601eac2d7a7": "2026-11-30T11:42-03:00",
+  "1abe4ed5800e": "2026-12-01T01:45-03:00",
+  "301edab44e01": "2026-12-01T01:45-03:00",
+  "08f40b9077c2": "2026-12-01T01:45-03:00",
+  "c94c4ff2d035": "2026-12-01T01:45-03:00",
+  "3dd8ce66a6bf": "2026-12-01T01:45-03:00",
+  "20d7ffdcc977": "2026-12-01T01:45-03:00",
+  "3fb3ecc07c5f": "2026-12-01T01:45-03:00",
+  "54df2f9b0bd7": "2026-12-01T01:45-03:00",
+  "cf4268cf744b": "2026-12-01T01:45-03:00",
+  "4cc8a49adc70": "2026-12-01T01:45-03:00"
  },
  "actuales": [
+  {
+   "id": "54df2f9b0bd7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California AG suggests he’ll call Jensen Huang to testify in Nvidia probe - CNN",
+   "fuente": "CNN",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUQydHh3cERYU0lPVEZiYy1FS29ib0JQQVVxNnRWMkVGdGRFMzVMRnQyblU2cVNXMWVEc3ktMGliblVBTmE1eTlZdGJuOFdhUmZUY0NueFlFSExhX0N5Z1RDMTJOaUJDZGdNaTNwMnhkMU5LR3ByTWg3NjFSQjdqT3FDQklQWkNxWEVJQ3d1OFp1bDVpMVpVWFRxZGE?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
   {
    "id": "07b0d3e93a1c",
    "tipo": "noticia",
@@ -80,116 +104,116 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "4601eac2d7a7",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia Expands Export Controls After Congressional Probe - The Tech Buzz",
-   "fuente": "The Tech Buzz",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGhUcDJmOWRKQ0pmZGl1dXkwd1M0SC05MUY5R2VPZXgwWVFULXBGdmFuUncxUnBBcm1xanlTMzZxVzk5dEJYRnlLTHdfYlhMbWlHam5YNjFZMmotbG9PZkZZemJKb0pVU1RHQkprUWxJZUVuMnhTWEFZZk9DRGpzSkhDUjNoeGhDdV9lMVRoTWZrUm8?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:42-03:00"
-  },
-  {
-   "id": "b6a8d283ba1e",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Trump, Vance golf in Florida before Nvidia intervention probe - Korea JoongAng Daily",
-   "fuente": "Korea JoongAng Daily",
-   "fecha": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWERzbEJGSE5ia0Q2dExSSkdNMDJwaFBBTVdudkpXSGRabl9LMlluc3c3U2liZGZFMWNJV3ZlMDM1QWctd3BCQ0FsT25nVG81b1JCRTZuRWlqMG9uMEhhaXFhSXFDaUtCS1NhS2p5UkVMYmw3aXZ0R3NQMTk3ampOQmpHUHktY3NrSHBocU85dGVmc04xX21xTkVfM09nc1VRVDY1T1RkV2dwTnRMU2tz?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "954cdfff054a",
+   "id": "301edab44e01",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: OpenAI Countersues Apple over Trade Secret Theft Lawsuit, as Apple's Partner Disputes Repeat - https://economy.ac/",
-   "fuente": "https://economy.ac/",
-   "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05eTVoN2xBWkRtMzdabnI2YnMyMEFtODBNd0lHXzBFeG9INXBaS0ZWNUJTX2hIQzB6Q2lWcjlaR1NyV0g0Y2FDV1pnbFZlYWtVTU9sUThFbw?oc=5",
+   "texto": "demandas: Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets - Unite.AI",
+   "fuente": "Unite.AI",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1lVUnhsN1Jfa3VCaGQ0N3VyQVJnRXNlTXIxbUdhOXAxNTd1X2lKcmt3bDJINnd1S3VtNTBaYXQxdkZaa1BFbl9sM2dic21aemgxTjVHWWR2bHp6WnVUTWRjTE9tMHloMDdtb3lmdUZaOHRaZ01kNEdXYXktWjlNTG53Qzg5UzZwdW93ODV4NVNSWUU?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "061613d1bf49",
+   "id": "08f40b9077c2",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "demandas: Class action lawsuit filed against Alphabet ove... - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-11-28",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2ZkaW1jdzdhVkVBQ2taZXVnWEVyWUY1a2hOX0t1WEUwZDNvV2U4cXhvdTlfeGdLZWdyc1dyXzlDTl90ZHY4dXhGempxM3dMLTk4RlAyaVFJckRyOXBNdGU4NnZBZFFqMjFIeWxfYWFRdEp3UHdpZFFWQkdLVXJWcXVXSkd4ZUg0NmlpVnlMS1ZoSzBNTVZPbQ?oc=5",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
+   "fuente": "The Defiant",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
    "afecta": [
-    "GOOGL"
+    "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "e918c1ad6c45",
+   "id": "1abe4ed5800e",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "rebaja de analistas: Analysts Upgrade Nvidia and Alphabet, Downgrade Microsoft and Sandisk - www.tokenpost.com",
-   "fuente": "www.tokenpost.com",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WVFrMEhtRklLbHJvRE1uWTh0dENOUlcwXzA5aGsyY1NrVkh4aXRFLUVkbXhHWmNSVGtjZ20zU1FyQ05ZMy1HWTBaaUlhcWRUUDZNSVY2d1pLZw?oc=5",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving - 9to5Mac",
+   "fuente": "9to5Mac",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObmNObGE4Z25tbFU2UnB5bEU3SUs1Vi1kWHV4UENlM1dJQTh6SE02eUhmVlZnRjZGLVpUM3pYUHMza2pBWnlUcFhvc1l0cm9SWnlxRGFWU1AtX1dMNGI3bVdvRHFiVzRjU0I0MnBva09kT0QycHZMMW9Ka0syZnhfak40OERxRUZyV3NXTWE1SXpwLUwzU1JpWmtzeWpsOGNNekRUODY3aW1oN2VUT1FsWHlMSktjQWVrdXU1Xw?oc=5",
    "afecta": [
-    "GOOGL"
+    "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:30-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "9db3bd017ac4",
+   "id": "c94c4ff2d035",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "rebaja de analistas: Advanced Micro Devices downgraded by Erste Group - Quantisnow",
-   "fuente": "Quantisnow",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGNRWlQwbHZuYTYzbWxBRlkzR0FPSk9URGdqSHp6ZXdXZV9Pb0hkME5IcUpjN2d4YmFJZDgtcWlkOU1CYTNLZk1zTERKWXRyenFWTjhlaTJRckxMdkFmS2FFUXNwVXpHREVWOHNEUjVpNW9UNnF6V3lmSm9xUmJ0T09ub19VLWVHVlVRbm0zSjdRV193VEE?oc=5",
+   "sujeto": "AAPL",
+   "texto": "demandas: OpenAI Files California Lawsuit Against Apple Over Trade Secret Theft And Supplier Blocking: 9 outlets compared - NewsCord",
+   "fuente": "NewsCord",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOGxoTUxlM19kd1pSb1hzZnl3TTEyYUdSQmNCbVVxTWlMQmd0NnR6UkhiakRqVU5wczZPUnNHcXlhMlhVY1A4a0U4b3pESUlwY0x3QnVybFFFaldzcGkwc0JhNTd5WGN4TTVObGlNcjI0VVMyUXZpTER1bGpOQ01tVENsSmUtdVYzSEpiVGVGOE0xYWJpZ0pHNVE4amVOZXRldkNXdUZEbnYzWWMwLW9ONXdtVGEzY0NFMWpYdFViaWNpZDNWZW9LOUZaTUg1NFZlbVFnV0l3N0xoeUNHR3ItXzVyQS1qUkVJVVE?oc=5",
    "afecta": [
-    "AMD"
+    "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "f16ef5338567",
+   "id": "3dd8ce66a6bf",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "rebaja de analistas: AMD Share Price Jumps to $424.54 Despite Valuation Downgrade - JournalArta",
-   "fuente": "JournalArta",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTVhMFJvQW9qcmpfT0VkTy1XMV9mcmZkbzhfSHAtcXpCRmhLbWxFcTVfUTVEdVpZYmM2bG5BY0NXd2FQYnJQY1E5Uk9aTllaSEo5cmJzSWF1TVE3UFl4SGJIdFBRclVLSW5pVDF1ZkpwdUdBZEJGTUFiVngtTDk0cktCcVRXVVhfZTN0VTV6bEpVa0NnNTRQMmRR?oc=5",
+   "sujeto": "AAPL",
+   "texto": "demandas: Class action lawsuit alleges Volkswagen hid Apple CarPlay defect - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3ZXaHNJcXRmOEpyRWc4MEZCVjQ1QmE1YmNGY0RXcW56QXRZZmlXYXFqUllkLTZuN0YzSXhaZ3ppU2lJVTEzS1luM3hvS1JHSDFXc3B6WGJYNk5CU1JaVXRJUzZMMkg4eWV4Nkp5eUc4ODFDdWlsSms0SzdUdktmLVotcVdBdFFpVFlpQmRTdGpCeWFQbEREdzkweWlIN2Etak9Pa0lWMERzalppYWRnRE9jY3BGdGZyR25PenExelRCa1pf?oc=5",
    "afecta": [
-    "AMD"
+    "AAPL"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
-   "id": "55028d6ecb91",
+   "id": "3fb3ecc07c5f",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "rebaja de analistas: AMD stock hit with major Wall Street downgrade - Finbold",
-   "fuente": "Finbold",
-   "fecha": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UeFFfVUdLTWVNeGJiOC1SRTFuMnNNUGdYbkxiWk81djYxUFhacFhBc1BvSUMwZWZ3aGdSVlZuQ1dZOTZZX3FQaHMzMVVpNkZCTG9YTUw2OTFERVFMcE1PNWxySlhCNEp5bE5vblNXMmEwWlNJWGc?oc=5",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon Toread Steam Sauna Lawsuit Alleges Defective Device Caused Severe Second-Degree Burns - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEV2SFhwMXdkck5ZMlhXUXVQalJRS0ZqemVvTk5Cc2RqRWRNbS1NaGJVbnFrUjd3S0xweXprMm9URnM3cTlsS2FoNUltRGIwV0VVZVB3eDBxTjJWaFk1UDBzSjlLQzVNWFp4d1Q5RVNHX0YtcDJIOUc3eFRPQ1laQnRwajYwZlhRNS0xSjhhZHJ6NURrcUV3Nmd6OHdrSzJFeTVr?oc=5",
    "afecta": [
-    "AMD"
+    "AMZN"
    ],
-   "vista_desde": "2026-11-30T11:19-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "cf4268cf744b",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla, Hertz and Uber sued over US$4.2 billion EV deal - Drive Tesla Canada",
+   "fuente": "Drive Tesla Canada",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Uems3OWZKWVJrNWYzeGpvb2QxV0NkVFAzM3hTeU45MGNzdGg4Nm5pSDR5MFdZalY3MmlIQkFBN0piOXQ1TmlrTDQ1TlVwb0hZWUhzbXlKZXV1aW10T3E3bWU2Rl85Vk03clhob1A2RGhyU2ozOFY4?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
+  },
+  {
+   "id": "4cc8a49adc70",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC",
+   "fuente": "WTOC",
+   "fecha": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV19PdnhsblNDLTdLNVZadjg3dnRaOU9DZmJaRk9CZGM1T2dKQUZSbkdNc09SanNuZ1Y3MEtldDk5NjhmcExVTTdFdUkzaFotc0tJSjR0bkw4ZE9INXZHakZuVDlaVDVndlJrSG5nRUJkeXI4WlRDRWhEdWVpeFVjR0pPNXdVVDlraFgtT0RuZG42X3ozOTVUcTFZTk5felNrMk5wNFIzRjJlMGNGVWNUQXNCX1owTHM?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
    "id": "9036692b9288",
@@ -388,18 +412,35 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "a0a8d0bd1de8",
+   "id": "1908c383e6e6",
+   "tipo": "pais",
+   "nivel": "baja",
+   "sujeto": "BR",
+   "texto": "El real brasileño se aprecia fuerte: -7.3% en 5 ruedas",
+   "fuente": "BCE (Frankfurter)",
+   "fecha": "2026-12-01",
+   "link": null,
+   "afecta": [
+    "EEM",
+    "EWZ",
+    "MELI",
+    "PBR"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "20d7ffdcc977",
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "GOOGL",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alphabet, Inc. (NASDAQ: GOOG) SHAREHOLDER ALERT: - GlobeNewswire",
-   "fuente": "GlobeNewswire",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alphabet, Inc. (NASDAQ: GOOG) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in Alphabet, Inc. Securities Lawsuit - Contact Portnoy Law Firm - WBOC TV",
+   "fuente": "WBOC TV",
    "fecha": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQN1NGX09icWlCeUVUOWcwYk9vNnd1TnlOVlc5SVdORjVFSHdraG5SUkFjS2VidWVGTDdGcFljdmZ2aTh0YXhlRUNucjFqaXRLSTVERGM0emZpaVNYb2JYdWoxRjJuWU83Q3ZBX2hVYXczYk1pSnZRQjBieHU3clVkR2RTT0VEZVpnNklYR2dhX0dGMk9kTk1IU2Rkdm9hQmdneHZwWXVDQ2t2UUt2ektuVFNmWktRQWFfS3J4cF82N0x3aUtiWUhRbDktbzloMEUxME1UaDlla0lPbnJtZjk4anRIR0JrRlpFLXNUUmRuMFJQc2txZHdZQ0tVbmVwYUNwWmQ1anpZSmI5U05WTHdzNWFhUjFmMExDNWJfWmJiTEhhblNPQXVDTkE0b1k3LV92Wm83eGZzdmxhamtvcE9sZm9kWGRDdDhVU3gteXBTWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMlgyRkRqUkI5X0VUdjVzdEZ3c2l1SW90ZDFHQnFrWVpOTUFZelFsMVZ3eGw3V0N4eko3YktncVJBTzFGQURwNjc5b3cyeXFsU3d1UjROWVVvc2xDMzJSR3RORGphVllVT2lva0t3Vm14NTltcDBmRUhwaHdDNzdqX0FXVWFyeFE2aTBfSGVpc0JuWTUyUzdPMUJkNm5yMW5tZnRVNTl3VmU5Q29iQXZmYXhQN1ZlbWV6RlozQ05iOTI1aGw0eEtWdXJNT2RqUXZFaXlxZnNaSm4xaERVclcybS1iV1d5V1gtSHhIVFdrTkRRTDRHSHdyV0FvWnQ3RjhLdG9WdzhaVnVwTlJTbDdIdXhGdUlkeXNsNmhhOUhB?oc=5",
    "afecta": [
     "GOOGL"
    ],
-   "vista_desde": "2026-11-30T11:25-03:00"
+   "vista_desde": "2026-12-01T01:45-03:00"
   },
   {
    "id": "49c3501d5cd4",
@@ -428,23 +469,6 @@
     "BABA"
    ],
    "vista_desde": "2026-11-30T11:25-03:00"
-  },
-  {
-   "id": "1908c383e6e6",
-   "tipo": "pais",
-   "nivel": "baja",
-   "sujeto": "BR",
-   "texto": "El real brasileño se aprecia fuerte: -7.4% en 5 ruedas",
-   "fuente": "BCE (Frankfurter)",
-   "fecha": "2026-11-30",
-   "link": null,
-   "afecta": [
-    "EEM",
-    "EWZ",
-    "MELI",
-    "PBR"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
    "id": "53cb1dda600f",
@@ -587,5 +611,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-11-30T11:42-03:00"
+ "actualizado": "2026-12-01T01:45-03:00"
 }
