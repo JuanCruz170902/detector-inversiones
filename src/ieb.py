@@ -31,6 +31,8 @@ ACTIVOS = {
     "tipo de cambio": ("dollar_linked", None), "dólar": ("dollar_linked", None), "dólar (tipo de cambio)": ("dollar_linked", None),
     "tasa fija": ("tasa_fija", None), "lecaps": ("tasa_fija", None), "cer": ("cer", None),
 }
+ACCIONES_AR = {"GGAL", "BMA", "BBAR", "SUPV", "YPFD", "PAMP", "TGSU2", "CEPU", "VIST", "TXAR", "ALUA", "LOMA", "CRES",
+               "EDN", "BYMA", "COME", "TRAN", "VALO", "MIRG", "TGNO4"}
 SESGO_NUM = {"alcista": 1, "rebote": 1, "bajista": -1, "cautela": -0.5, "neutral": 0}
 
 
@@ -65,8 +67,7 @@ def _postura_detector(clase: str, tickers: list[str] | None, res: dict) -> tuple
         motivos = "; ".join(sorted({r.get('motivo_descarte') or '' for r in vistos} - {''}))[:80]
         return -1, f"descartado ({motivos}); {txt_mom}"
     if clase == "acciones_arg":
-        props = [t for t in en_prop if t in {"GGAL", "BMA", "BBAR", "SUPV", "YPFD", "PAMP", "TGSU2", "CEPU", "VIST",
-                                               "TXAR", "ALUA", "LOMA", "CRES", "EDN", "BYMA", "COME", "TRAN", "VALO", "MIRG", "TGNO4"}]
+        props = [t for t in en_prop if t in ACCIONES_AR]
         if tickers:
             props = [t for t in props if t in tickers]
         al_pais = [a for a in res.get("alertas", []) if a.get("sujeto") == "AR" and a["nivel"] in ("alta", "media")]
@@ -101,6 +102,9 @@ def comparar(res: dict, dias: int = 10) -> dict | None:
         for v in inf.get("vistas", []):
             clave = v["activo"].lower().strip()
             clase, tick = ACTIVOS.get(clave, (None, None))
+            if clase is None and v["activo"].strip().isupper():      # ticker puntual de BYMA
+                t = v["activo"].strip()
+                clase, tick = ("acciones_arg" if t in ACCIONES_AR else "cedear"), [t]
             if clase is None:
                 filas.append({**v, "fecha": inf["fecha"], "informe": inf["titulo"], "detector": "sin equivalente", "coincide": None})
                 continue
