@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T13:05-03:00",
+ "actualizado": "2026-12-02T10:15-03:00",
  "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
  "informes": [
   {
@@ -10,9 +10,21 @@
    "resumen": "El Merval en dólares (CCL) detuvo la caída en 1.232,3 y rebotó la última semana; en pesos frenó en 77.027 puntos. El S&P 500 agudizó la baja desde máximos de 7.844 hasta 6.882 y desde ahí muestra una fuerte recuperación; el Nasdaq 100 frenó en 24.910 (máximo 31.360) y rebota.",
    "pdf": "Reporte Análisis Técnico IEB+ - 301126.pdf",
    "vistas": [
-    {"activo": "Merval USD (CCL)", "sesgo": "rebote", "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"},
-    {"activo": "S&P 500", "sesgo": "rebote", "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"},
-    {"activo": "Nasdaq 100", "sesgo": "rebote", "texto": "Frenó en 24.910 (máximo 31.360) y rebota"}
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "rebote",
+     "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"
+    },
+    {
+     "activo": "S&P 500",
+     "sesgo": "rebote",
+     "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "rebote",
+     "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
+    }
    ]
   },
   {
@@ -23,8 +35,16 @@
    "resumen": "¿Bear market o bull market? Petróleo 82,46; tasa a 2 años 4,61% y a 30 años 5,26%; breakevens de inflación a 2 años 1,98% y a 30 años 2,10%; oro 3.512; plata 39,80; VIX 30,60.",
    "pdf": "Reporte de Estrategia 25-11-26_compressed.pdf",
    "vistas": [
-    {"activo": "S&P 500", "sesgo": "cautela", "texto": "Plantea la duda bear vs bull market con VIX en 30,6"},
-    {"activo": "Petróleo", "sesgo": "neutral", "texto": "WTI en 82,46"}
+    {
+     "activo": "S&P 500",
+     "sesgo": "cautela",
+     "texto": "Plantea la duda bear vs bull market con VIX en 30,6"
+    },
+    {
+     "activo": "Petróleo",
+     "sesgo": "neutral",
+     "texto": "WTI en 82,46"
+    }
    ]
   },
   {
@@ -35,8 +55,46 @@
    "resumen": "El Índice de Confianza en el Gobierno (UTDT) subió 4,1% en noviembre y muestra un gobierno competitivo para las presidenciales, pero los mercados lucen menos alentadores: el contexto internacional pegó en la deuda soberana y el tipo de cambio.",
    "pdf": "AW271126_compressed.pdf",
    "vistas": [
-    {"activo": "Bonos soberanos", "sesgo": "cautela", "texto": "El contexto internacional golpeó a la deuda soberana"},
-    {"activo": "Dólar (tipo de cambio)", "sesgo": "alcista", "texto": "Presión sobre el tipo de cambio por el contexto internacional"}
+    {
+     "activo": "Bonos soberanos",
+     "sesgo": "cautela",
+     "texto": "El contexto internacional golpeó a la deuda soberana"
+    },
+    {
+     "activo": "Dólar (tipo de cambio)",
+     "sesgo": "alcista",
+     "texto": "Presión sobre el tipo de cambio por el contexto internacional"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "Informes",
+   "titulo": "Análisis Técnico Mercado Argentino y Globales",
+   "autor": "Rubén J. Ullúa (analista técnico)",
+   "resumen": "El Merval en dólares perforó con claridad el soporte de 1.400 USD (media móvil de 200 semanas), lo que para el analista confirma un escenario correctivo mayor con objetivos en 1.050-1.000 USD o incluso 900-850 USD. En pesos también rompió el soporte de 82.000-80.000 puntos. El S&P 500 y el Nasdaq 100 profundizaron la baja desde máximos (hasta 6.882 y 26.380 puntos) y desde ahí arrancó una recuperación.",
+   "pdf": "Reporte Análisis Técnico IEB+ - 241126.pdf",
+   "vistas": [
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "bajista",
+     "texto": "Perforó el soporte de 1.400 USD (MM200 semanal); escenario correctivo hacia 1.050-1.000 o 900-850 USD"
+    },
+    {
+     "activo": "Merval pesos",
+     "sesgo": "bajista",
+     "texto": "Perforó el soporte de 82.000-80.000 puntos (retroceso del 61,8%)"
+    },
+    {
+     "activo": "S&P 500",
+     "sesgo": "rebote",
+     "texto": "Baja desde 7.844 hasta 6.882; desde ahí recuperación en curso"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "rebote",
+     "texto": "Baja desde 31.360 hasta 26.380; desde ahí recuperación en curso"
+    }
    ]
   }
  ]
