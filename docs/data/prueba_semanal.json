@@ -22,7 +22,7 @@
      "costo_compra": 208.65,
      "tir_entrada": 33.35,
      "vencimiento": "2027-04-30",
-     "ultimo_precio": 140.95
+     "ultimo_precio": 140.61
     },
     {
      "ticker": "D15E7",
@@ -34,7 +34,7 @@
      "costo_compra": 154.13,
      "tir_entrada": null,
      "vencimiento": "2027-01-15",
-     "ultimo_precio": 160230.0
+     "ultimo_precio": 160350.0
     },
     {
      "ticker": "TZXA7",
@@ -46,7 +46,7 @@
      "costo_compra": 104.32,
      "tir_entrada": 3.44,
      "vencimiento": "2027-04-30",
-     "ultimo_precio": 131.7
+     "ultimo_precio": 131.6
     }
    ],
    "liquidez_inicial": 20907.21,
@@ -75,7 +75,7 @@
      "costo_compra": 156.49,
      "tir_entrada": 33.35,
      "vencimiento": "2027-04-30",
-     "ultimo_precio": 140.95
+     "ultimo_precio": 140.61
     },
     {
      "ticker": "AL30",
@@ -87,7 +87,7 @@
      "costo_compra": 103.88,
      "tir_entrada": 20.39,
      "vencimiento": null,
-     "ultimo_precio": 81860.0
+     "ultimo_precio": 83050.0
     },
     {
      "ticker": "SPY",
@@ -99,7 +99,7 @@
      "costo_compra": 129.02,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 21520.0
+     "ultimo_precio": 21560.0
     },
     {
      "ticker": "EEM",
@@ -111,7 +111,7 @@
      "costo_compra": 120.47,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 20920.0
+     "ultimo_precio": 21170.0
     },
     {
      "ticker": "TZXA7",
@@ -123,7 +123,7 @@
      "costo_compra": 52.16,
      "tir_entrada": 3.44,
      "vencimiento": "2027-04-30",
-     "ultimo_precio": 131.7
+     "ultimo_precio": 131.6
     }
    ],
    "liquidez_inicial": 39974.1,
@@ -153,7 +153,7 @@
      "costo_compra": 175.86,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 28540.0
+     "ultimo_precio": 28220.0
     },
     {
      "ticker": "WMT",
@@ -165,7 +165,7 @@
      "costo_compra": 161.87,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 12350.0
+     "ultimo_precio": 12220.0
     },
     {
      "ticker": "PBR",
@@ -177,7 +177,7 @@
      "costo_compra": 174.61,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 29460.0
+     "ultimo_precio": 28800.0
     },
     {
      "ticker": "T30A7",
@@ -189,7 +189,7 @@
      "costo_compra": 78.24,
      "tir_entrada": 33.35,
      "vencimiento": "2027-04-30",
-     "ultimo_precio": 140.95
+     "ultimo_precio": 140.61
     },
     {
      "ticker": "GGAL",
@@ -201,7 +201,7 @@
      "costo_compra": 164.87,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 4572.5
+     "ultimo_precio": 4582.5
     },
     {
      "ticker": "YPFD",
@@ -213,7 +213,7 @@
      "costo_compra": 136.39,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 5985.0
+     "ultimo_precio": 5685.0
     }
    ],
    "liquidez_inicial": 38907.71,
@@ -996,6 +996,134 @@
    "bench": {
     "mep": 195091.74,
     "plazo_fijo": 200784.77,
+    "mep_valor": 1653.5
+   }
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "17:00",
+   "valuado": "2026-12-03T17:47-03:00",
+   "perfiles": {
+    "conservador": {
+     "valor": 200880.21,
+     "rend": 0.0044,
+     "detalle": [
+      {
+       "ticker": "T30A7",
+       "precio": 140.61,
+       "valor_neto": 80778.17,
+       "resultado": 779.35,
+       "var_precio": 0.015
+      },
+      {
+       "ticker": "D15E7",
+       "precio": 160350.0,
+       "valor_neto": 59174.35,
+       "resultado": 79.22,
+       "var_precio": 0.0066
+      },
+      {
+       "ticker": "TZXA7",
+       "precio": 131.6,
+       "valor_neto": 39926.72,
+       "resultado": -72.12,
+       "var_precio": 0.0034
+      }
+     ]
+    },
+    "moderado": {
+     "valor": 204578.9,
+     "rend": 0.02289,
+     "detalle": [
+      {
+       "ticker": "T30A7",
+       "precio": 140.61,
+       "valor_neto": 60583.27,
+       "resultado": 584.5,
+       "var_precio": 0.015
+      },
+      {
+       "ticker": "AL30",
+       "precio": 83050.0,
+       "valor_neto": 41416.41,
+       "resultado": 1587.53,
+       "var_precio": 0.0453
+      },
+      {
+       "ticker": "SPY",
+       "precio": 21560.0,
+       "valor_neto": 21425.36,
+       "resultado": 636.34,
+       "var_precio": 0.0436
+      },
+      {
+       "ticker": "EEM",
+       "precio": 21170.0,
+       "valor_neto": 21037.79,
+       "resultado": 1627.32,
+       "var_precio": 0.0975
+      },
+      {
+       "ticker": "TZXA7",
+       "precio": 131.6,
+       "valor_neto": 19962.7,
+       "resultado": -36.06,
+       "var_precio": 0.0034
+      }
+     ]
+    },
+    "riesgoso": {
+     "valor": 200245.69,
+     "rend": 0.00123,
+     "detalle": [
+      {
+       "ticker": "XOM",
+       "precio": 28220.0,
+       "valor_neto": 28043.77,
+       "resultado": -292.09,
+       "var_precio": 0.0021
+      },
+      {
+       "ticker": "WMT",
+       "precio": 12220.0,
+       "valor_neto": 24287.37,
+       "resultado": -1794.5,
+       "var_precio": -0.0571
+      },
+      {
+       "ticker": "PBR",
+       "precio": 28800.0,
+       "valor_neto": 28620.14,
+       "resultado": 485.53,
+       "var_precio": 0.03
+      },
+      {
+       "ticker": "T30A7",
+       "precio": 140.61,
+       "valor_neto": 30290.94,
+       "resultado": 292.25,
+       "var_precio": 0.015
+      },
+      {
+       "ticker": "GGAL",
+       "precio": 4582.5,
+       "valor_neto": 27323.29,
+       "resultado": 758.42,
+       "var_precio": 0.0415
+      },
+      {
+       "ticker": "YPFD",
+       "precio": 5685.0,
+       "valor_neto": 22597.99,
+       "resultado": 621.6,
+       "var_precio": 0.0412
+      }
+     ]
+    }
+   },
+   "bench": {
+    "mep": 195091.74,
+    "plazo_fijo": 200896.88,
     "mep_valor": 1653.5
    }
   }
