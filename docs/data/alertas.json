@@ -132,7 +132,9 @@
   "18df3fdc34db": "2026-12-03T17:47-03:00",
   "b04a685699ca": "2026-12-03T17:47-03:00",
   "e2605069df9c": "2026-12-03T17:47-03:00",
-  "f00164dd7060": "2026-12-03T17:47-03:00"
+  "f00164dd7060": "2026-12-03T17:47-03:00",
+  "7c539d5aebfb": "2026-12-03T19:14-03:00",
+  "fc1a2000800b": "2026-12-03T19:14-03:00"
  },
  "actuales": [
   {
@@ -162,6 +164,34 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-03T17:47-03:00"
+  },
+  {
+   "id": "79cfdc24a3c5",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "META",
+   "texto": "investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com",
+   "fuente": "Bloomberg.com",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEY2TnpWU0ktc2NDcmkxa2ZmQS1fYXVZMzloWDZjUTJXenYweXVxWDBfVWs5dTRGdDN3dVdnODlrSVhHQzBlVngyUXQyRHdxVUt5bHVYaDV6dDNNdUxwZ1RBS01oT2sxbUZLVWVCTjNXZkpBTnJRYjNidFRxaEppdDU1b0E0alFmcmdmMWtmRV85dU9La28xWktnWWhOczRZcE5KMVBpejNIUEdxeHlz?oc=5",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-03T12:52-03:00"
+  },
+  {
+   "id": "6b00384bdfb6",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "META",
+   "texto": "investigación oficial: Meta Platforms stock: EU escalates probe over AI scam ads - AD HOC NEWS",
+   "fuente": "AD HOC NEWS",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmllODVFRkVhbmQ3SVdUMmJYMVZQWEhDOExRNWZGOTJFaENMSjNGOWdBQTBmMW1sUkoteUkwaUpVNG51dENha0pxdHZDdVBaeXJtVzh6RWpMRWFPUGRnN1dEREFXT3dDakktam1USHZudkhld0c3bTBFejEtUENVUGlRN0dESW5aTzNaTTJsM3pDQ1Nla0tzSmNkM24ycDFnTHo0MWNxOEhXSGZUUTVRWXh1Z1NNTEM1bVpJ?oc=5",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
    "id": "b04a685699ca",
@@ -206,6 +236,20 @@
    "vista_desde": "2026-12-02T08:47-03:00"
   },
   {
+   "id": "0beb9a059dca",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang - CBS News",
+   "fuente": "CBS News",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01hY2pqdGtxbzNGaTgtX1NPbGdTU0txOWNtUTI2SGxWV2hKaGFlaDBvbWltVDFtaEZSNnVMSXNCYkhxcmV6ZDF6eG14VXFYMjJnZzQ0T25pUjN2MTVPS1RCUVVNX09MYlpUai1vRkFPa210TGFMdzR3YzZyaHc2RjF1anhCMWgwYTNFUzRQb2ptNURkS2RBQw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
    "id": "d681841eb721",
    "tipo": "noticia",
    "nivel": "alta",
@@ -234,6 +278,20 @@
    "vista_desde": "2026-12-01T09:02-03:00"
   },
   {
+   "id": "7c539d5aebfb",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial - AppleInsider",
+   "fuente": "AppleInsider",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlJzYmtYN3QwdDd5TmR1NmxQOTQ4NHhwU0dHZFMzT0xkcTIzMm9JRG1yeHhGbkNhUmZTTjFFUG1DQkpHX2YxZHl4QlNVUFplOTFZbG8xa0E5cGRhb0lfcC1OS285RlA3VVh0WDR5a1UzQ0tCSlRnQXNxMXNFU0c2ZnZqcFljNDVlSUlWcm1DU1QyZXUyUlNySlVVUUVMdkJUOUczZVNRY3RVZmpEeGZaMmFubF9uVU9zQVlhV3NB?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-03T19:14-03:00"
+  },
+  {
    "id": "fcd03ac99381",
    "tipo": "noticia",
    "nivel": "media",
@@ -246,6 +304,34 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-03T17:47-03:00"
+  },
+  {
+   "id": "1b8ff9d40e67",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "META",
+   "texto": "demandas: Former WhatsApp security chief’s lawsuit against Meta - News Karnataka",
+   "fuente": "News Karnataka",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckxSOENqVHFZS2tNSGJRd0cxUmZqdTNmX1duV2hid3U0UVBKcHdnTWtHS0p2QTN6WEFXMWpwVVFyWS1xb0FIUE5tUnlFVVlWVHRLY2FKVFJDeXIyQVgtUFdEM0FtSUs4aUI3NGlpbV9uNFFLNlA4cXpVLXJRR0RHdTRVSUR2dG9NUHZlMVAzTS1HTEhZLWxIZ0phSzY5V3Az?oc=5",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-03T12:52-03:00"
+  },
+  {
+   "id": "fc1a2000800b",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "rebaja de analistas: Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjRMS0tDSUNBNVlMUTU5VTUyX0FQenRoR2dkSElfbTZsbkctNncyNTRGV2dORGtwdk1CbjhZTWFXSFBGQlBKQWtHNlRFRHd3TmZ0M2szM0VCeXJITVJGR2dteTdpdGhnQzBXVnZlc0xJLUdHYjhJRUlNa0RxQUhJcm5BX0VmaWt3SFNOdnUxWDFXVkVVaS1QVm9QZHQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-03T19:14-03:00"
   },
   {
    "id": "aa375d32235f",
@@ -436,20 +522,6 @@
    "fuente": "Unite.AI",
    "fecha": "2026-12-01",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1lVUnhsN1Jfa3VCaGQ0N3VyQVJnRXNlTXIxbUdhOXAxNTd1X2lKcmt3bDJINnd1S3VtNTBaYXQxdkZaa1BFbl9sM2dic21aemgxTjVHWWR2bHp6WnVUTWRjTE9tMHloMDdtb3lmdUZaOHRaZ01kNEdXYXktWjlNTG53Qzg5UzZwdW93ODV4NVNSWUU?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-01T01:45-03:00"
-  },
-  {
-   "id": "08f40b9077c2",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant",
-   "fuente": "The Defiant",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYU5KN3N3b0xTZEZaSlRVam05WE5WWFJfN0VWSENkM19XRVF1b3Bmckd4d3A4N1ZsTFlDVERSV0hSTVlOSWxvSDJyd0tCZkl5R0pqeGR6Qld2aWdYemtGMnlLUjV1V1BuWHlYek5vblJaMUVHOFVaZDM0V3VKY0MtOHBNcTBDRHEyWjZtb3pRN1VvZw?oc=5",
    "afecta": [
     "AAPL"
    ],
@@ -848,5 +920,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-03T17:47-03:00"
+ "actualizado": "2026-12-03T19:14-03:00"
 }

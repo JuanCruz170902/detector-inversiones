@@ -7,9 +7,9 @@
 - Inflación último mes (%): 2.2
 - TNA plazo fijo prom. (%): 20.47
 - Dólar oficial: 1645.0
-- Dólar MEP: 1653.5
-- Dólar CCL: 1742.9
-- Riesgo país (pb): 969.0
+- Dólar MEP: 1662.3
+- Dólar CCL: 1750.6
+- Riesgo país (pb): 996.0
 - Inflación esperada mensual (%): 1.66
 - Devaluación A3500 último mes (%): 4.72
 
@@ -17,15 +17,15 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 27.28% | X29E7 | 1.87% | 1.87% |
-| S29E7 | 29.16% | X29E7 | 1.87% | 2.0% |
-| S16F7 | 0.92% | X29E7 | 1.87% | -0.08% |
-| S26F7 | 28.67% | X29E7 | 1.87% | 1.97% |
-| T30A7 | 31.17% | TZXA7 | 2.35% | 2.09% |
-| T31Y7 | 31.84% | TZXY7 | 4.09% | 1.99% |
-| T30J7 | 32.88% | TZX27 | 3.82% | 2.08% |
-| S16L7 | 1.49% | TZX27 | 3.82% | -0.19% |
-| TY30P | 31.92% | TXMJ0 | 7.63% | 1.71% |
+| T15E7 | 28.19% | X29E7 | 1.64% | 1.95% |
+| S29E7 | 29.2% | X29E7 | 1.64% | 2.02% |
+| S16F7 | 29.64% | X29E7 | 1.64% | 2.05% |
+| S26F7 | 29.99% | X29E7 | 1.64% | 2.07% |
+| T30A7 | 31.85% | TZXA7 | 4.49% | 1.96% |
+| T31Y7 | 32.76% | TZXY7 | 4.52% | 2.01% |
+| T30J7 | 33.19% | TZX27 | 4.1% | 2.07% |
+| S16L7 | 34.09% | TZX27 | 4.1% | 2.13% |
+| TY30P | 32.04% | TXMJ0 | 7.57% | 1.72% |
 
 ## Soberanos en dólares
 
@@ -45,66 +45,66 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.47% mensual vs esperada 1.66%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.72% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 969 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.90% mensual vs 4.72% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 996 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 74781 VN | $ 79.791 | $ 209 |
+| tasa_fija | T31Y7 | 60447 VN | $ 79.790 | $ 209 |
 | dollar_linked | D15E7 | 37 VN | $ 59.330 | $ 155 |
-| tasa_fija | T31Y7 | 22608 VN | $ 29.922 | $ 78 |
-| liquidez | CAUCION/FCI MM |  | $ 30.515 | $ 0 |
+| cer | TZXA7 | 30315 VN | $ 39.895 | $ 104 |
+| liquidez | CAUCION/FCI MM |  | $ 20.518 | $ 0 |
 
-Paper trading: valor $ 400.961 sobre $ 400.000 aportados (+0.24%); mismos aportes en MEP: $ 388.709.
+Paper trading: valor $ 400.961 sobre $ 400.000 aportados (+0.24%); mismos aportes en MEP: $ 390.777.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.47% mensual vs esperada 1.66%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.72% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 969 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.90% mensual vs 4.72% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 996 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 56085 VN | $ 59.843 | $ 156 |
+| tasa_fija | T31Y7 | 45335 VN | $ 59.842 | $ 156 |
 | hard_dollar | AL30 | 47 VN | $ 39.090 | $ 102 |
+| cedears_etf | EEM | 1 acciones | $ 21.150 | $ 132 |
 | cedears_etf | SPY | 1 acciones | $ 21.600 | $ 135 |
-| cedears_etf | EEM | 1 acciones | $ 21.200 | $ 132 |
-| tasa_fija | T31Y7 | 15072 VN | $ 19.948 | $ 52 |
-| liquidez | CAUCION/FCI MM |  | $ 37.741 | $ 0 |
+| cer | TZXA7 | 15157 VN | $ 19.947 | $ 52 |
+| liquidez | CAUCION/FCI MM |  | $ 37.793 | $ 0 |
 
-Paper trading: valor $ 401.355 sobre $ 400.000 aportados (+0.34%); mismos aportes en MEP: $ 388.709.
+Paper trading: valor $ 401.445 sobre $ 400.000 aportados (+0.36%); mismos aportes en MEP: $ 390.777.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.47% mensual vs esperada 1.66%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.85% mensual vs 4.72% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 969 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.90% mensual vs 4.72% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 996 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 23.260 | $ 145 |
-| cedears | XOM | 1 acciones | $ 28.220 | $ 176 |
-| cedears | PBR | 1 acciones | $ 28.880 | $ 180 |
-| tasa_fija | T31Y7 | 22608 VN | $ 29.922 | $ 78 |
-| acciones_arg | GGAL | 5 acciones | $ 22.988 | $ 144 |
-| acciones_arg | TRAN | 9 acciones | $ 25.538 | $ 159 |
-| liquidez | CAUCION/FCI MM |  | $ 40.310 | $ 0 |
+| cedears | CVX | 1 acciones | $ 23.150 | $ 145 |
+| cedears | XOM | 1 acciones | $ 28.080 | $ 175 |
+| cedears | PBR | 1 acciones | $ 28.780 | $ 180 |
+| tasa_fija | T31Y7 | 22667 VN | $ 29.920 | $ 78 |
+| acciones_arg | GGAL | 5 acciones | $ 23.125 | $ 144 |
+| acciones_arg | TRAN | 9 acciones | $ 25.695 | $ 160 |
+| liquidez | CAUCION/FCI MM |  | $ 40.367 | $ 0 |
 
-Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aportes en MEP: $ 388.709.
+Paper trading: valor $ 390.785 sobre $ 400.000 aportados (-2.30%); mismos aportes en MEP: $ 390.777.
 
 ## Especialistas de IEB vs detector
 
@@ -112,9 +112,9 @@ Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aporte
 |---|---|---|---|
 | Merval USD (CCL) | rebote: Frenó la caída en 1.232,3 USD y rebotó en la semana (2026-11-30) | alertas de país: Reservas del BCRA caen -6.2% en un mes (US$ 47,434 M) | **no** |
 | Merval pesos | bajista: Perforó el soporte de 82.000-80.000 puntos (retroceso del 61,8%) (2026-11-25) | alertas de país: Reservas del BCRA caen -6.2% en un mes (US$ 47,434 M) | sí |
-| S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +31% | sí |
-| Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +31% | sí |
-| Petróleo | neutral: WTI en 82,46 (2026-11-27) | en la propuesta (XOM, CVX, PBR); momentum 12m +60% | parcial |
+| S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +32% | sí |
+| Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +33% | sí |
+| Petróleo | neutral: WTI en 82,46 (2026-11-27) | en la propuesta (XOM, CVX, PBR); momentum 12m +59% | parcial |
 | Bonos soberanos | cautela: El contexto internacional golpeó a la deuda soberana (2026-11-27) | en la propuesta moderada (AL30, TIR 16.95%) | **no** |
 | Dólar (tipo de cambio) | alcista: Presión sobre el tipo de cambio por el contexto internacional (2026-11-27) | cobertura barata: el detector suma dollar linked | sí |
 
@@ -122,12 +122,18 @@ Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aporte
 
 - [ALTA] NVDA · investigación oficial: Will Democrats Broaden the Nvidia Probe? - The American Prospect
 - [ALTA] NVDA · investigación oficial: Trump defends Nvidia CEO Huang, says probe must not undermine US chip dominance - Anadolu Ajansı
+- [ALTA] META · investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com
+- [ALTA] META · investigación oficial: Meta Platforms stock: EU escalates probe over AI scam ads - AD HOC NEWS
 - [ALTA] AMD · fraude / irregularidades contables: Advanced Micro Devices, Inc. Investigation Continues: Investors May Contact Kirby McInerney LLP, a Securities Fraud Law Firm, If You Lost Money On Your AMD Investments - TMX Newsfile
 - [ALTA] NVDA · investigación oficial: Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos
 - [ALTA] BABA · fraude / irregularidades contables: Alibaba faces a securities-fraud class action alleging it misrepresented export-control risks tied to Megaspeed. - Pluang
+- [ALTA] NVDA · investigación oficial: California attorney general says he'll pursue Nvidia probe, with or without a Trump pardon for Jensen Huang - CBS News
 - [ALTA] BABA · investigación oficial: Megaspeed's $13.3-bn AI trail: China links, Alibaba deals, Nvidia chips and a widening US probe - The Times of India
 - [ALTA] BABA · fraude / irregularidades contables: BABA Shareholder Notice: Alibaba Investors that Suffered Losses are Reminded of the January 19 Deadline in the Pending Securities Fraud Class Action - PR Newswire
+- [MEDIA] AAPL · demandas: Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial - AppleInsider
 - [MEDIA] AAPL · demandas: Quinn Emanuel secures pro hac vice admission for OpenAI counsel in Apple lawsuit - ETLegalWorld
+- [MEDIA] META · demandas: Former WhatsApp security chief’s lawsuit against Meta - News Karnataka
+- [MEDIA] TSLA · rebaja de analistas: Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA) - Seeking Alpha
 - [MEDIA] KO · demandas: The reason why Oasis were sued by Coca-Cola - Far Out Magazine
 - [MEDIA] JNJ · rebaja de analistas: Johnson & Johnson: Now May Be The Time To Ring The Register On This Dividend King (Rating Downgrade) - Seeking Alpha
 - [MEDIA] AR · Reservas del BCRA caen -6.2% en un mes (US$ 47,434 M) (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
@@ -139,12 +145,6 @@ Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aporte
 - [MEDIA] BRKB · demandas: California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation - KCRA
 - [MEDIA] BRKB · demandas: Ticker: Google faces lawsuit over AI in schools; Little change expected at Berkshire Hathaway - Boston Herald
 - [MEDIA] AAPL · demandas: Apple’s OpenAI Lawsuit Now Cites 481 Trade Secrets - shattered.io
-- [MEDIA] AAPL · demandas: Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets - Unite.AI
-- [MEDIA] AAPL · demandas: Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit - The Defiant
-- [MEDIA] AMZN · demandas: Perplexity fends off some claims in Amazon lawsuit over AI shopping agents - Reuters
-- [MEDIA] WMT · demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC
-- [MEDIA] NVDA · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 
 ## Empresas en las propuestas
 
@@ -165,36 +165,36 @@ Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aporte
 - TRAN: Deportes del Ejército: El éxito gracias a una preparación minuciosa. - Vietnam.vn (Vietnam.vn, 2026-12-02)
 - TRAN: Mensaje del Presidente de la Asamblea Nacional, Tran Thanh Man: Pasemos inmediatamente de la revisión a la solución de los obstáculos legales. - Vietnam.vn (Vietnam.vn, 2026-12-03)
 - XOM: Which Funds With Oil And Gas Exposure Fit The Iran Oil Risk? (Yahoo Finance, 2026-12-02)
-- XOM: Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030? (Yahoo Finance, 2026-12-02)
 - XOM: Oil Prices Stay Elevated: Will ExxonMobil's Upstream Benefit? (Yahoo Finance, 2026-12-03)
+- XOM: ExxonMobil Stock Gains 39% in a Year: Time to Take a Position? (Yahoo Finance, 2026-12-03)
 
 ## Backtest de la regla de renta variable
 
 | Caso | Período | Estrategia (anual) | Benchmark (anual) | Máx. caída estrategia |
 |---|---|---|---|---|
-| moderado_cedears_etf | 2023-09-30 a 2026-12-31 | +43.4% | +47.8% (SPY) | -17.6% |
-| riesgoso_cedears | 2023-02-28 a 2026-12-31 | +79.5% | +73.5% (SPY) | -17.6% |
-| riesgoso_acciones_arg | 2023-01-31 a 2026-12-31 | +33.3% | +82.2% (igual peso del universo) | -56.3% |
+| moderado_cedears_etf | 2023-09-30 a 2026-12-31 | +43.5% | +47.7% (SPY) | -17.6% |
+| riesgoso_cedears | 2023-02-28 a 2026-12-31 | +78.8% | +73.4% (SPY) | -17.6% |
+| riesgoso_acciones_arg | 2023-01-31 a 2026-12-31 | +32.2% | +81.9% (igual peso del universo) | -56.7% |
 
 ### Variantes de la regla
 
 | Caso | Variante | Anual | Vol | Máx. caída | Anual/Vol | Benchmark anual | Bench Anual/Vol |
 |---|---|---|---|---|---|---|---|
-| moderado_cedears_etf | actual (12m) | +43.4% | 22.6% | -17.6% | 1.92 | +47.8% | 1.66 |
-| moderado_cedears_etf | v0.1 (3m+6m / vol, RSI) | +31.9% | 21.6% | -27.4% | 1.47 | +47.8% | 1.66 |
-| moderado_cedears_etf | 6m+12m / vol | +39.9% | 21.9% | -18.9% | 1.82 | +47.8% | 1.66 |
-| moderado_cedears_etf | actual, top 5 | +58.7% | 19.9% | -13.6% | 2.95 | +73.5% | 2.21 |
-| moderado_cedears_etf | actual, sin filtros | +42.9% | 24.2% | -16.3% | 1.78 | +47.8% | 1.66 |
-| riesgoso_cedears | actual (12m) | +79.5% | 45.1% | -17.6% | 1.76 | +73.5% | 2.21 |
-| riesgoso_cedears | v0.1 (3m+6m / vol, RSI) | +39.1% | 39.2% | -25.8% | 1.0 | +73.5% | 2.21 |
-| riesgoso_cedears | 6m+12m / vol | +60.6% | 34.0% | -15.8% | 1.78 | +73.5% | 2.21 |
-| riesgoso_cedears | actual, top 5 | +73.9% | 44.2% | -15.4% | 1.67 | +73.5% | 2.21 |
-| riesgoso_cedears | actual, sin filtros | +81.0% | 45.5% | -17.6% | 1.78 | +73.5% | 2.21 |
-| riesgoso_acciones_arg | actual (12m) | +33.3% | 63.1% | -56.3% | 0.53 | +82.2% | 1.32 |
-| riesgoso_acciones_arg | v0.1 (3m+6m / vol, RSI) | +15.7% | 51.6% | -65.0% | 0.3 | +82.2% | 1.32 |
-| riesgoso_acciones_arg | 6m+12m / vol | +36.8% | 53.3% | -55.6% | 0.69 | +82.2% | 1.32 |
-| riesgoso_acciones_arg | actual, top 5 | +42.4% | 55.9% | -57.5% | 0.76 | +82.2% | 1.32 |
-| riesgoso_acciones_arg | actual, sin filtros | +35.6% | 57.5% | -57.3% | 0.62 | +82.2% | 1.32 |
+| moderado_cedears_etf | actual (12m) | +43.5% | 22.6% | -17.6% | 1.93 | +47.7% | 1.65 |
+| moderado_cedears_etf | v0.1 (3m+6m / vol, RSI) | +31.8% | 21.7% | -27.4% | 1.47 | +47.7% | 1.65 |
+| moderado_cedears_etf | 6m+12m / vol | +39.8% | 21.9% | -18.9% | 1.82 | +47.7% | 1.65 |
+| moderado_cedears_etf | actual, top 5 | +58.7% | 19.9% | -13.6% | 2.95 | +73.4% | 2.21 |
+| moderado_cedears_etf | actual, sin filtros | +42.9% | 24.2% | -16.3% | 1.78 | +47.7% | 1.65 |
+| riesgoso_cedears | actual (12m) | +78.8% | 45.1% | -17.6% | 1.75 | +73.4% | 2.21 |
+| riesgoso_cedears | v0.1 (3m+6m / vol, RSI) | +38.9% | 39.2% | -25.8% | 0.99 | +73.4% | 2.21 |
+| riesgoso_cedears | 6m+12m / vol | +60.3% | 34.1% | -15.8% | 1.77 | +73.4% | 2.21 |
+| riesgoso_cedears | actual, top 5 | +73.6% | 44.2% | -15.4% | 1.66 | +73.4% | 2.21 |
+| riesgoso_cedears | actual, sin filtros | +81.8% | 45.4% | -17.6% | 1.8 | +73.4% | 2.21 |
+| riesgoso_acciones_arg | actual (12m) | +32.2% | 63.1% | -56.7% | 0.51 | +81.9% | 1.31 |
+| riesgoso_acciones_arg | v0.1 (3m+6m / vol, RSI) | +15.7% | 51.6% | -65.0% | 0.3 | +81.9% | 1.31 |
+| riesgoso_acciones_arg | 6m+12m / vol | +36.8% | 53.3% | -55.6% | 0.69 | +81.9% | 1.31 |
+| riesgoso_acciones_arg | actual, top 5 | +41.2% | 55.9% | -57.9% | 0.74 | +81.9% | 1.31 |
+| riesgoso_acciones_arg | actual, sin filtros | +34.4% | 57.5% | -57.6% | 0.6 | +81.9% | 1.31 |
 
 ## Estado de fuentes
 
@@ -215,6 +215,6 @@ Paper trading: valor $ 390.902 sobre $ 400.000 aportados (-2.27%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 29 con noticias)
-- alertas: ok (7 altas, 30 medias, 12 bajas)
+- sec_y_noticias: ok (30 balances, 28 con noticias)
+- alertas: ok (10 altas, 32 medias, 12 bajas)
 - bcra_badlar_serie: ok

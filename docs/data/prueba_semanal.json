@@ -99,7 +99,7 @@
      "costo_compra": 129.02,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 21560.0
+     "ultimo_precio": 21550.0
     },
     {
      "ticker": "EEM",
@@ -111,7 +111,7 @@
      "costo_compra": 120.47,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 21170.0
+     "ultimo_precio": 21150.0
     },
     {
      "ticker": "TZXA7",
@@ -153,7 +153,7 @@
      "costo_compra": 175.86,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 28220.0
+     "ultimo_precio": 28180.0
     },
     {
      "ticker": "WMT",
@@ -165,7 +165,7 @@
      "costo_compra": 161.87,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 12220.0
+     "ultimo_precio": 12210.0
     },
     {
      "ticker": "PBR",
@@ -177,7 +177,7 @@
      "costo_compra": 174.61,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 28800.0
+     "ultimo_precio": 28780.0
     },
     {
      "ticker": "T30A7",
@@ -201,7 +201,7 @@
      "costo_compra": 164.87,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 4582.5
+     "ultimo_precio": 4615.0
     },
     {
      "ticker": "YPFD",
@@ -213,7 +213,7 @@
      "costo_compra": 136.39,
      "tir_entrada": null,
      "vencimiento": null,
-     "ultimo_precio": 5685.0
+     "ultimo_precio": 5690.0
     }
    ],
    "liquidez_inicial": 38907.71,
@@ -1002,7 +1002,7 @@
   {
    "fecha": "2026-12-03",
    "hora": "17:00",
-   "valuado": "2026-12-03T17:47-03:00",
+   "valuado": "2026-12-03T19:14-03:00",
    "perfiles": {
     "conservador": {
      "valor": 200880.21,
@@ -1032,8 +1032,8 @@
      ]
     },
     "moderado": {
-     "valor": 204578.9,
-     "rend": 0.02289,
+     "valor": 204549.09,
+     "rend": 0.02275,
      "detalle": [
       {
        "ticker": "T30A7",
@@ -1051,17 +1051,17 @@
       },
       {
        "ticker": "SPY",
-       "precio": 21560.0,
-       "valor_neto": 21425.36,
-       "resultado": 636.34,
-       "var_precio": 0.0436
+       "precio": 21550.0,
+       "valor_neto": 21415.42,
+       "resultado": 626.4,
+       "var_precio": 0.0431
       },
       {
        "ticker": "EEM",
-       "precio": 21170.0,
-       "valor_neto": 21037.79,
-       "resultado": 1627.32,
-       "var_precio": 0.0975
+       "precio": 21150.0,
+       "valor_neto": 21017.92,
+       "resultado": 1607.45,
+       "var_precio": 0.0964
       },
       {
        "ticker": "TZXA7",
@@ -1073,29 +1073,29 @@
      ]
     },
     "riesgoso": {
-     "valor": 200245.69,
-     "rend": 0.00123,
+     "valor": 200379.84,
+     "rend": 0.0019,
      "detalle": [
       {
        "ticker": "XOM",
-       "precio": 28220.0,
-       "valor_neto": 28043.77,
-       "resultado": -292.09,
-       "var_precio": 0.0021
+       "precio": 28180.0,
+       "valor_neto": 28004.02,
+       "resultado": -331.84,
+       "var_precio": 0.0007
       },
       {
        "ticker": "WMT",
-       "precio": 12220.0,
-       "valor_neto": 24287.37,
-       "resultado": -1794.5,
-       "var_precio": -0.0571
+       "precio": 12210.0,
+       "valor_neto": 24267.5,
+       "resultado": -1814.37,
+       "var_precio": -0.0579
       },
       {
        "ticker": "PBR",
-       "precio": 28800.0,
-       "valor_neto": 28620.14,
-       "resultado": 485.53,
-       "var_precio": 0.03
+       "precio": 28780.0,
+       "valor_neto": 28600.27,
+       "resultado": 465.66,
+       "var_precio": 0.0293
       },
       {
        "ticker": "T30A7",
@@ -1106,25 +1106,25 @@
       },
       {
        "ticker": "GGAL",
-       "precio": 4582.5,
-       "valor_neto": 27323.29,
-       "resultado": 758.42,
-       "var_precio": 0.0415
+       "precio": 4615.0,
+       "valor_neto": 27517.08,
+       "resultado": 952.21,
+       "var_precio": 0.0489
       },
       {
        "ticker": "YPFD",
-       "precio": 5685.0,
-       "valor_neto": 22597.99,
-       "resultado": 621.6,
-       "var_precio": 0.0412
+       "precio": 5690.0,
+       "valor_neto": 22617.86,
+       "resultado": 641.47,
+       "var_precio": 0.0421
       }
      ]
     }
    },
    "bench": {
-    "mep": 195091.74,
+    "mep": 196130.02,
     "plazo_fijo": 200896.88,
-    "mep_valor": 1653.5
+    "mep_valor": 1662.3
    }
   }
  ],
