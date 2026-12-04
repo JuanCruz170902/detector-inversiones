@@ -9,7 +9,7 @@
 - Dólar oficial: 1645.0
 - Dólar MEP: 1662.3
 - Dólar CCL: 1750.6
-- Riesgo país (pb): 996.0
+- Riesgo país (pb): 984.0
 - Inflación esperada mensual (%): 1.66
 - Devaluación A3500 último mes (%): 4.53
 
@@ -48,7 +48,7 @@ Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 - Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 996 pb.
+- Riesgo país 984 pb.
 
 Propuesta para $ 200.000:
 
@@ -68,7 +68,7 @@ Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 - Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 996 pb.
+- Riesgo país 984 pb.
 
 Propuesta para $ 200.000:
 
@@ -90,7 +90,7 @@ Busca retorno en renta variable; acepta caídas fuertes.
 - Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 996 pb.
+- Riesgo país 984 pb.
 
 Propuesta para $ 200.000:
 
@@ -121,8 +121,8 @@ Paper trading: valor $ 390.813 sobre $ 400.000 aportados (-2.30%); mismos aporte
 ## Alertas
 
 - [ALTA] NVDA · investigación oficial: Where is Alice Huang amid Nvidia CEO Jensen Huang’s congressional probe? - NewsNation
-- [ALTA] NVDA · investigación oficial: Trump Pushes Congress to End Nvidia Probe as Huang Testifies - Bloomberg.com
-- [ALTA] META · investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg
+- [ALTA] NVDA · investigación oficial: U.S. Congress Expands NVIDIA Probe to Strengthen AI Chip Controls - 조선일보
+- [ALTA] META · investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com
 - [ALTA] AMD · fraude / irregularidades contables: Advanced Micro Devices, Inc. Investigation Continues: Investors May Contact Kirby McInerney LLP, a Securities Fraud Law Firm, If You Lost Money On Your AMD Investments - TMX Newsfile
 - [ALTA] NVDA · investigación oficial: Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos
 - [ALTA] BABA · fraude / irregularidades contables: Alibaba faces a securities-fraud class action alleging it misrepresented export-control risks tied to Megaspeed. - Pluang
@@ -155,9 +155,9 @@ Paper trading: valor $ 390.813 sobre $ 400.000 aportados (-2.30%); mismos aporte
 | PBR (Petrobras - Petroleo Brasileiro Sa) | 2025-06-30 20-F | 16.0% | 19% | – | ventas -14% interanual; último dato en la SEC: 2025-06-30 |
 | TRAN () | –  | – | – | – | – |
 | XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.6 | – |
+- CVX: Stamper Oil & Gas Notes Chevron Spuds Nabba-1X Well Near Petroleum Exploration License 107 (Yahoo Finance, 2026-12-04)
 - CVX: US oil majors move 2027 budgets abroad and back into frontier exploration (Yahoo Finance, 2026-12-04)
-- CVX: CHEVRON SPUDS NABBA-1X WELL ON BLOCK ADJACENT TO STAMPER'S PEL 107 (Yahoo Finance, 2026-12-03)
-- CVX: Sintana Energy eyes 2027 exploration catalysts across Namibia, Uruguay and Angola (Yahoo Finance, 2026-12-03)
+- CVX: Forget Kraft Heinz: Chevron Has More to Lose as Abel Unwinds Buffett’s Stakes (Yahoo Finance, 2026-12-04)
 - PBR: NYSE Remembers Investing Icon Warren Buffett: NYSE Content Update (Yahoo Finance, 2026-12-02)
 - PBR: Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand (Yahoo Finance, 2026-12-01)
 - PBR: Weatherford Expands Subsea Intervention Contract with Petrobras (Yahoo Finance, 2026-12-03)
@@ -215,6 +215,6 @@ Paper trading: valor $ 390.813 sobre $ 400.000 aportados (-2.30%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 29 con noticias)
-- alertas: ok (6 altas, 29 medias, 15 bajas)
+- sec_y_noticias: ok (30 balances, 28 con noticias)
+- alertas: ok (6 altas, 29 medias, 17 bajas)
 - bcra_badlar_serie: ok

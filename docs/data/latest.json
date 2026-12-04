@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T10:29:09+00:00",
+ "generado": "2026-12-04T11:39:17+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -18,8 +18,8 @@
   "data912_cedears": "ok",
   "data912_historia": "ok",
   "data912_usa": "ok",
-  "sec_y_noticias": "ok (30 balances, 29 con noticias)",
-  "alertas": "ok (6 altas, 29 medias, 15 bajas)",
+  "sec_y_noticias": "ok (30 balances, 28 con noticias)",
+  "alertas": "ok (6 altas, 29 medias, 17 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -31,7 +31,7 @@
   "dolar_mep": 1662.3,
   "dolar_ccl": 1750.6,
   "dolar_blue": 1665.0,
-  "riesgo_pais": 996.0,
+  "riesgo_pais": 984.0,
   "bcra_a3500": 1617.5855,
   "bcra_badlar": 23.3125,
   "bcra_inflacion_mensual": 2.2,
@@ -50,7 +50,7 @@
      "Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.",
      "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 996 pb."
+     "Riesgo país 984 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.49,
@@ -464,7 +464,7 @@
      "Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.",
      "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 996 pb."
+     "Riesgo país 984 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.49,
@@ -1055,7 +1055,7 @@
      "Inflación implícita 2.03% mensual vs esperada 1.66%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 1.89% mensual vs 4.53% del último mes → cobertura barata.",
      "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 996 pb."
+     "Riesgo país 984 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.49,
@@ -2442,9 +2442,21 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Can Apple Turn $10,000 Into $11 Million Again?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "1 Stat That Makes Apple Hard to Ignore This December",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22&.tsrc=rss",
      "fecha": "2026-12-04"
     },
     {
@@ -2452,18 +2464,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
      "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
-     "fecha": "2026-12-04"
     }
    ]
   },
@@ -2519,22 +2519,22 @@
      "fecha": "2026-12-04"
     },
     {
+     "titulo": "‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Own Microsoft? Falls This Deep Usually End Within Months",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.trefis.com/stock/msft/articles/631304/own-microsoft-falls-this-deep-usually-end-within-months/2026-12-04?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
      "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-     "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss",
-     "fecha": "2026-12-03"
     }
    ]
   },
@@ -2584,6 +2584,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Palo Alto Up 31% In 6 Days. Too Late?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "3 Canadian AI Stocks To Own In December 2026",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
@@ -2593,18 +2605,6 @@
      "titulo": "1 Stat That Makes Apple Hard to Ignore This December",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
      "fecha": "2026-12-04"
     }
    ]
@@ -2659,6 +2659,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "From Amazon's Early Days to Building Brands in America",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+     "fuente": "Yahoo Finance",
+     "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
@@ -2668,18 +2680,6 @@
      "titulo": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Amazon’s 120 Blue Origin Launches Aim at SpaceX’s Profit Engine. Leo Trails Starlink 400-Plus to 11,000-Plus",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/amazons-120-blue-origin-launches-aim-at-spacexs-profit-engine-leo-trails-starlink-400-plus-to-11000-plus?ref=yahoofinance&tlnk=yf-261204-4jv33wqq&.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
      "fecha": "2026-12-04"
     }
    ]
@@ -2744,27 +2744,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+     "titulo": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
      "fecha": "2026-12-04"
     },
     {
-     "titulo": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
+     "titulo": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
      "fecha": "2026-12-04"
     },
     {
-     "titulo": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+     "titulo": "Nvidia makes a surprising move after brutal 30% stock sell-off",
      "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-makes-surprising-move-brutal-112045024.html?.tsrc=rss",
      "fecha": "2026-12-04"
     },
     {
-     "titulo": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
+     "titulo": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?.tsrc=rss",
      "fecha": "2026-12-04"
     }
    ]
@@ -2894,27 +2894,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Tesla stock flashes a bullish signal investors haven't seen in over a year",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-bullish-signal-111601129.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
      "fuente": "Yahoo Finance",
      "link": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-     "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-     "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "SpaceX is at the center of Wall Street's wildest deal talk",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss",
      "fecha": "2026-12-04"
     }
    ]
@@ -2971,22 +2971,22 @@
      "fecha": "2026-12-03"
     },
     {
+     "titulo": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
      "fecha": "2026-12-04"
-    },
-    {
-     "titulo": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
-     "fecha": "2026-12-03"
     }
    ]
   },
@@ -3247,6 +3247,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "JP Morgan expects sharp divergence across European internet stocks in 2027",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.proactiveinvestors.com/companies/news/1102977/jp-morgan-expects-sharp-divergence-across-european-internet-stocks-in-2027-1102977.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
      "fuente": "Yahoo Finance",
      "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
@@ -3262,12 +3268,6 @@
      "titulo": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/m/6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb/merrill-has-gone-on-a-hiring.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html?.tsrc=rss",
      "fecha": "2026-12-03"
     }
    ]
@@ -3515,27 +3515,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Stamper Oil & Gas Notes Chevron Spuds Nabba-1X Well Near Petroleum Exploration License 107",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/stamper-oil-gas-notes-chevron-110236253.html?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "US oil majors move 2027 budgets abroad and back into frontier exploration",
      "fuente": "Yahoo Finance",
      "link": "http://www.intellinews.com/us-oil-majors-move-2027-budgets-abroad-and-back-into-frontier-exploration-491042/?.tsrc=rss",
      "fecha": "2026-12-04"
     },
     {
+     "titulo": "Forget Kraft Heinz: Chevron Has More to Lose as Abel Unwinds Buffett’s Stakes",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/forget-kraft-heinz-chevron-has-more-to-lose-as-abel-unwinds-buffetts-stakes?ref=yahoofinance&tlnk=yf-261204-3725hm74&.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "CHEVRON SPUDS NABBA-1X WELL ON BLOCK ADJACENT TO STAMPER'S PEL 107",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/chevron-spuds-nabba-1x-well-220900838.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "Sintana Energy eyes 2027 exploration catalysts across Namibia, Uruguay and Angola",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/sintana-energy-eyes-2027-exploration-193547482.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/chevron-cuts-u-shale-spending-182806331.html?.tsrc=rss",
      "fecha": "2026-12-03"
     }
    ]
@@ -3685,6 +3685,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/?.tsrc=rss",
+     "fecha": "2026-12-04"
+    },
+    {
      "titulo": "Why Is Alibaba Stock Falling Despite Its Booming AI Business?",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/03/why-is-alibaba-stock-falling-despite-its-booming-ai-business/?.tsrc=rss",
@@ -3700,12 +3706,6 @@
      "titulo": "Alibaba (BABA) Stock May Be A Bargain On AI Chip Export Scrutiny",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-stock-may-bargain-121430890.html?.tsrc=rss",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss",
      "fecha": "2026-12-03"
     }
    ]
@@ -4224,26 +4224,7 @@
    "alertas": [
     "último dato en la SEC: 2024-12-31"
    ],
-   "noticias": [
-    {
-     "titulo": "El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos - Diario Neuquino",
-     "fuente": "Diario Neuquino",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQk9TengzQlNWLWNGZ3M5N2pUWkhIMFJfaFhtd3l6ZkJXYjlUUzEyTWZwQzdtM3ZZcG9CbnkxZ21OMWNuRFFjWmdRUW44YkJtbEVJTE9oTjQtRXBiTnpMcVJ6R1h2N1JFU2d2NEh2bVFqcl9nMUlJOFVxclE3THRPdk5jTTJvaTVkYXFHTU9HNkxib3U4YXN4dVJ4azBJMG1HaWIxLWQ0YjROX2NsUWw4R0FMTF81MF9VYU5yUWdqU1N3c3BMUHd0LXNlTQ?oc=5",
-     "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "Subieron las acciones en Wall Street y el riesgo país revirtió la caída - Punto Biz",
-     "fuente": "Punto Biz",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWxFaFotVkVFOW5MU0VOTnR3WFRudExxa2xKbEZBQjJkVFE5dlRkWUFfUWI3REsyMkdJclA2T2ltNnVteDV3QVIteVA3QV91WGpLaU9TTF9wREJNM3Nva1JNSFZkcFNCVU9GMUhxRV9SUERRSTJIeHZwaXZ0UW83Zy1HWDRMQldlM3Jvb0IyYmNKdU53VjNMMnNlel9Ecmc?oc=5",
-     "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "El riesgo país se mantiene cerca de los 1.000 puntos y caen las acciones argentinas - qpasó",
-     "fuente": "qpasó",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSG5WLUFLc3hlelpYRGtmMGwxZ2ctbUJFZG5fc1BTUnRMeUFvQUhabkR1MVJoRTFDRXhQTnZad3VDQXNuOW5kLVdOekRwN2tFVVUzbS00WFFYUk5JRDhUOWhMUHlMR2xURG1XRHJxbGdjUDJrWDJfZE53RnFfNHloMkVtMzgxbXFTbHZzd2thSDZBU2RCR3hVVy01cHZrajBEZ1RNV2diaXluS3A2WVZNUnV2TnNYOW8wdk9EOWV0UF9SWUp3Tm9sLWhEZGE1VUNTVnc?oc=5",
-     "fecha": "2026-12-02"
-    }
-   ]
+   "noticias": []
   },
   "SUPV": {
    "ticker": "SUPV",
@@ -4392,10 +4373,10 @@
      "fecha": "2026-12-02"
     },
     {
-     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, declaró: \"Las instituciones no deben esperar a la realidad, y la realidad no debe esperar a la Asamblea Nacional\". - Vietnam.vn",
+     "titulo": "Mensaje del Presidente de la Asamblea Nacional, Tran Thanh Man: Pasemos inmediatamente de la revisión a la solución de los obstáculos legales. - Vietnam.vn",
      "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVTVMMXJFM245OTRuSFFoaV9VYjFSZ29nR3BrczYta0dEY3o1MWhoR3V3cG9keHd2Q09TdEVMbHBwRmFySnNFVjQ5dzd3czhRUU5XYzItOWs4enk1ZDZGdTFUbVgzV3YtQ2E3UndsZTh2dlZ4V0syd2ZFekM5LWpUOXB4MmVhMFpqZzE1aFg4eE82NjByTm1OdmIya3BDeTM1bjJLTmFycE1XenhVSms4M2c4aUNhSTJqNFFFYWF3?oc=5",
-     "fecha": "2026-12-02"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFpFdmxJWTQtdE5vWHd4ZzdsRTBmYTNEbEw5Y3dxcDF3cXJhT2JhbGQ2djFhQ3Rfa3RqeWxCV19tM3BJY0lrcGcyaHVCV3IzNEtnYTVYUEtyampJY242UkdGZW5KamdhZlRBenNGVU9rZjhOXzNBb1B4SmpkRDA4WGdDS1dDVDJGYVJraXc0TThJTUFKakI5a3pzVzNlZV9pZHVWYTJRU2pjVzNlLWhya1pGMlpRbUJXV0N4dkdPQWQySXVGcUd1TVRIYnE?oc=5",
+     "fecha": "2026-12-03"
     }
    ]
   },
@@ -4437,32 +4418,32 @@
    "vista_desde": "2026-12-04T05:56-03:00"
   },
   {
-   "id": "9b9f557e9777",
+   "id": "c041d331ee85",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Trump Pushes Congress to End Nvidia Probe as Huang Testifies - Bloomberg.com",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWk5WUQxRlczbmcxcU1rLUNDcEdlSDE0aHBhT0FIR3RmLVU0Zk1MYUZjTnl0MFF1dy1uRVpObXhkdnlpUDhyZTdCeEs5TVF0OUN3TUNjOVJDSVFLUHN0YWJDek5tYm41T05ZM05wYjd6SGJNYjJ3c0p4YURTcVNzMUphX0syMW9aNk9iaVhTTTJMdlU1SGRNRGYyZklqUEp3a2FDTjVmRThaYVhvREY2MnByTQ?oc=5",
+   "texto": "investigación oficial: U.S. Congress Expands NVIDIA Probe to Strengthen AI Chip Controls - 조선일보",
+   "fuente": "조선일보",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzc5MUxmdU5wNWtqcTNMM1Y0OWN6WHY3TTRpak55S2pwNzdtUkxvdXUtNnJhOXFlOEt3UTNsdXZVYXlzelFpWjJvYTlMR3ZLczh5U0h2dUR6cTNNM0h3cUlBZUNMbFY0SVh1MjdRTXdGRXpwOXlJQ21DQnNlLXNEemFFQWpKeG1I?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T07:29-03:00"
+   "vista_desde": "2026-12-04T08:39-03:00"
   },
   {
-   "id": "d451eecb32d1",
+   "id": "79cfdc24a3c5",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "META",
-   "texto": "investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg",
-   "fuente": "Bloomberg",
+   "texto": "investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com",
+   "fuente": "Bloomberg.com",
    "fecha": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEY2TnpWU0ktc2NDcmkxa2ZmQS1fYXVZMzloWDZjUTJXenYweXVxWDBfVWs5dTRGdDN3dVdnODlrSVhHQzBlVngyUXQyRHdxVUt5bHVYaDV6dDNNdUxwZ1RBS01oT2sxbUZLVWVCTjNXZkpBTnJRYjNidFRxaEppdDU1b0E0alFmcmdmMWtmRV85dU9La28xWktnWWhOczRZcE5KMVBpejNIUEdxeHlz?oc=5",
    "afecta": [
     "META"
    ],
-   "vista_desde": "2026-12-04T05:56-03:00"
+   "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
    "id": "b04a685699ca",
@@ -4939,18 +4920,46 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "3039eab2369c",
+   "id": "140b64c538a1",
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "NVDA",
-   "texto": "caída fuerte de precio: Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+   "texto": "caída fuerte de precio: Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
    "fuente": "Yahoo Finance",
    "fecha": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T07:29-03:00"
+   "vista_desde": "2026-12-04T08:39-03:00"
+  },
+  {
+   "id": "697235dc1284",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "NVDA",
+   "texto": "caída fuerte de precio: Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T08:39-03:00"
+  },
+  {
+   "id": "a61a7d908556",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "caída fuerte de precio: Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-04T08:39-03:00"
   },
   {
    "id": "c560e1012cf4",

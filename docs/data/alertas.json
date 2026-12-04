@@ -142,7 +142,11 @@
   "d451eecb32d1": "2026-12-04T05:56-03:00",
   "3039eab2369c": "2026-12-04T07:29-03:00",
   "9b9f557e9777": "2026-12-04T07:29-03:00",
-  "c560e1012cf4": "2026-12-04T07:29-03:00"
+  "c560e1012cf4": "2026-12-04T07:29-03:00",
+  "140b64c538a1": "2026-12-04T08:39-03:00",
+  "697235dc1284": "2026-12-04T08:39-03:00",
+  "c041d331ee85": "2026-12-04T08:39-03:00",
+  "a61a7d908556": "2026-12-04T08:39-03:00"
  },
  "actuales": [
   {
@@ -160,32 +164,32 @@
    "vista_desde": "2026-12-04T05:56-03:00"
   },
   {
-   "id": "9b9f557e9777",
+   "id": "c041d331ee85",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Trump Pushes Congress to End Nvidia Probe as Huang Testifies - Bloomberg.com",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWk5WUQxRlczbmcxcU1rLUNDcEdlSDE0aHBhT0FIR3RmLVU0Zk1MYUZjTnl0MFF1dy1uRVpObXhkdnlpUDhyZTdCeEs5TVF0OUN3TUNjOVJDSVFLUHN0YWJDek5tYm41T05ZM05wYjd6SGJNYjJ3c0p4YURTcVNzMUphX0syMW9aNk9iaVhTTTJMdlU1SGRNRGYyZklqUEp3a2FDTjVmRThaYVhvREY2MnByTQ?oc=5",
+   "texto": "investigación oficial: U.S. Congress Expands NVIDIA Probe to Strengthen AI Chip Controls - 조선일보",
+   "fuente": "조선일보",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzc5MUxmdU5wNWtqcTNMM1Y0OWN6WHY3TTRpak55S2pwNzdtUkxvdXUtNnJhOXFlOEt3UTNsdXZVYXlzelFpWjJvYTlMR3ZLczh5U0h2dUR6cTNNM0h3cUlBZUNMbFY0SVh1MjdRTXdGRXpwOXlJQ21DQnNlLXNEemFFQWpKeG1I?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T07:29-03:00"
+   "vista_desde": "2026-12-04T08:39-03:00"
   },
   {
-   "id": "d451eecb32d1",
+   "id": "79cfdc24a3c5",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "META",
-   "texto": "investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg",
-   "fuente": "Bloomberg",
+   "texto": "investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com",
+   "fuente": "Bloomberg.com",
    "fecha": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVEY2TnpWU0ktc2NDcmkxa2ZmQS1fYXVZMzloWDZjUTJXenYweXVxWDBfVWs5dTRGdDN3dVdnODlrSVhHQzBlVngyUXQyRHdxVUt5bHVYaDV6dDNNdUxwZ1RBS01oT2sxbUZLVWVCTjNXZkpBTnJRYjNidFRxaEppdDU1b0E0alFmcmdmMWtmRV85dU9La28xWktnWWhOczRZcE5KMVBpejNIUEdxeHlz?oc=5",
    "afecta": [
     "META"
    ],
-   "vista_desde": "2026-12-04T05:56-03:00"
+   "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
    "id": "b04a685699ca",
@@ -662,18 +666,46 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "3039eab2369c",
+   "id": "140b64c538a1",
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "NVDA",
-   "texto": "caída fuerte de precio: Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+   "texto": "caída fuerte de precio: Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
    "fuente": "Yahoo Finance",
    "fecha": "2026-12-04",
-   "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T07:29-03:00"
+   "vista_desde": "2026-12-04T08:39-03:00"
+  },
+  {
+   "id": "697235dc1284",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "NVDA",
+   "texto": "caída fuerte de precio: Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T08:39-03:00"
+  },
+  {
+   "id": "a61a7d908556",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "caída fuerte de precio: Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-04T08:39-03:00"
   },
   {
    "id": "c560e1012cf4",
@@ -872,5 +904,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-04T07:29-03:00"
+ "actualizado": "2026-12-04T08:39-03:00"
 }
