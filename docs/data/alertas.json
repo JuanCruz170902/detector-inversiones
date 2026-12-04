@@ -139,7 +139,10 @@
   "da266b26cf23": "2026-12-04T05:56-03:00",
   "a7d118dcb3ac": "2026-12-04T05:56-03:00",
   "293acc6c6a4c": "2026-12-04T05:56-03:00",
-  "d451eecb32d1": "2026-12-04T05:56-03:00"
+  "d451eecb32d1": "2026-12-04T05:56-03:00",
+  "3039eab2369c": "2026-12-04T07:29-03:00",
+  "9b9f557e9777": "2026-12-04T07:29-03:00",
+  "c560e1012cf4": "2026-12-04T07:29-03:00"
  },
  "actuales": [
   {
@@ -157,18 +160,18 @@
    "vista_desde": "2026-12-04T05:56-03:00"
   },
   {
-   "id": "293acc6c6a4c",
+   "id": "9b9f557e9777",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe - Al Jazeera",
-   "fuente": "Al Jazeera",
+   "texto": "investigación oficial: Trump Pushes Congress to End Nvidia Probe as Huang Testifies - Bloomberg.com",
+   "fuente": "Bloomberg.com",
    "fecha": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdEl6Mm1fbHM0S3dzc0UwbWIycC1SUUpkN1M0VHJNcXlYci1JTjlWYVQtUzBHOWc3UW9MQjRtVktkNTNsaUVxSTJUcmZxQXl1ZThQdmp6TkE5TmlGU044UHVaVWpYOUlLNk9EZmM0WVNZTFJUeW1fcFU5RWJCQ3YzdTFkb01WR2NRcXQ1QWFtLWZlN3VFdlpGYTNFa2gtbm95MENlNFJwNjRQUXd5NTZCNXVOamtpMmpLZ1VvOGZvVV95d9IBxwFBVV95cUxNQm5RSE43OTdRdFJ1VU5KQTVvalo5azRvWUlLSG9qcFhHaDVuNG9qX1VJX1k4OWhJNEVTU0trbkFVbDZKYTl3UHlNQkd0UmhRYk12NG5PLVdpYmxSQTBLd0p6MF9lOXFPUjg4bERrRWwtT3lXdkZxcjZXeTRwMDIwZ0FNRTJwUlkzeXFOZVpIRnN1NHRWd0ZRMWhGdVBkRkNpRU1yZEZkNHVqZFFDQnZQcUVuVDdKTEdPNXk4Z1UyWkVTSVpnMjlv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWk5WUQxRlczbmcxcU1rLUNDcEdlSDE0aHBhT0FIR3RmLVU0Zk1MYUZjTnl0MFF1dy1uRVpObXhkdnlpUDhyZTdCeEs5TVF0OUN3TUNjOVJDSVFLUHN0YWJDek5tYm41T05ZM05wYjd6SGJNYjJ3c0p4YURTcVNzMUphX0syMW9aNk9iaVhTTTJMdlU1SGRNRGYyZklqUEp3a2FDTjVmRThaYVhvREY2MnByTQ?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T05:56-03:00"
+   "vista_desde": "2026-12-04T07:29-03:00"
   },
   {
    "id": "d451eecb32d1",
@@ -213,18 +216,18 @@
    "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
-   "id": "d681841eb721",
+   "id": "d7a87b75026b",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "BABA",
-   "texto": "investigación oficial: Megaspeed's $13.3-bn AI trail: China links, Alibaba deals, Nvidia chips and a widening US probe - The Times of India",
-   "fuente": "The Times of India",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdVpkSVNPME4zR0xkLVByQmpZV0tCMzhfd2hBY0Z0S29zdzctUFFBWmxHRVlNZFRKdUZEZDN3Uk11LVptWTlCb1RQY0t0U0lyLUFsTmstUlpxZ1ZONVdObG1zNmhycmhvcTFTT2pWdmFWTHpPQURmczJQQ2N4TUFDSDJtTW10YjhWY3g1a1VjTG9rTkUxbWF4MHNwSlprdFZiZ2lkc2xMNmRCandhRlFsc3pmN2xkM2lramluZFJZYTV1RUhoV2N4WTVTZWRuVkFWU2N2dHJIdENYZVpmTUYxd1NFV01JdDBfUE1OR3F1aHUweDlZaHJMeU1tSGpqUHl0RnfSAYcCQVVfeXFMT3VGamJEdkFNSHRKQ055M0JfdHpHOUJKNGF4ODUtaW1Xd193azJJYU04MWQyX1FBcXhVVmdpWEdjajlIbUpIbURBV25QVDR3S0RTaEFwRWhfaHFxaWlwZmQzOENXVi1weUxZQVJQUk1fOEROT1dCaS0teVRTMkxra3RmaTg4cnUyOHdQS05PdjlrVnVzaHVUSzZHZzBVNmJKaHpnYkpUUkN2Uk41NW5NaTZyTGxLbEVxLWlJWkRQb1hSLWw3enkwRVhtQU1jV0lZSXJWcndaMjdHLUcxRERucUlTdkdLRFRrazdvYTkwcmlMSE9HdF9QQjZxY0JNUVlPS1JHX3B1MzA?oc=5",
+   "texto": "fraude / irregularidades contables: Alibaba faces a securities-fraud class action alleging it misrepresented export-control risks tied to Megaspeed. - Pluang",
+   "fuente": "Pluang",
+   "fecha": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uNVB2Y0VOZWZxN3JTaHdWSkh1U3FZTmpGVi1hQl9nRUFfay14eE9rNXh2TnNHRWhXZXRaSTdtUUVPbHF0U0cyLVVzeUZNLV9HZ1RVeEU1Z1g2ak8zUkg4VEZIVDVuSVFmLVNSS1ZJLVZhek43TkprNnRFLUJ0ek0?oc=5",
    "afecta": [
     "BABA"
    ],
-   "vista_desde": "2026-12-01T09:02-03:00"
+   "vista_desde": "2026-12-02T08:47-03:00"
   },
   {
    "id": "f400a1808113",
@@ -279,6 +282,20 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-03T19:14-03:00"
+  },
+  {
+   "id": "fcd03ac99381",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Quinn Emanuel secures pro hac vice admission for OpenAI counsel in Apple lawsuit - ETLegalWorld",
+   "fuente": "ETLegalWorld",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaUxqYm1IYkJ0NWFiaW9LQ215d241NUZkOFNwQUVVaTdaOURzaG5maUpyTXNjQnNHYmtIZzBpYWJrRndmZWlBUEpKYmZqOVNzbjBNSk1QZFd1S2NqTGFtU3U1b3hWWkdpNzJFeThRRmtVa0JxbV9feTZSY2ROQkNKYl9pRTc2TmhqS3RBc1l4VkxHRkhkUGxMWTdEMnpINkxhd3hfYXIzUngxT0R0YkVEWkZRVWdIZm4xR25DdmhLRFRmeG5xS1lPNHhjUGwyVnk1eVhPbnFfSU16MjJmbmFxMUcxd3ZHWXPSAewBQVVfeXFMUFlod3NhZEhla0VHN0tWSXM0WWdIZUYwcklIbjU1SVhfQzg5QVVyZzJxOFhxVF9nSUlFSjVIVVdMS1Y2am9Vek1VZG9hQnF6WUFDMWhiaUZaam1mMnVRNV85emtFNG5oek12WjNJcG5GQTNHRDV3M3N0U3pRYkhmWUJtdHVSajlLaWVtV0hSUU1RdUxiS2NRdUk1NUpHNkttN2VZOUlra1E5N2RPdHBxV0VUcTFFSThwMExBM0FuTFpSeENXZkdMclZGQWFFUU5CVi1EOWdkRDFaM3U0UmhvTDRxTnR4U0hDTlRmU0I?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-03T17:47-03:00"
   },
   {
    "id": "3bc1e99403ff",
@@ -363,20 +380,6 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-02T10:14-03:00"
-  },
-  {
-   "id": "5819baaf585f",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple and OpenAI continue to publicly battle in court as the California-based tech company amends lawsuit - MoneyWise.com",
-   "fuente": "MoneyWise.com",
-   "fecha": "2026-12-02",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmlMZE5na2J5d1ZQYlFzakROSFYxVHAyRjVoeUpXY0llRUUzamNrZi1SN1hkMTFmVVBaalBpdlVrZHVYdjUzaUVNZl8zMHgtbFJ1MU9xbFY5czNRUlVBSncxVlVaTlEwTUtpWnAzS3h6X0RuWUdpQ3ZDbWVxZzNEbUJ3ODNtMlE?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
    "id": "251b2d27c208",
@@ -489,6 +492,20 @@
     "AMZN"
    ],
    "vista_desde": "2026-12-01T13:06-03:00"
+  },
+  {
+   "id": "3ba3b917f1be",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "demandas: Judge weighs arguments over lawsuit against Walmart in Crocker family abuse case - WTOC",
+   "fuente": "WTOC",
+   "fecha": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEUwTkgtZ3BjcjhNV0tNbXNObXNzVnZJN3FVUEJZZndZeGZhRmUtbWdIelNfZzF0VmNROEtudmdoU2xSaTY2RTRmZTFTam1IMTk1aUhkR0ZaSFg3TVgzOFRmVEN3aDhnSVdadzBtNmZyRTZnUjJqeUN5eU5IeEdjUjR6Q0g4ZEctVXJRX1ZoU2ZjUU1vdW1YQldkNW1xdkl5dHRpVUJCU09iQ1VBZFVn0gHDAUFVX3lxTE9jdHI2bjBxZnJfQ1RfVmNUa1p6Q1VtQ1VSOHhNLWw5MWVCSkpWaEJuLTBQUXUzazFIME1MQklkaUNOWDdvMVhWVHh2RDdOdlJvUFYxTUY2bzhrcjF2U3o5Q0FKWXRPR3NOZkNrajB6bjd2bGd0dUpHRWtwNE9xNXE5cXlfMHpYYzVjSG96azJqZUMyRlY5UWdQSDFnWTVxQ190VHJwMTZveGJFd2lxWlpXUGgwdWZKU0paM09hMlVkN0JBaw?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-02T08:47-03:00"
   },
   {
    "id": "39b51afa2ae1",
@@ -643,6 +660,34 @@
     "YPFD"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "3039eab2369c",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "NVDA",
+   "texto": "caída fuerte de precio: Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T07:29-03:00"
+  },
+  {
+   "id": "c560e1012cf4",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "caída fuerte de precio: NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-04T07:29-03:00"
   },
   {
    "id": "e2605069df9c",
@@ -827,5 +872,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-04T05:56-03:00"
+ "actualizado": "2026-12-04T07:29-03:00"
 }
