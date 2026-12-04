@@ -146,9 +146,30 @@
   "140b64c538a1": "2026-12-04T08:39-03:00",
   "697235dc1284": "2026-12-04T08:39-03:00",
   "c041d331ee85": "2026-12-04T08:39-03:00",
-  "a61a7d908556": "2026-12-04T08:39-03:00"
+  "a61a7d908556": "2026-12-04T08:39-03:00",
+  "6ab645f57316": "2026-12-04T10:28-03:00",
+  "80ef61358679": "2026-12-04T10:28-03:00",
+  "7f0dcb3088cd": "2026-12-04T10:28-03:00",
+  "5d24853bd6e9": "2026-12-04T10:28-03:00",
+  "4da6135ee0d2": "2026-12-04T10:28-03:00",
+  "9b5de81e72d4": "2026-12-04T10:28-03:00",
+  "5c003c5349f7": "2026-12-04T10:28-03:00"
  },
  "actuales": [
+  {
+   "id": "5d24853bd6e9",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: What a Threatened DOJ Probe of Jensen Huang Could Mean for Nvidia Stock - 24/7 Wall St.",
+   "fuente": "24/7 Wall St.",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzJqWGZqTTFqUVA1RGQ3SlloS0tibnhJcF9xRnlGQW81R0NHSkI0dDJHdXR1SWlEY3NwS3BOVHc3U2tHTjlEVjVKVVVIR3RhSGxOZkdLejdycWctTDcwbTBRTDFJOG4xb2ZoM0ZQWUVvbVM4cFlvQmx0enBHMVhkWEVxTWppbF9YOTdTbVA2R2xSRXpXRDhUWmpqQVFJZmNfNzJqOVhwYkxTdVFwT2gtTUhUWlNLdw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
+  },
   {
    "id": "a7d118dcb3ac",
    "tipo": "noticia",
@@ -162,20 +183,6 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-04T05:56-03:00"
-  },
-  {
-   "id": "c041d331ee85",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: U.S. Congress Expands NVIDIA Probe to Strengthen AI Chip Controls - 조선일보",
-   "fuente": "조선일보",
-   "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzc5MUxmdU5wNWtqcTNMM1Y0OWN6WHY3TTRpak55S2pwNzdtUkxvdXUtNnJhOXFlOEt3UTNsdXZVYXlzelFpWjJvYTlMR3ZLczh5U0h2dUR6cTNNM0h3cUlBZUNMbFY0SVh1MjdRTXdGRXpwOXlJQ21DQnNlLXNEemFFQWpKeG1I?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-04T08:39-03:00"
   },
   {
    "id": "79cfdc24a3c5",
@@ -232,6 +239,48 @@
     "BABA"
    ],
    "vista_desde": "2026-12-02T08:47-03:00"
+  },
+  {
+   "id": "4da6135ee0d2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "rebaja de analistas: Coca-Cola downgraded by Deutsche Bank with a new price target - Quantisnow",
+   "fuente": "Quantisnow",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFdieC0wMmVwUElrZllBR1pVRzhmZFFQaGdyR3dpTG5oVmdiRTRLbnloaXZRNC1hR0FVZEdQbGZnU3FuSm1pYzdvdVFaTFdKV3NTdS1DVFdkMmRtN1lCOE9STldiUmhXcUNCS1BKenMyOFhOcml1c3p3NWdsUHRTY28wV2hfenlvRjJFQjBkNzFESHpXcVEwcElyX1FTZzRjb2RYQXdFaw?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
+  },
+  {
+   "id": "9b5de81e72d4",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "rebaja de analistas: Coca-Cola European Partners downgraded by Citigroup - Quantisnow",
+   "fuente": "Quantisnow",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVd0bnBDcmQ4dkhQMWttVTNXN0dVUzJSaGxtOUplVG55UWVXYkhBVmVTNlFoTHEwV3pyYWxhQ1ZoUmlwa0s2MVhDSnRXVkpTRG4wN2Q2NERHbnI2ajFxRWNVRUszMWZqZFljc1o4MjFYaWZweWhld2hUMGk0SndwZDdJS2pIbUthZXc3V1dRS3ZjMEIt?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
+  },
+  {
+   "id": "5c003c5349f7",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "aranceles / sanciones: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
   },
   {
    "id": "f400a1808113",
@@ -316,20 +365,6 @@
    "vista_desde": "2026-12-04T05:56-03:00"
   },
   {
-   "id": "da266b26cf23",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "regulación / multas: Role Reversal: New Jersey AG Uses Antitrust Law to Challenge Amazon’s Response to Driver Organizing - The National Law Review",
-   "fuente": "The National Law Review",
-   "fecha": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSDl5Qkhhb2x5djhOWGRmbVdhYUFMTlRrRUNLa295UE9fNkRiOHhfTFQ3eFRBcUdaaEFXYzkwZkltNTJaQXpYUXY3Yk5mUWxyWFRXUFNjZWY2Y180Wm1Vd0lYS20wZ1lCbVRkaVJ1Z3NYLTZEc0ZKNHdtM1ZMY25UTnhYRXlRRUQzSGJfekpmcFM0TlBReTlmdGdXYktVNHdzT2s5QVhGTVI4QTV5TV9RUWJFNkItZ0400gG4AUFVX3lxTE5IOXlCSGFvbHl2OE5YZGZtV2FhQUxOVGtFQ0trb3lQT182RGI4eF9MVDd4VEFxR1poQVdjOTBmSW01MlpBelhRdjdiTmZRbHJYVFdQU2NlZjZjXzRabVV3SVhLbTBnWUJtVGRpUnVnc1gtNkRzRko0d20zVkxjblROeFhFeVFFRDNIYl96SmZwUzROUFF5OWZ0Z1diS1U0d3NPazlBWEZNUjhBNXlNX1FRYkU2Qi1nTjQ?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-04T05:56-03:00"
-  },
-  {
    "id": "fc1a2000800b",
    "tipo": "noticia",
    "nivel": "media",
@@ -386,6 +421,20 @@
    "vista_desde": "2026-12-02T10:14-03:00"
   },
   {
+   "id": "6ab645f57316",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple AirTag Stalking Lawyers to Seek Leadership Positions in Recently Formed MDL - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWFxWGowa09RTl9oVU1WZ0JVV0JoSDV6TjFVVVgxelpIVGVnNHJ3aWVXNV9EWEJaczdMXzBPOFdHRklIWlg2TW10b08zbmtjMk9NX095MnlJZERXbUN0SmF5OHFhMDRWQkhlVVpPUmdLQl9ORmVVaF85MUFUeXAyUXB6TExSdGhWTnptTHM4dXpwMmNwX1NUaVRwUWpHS3B4cVVwaUQtYWNMdw?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
+  },
+  {
    "id": "251b2d27c208",
    "tipo": "noticia",
    "nivel": "media",
@@ -400,18 +449,32 @@
    "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
-   "id": "472eb0dd83f1",
+   "id": "03cd2cac6c49",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "demandas: ROSEN, NATIONALLY REGARDED INVESTOR COUNSEL, Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - AMD - TMX Newsfile",
-   "fuente": "TMX Newsfile",
+   "sujeto": "AMZN",
+   "texto": "demandas: Heated Insoles Burn Lawsuit Claims Amazon Sold Defective Lithium-Ion Battery-Powered Foot Warmers - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
    "fecha": "2026-12-02",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPV3RjVFBiU3U0R3FwcGNMQ1Y2ZDZxZWVjZGl3M1pWekRvTFJDLWZiNi1pcEpMMkZhMkZ6cVQ4a01CZnR4TmlRNDVIbnlpWkU2eXlkOUdLdEhzcjFyaldqdWhwNlFMUjZwV294enFxQkk2N3cwckhILWw1UmN3dTIzajdBMlpHcjZ6NUNEcEt0angzaExQUGMyaXJ4aXRXMW5LUEdSSVhIcGVBdTlKUTh3Z0U4NGNUWFMySmItbzVuRmlpaGN2V3E3bjQ3R0Iyby13Ylp5eVllcGVpMzFHWm5vMV9jdzdSM0JaME1BREVaMUFWY0dCSTFHbUhfTjlTM1R2WW00V1JGS1BzcVJNRXdGSUw4bF9rOVJrNFJ2d1hLQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaFhwUEMxaGNCNDFEbEdmcjRRWTd1TUNCZ0F6S3ZOcS1ObmVsTnQ5eHdwbnNPSjA1SURreWlaaXVMN0ZPXzE1RTMyNHdEYUk3ckxwYUpCOGdxWHpTRWJBQ181V2tXOG40X0phNWNTMXFLSjBnZkhJNmdHcGtrVUVzNFBMMnNmSV9EMmxTUG5YeWxhSlN4MHJ4cDFBWlNuZVBtaURiZGxNcVVwNDlGYnN0Tnp1OTA5OXBXZFFlZHFIa25ILUFjbVh3?oc=5",
    "afecta": [
-    "AMD"
+    "AMZN"
    ],
    "vista_desde": "2026-12-03T12:52-03:00"
+  },
+  {
+   "id": "80ef61358679",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "regulación / multas: Amazon E-Book Antitrust Class Certification Recommended - openclassactions.com",
+   "fuente": "openclassactions.com",
+   "fecha": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQm9KdmlmdUFLLTFKd2ZISV9ybUNlMUFZVTBjV2tTclJfUTIxR29wSUN6UDlWNDFwaDM4TXFyYUlOLW5Cc3E4YTRuTzFoaFlzalNJMXYwSFVuNmRSMmNYeldhbWJ0SFNvSmUzd3NxaHIwZHZLUnl5WVUyMnhLbVNYV2MtbUY1bVp1Q0JRUzFlMzZZMEREMXZSLVRiUQ?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
   },
   {
    "id": "0cf6b502048b",
@@ -456,20 +519,6 @@
    "vista_desde": "2026-12-03T12:52-03:00"
   },
   {
-   "id": "6e9ce413dd48",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple’s OpenAI Lawsuit Now Cites 481 Trade Secrets - shattered.io",
-   "fuente": "shattered.io",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm0tb3ZkODlKY2ViX0F5Zm11OGN6N19ZS0J0cU0yMDZRZUNMTEtuQThUZTExS25fVkJzYWplclZZbFV2SkZFOFZMX25ST3p3ai1KWDBnMWM2emlkdkRiWTJsYi14TkQ4bm1mTDVJakZ3T2xzRnVIMDJ4Z1JOaDV4MA?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-01T13:06-03:00"
-  },
-  {
    "id": "ea2613f3ca8c",
    "tipo": "noticia",
    "nivel": "media",
@@ -482,20 +531,6 @@
     "AMZN"
    ],
    "vista_desde": "2026-12-02T08:47-03:00"
-  },
-  {
-   "id": "7854a1782e1e",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Electric Heating Pad Lawsuit Alleges Amazon Sold Defective Product That Caused Third-Degree Burns - AboutLawsuits.com",
-   "fuente": "AboutLawsuits.com",
-   "fecha": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tXb2lMRGdrZUxTb0I3TkdESHJlVXprcGRpcWRSVEpTSXpCOHU3ZTE5aTBOSl9xUGxUeFJGQWlURW5rX3BGblE3UVA5ZW1MSkZEbnE1N0JRZGVWeFlmT3NSOGw3LXF4UHM1clRVYzMxMEx4RWo2MWgwM0sybVNxcG9pQVdLc0l1UWpGVVdGaW9zalZRVjc4cFNleno2RHBpWU5tVE5R?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-01T13:06-03:00"
   },
   {
    "id": "3ba3b917f1be",
@@ -666,6 +701,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "7f0dcb3088cd",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "NVDA",
+   "texto": "caída fuerte de precio: Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-04",
+   "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T10:28-03:00"
+  },
+  {
    "id": "140b64c538a1",
    "tipo": "noticia",
    "nivel": "baja",
@@ -674,20 +723,6 @@
    "fuente": "Yahoo Finance",
    "fecha": "2026-12-04",
    "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-04T08:39-03:00"
-  },
-  {
-   "id": "697235dc1284",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "NVDA",
-   "texto": "caída fuerte de precio: Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-04",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
    "afecta": [
     "NVDA"
    ],
@@ -904,5 +939,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-04T08:39-03:00"
+ "actualizado": "2026-12-04T10:28-03:00"
 }
