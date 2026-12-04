@@ -1,7 +1,27 @@
 {
- "actualizado": "2026-12-02T10:15-03:00",
+ "actualizado": "2026-12-04T10:30-03:00",
  "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
  "informes": [
+  {
+   "fecha": "2026-12-04",
+   "tipo": "Informes",
+   "titulo": "Argentina Weekly",
+   "autor": "Research Grupo IEB",
+   "resumen": "Bajo el título 'Reforzando la imagen', retoma la divergencia entre la percepción del mercado (riesgo país y precios de activos argentinos) y la fortaleza de la macro. La encuesta Atlas Intel-Bloomberg de noviembre muestra una mejora en la imagen positiva del presidente y una baja en la negativa, lo que para IEB refuerza la idea de un oficialismo muy competitivo de cara a 2027.",
+   "pdf": "AW041226_compressed.pdf",
+   "vistas": [
+    {
+     "activo": "Bonos soberanos",
+     "sesgo": "alcista",
+     "texto": "Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis"
+    },
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "alcista",
+     "texto": "Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027"
+    }
+   ]
+  },
   {
    "fecha": "2026-11-30",
    "tipo": "Informes",
