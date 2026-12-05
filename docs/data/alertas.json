@@ -169,9 +169,59 @@
   "d2bf18a04d8a": "2026-12-04T18:29-03:00",
   "903f52b88390": "2026-12-04T18:29-03:00",
   "b23ce19a6a2f": "2026-12-04T18:29-03:00",
-  "8622f4958aba": "2026-12-04T18:29-03:00"
+  "8622f4958aba": "2026-12-04T18:29-03:00",
+  "3d785d7ef7d8": "2026-12-04T23:42-03:00",
+  "248eb0014ab5": "2026-12-04T23:42-03:00",
+  "e0c5bd40351d": "2026-12-04T23:42-03:00",
+  "f1391655e56c": "2026-12-04T23:42-03:00",
+  "e8a31369c54d": "2026-12-04T23:42-03:00",
+  "0c5c209e0250": "2026-12-04T23:42-03:00",
+  "03161fec07bd": "2026-12-04T23:42-03:00",
+  "656ffcf449b9": "2026-12-04T23:42-03:00"
  },
  "actuales": [
+  {
+   "id": "3d785d7ef7d8",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-05",
+   "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T23:42-03:00"
+  },
+  {
+   "id": "f1391655e56c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: In new SEC filing, Nvidia faults its own bosses as Huang probe continues - TechCrunch",
+   "fuente": "TechCrunch",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjZ3WVkwMndSWVhlX2c0MUd1ZVdrdkdvQl9VZVF0Rkc1MjFoSHpaRGhBZ0tDSDNoeUdadTZQaHJfWjJ4X2NIcTB3VjRIM3FkY0ZqSm9Qa0dzY2h4R0UwWFJlM2l6TWVUcUNFbW5kUFpCM3pOeDVqdmZpNWlQb3Nydll0RThjcVR6aUd2ekhFc3NKRzdGQ2dEeDE0elhYRnBwMEtfdXFHdzlvdw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T23:42-03:00"
+  },
+  {
+   "id": "0c5c209e0250",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Budd says lawmakers need to continue probe into Nvidia, Huang — and what Trump administration knew - WRAL",
+   "fuente": "WRAL",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOElwMV93UHNsUEtOUVduVTJLOVdDYTBuNFJsWkxiTWRGQVpUdnkya2ZuSlJWS3ZoX29uWjhoSVF4M3ZtTDMzQWcwczVPdVMtZkFTaWdwQWdER2wzUTF4OGNSX092XzlrbjdaQzhxanlMVWYxcXJkMFlPS2lVcXJKQU94d3FQRHZtV3ZLMXcxM1AtVU5lN3BvRzZMWG0xejltWFBjaWcxU2xaUFotWnc?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T23:42-03:00"
+  },
   {
    "id": "7102ebaaf71d",
    "tipo": "noticia",
@@ -187,32 +237,46 @@
    "vista_desde": "2026-12-04T18:29-03:00"
   },
   {
-   "id": "630ae6f5ac58",
+   "id": "248eb0014ab5",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Trump pushes Congress to end Nvidia probe after bipartisan Senate grilling - MS NOW",
-   "fuente": "MS NOW",
+   "texto": "investigación oficial: Nvidia says ‘senior management failed’ to report relationships, internal probe is ongoing - NBC News",
+   "fuente": "NBC News",
    "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzRNNHZzcnNqc2pzV1dxVmVWMnRIblA2ZVJhVWdodkVTMWdhMkx1NjQtbVJrVE84czhZX1QwSVNyNVRKMGZnNVZJYi1taldyTGFWMS1HTDFhM3RtUnJxMnY2M3dTZk9lTjJPUzVTTkowdS1lTTJFVmxJQ1hFWl92TE5ud25JR2F5aDlyQXBSN3B5b1M2cWdKV29GUS1FUkNLRnpWWHNlSXdIaDNhT2tYVG5xUUhadm5PSjBLeXBVQjBXaEk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ01DQXNlczJZZVNlM0JIeTNSZlAzRWItY1N3M2lLY3pGTFlrTThoYjg1UHAtQlhYZk9PN2pLNXdGb3ZaaElmQkc4MFhQOVQzMXdvWWNpd0swY0laYURsX0tQM1ZWeGF6OXVHM3ZDNjd0T1B0TXZLR2xnUGlvd1BFcHl6cjJkeEpvNHdxTW9FbktHbW5D?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T18:29-03:00"
+   "vista_desde": "2026-12-04T23:42-03:00"
   },
   {
-   "id": "d5185349a72b",
+   "id": "e0c5bd40351d",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: U.S. Congress Expands NVIDIA Probe, Pushes AI Chip Controls - 조선일보",
-   "fuente": "조선일보",
+   "texto": "investigación oficial: NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance",
+   "fuente": "Yahoo Finance",
    "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzc5MUxmdU5wNWtqcTNMM1Y0OWN6WHY3TTRpak55S2pwNzdtUkxvdXUtNnJhOXFlOEt3UTNsdXZVYXlzelFpWjJvYTlMR3ZLczh5U0h2dUR6cTNNM0h3cUlBZUNMbFY0SVh1MjdRTXdGRXpwOXlJQ21DQnNlLXNEemFFQWpKeG1I?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-04T18:29-03:00"
+   "vista_desde": "2026-12-04T23:42-03:00"
+  },
+  {
+   "id": "e8a31369c54d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider",
+   "fuente": "Business Insider",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-04T23:42-03:00"
   },
   {
    "id": "79cfdc24a3c5",
@@ -243,20 +307,6 @@
    "vista_desde": "2026-12-03T17:47-03:00"
   },
   {
-   "id": "4dd791e24cfa",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
-   "fuente": "ABC News - Breaking News, Latest News and Videos",
-   "fecha": "2026-12-02",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-03T12:52-03:00"
-  },
-  {
    "id": "d7a87b75026b",
    "tipo": "noticia",
    "nivel": "alta",
@@ -269,6 +319,23 @@
     "BABA"
    ],
    "vista_desde": "2026-12-02T08:47-03:00"
+  },
+  {
+   "id": "8622f4958aba",
+   "tipo": "pais",
+   "nivel": "media",
+   "sujeto": "BR",
+   "texto": "El real brasileño se debilita: +3.7% en 5 ruedas, +3.6% en un mes",
+   "fuente": "BCE (Frankfurter)",
+   "fecha": "2026-12-05",
+   "link": null,
+   "afecta": [
+    "EEM",
+    "EWZ",
+    "MELI",
+    "PBR"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
   },
   {
    "id": "4b81aea7a292",
@@ -341,14 +408,14 @@
    "vista_desde": "2026-12-04T18:29-03:00"
   },
   {
-   "id": "aed0e8b303c1",
+   "id": "425b4a88c70d",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "KO",
-   "texto": "demandas: Johnny Cash Estate and Coca-Cola Agree to End Lawsuit Over Soundalike Commercial - Billboard",
-   "fuente": "Billboard",
+   "texto": "demandas: Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad - Rolling Stone",
+   "fuente": "Rolling Stone",
    "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2RoUVRrYlpfSFdkdWY5NWxIUHVlQmFnYnp5QjlCd1ZpWkM3QWdMQVBKS0pBMkR0dmRBVUdOQURwS3J3OGEtM3l1ZlA2cGdyLTdDVlZBVkp2dkYwTWx3dzBBQ3Q1OVZQX0ZmMzEzdWdWLWp2cHJvY0hhclN3Y3BZN0pDU0pyckNQa3lvOEVn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JQTTUtbExNanY1ZnJkdm1yak43NENfZm1ZNDZXOEl6NmIwR2xHSFZpbmRHem5EQmJDYnJuRm41WUh3Wkg4Qk1SOXEzNUZTcHFYV2w5MnJmNVZXUzNPdHRCQmpuRGdHWGJlYzRyZ0lKWmFXNjkwSU54RVpiWGZqZHdrc3RhM0dqZGhxVW1wdVBDa1BKdS1XbXdDZldGcGZBeU1XdG55Ml9aSnFfdlhhN1BxLXVGd3M?oc=5",
    "afecta": [
     "KO"
    ],
@@ -369,14 +436,14 @@
    "vista_desde": "2026-12-04T18:29-03:00"
   },
   {
-   "id": "425b4a88c70d",
+   "id": "aed0e8b303c1",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "KO",
-   "texto": "demandas: Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad - Rolling Stone",
-   "fuente": "Rolling Stone",
+   "texto": "demandas: Johnny Cash Estate and Coca-Cola Agree to End Lawsuit Over Soundalike Commercial - Billboard",
+   "fuente": "Billboard",
    "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JQTTUtbExNanY1ZnJkdm1yak43NENfZm1ZNDZXOEl6NmIwR2xHSFZpbmRHem5EQmJDYnJuRm41WUh3Wkg4Qk1SOXEzNUZTcHFYV2w5MnJmNVZXUzNPdHRCQmpuRGdHWGJlYzRyZ0lKWmFXNjkwSU54RVpiWGZqZHdrc3RhM0dqZGhxVW1wdVBDa1BKdS1XbXdDZldGcGZBeU1XdG55Ml9aSnFfdlhhN1BxLXVGd3M?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2RoUVRrYlpfSFdkdWY5NWxIUHVlQmFnYnp5QjlCd1ZpWkM3QWdMQVBKS0pBMkR0dmRBVUdOQURwS3J3OGEtM3l1ZlA2cGdyLTdDVlZBVkp2dkYwTWx3dzBBQ3Q1OVZQX0ZmMzEzdWdWLWp2cHJvY0hhclN3Y3BZN0pDU0pyckNQa3lvOEVn?oc=5",
    "afecta": [
     "KO"
    ],
@@ -397,35 +464,32 @@
    "vista_desde": "2026-12-04T18:29-03:00"
   },
   {
-   "id": "4da6135ee0d2",
+   "id": "03161fec07bd",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "KO",
-   "texto": "rebaja de analistas: Coca-Cola downgraded by Deutsche Bank with a new price target - Quantisnow",
-   "fuente": "Quantisnow",
+   "texto": "demandas: Johnny Cash Estate and Coca-Cola Settle Lawsuit Over Soundalike Voice in College Football Ad Campaign - KarloBag.eu",
+   "fuente": "KarloBag.eu",
    "fecha": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFdieC0wMmVwUElrZllBR1pVRzhmZFFQaGdyR3dpTG5oVmdiRTRLbnloaXZRNC1hR0FVZEdQbGZnU3FuSm1pYzdvdVFaTFdKV3NTdS1DVFdkMmRtN1lCOE9STldiUmhXcUNCS1BKenMyOFhOcml1c3p3NWdsUHRTY28wV2hfenlvRjJFQjBkNzFESHpXcVEwcElyX1FTZzRjb2RYQXdFaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbkFfTkJHWllCTlV3Zzh0VFlMbW5mc0pZSVNOTWN4Q3l1ekJRVk5KVm1zOXFOVjhKbWRfOXZPa3dQNWhXTDZNQ1lRcFJjbXh4NGw1U1Z2SXlLaVY4dWM1TVREOXpPUDB4MW5QbHBmVHEwUDVxckJTUzAxZW1EdVh5S3RfWmszOG9mV09vaHI5YzVOX09SNGxGeEZRMFN0VGF1MlREZG1VMEFhSXZjd0Y4MkVZZndqWEU?oc=5",
    "afecta": [
     "KO"
    ],
-   "vista_desde": "2026-12-04T10:28-03:00"
+   "vista_desde": "2026-12-04T23:42-03:00"
   },
   {
-   "id": "8622f4958aba",
-   "tipo": "pais",
+   "id": "656ffcf449b9",
+   "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "BR",
-   "texto": "El real brasileño se debilita: +3.7% en 5 ruedas, +3.6% en un mes",
-   "fuente": "BCE (Frankfurter)",
+   "sujeto": "KO",
+   "texto": "demandas: Johnny Cash Estate Reaches Final Verdict With Coca-Cola in Vocal Impersonation Lawsuit - American Songwriter",
+   "fuente": "American Songwriter",
    "fecha": "2026-12-04",
-   "link": null,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWpFbUdzTWlpRFRQWmpXVzNUbGhxa1FvVDl5NkJQUVZ3MU1GUlFmVll0UF9aYWFoQTV4VXE5REkwQTlxempIUHNzMzVUOHo5b0xkSWl2emQ0ZFFDdnNHbXBpWk1aT2RTYUhPelczYlJ1MEY4YVd2R0tQSmtacEs3SFdnb0hFRFk3RlZSMUJGdk1HM19MX0FxUDlyaHBhMDBMQ2pSSXpnU3I4WkpCZXRKVnFNaEpjN2x3NUE?oc=5",
    "afecta": [
-    "EEM",
-    "EWZ",
-    "MELI",
-    "PBR"
+    "KO"
    ],
-   "vista_desde": "2026-12-04T18:29-03:00"
+   "vista_desde": "2026-12-04T23:42-03:00"
   },
   {
    "id": "7c539d5aebfb",
@@ -484,20 +548,6 @@
    "vista_desde": "2026-12-03T19:14-03:00"
   },
   {
-   "id": "aa375d32235f",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "KO",
-   "texto": "demandas: The reason why Oasis were sued by Coca-Cola - Far Out Magazine",
-   "fuente": "Far Out Magazine",
-   "fecha": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ta2lmLUx1emltbnlXclhyY0p1RWxIYW96QTQ1WW1kdm1Cb3pNSmxyY084WlBlUTdkNE1wc1k5VWM1ekF2N0VJWDZtVlkyQjRTb2h2enVnZXMtLWxfMFJNdnplMjZNSjBoR2c?oc=5",
-   "afecta": [
-    "KO"
-   ],
-   "vista_desde": "2026-12-03T12:52-03:00"
-  },
-  {
    "id": "78e8cf54063a",
    "tipo": "noticia",
    "nivel": "media",
@@ -540,6 +590,20 @@
    "vista_desde": "2026-12-04T10:28-03:00"
   },
   {
+   "id": "251b2d27c208",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: Lieff Cabraser and Co-Counsel Announce Federal Class Action Lawsuit for Data Center Harms Against Microsoft, Nebius, and DataOne – Lieff Cabraser - Lieff Cabraser",
+   "fuente": "Lieff Cabraser",
+   "fecha": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ0Y1QmpfOFBpbGl1NThVQmcxNEVJWDlvVWdYaTlZZTZ4MUhuUWZHY1Bxei1YaFhEN1dsYU5oVWpYcHl1cVk4NzdfNjhWN2VBbjNtTmUzdE9nSVlSMFQySk9wWUkyMFkxbF9PdVFqMWZlY1BnMGsxcC1idGxvbU5YcnFHRHlFY0JoU3gzWnEzQ05zRy0tQ3k5T2tjYjlsMUlmZHdtX1Q1eF9DSDJLTE5Wc0dDd1J2R3lOVkZQekFQd0FncGluak45a2Z0Ym5RaWdWMTlCS3pXQXdYWUp6OHJZX3ZZMXlXZ1FVOTZLM2I5eEtjck1uWGh0Yg?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-03T12:52-03:00"
+  },
+  {
    "id": "03cd2cac6c49",
    "tipo": "noticia",
    "nivel": "media",
@@ -550,20 +614,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaFhwUEMxaGNCNDFEbEdmcjRRWTd1TUNCZ0F6S3ZOcS1ObmVsTnQ5eHdwbnNPSjA1SURreWlaaXVMN0ZPXzE1RTMyNHdEYUk3ckxwYUpCOGdxWHpTRWJBQ181V2tXOG40X0phNWNTMXFLSjBnZkhJNmdHcGtrVUVzNFBMMnNmSV9EMmxTUG5YeWxhSlN4MHJ4cDFBWlNuZVBtaURiZGxNcVVwNDlGYnN0Tnp1OTA5OXBXZFFlZHFIa25ILUFjbVh3?oc=5",
    "afecta": [
     "AMZN"
-   ],
-   "vista_desde": "2026-12-03T12:52-03:00"
-  },
-  {
-   "id": "472eb0dd83f1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "demandas: ROSEN, NATIONALLY REGARDED INVESTOR COUNSEL, Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - AMD - TMX Newsfile",
-   "fuente": "TMX Newsfile",
-   "fecha": "2026-12-02",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPV3RjVFBiU3U0R3FwcGNMQ1Y2ZDZxZWVjZGl3M1pWekRvTFJDLWZiNi1pcEpMMkZhMkZ6cVQ4a01CZnR4TmlRNDVIbnlpWkU2eXlkOUdLdEhzcjFyaldqdWhwNlFMUjZwV294enFxQkk2N3cwckhILWw1UmN3dTIzajdBMlpHcjZ6NUNEcEt0angzaExQUGMyaXJ4aXRXMW5LUEdSSVhIcGVBdTlKUTh3Z0U4NGNUWFMySmItbzVuRmlpaGN2V3E3bjQ3R0Iyby13Ylp5eVllcGVpMzFHWm5vMV9jdzdSM0JaME1BREVaMUFWY0dCSTFHbUhfTjlTM1R2WW00V1JGS1BzcVJNRXdGSUw4bF9rOVJrNFJ2d1hLQQ?oc=5",
-   "afecta": [
-    "AMD"
    ],
    "vista_desde": "2026-12-03T12:52-03:00"
   },
@@ -580,20 +630,6 @@
     "WMT"
    ],
    "vista_desde": "2026-12-02T13:27-03:00"
-  },
-  {
-   "id": "e1555985145e",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BRKB",
-   "texto": "demandas: California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation - KCRA",
-   "fuente": "KCRA",
-   "fecha": "2026-12-02",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0JCQ3Z3S1FGT3U5X1JIUExsYWFqamNHaTFhMGd6OFZCMlB6QVpTNEowM3dHcTd2dmdfUGVxQUNEdzMwRDR1cmhsaURtdDBaLTlTcm94cG40R1ktUUlEdmhPTy11Z21GeTZISFZ4eEFEU29vT25vYVo0cF9ManV0VlVMQWh4dw?oc=5",
-   "afecta": [
-    "BRKB"
-   ],
-   "vista_desde": "2026-12-02T08:47-03:00"
   },
   {
    "id": "94d39535ec5a",
@@ -960,5 +996,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-04T18:29-03:00"
+ "actualizado": "2026-12-04T23:42-03:00"
 }
