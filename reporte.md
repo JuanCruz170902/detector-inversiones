@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 2.2
-- TNA plazo fijo prom. (%): 20.5
+- TNA plazo fijo prom. (%): 20.59
 - Dólar oficial: 1645.0
-- Dólar MEP: 1662.3
-- Dólar CCL: 1750.6
-- Riesgo país (pb): 984.0
+- Dólar MEP: 1659.4
+- Dólar CCL: 1749.1
+- Riesgo país (pb): 923.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 4.56
 
@@ -17,15 +17,11 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 28.19% | X29E7 | 1.64% | 1.95% |
-| S29E7 | 29.2% | X29E7 | 1.64% | 2.02% |
-| S16F7 | 29.64% | X29E7 | 1.64% | 2.05% |
-| S26F7 | 29.99% | X29E7 | 1.64% | 2.07% |
-| T30A7 | 31.85% | TZXA7 | 4.49% | 1.96% |
-| T31Y7 | 32.76% | TZXY7 | 4.52% | 2.01% |
-| T30J7 | 33.19% | TZX27 | 4.1% | 2.07% |
-| S16L7 | 34.09% | TZX27 | 4.1% | 2.13% |
-| TY30P | 32.04% | TXMJ0 | 7.57% | 1.72% |
+| S16F7 | 29.35% | TZXM7 | 2.54% | 1.95% |
+| S26F7 | 28.46% | TZXM7 | 2.54% | 1.9% |
+| T30A7 | 31.48% | TZXA7 | 2.14% | 2.13% |
+| T31Y7 | 32.07% | TZXA7 | 2.14% | 2.16% |
+| TY30P | 31.89% | TXMJ0 | 6.87% | 1.77% |
 
 ## Soberanos en dólares
 
@@ -45,52 +41,52 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.95% mensual vs 4.56% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 984 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.91% mensual vs 4.56% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.9%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 60447 VN | $ 79.790 | $ 209 |
+| tasa_fija | T31Y7 | 60065 VN | $ 79.790 | $ 209 |
 | dollar_linked | D15E7 | 37 VN | $ 59.570 | $ 156 |
-| cer | TZXA7 | 30315 VN | $ 39.895 | $ 104 |
-| liquidez | CAUCION/FCI MM |  | $ 20.277 | $ 0 |
+| cer | TZXM7 | 16623 VN | $ 39.895 | $ 104 |
+| liquidez | CAUCION/FCI MM |  | $ 20.276 | $ 0 |
 
-Paper trading: valor $ 403.355 sobre $ 400.000 aportados (+0.84%); mismos aportes en MEP: $ 390.777.
+Paper trading: valor $ 403.355 sobre $ 400.000 aportados (+0.84%); mismos aportes en MEP: $ 390.096.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.95% mensual vs 4.56% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 984 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.91% mensual vs 4.56% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.9%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 200.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 45335 VN | $ 59.842 | $ 156 |
+| tasa_fija | T31Y7 | 45049 VN | $ 59.843 | $ 156 |
 | hard_dollar | AL30 | 47 VN | $ 39.710 | $ 104 |
 | cedears_etf | SPY | 1 acciones | $ 21.340 | $ 133 |
 | cedears_etf | EEM | 1 acciones | $ 20.660 | $ 129 |
-| cer | TZXA7 | 15157 VN | $ 19.947 | $ 52 |
-| liquidez | CAUCION/FCI MM |  | $ 37.926 | $ 0 |
+| cer | TZXM7 | 8311 VN | $ 19.946 | $ 52 |
+| liquidez | CAUCION/FCI MM |  | $ 37.925 | $ 0 |
 
-Paper trading: valor $ 403.119 sobre $ 400.000 aportados (+0.78%); mismos aportes en MEP: $ 390.777.
+Paper trading: valor $ 403.119 sobre $ 400.000 aportados (+0.78%); mismos aportes en MEP: $ 390.096.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.95% mensual vs 4.56% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 984 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.91% mensual vs 4.56% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.9%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 200.000:
 
@@ -99,12 +95,12 @@ Propuesta para $ 200.000:
 | cedears | CVX | 1 acciones | $ 23.180 | $ 145 |
 | cedears | XOM | 1 acciones | $ 28.520 | $ 178 |
 | cedears | PBR | 1 acciones | $ 28.960 | $ 181 |
-| tasa_fija | T31Y7 | 22667 VN | $ 29.920 | $ 78 |
+| tasa_fija | T31Y7 | 22524 VN | $ 29.921 | $ 78 |
 | acciones_arg | GGAL | 5 acciones | $ 23.975 | $ 150 |
 | acciones_arg | PAMP | 6 acciones | $ 26.130 | $ 163 |
-| liquidez | CAUCION/FCI MM |  | $ 38.420 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 38.419 | $ 0 |
 
-Paper trading: valor $ 391.867 sobre $ 400.000 aportados (-2.03%); mismos aportes en MEP: $ 390.777.
+Paper trading: valor $ 391.867 sobre $ 400.000 aportados (-2.03%); mismos aportes en MEP: $ 390.096.
 
 ## Especialistas de IEB vs detector
 
@@ -120,31 +116,18 @@ Paper trading: valor $ 391.867 sobre $ 400.000 aportados (-2.03%); mismos aporte
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
-- [ALTA] NVDA · investigación oficial: In new SEC filing, Nvidia faults its own bosses as Huang probe continues - TechCrunch
-- [ALTA] NVDA · investigación oficial: Budd says lawmakers need to continue probe into Nvidia, Huang — and what Trump administration knew - WRAL
-- [ALTA] MSFT · investigación oficial: Opera urges CADE to escalate Microsoft probe - Global Competition Review
-- [ALTA] NVDA · investigación oficial: Nvidia says ‘senior management failed’ to report relationships, internal probe is ongoing - NBC News
-- [ALTA] NVDA · investigación oficial: NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance
-- [ALTA] NVDA · investigación oficial: Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider
-- [ALTA] META · investigación oficial: EU Escalates Meta Probe Over AI Scams on Facebook, Instagram - Bloomberg.com
-- [ALTA] AMD · fraude / irregularidades contables: Advanced Micro Devices, Inc. Investigation Continues: Investors May Contact Kirby McInerney LLP, a Securities Fraud Law Firm, If You Lost Money On Your AMD Investments - TMX Newsfile
-- [ALTA] BABA · fraude / irregularidades contables: Alibaba faces a securities-fraud class action alleging it misrepresented export-control risks tied to Megaspeed. - Pluang
 - [MEDIA] BR · El real brasileño se debilita: +3.7% en 5 ruedas, +3.6% en un mes (afecta: EEM, EWZ, MELI, PBR)
-- [MEDIA] AAPL · demandas: Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit - MacRumors
-- [MEDIA] AAPL · demandas: Leaker Jon Prosser Seeks Year-Long Delay in Apple’s iOS 26 Leaks Lawsuit - iPhone in Canada
-- [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering documents misled investors about financial results and trends. - Pluang
-- [MEDIA] TSLA · demandas: Tesla loses tentative ruling in CA racial bias lawsuit - Automotive World
-- [MEDIA] TSLA · demandas: Manitoba ordered to produce record of decision in Tesla rebate lawsuit - Drive Tesla Canada
-- [MEDIA] KO · demandas: Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad - Rolling Stone
-- [MEDIA] KO · demandas: Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad - Reuters
-- [MEDIA] KO · demandas: Johnny Cash Estate and Coca-Cola Agree to End Lawsuit Over Soundalike Commercial - Billboard
-- [MEDIA] KO · demandas: Case Closed: Johnny Cash’s Estate & Coca-Cola Agree To Dismiss Vocal Impersonation Lawsuit - Whiskey Riff
-- [MEDIA] KO · demandas: Johnny Cash Estate and Coca-Cola Settle Lawsuit Over Soundalike Voice in College Football Ad Campaign - KarloBag.eu
-- [MEDIA] KO · demandas: Johnny Cash Estate Reaches Final Verdict With Coca-Cola in Vocal Impersonation Lawsuit - American Songwriter
-- [MEDIA] AAPL · demandas: Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial - AppleInsider
-- [MEDIA] AAPL · demandas: Quinn Emanuel secures pro hac vice admission for OpenAI counsel in Apple lawsuit - ETLegalWorld
-- [MEDIA] AMZN · regulación / multas: Role Reversal: New Jersey AG Uses Antitrust Law to Challenge Amazon’s Response to Driver Organizing - The National Law Review
+- [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
+- [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
+- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] TSLA · emitió acciones: +19% en circulación
+- [MEDIA] JNJ · margen neto cae 11.1 pp interanual
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 43 pp más que las ventas
+- [MEDIA] NVDA · inventarios crecen 28 pp más que las ventas
+- [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] YPFD · cobertura de intereses baja (1.6x)
+- [MEDIA] YPFD · margen neto cae 16.6 pp interanual
 
 ## Empresas en las propuestas
 
@@ -158,7 +141,6 @@ Paper trading: valor $ 391.867 sobre $ 400.000 aportados (-2.03%); mismos aporte
 - CVX: Syria owes Marie Colvin's family $302.5M for her 2012 killing. Now their lawyer has Chevron, Visa, Mastercard on notice (Yahoo Finance, 2026-12-04)
 - CVX: Chevron Stock And Oil Majors Facing A New Test From Shipping Risks (Yahoo Finance, 2026-12-04)
 - CVX: XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility (Yahoo Finance, 2026-12-04)
-- PAMP: Gráfico de acciones interactivo de Pampa Energia SA(9PAA.HA) - Yahoo (Yahoo, 2026-12-02)
 - PBR: 5 High Dividend Stocks Picked By Billionaire Ray Dalio (Yahoo Finance, 2026-12-05)
 - PBR: KNOT Offshore Partners posts lower Q3 profit and raises payout again (Yahoo Finance, 2026-12-04)
 - PBR: NYSE Remembers Investing Icon Warren Buffett: NYSE Content Update (Yahoo Finance, 2026-12-02)
@@ -213,6 +195,6 @@ Paper trading: valor $ 391.867 sobre $ 400.000 aportados (-2.03%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 30 con noticias)
-- alertas: ok (10 altas, 35 medias, 13 bajas)
+- sec_y_noticias: ok (30 balances, 20 con noticias); 19 errores
+- alertas: ok (0 altas, 12 medias, 9 bajas)
 - bcra_badlar_serie: ok
