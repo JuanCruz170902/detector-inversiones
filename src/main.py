@@ -252,7 +252,7 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
 
     # ---- por perfil ----
     resultado = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                 "fuentes": reg.estado, "macro": macro, "perfiles": {}, "monto": monto,
+                 "fuentes": reg.estado, "macro": macro, "perfiles": {}, "monto": monto, "broker": perfiles["broker"],
                  "curvas": {"tasa_fija": tabla(fija, 40), "cer": tabla(cer, 40), "dollar_linked": tabla(dl, 20),
                             "hard_dollar": tabla(hd, 20), "breakevens": tabla(be, 20), "senales": curvas}}
     nombres = [solo_perfil] if solo_perfil else list(perfiles["perfiles"])
@@ -471,6 +471,10 @@ def reporte_md(res: dict, estado: dict) -> str:
         for pos in pr["posiciones"]:
             cant = "" if pos.get("cantidad") is None else f"{pos['cantidad']} {pos.get('unidad', '')}"
             L.append(f"| {pos['bucket']} | {pos['ticker']} | {cant} | {fmt_ars(pos.get('monto_bruto'))} | {fmt_ars(pos.get('costo'))} |")
+        abono = res.get("broker", {}).get("abono_mensual")
+        if abono:
+            L += ["", f"Abono mensual del broker ({res['broker'].get('nombre', '')}): {fmt_ars(abono)} "
+                      f"(≈{abono / pr['monto'] * 100:.1f}% del aporte), aparte de la propuesta."]
         h = estado["perfiles"].get(nombre, {}).get("historial", [])
         if h:
             u = h[-1]

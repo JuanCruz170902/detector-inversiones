@@ -2,7 +2,7 @@
 # Todos los porcentajes son sobre el monto a invertir en el mes.
 # Editá este archivo para cambiar el comportamiento del detector: el código no tiene reglas "escondidas".
 
-monto_default: 200000        # ARS a invertir por mes si no se indica otro
+monto_default: 150000        # ARS a invertir por mes si no se indica otro (aporte mensual de Juan Cruz)
 horizonte_meses: [1, 6]      # horizonte corto: se priorizan instrumentos que vencen en este rango
 dias_sin_balance: 7          # no comprar acciones/CEDEARs que presentan resultados en los próximos N días hábiles
 filtro_calidad:
@@ -13,11 +13,12 @@ alertas:
 hard_dollar_duration_max: 3  # soberanos en USD: solo duration corta (más sensibles al riesgo país los largos)
 
 broker:
-  nombre: Cocos (plan base)
-  comision_acciones: 0.0045  # acciones y CEDEARs, por operación
-  comision_bonos: 0.0015     # bonos y letras, por operación
-  derechos_mercado: 0.0008   # BYMA, aprox.
+  nombre: IEB+ (suscripción, sin comisión por operación)
+  comision_acciones: 0.0     # IEB+ no cobra comisión por operación (acciones y CEDEARs)
+  comision_bonos: 0.0        # ídem bonos y letras
+  derechos_mercado: 0.0008   # BYMA, aprox. Se deja por prudencia: confirmar en el primer boleto de IEB+
   iva_sobre_comision: 0.21
+  abono_mensual: 3025        # plan Investor: $2.500 + IVA por mes (Rookie es gratis hasta $250.000 operados y después pasa solo a Investor)
   ticket_minimo: 20000       # no abrir posiciones más chicas que esto (ARS)
 
 perfiles:

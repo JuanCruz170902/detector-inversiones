@@ -86,13 +86,13 @@ Se calculan, para los últimos 12 meses:
 
 ## 5. Ejecución realista
 
-- **Comisiones:** Cocos plan base, 0,45% en acciones/CEDEARs y 0,15% en bonos. Se suman IVA sobre la comisión y ~0,08% de derechos de mercado.
+- **Comisiones:** IEB+ (desde dic-2026): sin comisión por operación; se mantiene ~0,08% de derechos de mercado por prudencia hasta confirmarlo con un boleto real. El plan Investor cuesta $2.500 + IVA por mes ($3.025), que se informa aparte en la propuesta (≈2% del aporte de $150.000). La prueba semanal del 25/11 se hizo con las comisiones de Cocos (0,45% acciones/CEDEARs, 0,15% bonos).
 - **Cantidades enteras:** bonos y letras cotizan cada 100 VN. Lo que no alcanza para una unidad queda en liquidez.
 - **Tamaño de posición:** ticket mínimo de $20.000. Posiciones más chicas, o que excedan el máximo de posiciones, van a liquidez.
 
 ## 6. Paper trading (fase de pruebas)
 
-Cada perfil "invierte" $200.000 el primer día hábil de cada mes según la propuesta del día y se valúa a diario. La liquidez rinde la tasa de plazo fijo. Se compara contra:
+Cada perfil "invierte" $150.000 el primer día hábil de cada mes según la propuesta del día y se valúa a diario. La liquidez rinde la tasa de plazo fijo. Se compara contra:
 - **Mismos aportes en dólar MEP:** ¿le ganamos al dólar?
 - **Total aportado:** ¿le ganamos a no hacer nada?
 
@@ -180,5 +180,5 @@ El resultado, coinciden / no / parcial, aparece en el tablero y en el mail. **No
 1. **Balances de empresas argentinas sin ADR** (TXAR, ALUA, COME…) desde la CNV.
 2. **Rebalanceo y stop de pérdidas** en la cartera simulada, no solo aportes.
 3. **Duales y TAMAR** como bucket propio para el perfil conservador.
-4. **Comisiones de IEB** cuando migres (un parámetro).
+4. ~~Comisiones de IEB~~ hecho (06/12/2026).
 5. **Métricas de riesgo de la cartera propuesta:** duration promedio, exposición a dólar y a inflación.
