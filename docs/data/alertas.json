@@ -177,9 +177,121 @@
   "e8a31369c54d": "2026-12-04T23:42-03:00",
   "0c5c209e0250": "2026-12-04T23:42-03:00",
   "03161fec07bd": "2026-12-04T23:42-03:00",
-  "656ffcf449b9": "2026-12-04T23:42-03:00"
+  "656ffcf449b9": "2026-12-04T23:42-03:00",
+  "90add8fc735c": "2026-12-06T14:40-03:00",
+  "5e26ccdc147b": "2026-12-06T14:40-03:00",
+  "a38f030174b3": "2026-12-06T14:40-03:00",
+  "82a03b582c41": "2026-12-06T14:40-03:00",
+  "eb9c6395e6f4": "2026-12-06T14:40-03:00",
+  "5661269852af": "2026-12-06T14:40-03:00",
+  "c1c60646fa76": "2026-12-06T14:40-03:00",
+  "40d80474be96": "2026-12-06T14:40-03:00",
+  "1eaeba2a7f2f": "2026-12-06T14:40-03:00",
+  "278e9a8a5c8c": "2026-12-06T14:40-03:00",
+  "7f8c11dc24cb": "2026-12-06T14:40-03:00",
+  "7a7527424c52": "2026-12-06T14:40-03:00",
+  "b18509d4a0ce": "2026-12-06T14:40-03:00",
+  "c5e95637a8f1": "2026-12-06T14:40-03:00"
  },
  "actuales": [
+  {
+   "id": "82a03b582c41",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Super Micro Has More Riding on Nvidia’s Probe of Its “Ex-Sales Chief” Than Nvidia Does - TIKR.com",
+   "fuente": "TIKR.com",
+   "fecha": "2026-12-06",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVFRNFpURmMyZUIyZTA0dUNWRmlXc3RkUG55bVdfelhmb0RoN3RLOU5rUnhNdThRNzdtNzA1WlJTRENYZ0pJRXJ4S1hIQkhnSUZ2akN5S1VPU3cxZVJ6STdDZVlmeGZ6UWFMV3RxekEyRnhVMzZJZFlpMTIyelVpU2xMbnJBTlN6UU9TTnp1eEpSblNRdmdqNkZoRkVxbTY1VDdtTlBFNGxyTzR6ZHc?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "eb9c6395e6f4",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia delays SEC filing amid board investigation into financial controls - Crypto Briefing",
+   "fuente": "Crypto Briefing",
+   "fecha": "2026-12-06",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkl5QVJZellFeWZPbHJ3UHJ0UnBNcHNSV0RQMmcwWDZLRVZmREVjOE9hQV9BNks2YVY2MUl0Yjc4VVZEN2lHYXNIV0pEWmkyWUVZQlp2N3NGZU9QX2tGS0g2RjByVjdHd2Y2cUEwUGVmZEQ3UXJabllIQjhYeXNwbmhnMjc5cE9YNzN1TUYzTFY2M2J6UHhGOGRCOVloQlJVTG1Z?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "c1c60646fa76",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony - Yahoo Finance",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNl96VnA5Qk9DUlYzcDJOV3ZUelJBWTBNWncwNEZ1Nk5aWlJhWDliRzdnRzZ0cmNIR2hQc2RrZGx0aTIzVThscHhWU0ljc29zdHU4UTBQbHJPdVhVNlFjTXZfQkRONDJIZ0tPVmhnRU8yaXZrcGV2SEYxaEtCLUM4TjdiLXNiLXNKUkhPcFpfR2FFbkprNm5YTU9QVlh4ZWEtRkhhWGhFeU4wWXJFXzZhYnRvSGtBOGNRSkpfeWVKUm9fTUgyRDY5dFV3?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "7a7527424c52",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "investigación oficial: Why Walmart, United And More Are Under FTC Investigation For Surveillance Pricing - Engadget",
+   "fuente": "Engadget",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUF9lb2dNby1jZHg3YUx6dWo2OU5mSGRaWTUzR3BqSnF3ZkVoNk1xTE41elZpM240UklqLV9VOTZtc0hnMHMtc3JPTGdKT1V4Yi1ZSWFxUGdwSERDTGI4b1hxTzIzOWhRWGg2T3pPc19KVDlUVHdvUnItTDZaeVJXMkZDQzFSYnVzMkJ4MHowcTQ?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "7102ebaaf71d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "MSFT",
+   "texto": "investigación oficial: Opera urges CADE to escalate Microsoft probe - Global Competition Review",
+   "fuente": "Global Competition Review",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjFaNEIzay1aVTV6NW1DMmpFNUFiUk5EUlV4eVlGWWQ4TVkxVW5QdEtoRHNIUUlHX2pmS1RJQWdIR21mUWRXSG1GU1ZmQXNVd2hkRTlEbGdQT3VYVWI4bTVHblVCZjBCd2hXeV95blJVYUgtNEZOZjRqY05EYkNPZHBXWWNXNmJyZ1lud2tn?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "5e26ccdc147b",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk - Foreign Policy Journal",
+   "fuente": "Foreign Policy Journal",
+   "fecha": "2026-12-06",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGVOZXJqdUJaeGJDamlZNVFsdF80ZkxYY091MHFoZGw5Y2RPR056TFhIMkpzTXNhbmRISXh5RExnZ2V1V0NLeG9CUnJneENIZWh2eUEwS1NkYWNxakQ3RFdzUTh0YVNUMEJOejVRekhHWXBhMmdLWWVmQzBYNEV3dkZ6ME9XMF9PSEx6Tko1MHJ2bXUzTWUyVUFiNW9Oa0FhTldVaE0yYWxYZG85ak9PRGVRa0RsWGtnRVg0Z1YzUXlUWWtQT29qUnJVdVNrdUxudzZ1VzZvYlR6VVpGZXRmMg?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "1eaeba2a7f2f",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Meta sued over click-fraud patents as Coca-Cola faces a suit over texts - PPC Land",
+   "fuente": "PPC Land",
+   "fecha": "2026-12-06",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVoxQnc1UThFOG5lNWMtTklyV2JrdnRTVEtfSkRfTVZLZC0wcFdGd0NoVERVZ0lhdnhyN01CWDhVWWIzakk1SEdpb3BTNEtDeHBpcnZDcEhNalNlTnVwZDRSQTg5bGh3STRuQklsRVRpZllXSHRvbDJ0NXliVENwZkNQakwxN0syVmVJRnRtVTFaZ1U?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
   {
    "id": "8622f4958aba",
    "tipo": "pais",
@@ -187,7 +299,7 @@
    "sujeto": "BR",
    "texto": "El real brasileño se debilita: +3.7% en 5 ruedas, +3.6% en un mes",
    "fuente": "BCE (Frankfurter)",
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "link": null,
    "afecta": [
     "EEM",
@@ -196,6 +308,230 @@
     "PBR"
    ],
    "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "90add8fc735c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple Loses Appeal Bid in Multibillion-Dollar Apple Pay Fees Lawsuit - The Mac Observer",
+   "fuente": "The Mac Observer",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkNBUU53M2NNTjFSWV9zOFRVLUJMQ3RoS1l0cDB3Y045eWRGQ3EwOGtIU0Znb256amQwOU9BRndTNU1EZjhxODRaZlM0QlFId3VaMjVTSlFqY0dqMHAwTXJ0ZEJ3ejRMcUhPV282Q19YaGJsaHVoSGhjVS1oeGl5emVPX0xlQng3enpxQk1MZDM2SUxXdUZIWkN3dXdIZEZoN3FtYQ?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "a38f030174b3",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: Microsoft's AI ambitions are costing these families their sleep, lawsuit claims - Notebookcheck",
+   "fuente": "Notebookcheck",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1huZnRtYzF1ei1fVkJla2VBRmlkbUpJRnYzNGkyZTU0YkxIaHpLZ2RRUXBMSFJSSHcySUh1QnRmcFZmQ1lTTFEwSlA5UUFuY3RuTWtoMDNOUllSUzNQenZfWnRwdlBMdWhYSlRLUlJnWDhaUUVaZnU5a2t3VlMzZERaRGJ3U2tOMERtM1RKbkNieXR2bTFZQzN2QmE5R2daYlRLZ014bk5Iajc4TGFKLXdIbHk5MXZJQTNvNU5tckg?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "5661269852af",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "retiro de productos: Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS",
+   "fuente": "PBS",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzFkYjhfUFBEZS1PVklsVnpsbWxuY1ZUcjI0RW9zYU5kUDM3M3MySmRydTVsMy1KN2FCaGRpVHVweUxPVzVkM2pCLVdDcE5HYjVsV21DYTF1c0xRUGQyNTlIN3IzSFBFZUZqclI4cnh0T3lFeGhaWE95QUJuUFpqOVczVnd6NzF5MTlERHNWalhtall2QjhWWkE4YnpZRk1mdm5BOVZHeFptdDJpdXZkbnZ1R2FwX0YxaURfbFRNc2RJMmN3QVFHSHgxSjdNbXNyNnfSAdcBQVVfeXFMTXZUSWlrZ1ZGSEo4cGc5RnZ3Q2g0bjh6ZnIyVDFxenBoemZQZVlXYnFJQ0lxMWtPOWpjSzBMdlVoN1JXVVdicWFmemRSNGNRRXp6dkphTDVfRzQ5cHFBRW9XclBwUmJTT1B4ay1zSXAzbHpGNl9jVDZDQXBzY2lBWUJFODZRVHE0UWc5a2xpckt3RFV6amU3cVp5RjVHTHY2Vm40a2VzVjZFeF9EUEp1RUZSUFhOX0pPVWtwdkRCT0RlX3ZsMUtBaEY3R1NhRTZDb1ZFSDFCTDQ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "40d80474be96",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "retiro de productos: US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Yahoo! Finance Canada",
+   "fuente": "Yahoo! Finance Canada",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREh5aEZWZTZhUEVzSVJ2UWFrWDFWTFpRWFN2d1VuVXNaV3JBZnNRQlpwTzllM1NjRjRDZjlIVVp0TkVCNVE4aUQtV2JDa2t6SkxGLVlvcHdkQ0U4R2xXR1E3X182LS0tS1VVcU11WGozQ1lta2UzZFVkQ2UweE0wT1YxZ2xoQURvbDlZ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "278e9a8a5c8c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Coca-Cola Settles Lawsuit Over Johnny Cash Soundalike Commercial - Law Commentary",
+   "fuente": "Law Commentary",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPei1kdTJYOC1qb3FkZ2pZY2J3Nl84U0ZNeVJaZ1dYV2ZNRlBTaEVWN3h2dk5PbW15Mk11Vm1GdlpRTzFwZ1VFLVNFTVkyMC04dlBzUUVjdGNuVkZjbTRJcWRiNHQyWWREM2x4ZU1RUUw3MFZzVENvWlRlRS03RG13UVhoR2VwVk5ScVpScWVoYVdUekFtc2FiMDRRQQ?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "7f8c11dc24cb",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Johnny Cash’s Estate Ends Lawsuit Over the Voice in Coca-Cola’s Football Ad - Yahoo",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMi1JblAzOVk5TFo1Zk9rT2xRd3BUMG5tY2trTjdlZ0VBemxzQUo1TXhwQXRHVEVWemhNTFJqZHlHUUJGR251ZjBhTzA5blRkci1HNzRDMy1DVzRTenNLeUlUaHpMMG16S3k5OWFBdFR1MXN4S2FWbzRwekVFbEFrM3hfdF92R0prYXQtQWVPYTlFOEVpY1FjUDBzbEVYZw?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "b18509d4a0ce",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMFlZNkdGQ3RBTk1BQ1NFdnk0eGZBM1docGFuT1dvU0d2STVPT3RoNVR6TUhaNUpDeU1DWGR0MGE0NUdiVUJweFRxM1NiMml3b3VZWWdtUGxIRDBiV3lFcmtSbXE4b2NGQmF0UVVDei1lQ0tyc2VQN3pXS0J3R2NtNGY4eU5ybi1tWVRCY0dWVU9OZjFpeUg2dVM1NUVIcnRXdXVZREM0SFVVLThOeFlfTG55Zlg5ajhDbkNFUE80VDBZbE9oVzBhaGt1T1FKNzlrUnVMaWpjYXhtZFhMTW84bnM2UTFldlBZTXc2emh5R2NLZDFmUTBiSzhJZVdmaEdKNEpCRWMwTWFBM05zQ0s0VUk1ajNnTEtvdHJtM2lUcnBLSzFQRXVaXzJGZ0ZaM085M0NSeS1WODhhUjRRTjM4OUpHYXdTYlV3Z19iY1p3cG82R1ha?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "4b81aea7a292",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit - MacRumors",
+   "fuente": "MacRumors",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVotRHdEbE9QbTg4Y0R0cGZ1ZGh4bllPQU1pdFVLN1g4UUNQLWNwRmh0MnRRVktyS2o1bEFDT1d4YzBmb1BBNy1zREpMZGp2MlYyYUxNQ2gxRlhPRUxoeW5NbnFDT3BySGtVU3dWQ01kS295NW9JQ2dxREhWNTFGdkZUdERHdUJ4OTNNWVlVSVRoZw?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "1bc760df25cd",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Leaker Jon Prosser Seeks Year-Long Delay in Apple’s iOS 26 Leaks Lawsuit - iPhone in Canada",
+   "fuente": "iPhone in Canada",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDZwSnk2M2RnRVVaVVdnWmMyajVwdTlockpqQ0JkWWNHZHl2cWViajRiSTFDeXE0b0xadDkzNXZWRE9vdnpmblR5aHVGU1I1SGMyUlBkaUR3ZzVVc2d4TWhWNlZZZVFCQkZ4Yzd5OUdDbHE1T29OZkNUUm1MRkNOR19sRHNtcXBs?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "2c5b24cb68a7",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "demandas: A lawsuit alleges Alphabet’s June 2026 offering documents misled investors about financial results and trends. - Pluang",
+   "fuente": "Pluang",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0o2U2lTYUp5STVpTU1hemJ1U3RJdW5HTllNWERIbm5QRnFWNm96WDhYanNUVUZWUnMzSXl0ZEpvcExwbkZLU2sxTGpnNmg5NTV5YmdUREI1N2NHTFlPR2g5bmcwME90dVBXTHRMVkRXRkFGSEE0WWlWWXFGQ0hwcGFKSVN3aXFaWU1CTnVsVW0?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "71adc4922372",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla loses tentative ruling in CA racial bias lawsuit - Automotive World",
+   "fuente": "Automotive World",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQakZZck92akstOVprbk84NXJRcDA2YWJJZGNUTnBIdUxPc3J6aUF5YkRERHlLVlZUeXlDY3h6Y2FxdDc2bFBaRmxVZWVZSVoxVjVYZ1BFUUl6SkNJSjEzVEM0OGhFV3d6dFZKcEltdmdsUEJzZkxySWlhMHpQRWxhYmZ2WGJGbUxsbnRaNTVEUHNTOGl2RWhz?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "0e9ac06bd737",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Manitoba ordered to produce record of decision in Tesla rebate lawsuit - Drive Tesla Canada",
+   "fuente": "Drive Tesla Canada",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnh2c0NPYVdwUDVzX04xS0dSX1JiS0JyeXNoN1ZDUF81V2JsVXNWeWdHZGh6R09KQVFKYzU4TDF4WFYydmpRT0JUZUJDWmEyRnNmT0taeExYb2FyZXRVVjZNVk1VekJkbUExLWZOYWJWbXhyamNGUnppaWsyQzc0d183RVZzVGZG?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "425b4a88c70d",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad - Rolling Stone",
+   "fuente": "Rolling Stone",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JQTTUtbExNanY1ZnJkdm1yak43NENfZm1ZNDZXOEl6NmIwR2xHSFZpbmRHem5EQmJDYnJuRm41WUh3Wkg4Qk1SOXEzNUZTcHFYV2w5MnJmNVZXUzNPdHRCQmpuRGdHWGJlYzRyZ0lKWmFXNjkwSU54RVpiWGZqZHdrc3RhM0dqZGhxVW1wdVBDa1BKdS1XbXdDZldGcGZBeU1XdG55Ml9aSnFfdlhhN1BxLXVGd3M?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "389e9b62276a",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad - Reuters",
+   "fuente": "Reuters",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjJQbFZYVUlISnFVcl9ySDQ3TmhnN3JxNmdscVY3eTVIZTdHZ01PeVJSWXdobk12MlJpbXNEcUc3dXlJa0JNcGd6RzdUZVBEejhYZVZJMzBSWnAxS042aE01VzVaQnk0QTEydFphRnZ1eXpJMG9UUmpGRnBnX2R4Q1FsNG5LYVdJVHBKWW1yOUVTYldwakxmd1hvUllRSGNGdmREVUxDRl9XWjQtUVJTcXBnOUZhbG0zMmRxUVVhWXVMaG8?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "aed0e8b303c1",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "KO",
+   "texto": "demandas: Johnny Cash Estate and Coca-Cola Agree to End Lawsuit Over Soundalike Commercial - Billboard",
+   "fuente": "Billboard",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2RoUVRrYlpfSFdkdWY5NWxIUHVlQmFnYnp5QjlCd1ZpWkM3QWdMQVBKS0pBMkR0dmRBVUdOQURwS3J3OGEtM3l1ZlA2cGdyLTdDVlZBVkp2dkYwTWx3dzBBQ3Q1OVZQX0ZmMzEzdWdWLWp2cHJvY0hhclN3Y3BZN0pDU0pyckNQa3lvOEVn?oc=5",
+   "afecta": [
+    "KO"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "7c539d5aebfb",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial - AppleInsider",
+   "fuente": "AppleInsider",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlJzYmtYN3QwdDd5TmR1NmxQOTQ4NHhwU0dHZFMzT0xkcTIzMm9JRG1yeHhGbkNhUmZTTjFFUG1DQkpHX2YxZHl4QlNVUFplOTFZbG8xa0E5cGRhb0lfcC1OS285RlA3VVh0WDR5a1UzQ0tCSlRnQXNxMXNFU0c2ZnZqcFljNDVlSUlWcm1DU1QyZXUyUlNySlVVUUVMdkJUOUczZVNRY3RVZmpEeGZaMmFubF9uVU9zQVlhV3NB?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-03T19:14-03:00"
   },
   {
    "id": "39b51afa2ae1",
@@ -352,6 +688,62 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "c5e95637a8f1",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): ALIBABA CLASS ACTION ALERT: Bragar Eagel & Squire, P.C. - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNUXh6N21Wd3psRGlYaEJ6aXVnYUZRSTA3dnM2Zm1WWUYzbnFVQXJxbkVUNHFSTGc3MUNYN1RCS0Vib09JczByV1Rjb3pHbDhGYWI1ZE5aelNZUy1pek94aWtYTjBTSzNRdzNna1pDd0F3N3JBZHFfdkYtVm1ZZG5tWF9SZVhaZFJBc1hXLU9QM1NHdmc0dXJhMHYyYkQ1RnJpemtNbWZQUzVhM2tMSHRqbV84d2l5aF9ycGw2WnJWcEFqbjlqYlZvTHhNaVNTT1htSzFHMzA1ZExvaWxoLTBPRlN6dVg3WVljcHBiOThUa3Vyd0lGblN4QlkxOTd2MHBqS1pIbXZiZmd1ZmJ4Mmk2M29sVUFFTUY5Q2hySV9wRTRCaDJ5MUdMd0lZMm5wWUFFYmZnaWZYZFpFNW5GbTN6Yjh0STR1cmltX0VWaWt1cUlkRl9HZS1rX2dSR1ZzQUFBRG9kUGdtNW5mcVJW?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-06T14:40-03:00"
+  },
+  {
+   "id": "b23ce19a6a2f",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027 - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSTdaMm5Xa3E5UmhyNjRNZkZXWDZNWFlFM1FPV0dIaHk2NkZreXFYV3NvdWVieVVQRkk2MkFoTnd1U0tod09lVnJQZXFSa1ZhQm12ZTdocHZmRzNlU2lna0FvNXcwa0RHSDctZ0RIQmItQjBXRGtBQ0JnYU1kRzB5OXRzSmVtNnpScnpoSGtoQ0loQjVKYzk1RV9oVnYxblkzckxkOTZiX0xCV2ptXzFlaTJfTk9MZFF2OEhTM29yZFQyWWNENklhOHpGRkJtSHFXRS1TY1A4bFB1TEM4eXR5Qll2S1Q5eEQ5M2phVzR6MXVIZlFhdFpnUnd4TkozRjZTenN4YkotYXlyRHItYmhMTVh5M3lWSXo2WUFEYTRBWmhWdw?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-04T18:29-03:00"
+  },
+  {
+   "id": "e2605069df9c",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors Should Contact SueWallSt - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMDk4VU1EUTFLS2UzN3R0THdFYVBNdTZqSFdJSnlMMUVLNnBmd2NGbWF6RUJiZEFNb3RCNHE2Y2dlQm9FdG93a0h0Wk03UW16eDRGdjYzay14Y2Z4dDBjdFAwWVVueGMxbmhLNlJONGZZVnptU1hsZHRtakx4TXQ3dEtvY0EzZFZ0bDFzY0pQZmhtZHFuOGtqbWhyRm9xT3ZtRjN6N2E5eC1iRlhhX2V1TUwyUlBGQjlhaUF3WDBLSUNwV3BFNzBid3RybkxCSHltY1dNWFBscXRNUU5lYlhyNFdiRmFtckNVUXdSQWduYWlwYng0RjhVbXl3dklEemZ3OS1ERjdueTY?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-03T17:47-03:00"
+  },
+  {
+   "id": "f00164dd7060",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): What Should Alibaba Group Holding Limited Investors Know After 7.05% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOanNPV3BDZXhoR1prdEt5d2ZlUVBrZXp4N0lBOTJNblEwY0JmRnZMb1dQMHhXNHd1Y25xVWs5b2ZWMllQWjhWU29tb0pWcW1SQjA4VFdLVjUwRG50ZVNIa3psRVJ0bGlJek9neVNsRDdwMjNMU2g5eWRVUlZZOXVNLUM1d2pLbTlpblFnSS1fOXZ6cldUdVZVRjFhR1k3elhPOEVyU2NRaDBrVjYtTmFZcVNFOGMwcS1jaWEtaW12SVh1VFVjbzBRUVE5TWRLN2ZhNkgwWnE3Y2RlSGp0dWxmV1U3NElpNHZGTFMtTThSMWVobXBfSmN5cFdTXzctUTF5RXFmcktQOUJwbGtOTWlhUmxMQzB1bUIyR0hXSkkzM0N0Uk1XMDZvRlhpSDRKeVFfNFM4MXl2TlpSel9sR0l0MHpDMFp1bGFLTV9VZUtn?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-03T17:47-03:00"
+  },
+  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -478,5 +870,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-05T01:43-03:00"
+ "actualizado": "2026-12-06T14:40-03:00"
 }
