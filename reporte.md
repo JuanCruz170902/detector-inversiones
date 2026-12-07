@@ -1,4 +1,4 @@
-# Detector de oportunidades — 2026-12-06
+# Detector de oportunidades — 2026-12-07
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
@@ -11,7 +11,7 @@
 - Dólar CCL: 1749.1
 - Riesgo país (pb): 923.0
 - Inflación esperada mensual (%): 1.77
-- Devaluación A3500 último mes (%): 4.94
+- Devaluación A3500 último mes (%): 6.04
 
 ## Curva en pesos: inflación implícita
 
@@ -19,30 +19,29 @@
 |---|---|---|---|---|
 | S16F7 | 29.35% | TZXM7 | 2.54% | 1.95% |
 | S26F7 | 28.46% | TZXM7 | 2.54% | 1.9% |
-| T30A7 | 31.48% | TZXA7 | 2.14% | 2.13% |
-| T31Y7 | 32.07% | TZXA7 | 2.14% | 2.16% |
+| T30A7 | 31.48% | TZXM7 | 2.54% | 2.09% |
 | TY30P | 31.89% | TXMJ0 | 6.87% | 1.77% |
 
 ## Soberanos en dólares
 
-- AL30: TIR 16.07% · duration 1.64 · paridad 79.5% · precio USD 50.88
-- AL29: TIR 13.42% · duration 1.24 · paridad 86.5% · precio USD 51.9
-- GD30: TIR 13.33% · duration 1.67 · paridad 82.7% · precio USD 52.94
-- GD29: TIR 9.89% · duration 1.27 · paridad 90.0% · precio USD 54.0
-- AE38: TIR 15.69% · duration 3.96 · paridad 66.8% · precio USD 66.8
-- AL35: TIR 14.67% · duration 5.01 · paridad 64.0% · precio USD 63.95
-- AL41: TIR 13.95% · duration 5.2 · paridad 61.0% · precio USD 60.98
-- GD38: TIR 13.37% · duration 4.14 · paridad 72.5% · precio USD 72.49
-- GD35: TIR 13.18% · duration 5.07 · paridad 68.3% · precio USD 68.3
-- GD41: TIR 12.85% · duration 5.33 · paridad 64.2% · precio USD 64.17
+- AL30: TIR 16.23% · duration 1.64 · paridad 79.4% · precio USD 50.79
+- GD30: TIR 13.62% · duration 1.67 · paridad 82.4% · precio USD 52.73
+- AL29: TIR 13.36% · duration 1.24 · paridad 86.6% · precio USD 51.95
+- AE38: TIR 15.76% · duration 3.95 · paridad 66.7% · precio USD 66.65
+- AL35: TIR 14.67% · duration 5.0 · paridad 64.0% · precio USD 63.96
+- AL41: TIR 14.55% · duration 5.13 · paridad 59.4% · precio USD 59.36
+- GD35: TIR 13.37% · duration 5.06 · paridad 67.7% · precio USD 67.73
+- GD38: TIR 13.2% · duration 4.15 · paridad 73.0% · precio USD 72.99
+- GD41: TIR 12.86% · duration 5.33 · paridad 64.2% · precio USD 64.17
 - GD46: TIR 11.77% · duration 5.72 · paridad 67.3% · precio USD 61.21
+- GD29: TIR 9.13% · duration 1.27 · paridad 90.8% · precio USD 54.49
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.94% del último mes → cobertura barata.
+- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.9%.
 - Riesgo país 923 pb.
 
@@ -51,20 +50,19 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T31Y7 | 45131 VN | $ 59.952 | $ 48 |
-| dollar_linked | D15E7 | 27 VN | $ 43.470 | $ 35 |
 | cer | TZXM7 | 12490 VN | $ 29.976 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 16.495 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 60.000 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 403.384 sobre $ 400.000 aportados (+0.85%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 404.824 sobre $ 400.000 aportados (+1.21%); mismos aportes en MEP: $ 390.096.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.94% del último mes → cobertura barata.
+- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.9%.
 - Riesgo país 923 pb.
 
@@ -73,21 +71,21 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T31Y7 | 33848 VN | $ 44.964 | $ 36 |
-| hard_dollar | AL30 | 35 VN | $ 29.572 | $ 24 |
-| cedears_etf | SPY | 1 acciones | $ 21.340 | $ 17 |
-| cedears_etf | EEM | 1 acciones | $ 20.660 | $ 17 |
-| liquidez | CAUCION/FCI MM |  | $ 33.372 | $ 0 |
+| hard_dollar | AL30 | 35 VN | $ 29.536 | $ 24 |
+| cedears_etf | SPY | 1 acciones | $ 21.300 | $ 17 |
+| cedears_etf | EEM | 1 acciones | $ 20.540 | $ 16 |
+| liquidez | CAUCION/FCI MM |  | $ 33.567 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 403.158 sobre $ 400.000 aportados (+0.79%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 404.063 sobre $ 400.000 aportados (+1.02%); mismos aportes en MEP: $ 390.096.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.91% mensual vs 4.94% del último mes → cobertura barata.
+- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.9%.
 - Riesgo país 923 pb.
 
@@ -95,17 +93,17 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | AMZN | 7 acciones | $ 21.490 | $ 17 |
-| cedears | SPY | 1 acciones | $ 21.340 | $ 17 |
-| cedears | EEM | 1 acciones | $ 20.660 | $ 17 |
+| cedears | AMZN | 7 acciones | $ 21.945 | $ 18 |
+| cedears | SPY | 1 acciones | $ 21.300 | $ 17 |
+| cedears | EEM | 1 acciones | $ 20.540 | $ 16 |
 | tasa_fija | T31Y7 | 16924 VN | $ 22.482 | $ 18 |
-| acciones_arg | GGAL | 4 acciones | $ 19.180 | $ 15 |
-| acciones_arg | PAMP | 4 acciones | $ 17.420 | $ 14 |
-| liquidez | CAUCION/FCI MM |  | $ 27.330 | $ 0 |
+| acciones_arg | GGAL | 4 acciones | $ 19.340 | $ 15 |
+| acciones_arg | EDN | 18 acciones | $ 19.908 | $ 16 |
+| liquidez | CAUCION/FCI MM |  | $ 24.385 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 391.895 sobre $ 400.000 aportados (-2.03%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 395.646 sobre $ 400.000 aportados (-1.09%); mismos aportes en MEP: $ 390.096.
 
 ## Especialistas de IEB vs detector
 
@@ -113,50 +111,49 @@ Paper trading: valor $ 391.895 sobre $ 400.000 aportados (-2.03%); mismos aporte
 |---|---|---|---|
 | S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +31% | sí |
 | Petróleo | neutral: WTI en 82,46 (2026-11-27) | apto pero no propuesto; momentum 12m +62% | parcial |
-| Bonos soberanos | alcista: Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis (2026-12-04) | en la propuesta moderada (AL30, TIR 16.07%) | sí |
+| Bonos soberanos | alcista: Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis (2026-12-04) | en la propuesta moderada (AL30, TIR 16.23%) | sí |
 | Dólar (tipo de cambio) | alcista: Presión sobre el tipo de cambio por el contexto internacional (2026-11-27) | cobertura barata: el detector suma dollar linked | sí |
-| Merval USD (CCL) | alcista: Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027 (2026-12-04) | en la propuesta del perfil riesgoso (GGAL, PAMP) | sí |
+| Merval USD (CCL) | alcista: Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027 (2026-12-04) | alertas de país: El dólar oficial subió 6.0% en el último mes | **no** |
 | Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +31% | sí |
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: Super Micro Has More Riding on Nvidia’s Probe of Its “Ex-Sales Chief” Than Nvidia Does - TIKR.com
-- [ALTA] NVDA · investigación oficial: Nvidia delays SEC filing amid board investigation into financial controls - Crypto Briefing
-- [ALTA] NVDA · investigación oficial: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony - Yahoo Finance
+- [ALTA] NVDA · investigación oficial: Nvidia stock sinks on SEC filing delay, DOJ investigation, and more
+- [ALTA] NVDA · investigación oficial: Nvidia Shares Fall Again In Premarket As DOJ Reportedly Opens Probe Into Alice Huang - Forbes
+- [ALTA] NVDA · investigación oficial: Trump’s commerce secretary draws growing scrutiny amid Nvidia probe - The Washington Post
+- [ALTA] NVDA · investigación oficial: ‘Subpoenas are going to fly’: GOP Rep. Mike Turner on Nvidia probe just getting started - MS NOW
+- [ALTA] TSLA · investigación oficial: Tesla Resubmits FSD Exemption Request to South Korea's Transport Ministry Two Weeks After Rejection — But NHTSA Defect Probe Data Is Missing Again - BigGo Finance
 - [ALTA] WMT · investigación oficial: Why Walmart, United And More Are Under FTC Investigation For Surveillance Pricing - Engadget
 - [ALTA] MSFT · investigación oficial: Opera urges CADE to escalate Microsoft probe - Global Competition Review
+- [MEDIA] NVDA · rebaja de analistas: Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance
+- [MEDIA] TSLA · rebaja de analistas: Tesla (NASDAQ:TSLA) Shares Gap Down on Analyst Downgrade - MarketBeat
+- [MEDIA] MX · El peso mexicano se debilita: +0.5% en 5 ruedas, +6.4% en un mes (afecta: MELI, WMT)
+- [MEDIA] AR · El dólar oficial subió 6.0% en el último mes (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
 - [MEDIA] MSFT · demandas: Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk - Foreign Policy Journal
-- [MEDIA] KO · demandas: Meta sued over click-fraud patents as Coca-Cola faces a suit over texts - PPC Land
-- [MEDIA] BR · El real brasileño se debilita: +3.7% en 5 ruedas, +3.6% en un mes (afecta: EEM, EWZ, MELI, PBR)
 - [MEDIA] AAPL · demandas: Apple Loses Appeal Bid in Multibillion-Dollar Apple Pay Fees Lawsuit - The Mac Observer
 - [MEDIA] MSFT · demandas: Microsoft's AI ambitions are costing these families their sleep, lawsuit claims - Notebookcheck
-- [MEDIA] NVDA · retiro de productos: Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS
 - [MEDIA] TSLA · retiro de productos: US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Yahoo! Finance Canada
-- [MEDIA] KO · demandas: Coca-Cola Settles Lawsuit Over Johnny Cash Soundalike Commercial - Law Commentary
-- [MEDIA] KO · demandas: Johnny Cash’s Estate Ends Lawsuit Over the Voice in Coca-Cola’s Football Ad - Yahoo
 - [MEDIA] BABA · demandas: Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline - PR Newswire
-- [MEDIA] AAPL · demandas: Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit - MacRumors
-- [MEDIA] AAPL · demandas: Leaker Jon Prosser Seeks Year-Long Delay in Apple’s iOS 26 Leaks Lawsuit - iPhone in Canada
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering documents misled investors about financial results and trends. - Pluang
-- [MEDIA] TSLA · demandas: Tesla loses tentative ruling in CA racial bias lawsuit - Automotive World
 - [MEDIA] TSLA · demandas: Manitoba ordered to produce record of decision in Tesla rebate lawsuit - Drive Tesla Canada
-- [MEDIA] KO · demandas: Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad - Rolling Stone
-- [MEDIA] KO · demandas: Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad - Reuters
-- [MEDIA] KO · demandas: Johnny Cash Estate and Coca-Cola Agree to End Lawsuit Over Soundalike Commercial - Billboard
-- [MEDIA] AAPL · demandas: Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial - AppleInsider
 - [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
+- [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
+- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] TSLA · emitió acciones: +19% en circulación
+- [MEDIA] JNJ · margen neto cae 11.1 pp interanual
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 43 pp más que las ventas
 
 ## Empresas en las propuestas
 
 | Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
 |---|---|---|---|---|---|
-| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 20.6 | – |
+| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 20.7 | – |
+| EDN (Edenor) | 2024-12-31 20-F | 13.4% | 18% | – | último dato en la SEC: 2024-12-31 |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
-| PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
-- AMZN: AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet (Yahoo Finance, 2026-12-06)
-- AMZN: Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus (Yahoo Finance, 2026-12-06)
-- AMZN: Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030 (Yahoo Finance, 2026-12-06)
-- PAMP: Gráfico de acciones interactivo de Pampa Energia SA(9PAA.HA) - Yahoo (Yahoo, 2026-12-02)
+- AMZN: Custom AI Silicon Is Moving Beyond the Clouds That Designed It (Yahoo Finance, 2026-12-07)
+- AMZN: Amazon.com (AMZN) Pours $2 Billion Into 5,000 Satellite Buildout Starting 2029 (Yahoo Finance, 2026-12-07)
+- AMZN: Neo Launches on AWS Marketplace, Adds Visibility Into AI Agents Built on Amazon Bedrock (Yahoo Finance, 2026-12-07)
 
 ## Backtest de la regla de renta variable
 
@@ -197,7 +194,7 @@ Paper trading: valor $ 391.895 sobre $ 400.000 aportados (-2.03%); mismos aporte
 - bcra_a3500_serie: ok
 - bcra: ok
 - data912_mep: ok
-- calendario_balances: ok (nasdaq, 152 empresas)
+- calendario_balances: ok (nasdaq, 161 empresas)
 - data912_bonos: ok
 - data912_letras: ok
 - data912_ons: ok
@@ -205,6 +202,6 @@ Paper trading: valor $ 391.895 sobre $ 400.000 aportados (-2.03%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 29 con noticias)
-- alertas: ok (5 altas, 30 medias, 13 bajas)
+- sec_y_noticias: ok (30 balances, 27 con noticias); 4 errores
+- alertas: ok (7 altas, 22 medias, 12 bajas)
 - bcra_badlar_serie: ok
