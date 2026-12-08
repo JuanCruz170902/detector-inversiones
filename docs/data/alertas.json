@@ -228,7 +228,8 @@
   "b916c731b831": "2026-12-08T03:57-03:00",
   "439c96af876e": "2026-12-08T03:57-03:00",
   "c10cf9c238ab": "2026-12-08T03:57-03:00",
-  "5b53dd214aeb": "2026-12-08T03:57-03:00"
+  "5b53dd214aeb": "2026-12-08T03:57-03:00",
+  "f0c366407615": "2026-12-08T05:25-03:00"
  },
  "actuales": [
   {
@@ -330,46 +331,18 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
-   "id": "c10cf9c238ab",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-08T03:57-03:00"
-  },
-  {
-   "id": "5b53dd214aeb",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-08T03:57-03:00"
-  },
-  {
-   "id": "de95943d70ca",
+   "id": "f0c366407615",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages By Lynn - AUTO Connected Car News",
+   "texto": "demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages - AUTO Connected Car News",
    "fuente": "AUTO Connected Car News",
    "fecha": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSF8ycmo2UU5wUGVRaEtUb0xpdll2cDJOWEd5a0RsOS1weE1yTGRHTkRGMjhRRXVKNlh5Q0JvbXpCWm1FQjBZU3dEMTZBWHppT3pXUUxEZUUyOTFYbWZmV0FFWktwNjEyUDNvaG1iQndGWWpTVGZ3M0JYT3dua25MZDRRMlBoWWwxcmUwZnBSS2h4cENOWWwycmotalZHV0N0TEx0QmhCNDVycjJpdEw1RHk5QTVQSktwaTdBbWtoaGh5bFczWTBkTGs3Zjh0T2t2N3c?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-07T23:57-03:00"
+   "vista_desde": "2026-12-08T05:25-03:00"
   },
   {
    "id": "fbab59bfe1fe",
@@ -523,20 +496,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
-   "id": "af34fde77379",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "rebaja de analistas: Tesla (NASDAQ:TSLA) Shares Gap Down on Analyst Downgrade - MarketBeat",
-   "fuente": "MarketBeat",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUFLd001WFpQZjVuUldOQkJlcUJ6bzJMcHhDV2tRMTdKOUF5SzlKX3o0U2x4Z19yUW1Eb09RNG1mWmU4U3A0Q0pqMVlPQllNNW9BVDlPRVM0czY4Q2hRZXNIdmw0cUxETDhQRWtuUWFEZ29UbVdFUkh4ZjFNek1jREs0UVhfTTFtc1BBeUlnWWpOUHYtRUR2MzNFUV9qbk5zejRkZVFpckpSRnl3Mlhqbndxdmk?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-07T12:31-03:00"
   },
   {
    "id": "0b95d2a47878",
@@ -1043,5 +1002,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-08T03:57-03:00"
+ "actualizado": "2026-12-08T05:25-03:00"
 }

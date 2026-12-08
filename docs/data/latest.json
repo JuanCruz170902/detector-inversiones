@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T06:57:22+00:00",
+ "generado": "2026-12-08T08:25:45+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -19,7 +19,7 @@
   "data912_historia": "ok",
   "data912_usa": "ok",
   "sec_y_noticias": "ok (30 balances, 26 con noticias)",
-  "alertas": "ok (6 altas, 36 medias, 14 bajas)",
+  "alertas": "ok (6 altas, 33 medias, 14 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -28,10 +28,10 @@
   "inflacion_3m_prom": 1.93,
   "tna_plazo_fijo": 20.59,
   "dolar_oficial": 1645.0,
-  "dolar_mep": 1659.4,
+  "dolar_mep": 1662.9,
   "dolar_ccl": 1749.1,
   "dolar_blue": 1660.0,
-  "riesgo_pais": 923.0,
+  "riesgo_pais": 951.0,
   "bcra_a3500": 1619.0835,
   "bcra_badlar": 23.5625,
   "bcra_inflacion_mensual": 2.2,
@@ -49,14 +49,14 @@
     "notas": [
      "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 0.9%.",
-     "Riesgo país 923 pb."
+     "Brecha MEP/oficial 1.1%.",
+     "Riesgo país 951 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.48,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0088,
+    "brecha": 0.0109,
     "brecha_alta": false
    },
    "propuesta": {
@@ -261,8 +261,8 @@
       "vencimiento": "2027-03-31",
       "dias": 113,
       "tir": 2.54,
-      "ajuste": 4.2159077245,
-      "residuo_pb": -168.0,
+      "ajuste": 4.4627850831,
+      "residuo_pb": -192.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -276,8 +276,8 @@
       "vencimiento": "2028-03-31",
       "dias": 479,
       "tir": 10.84,
-      "ajuste": 8.4275576158,
-      "residuo_pb": 241.0,
+      "ajuste": 8.3626187282,
+      "residuo_pb": 248.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -291,8 +291,8 @@
       "vencimiento": "2028-09-30",
       "dias": 662,
       "tir": 11.49,
-      "ajuste": 9.3710806133,
-      "residuo_pb": 212.0,
+      "ajuste": 9.2362864892,
+      "residuo_pb": 225.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -306,8 +306,8 @@
       "vencimiento": "2028-12-15",
       "dias": 738,
       "tir": 11.38,
-      "ajuste": 9.6879889902,
-      "residuo_pb": 169.0,
+      "ajuste": 9.5297320468,
+      "residuo_pb": 185.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -321,8 +321,8 @@
       "vencimiento": "2027-12-15",
       "dias": 372,
       "tir": 9.33,
-      "ajuste": 7.6903672316,
-      "residuo_pb": 164.0,
+      "ajuste": 7.680007415,
+      "residuo_pb": 165.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -336,8 +336,23 @@
       "vencimiento": "2028-11-09",
       "dias": 702,
       "tir": 9.87,
-      "ajuste": 9.5421574325,
-      "residuo_pb": 33.0,
+      "ajuste": 9.394697362,
+      "residuo_pb": 48.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "DIP0",
+      "tipo": "cer",
+      "precio": 49200.0,
+      "volumen": 99969,
+      "vol_ars": 49184748.0,
+      "vencimiento": "2034-01-02",
+      "dias": 2582,
+      "tir": 12.42,
+      "ajuste": 12.9113105703,
+      "residuo_pb": -49.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -351,23 +366,8 @@
       "vencimiento": "2027-10-29",
       "dias": 325,
       "tir": 6.39,
-      "ajuste": 7.2965038206,
-      "residuo_pb": -91.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS7",
-      "tipo": "cer",
-      "precio": 115.4,
-      "volumen": 498379148,
-      "vol_ars": 575129536.792,
-      "vencimiento": "2027-09-30",
-      "dias": 296,
-      "tir": 5.88,
-      "ajuste": 7.0239555686,
-      "residuo_pb": -114.0,
+      "ajuste": 7.3153043126,
+      "residuo_pb": -93.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -463,14 +463,14 @@
     "notas": [
      "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 0.9%.",
-     "Riesgo país 923 pb."
+     "Brecha MEP/oficial 1.1%.",
+     "Riesgo país 951 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.48,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0088,
+    "brecha": 0.0109,
     "brecha_alta": false
    },
    "propuesta": {
@@ -689,8 +689,8 @@
       "vencimiento": "2027-03-31",
       "dias": 113,
       "tir": 2.54,
-      "ajuste": 4.2159077245,
-      "residuo_pb": -168.0,
+      "ajuste": 4.4627850831,
+      "residuo_pb": -192.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -704,8 +704,8 @@
       "vencimiento": "2028-03-31",
       "dias": 479,
       "tir": 10.84,
-      "ajuste": 8.4275576158,
-      "residuo_pb": 241.0,
+      "ajuste": 8.3626187282,
+      "residuo_pb": 248.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -719,8 +719,8 @@
       "vencimiento": "2028-09-30",
       "dias": 662,
       "tir": 11.49,
-      "ajuste": 9.3710806133,
-      "residuo_pb": 212.0,
+      "ajuste": 9.2362864892,
+      "residuo_pb": 225.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -734,8 +734,8 @@
       "vencimiento": "2028-12-15",
       "dias": 738,
       "tir": 11.38,
-      "ajuste": 9.6879889902,
-      "residuo_pb": 169.0,
+      "ajuste": 9.5297320468,
+      "residuo_pb": 185.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -749,8 +749,8 @@
       "vencimiento": "2027-12-15",
       "dias": 372,
       "tir": 9.33,
-      "ajuste": 7.6903672316,
-      "residuo_pb": 164.0,
+      "ajuste": 7.680007415,
+      "residuo_pb": 165.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -764,8 +764,23 @@
       "vencimiento": "2028-11-09",
       "dias": 702,
       "tir": 9.87,
-      "ajuste": 9.5421574325,
-      "residuo_pb": 33.0,
+      "ajuste": 9.394697362,
+      "residuo_pb": 48.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "DIP0",
+      "tipo": "cer",
+      "precio": 49200.0,
+      "volumen": 99969,
+      "vol_ars": 49184748.0,
+      "vencimiento": "2034-01-02",
+      "dias": 2582,
+      "tir": 12.42,
+      "ajuste": 12.9113105703,
+      "residuo_pb": -49.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -779,23 +794,8 @@
       "vencimiento": "2027-10-29",
       "dias": 325,
       "tir": 6.39,
-      "ajuste": 7.2965038206,
-      "residuo_pb": -91.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS7",
-      "tipo": "cer",
-      "precio": 115.4,
-      "volumen": 498379148,
-      "vol_ars": 575129536.792,
-      "vencimiento": "2027-09-30",
-      "dias": 296,
-      "tir": 5.88,
-      "ajuste": 7.0239555686,
-      "residuo_pb": -114.0,
+      "ajuste": 7.3153043126,
+      "residuo_pb": -93.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1041,14 +1041,14 @@
     "notas": [
      "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
      "Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 0.9%.",
-     "Riesgo país 923 pb."
+     "Brecha MEP/oficial 1.1%.",
+     "Riesgo país 951 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.48,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0088,
+    "brecha": 0.0109,
     "brecha_alta": false
    },
    "propuesta": {
@@ -1725,8 +1725,8 @@
     "vencimiento": "2027-01-29",
     "dias": 52,
     "tir": 0.09,
-    "ajuste": 1.9526533497,
-    "residuo_pb": -186.0,
+    "ajuste": 2.3670943715,
+    "residuo_pb": -228.0,
     "liquido": false
    },
    {
@@ -1738,8 +1738,8 @@
     "vencimiento": "2027-03-31",
     "dias": 113,
     "tir": 2.54,
-    "ajuste": 4.2159077245,
-    "residuo_pb": -168.0,
+    "ajuste": 4.4627850831,
+    "residuo_pb": -192.0,
     "liquido": true
    },
    {
@@ -1751,8 +1751,8 @@
     "vencimiento": "2027-04-30",
     "dias": 143,
     "tir": 2.14,
-    "ajuste": 4.9025053018,
-    "residuo_pb": -276.0,
+    "ajuste": 5.098549309,
+    "residuo_pb": -296.0,
     "liquido": false
    },
    {
@@ -1764,8 +1764,8 @@
     "vencimiento": "2027-05-31",
     "dias": 174,
     "tir": 4.13,
-    "ajuste": 5.4746602081,
-    "residuo_pb": -134.0,
+    "ajuste": 5.6283438103,
+    "residuo_pb": -150.0,
     "liquido": false
    },
    {
@@ -1777,8 +1777,8 @@
     "vencimiento": "2027-06-30",
     "dias": 204,
     "tir": 4.08,
-    "ajuste": 5.9384965833,
-    "residuo_pb": -186.0,
+    "ajuste": 6.0578393164,
+    "residuo_pb": -198.0,
     "liquido": false
    },
    {
@@ -1790,8 +1790,8 @@
     "vencimiento": "2027-09-30",
     "dias": 296,
     "tir": 5.88,
-    "ajuste": 7.0239555686,
-    "residuo_pb": -114.0,
+    "ajuste": 7.062934607,
+    "residuo_pb": -118.0,
     "liquido": true
    },
    {
@@ -1803,8 +1803,8 @@
     "vencimiento": "2027-10-29",
     "dias": 325,
     "tir": 6.39,
-    "ajuste": 7.2965038206,
-    "residuo_pb": -91.0,
+    "ajuste": 7.3153043126,
+    "residuo_pb": -93.0,
     "liquido": true
    },
    {
@@ -1816,8 +1816,8 @@
     "vencimiento": "2027-12-15",
     "dias": 372,
     "tir": 9.33,
-    "ajuste": 7.6903672316,
-    "residuo_pb": 164.0,
+    "ajuste": 7.680007415,
+    "residuo_pb": 165.0,
     "liquido": true
    },
    {
@@ -1829,8 +1829,8 @@
     "vencimiento": "2028-03-31",
     "dias": 479,
     "tir": 10.84,
-    "ajuste": 8.4275576158,
-    "residuo_pb": 241.0,
+    "ajuste": 8.3626187282,
+    "residuo_pb": 248.0,
     "liquido": true
    },
    {
@@ -1842,8 +1842,8 @@
     "vencimiento": "2028-06-30",
     "dias": 570,
     "tir": 6.1,
-    "ajuste": 8.9347583758,
-    "residuo_pb": -283.0,
+    "ajuste": 8.8322680675,
+    "residuo_pb": -273.0,
     "liquido": false
    },
    {
@@ -1855,8 +1855,8 @@
     "vencimiento": "2028-06-30",
     "dias": 570,
     "tir": 11.77,
-    "ajuste": 8.9347583758,
-    "residuo_pb": 284.0,
+    "ajuste": 8.8322680675,
+    "residuo_pb": 294.0,
     "liquido": false
    },
    {
@@ -1868,8 +1868,8 @@
     "vencimiento": "2028-09-30",
     "dias": 662,
     "tir": 11.49,
-    "ajuste": 9.3710806133,
-    "residuo_pb": 212.0,
+    "ajuste": 9.2362864892,
+    "residuo_pb": 225.0,
     "liquido": true
    },
    {
@@ -1881,8 +1881,8 @@
     "vencimiento": "2028-11-09",
     "dias": 702,
     "tir": 9.87,
-    "ajuste": 9.5421574325,
-    "residuo_pb": 33.0,
+    "ajuste": 9.394697362,
+    "residuo_pb": 48.0,
     "liquido": true
    },
    {
@@ -1894,8 +1894,8 @@
     "vencimiento": "2028-12-15",
     "dias": 738,
     "tir": 7.21,
-    "ajuste": 9.6879889902,
-    "residuo_pb": -248.0,
+    "ajuste": 9.5297320468,
+    "residuo_pb": -232.0,
     "liquido": false
    },
    {
@@ -1907,8 +1907,8 @@
     "vencimiento": "2028-12-15",
     "dias": 738,
     "tir": 11.38,
-    "ajuste": 9.6879889902,
-    "residuo_pb": 169.0,
+    "ajuste": 9.5297320468,
+    "residuo_pb": 185.0,
     "liquido": true
    },
    {
@@ -1920,8 +1920,8 @@
     "vencimiento": "2029-03-28",
     "dias": 841,
     "tir": 10.24,
-    "ajuste": 10.0689611382,
-    "residuo_pb": 17.0,
+    "ajuste": 9.8824983115,
+    "residuo_pb": 36.0,
     "liquido": false
    },
    {
@@ -1933,8 +1933,8 @@
     "vencimiento": "2029-06-29",
     "dias": 934,
     "tir": 7.68,
-    "ajuste": 10.3748076082,
-    "residuo_pb": -269.0,
+    "ajuste": 10.1657009482,
+    "residuo_pb": -249.0,
     "liquido": false
    },
    {
@@ -1946,8 +1946,8 @@
     "vencimiento": "2029-12-14",
     "dias": 1102,
     "tir": 7.04,
-    "ajuste": 10.8571340704,
-    "residuo_pb": -382.0,
+    "ajuste": 10.6123175982,
+    "residuo_pb": -357.0,
     "liquido": false
    },
    {
@@ -1959,8 +1959,8 @@
     "vencimiento": "2030-06-28",
     "dias": 1298,
     "tir": 6.87,
-    "ajuste": 11.334481003,
-    "residuo_pb": -446.0,
+    "ajuste": 11.0543233859,
+    "residuo_pb": -418.0,
     "liquido": true
    },
    {
@@ -1972,8 +1972,8 @@
     "vencimiento": "2031-12-01",
     "dias": 1819,
     "tir": 13.33,
-    "ajuste": 12.3185289191,
-    "residuo_pb": 101.0,
+    "ajuste": 11.9655157383,
+    "residuo_pb": 136.0,
     "liquido": false
    },
    {
@@ -1985,22 +1985,22 @@
     "vencimiento": "2034-01-02",
     "dias": 2582,
     "tir": 12.09,
-    "ajuste": 13.339946001,
-    "residuo_pb": -125.0,
+    "ajuste": 12.9113105703,
+    "residuo_pb": -82.0,
     "liquido": false
    },
    {
     "ticker": "DIP0",
     "tipo": "cer",
     "precio": 49200.0,
-    "volumen": 29969,
-    "vol_ars": 14744748.0,
+    "volumen": 99969,
+    "vol_ars": 49184748.0,
     "vencimiento": "2034-01-02",
     "dias": 2582,
     "tir": 12.42,
-    "ajuste": 13.339946001,
-    "residuo_pb": -92.0,
-    "liquido": false
+    "ajuste": 12.9113105703,
+    "residuo_pb": -49.0,
+    "liquido": true
    },
    {
     "ticker": "DICPD",
@@ -2011,8 +2011,8 @@
     "vencimiento": "2034-01-02",
     "dias": 2582,
     "tir": 0.0,
-    "ajuste": 13.339946001,
-    "residuo_pb": -1334.0,
+    "ajuste": 12.9113105703,
+    "residuo_pb": -1291.0,
     "liquido": false
    },
    {
@@ -2024,8 +2024,8 @@
     "vencimiento": "2038-12-31",
     "dias": 4406,
     "tir": 12.45,
-    "ajuste": 14.8982775373,
-    "residuo_pb": -245.0,
+    "ajuste": 14.354268535,
+    "residuo_pb": -190.0,
     "liquido": false
    },
    {
@@ -2037,21 +2037,21 @@
     "vencimiento": "2038-12-31",
     "dias": 4406,
     "tir": 12.38,
-    "ajuste": 14.8982775373,
-    "residuo_pb": -252.0,
+    "ajuste": 14.354268535,
+    "residuo_pb": -197.0,
     "liquido": false
    },
    {
     "ticker": "CUAP",
     "tipo": "cer",
     "precio": 38705.0,
-    "volumen": 84,
-    "vol_ars": 32512.2,
+    "volumen": 87,
+    "vol_ars": 33673.35,
     "vencimiento": "2046-01-02",
     "dias": 6965,
     "tir": 11.54,
-    "ajuste": 16.2336131893,
-    "residuo_pb": -469.0,
+    "ajuste": 15.590740473,
+    "residuo_pb": -405.0,
     "liquido": false
    }
   ],
@@ -2470,6 +2470,12 @@
      "fecha": "2026-12-07"
     },
     {
+     "titulo": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/sure-joins-psg-backed-cloud-070000698.html?.tsrc=rss",
+     "fecha": "2026-12-08"
+    },
+    {
      "titulo": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/appviewx-strengthens-leadership-team-following-062900155.html?.tsrc=rss",
@@ -2479,12 +2485,6 @@
      "titulo": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
      "fuente": "Yahoo Finance",
      "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
-     "fecha": "2026-12-08"
-    },
-    {
-     "titulo": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss",
      "fecha": "2026-12-08"
     }
    ]
@@ -2541,6 +2541,12 @@
      "fecha": "2026-12-07"
     },
     {
+     "titulo": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
+     "fuente": "Yahoo Finance",
+     "link": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss",
+     "fecha": "2026-12-08"
+    },
+    {
      "titulo": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
      "fuente": "Yahoo Finance",
      "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/?.tsrc=rss",
@@ -2550,12 +2556,6 @@
      "titulo": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
-     "fecha": "2026-12-08"
-    },
-    {
-     "titulo": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
      "fecha": "2026-12-08"
     }
    ]
@@ -2695,27 +2695,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Where Will Nvidia Stock Be in 5 Years?",
+     "titulo": "Taiwan weighs tighter export controls on advanced chips",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?.tsrc=rss",
+     "link": "https://www.intellinews.com/taiwan-weighs-tighter-export-controls-on-advanced-chips/?.tsrc=rss",
      "fecha": "2026-12-08"
     },
     {
-     "titulo": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+     "titulo": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2026/12/08/china-controls-about-90-of-rare-earth-magnets-2-american-stocks-trying-to-break-that-grip-have-been-cut-in-half-or-worse/?.tsrc=rss",
      "fecha": "2026-12-08"
     },
     {
-     "titulo": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+     "titulo": "Asian stocks mostly rise after two-day drop but AI worries linger",
      "fuente": "Yahoo Finance",
-     "link": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
      "fecha": "2026-12-08"
     },
     {
-     "titulo": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+     "titulo": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
      "fecha": "2026-12-08"
     }
    ]
@@ -2845,6 +2845,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
+     "fecha": "2026-12-08"
+    },
+    {
      "titulo": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
@@ -2860,12 +2866,6 @@
      "titulo": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-     "fecha": "2026-12-08"
-    },
-    {
-     "titulo": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-     "fuente": "Yahoo Finance",
-     "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
      "fecha": "2026-12-08"
     }
    ]
@@ -3134,6 +3134,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Will Fast Track Status Change Nanobiotix Stock Narrative",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/healthcare/articles/fast-track-status-change-nanobiotix-071140685.html?.tsrc=rss",
+     "fecha": "2026-12-08"
+    },
+    {
      "titulo": "Georgiamune Announces $95 Million Series B Financing to Advance First-in-Class Immunotherapies",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/healthcare/articles/georgiamune-announces-95-million-series-220000979.html?.tsrc=rss",
@@ -3149,12 +3155,6 @@
      "titulo": "Why Is Johnson & Johnson (JNJ) Putting OTTAVA Into Its First U.S. Hospital?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/healthcare/articles/why-johnson-johnson-jnj-putting-171052277.html?.tsrc=rss",
-     "fecha": "2026-12-07"
-    },
-    {
-     "titulo": "Can J&J's Neuroscience Unit Become a Key Long-Term Growth Driver?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/j-js-neuroscience-unit-become-131800456.html?.tsrc=rss",
      "fecha": "2026-12-07"
     }
    ]
@@ -3752,10 +3752,10 @@
    ],
    "noticias": [
     {
-     "titulo": "Precios históricos de acciones y datos de YPF Dec 2026 39.000 put (YPF261218P00039000) - Yahoo Finanzas",
+     "titulo": "Precio de las acciones, noticias, cotización e historial de YPF Dec 2026 55.000 put (YPF261218P00055000) - Yahoo Finanzas",
      "fuente": "Yahoo Finanzas",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUnlqS0dDczRSdnhXNFltS0xlb3pfQXNqdWJHNFZLZFNuanhWUE0xSjg0MWxWaG8zY0Y4bmQwYWNxakxUQUhYUlhMc09pYU1Hc0ZHV0tHYlhVTjBsaWppbkxmaGpFN042eS1ZYWZOUWdWem1r?oc=5",
-     "fecha": "2026-12-06"
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRnZnYkVQMUpoSVhwRE9rY2pmM1ViNXNzSWxQTm9qc1B1MHF0aUpCNTZqOFVWbktHTURzNU1FZmJxa015UURob2hPMFVIelhRM09QX1NNUXZzM3lpbnpYSVVQRDdjc2xjaGc?oc=5",
+     "fecha": "2026-12-08"
     },
     {
      "titulo": "Vaca Muerta: YPF prepara una inversión de U$S4.500 millones en Mendoza - Memo.com.ar",
@@ -3764,15 +3764,15 @@
      "fecha": "2026-12-04"
     },
     {
+     "titulo": "Precios históricos de acciones y datos de YPF Dec 2026 39.000 put (YPF261218P00039000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUnlqS0dDczRSdnhXNFltS0xlb3pfQXNqdWJHNFZLZFNuanhWUE0xSjg0MWxWaG8zY0Y4bmQwYWNxakxUQUhYUlhMc09pYU1Hc0ZHV0tHYlhVTjBsaWppbkxmaGpFN042eS1ZYWZOUWdWem1r?oc=5",
+     "fecha": "2026-12-06"
+    },
+    {
      "titulo": "Datos y precios históricos de acciones de YPF Aug 2027 65.000 call (YPF270820C00065000) - Yahoo",
      "fuente": "Yahoo",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKck1tUnZkNVBQb0hwUG5hejdKX3NFMmVtSjNFOXMwU1diUWRfYlZsYWV0TmRWclZLNjdFWHF0UTZxSml0S3hUMW1CS01pSUtKRUhBa3hDQmFOemlyN0NLbjZ2YVQtVzh3RFNnWEViOA?oc=5",
-     "fecha": "2026-12-05"
-    },
-    {
-     "titulo": "Gráfico de acciones interactivo de YPF Aug 2027 45.000 put(YPF270820P00045000) - Yahoo",
-     "fuente": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LcW8zUU4tVENPb1BCRFhJeDNTT0VpYzVHdlA2QldzZl9ySTJYNUw5NGtOUmp0VmdKdXNFcVBhdlhGVWE4UTVEdTk1UjdPdC1pOFhYWlYwNklpcy1La3BuRmlDdm5PRmsyWnptbA?oc=5",
      "fecha": "2026-12-05"
     }
    ]
@@ -3986,15 +3986,15 @@
      "fecha": "2026-12-07"
     },
     {
+     "titulo": "Wall Street opera en rojo: caen las acciones argentinas y el riesgo país sube a 942 puntos - La Unión Digital",
+     "fuente": "La Unión Digital",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUdoZGIzYU1HUWs5MjBIUWtOVVJ3ZmZTUXZWVm9IOVhtZi1nd0NCSDlJNFRyRGhTZGN0OFd1NzVJVm1qemhHWnFHbEZtNTd4NGFiTldwU3BmRVVUSG5NNmY2SHRXUEdSVTVzRzJhRWo5UmsyQy1KTk5VekU3d0ZtVXd1M2xUbGpyYm9uam4zWlJETmRxVmJzYWF5VWJjY2lHTnIyWl9XWE15UkRyRlJNRGtiZVFRTDgzWFJXdtIBwgFBVV95cUxOT3RLenJ4TlN6ZW1aYTA1ckVEekhvR0RHRUIzeEZMTVpYZ3dNSHBwTnNfQXNvNllXdkFMbmo3UDlXSUNnOGJVMHZzT2IxbG9jSWNBaDdxSmRLNFZ6aE1jcXpmNmxzYWlDcGpqQVo0TlhDRzBDdFBIQXdKcHFHTGRLdTlBczJCNkU1SnFUZ3hsYUNhNmV5SUNyWWhnc1JHMTdYdzhZMWhBNmlGZlVNbmwyVlotX2Jkckc0OVEyZDMzYjZOQQ?oc=5",
+     "fecha": "2026-12-08"
+    },
+    {
      "titulo": "El riesgo país volvió a acercarse a los 1000 puntos y las acciones argentinas cerraron con mayoría de bajas en Wall Street - Radio Mitre",
      "fuente": "Radio Mitre",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOV1NNQTJhNVA1Um9VYk1IWm12N3JlRUR2eFFtaFdtV3ZaXy00aFBKZk1EODRuMGFGc2JBeWhqZmdKNU1yc2hDbHlkdlBRUUhoTzVSQWxad2hkRDF0QU9zX3FjcFVqU0FCbUVTZDdIc3VEdWFBTC16a0toQkJZTXZobVpLNmF5TE50TmlHcXBoOEhibV8yREZTbDNCWmlaTGlXeXdFN09YbHRqNkhwa2l4WWZvbktGeGMyVEU1d1MxaFN5d3J6NW56YTlIUXY1cU9lV0RRdUdqNHpJOVFWS0x6YmpvV20xWFRCWnBsazlVRVQydXNlb3dzWHJ3?oc=5",
-     "fecha": "2026-12-07"
-    },
-    {
-     "titulo": "Acciones argentinas en baja en Nueva York y el riesgo país sube: supera los 930 puntos en el inicio de la semana - Enterate Noticias",
-     "fuente": "Enterate Noticias",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGJ4YjhMdnNYQ054WVRCV3JmcXpaalYtSlRINm15QU4tTXhLdWdielBDY3pWYWJZbkJIZ3FvQTV3cndGMWhLbDQzZkViYWFNX2ZjVU54VlBRbDVaSDhDa19DTkRORFpMU1ZrYVdMdXVibkFYOFFXamYxMHlNSE8xUEtrWVo3RGJMVzdiVnZLTE82MFJvN3pQZnIyeVJWTFIwQV91WS1BOHozLWtDVWxNT0hMS1N4ZEJCRnFaWnF4MjE?oc=5",
      "fecha": "2026-12-07"
     }
    ]
@@ -4299,16 +4299,16 @@
    "ticker": "TRAN",
    "noticias": [
     {
-     "titulo": "Las acciones de Thien Long se dispararon hasta alcanzar el precio máximo tras una elevada oferta de un socio japonés. - Vietnam.vn",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOME84SkFiRVdoUHk1ZW5KcjNhYjBELXFYQWhYcUxkOVVlcVlVREVLRmRjZXFudDJlbzJYajBtZXc1SDEzOTcyZ1drd1hTYW9NN0p0YXZUbjFBTmxlTEVldkVzblloeHlCYkJaTzczSDI5ZzNIUmx6Zk1xTEY3bWxoVndES2V2cEJzSXpLcGxTeV9Ccml2aHE4dzhR?oc=5",
-     "fecha": "2026-12-07"
-    },
-    {
      "titulo": "El secretario del partido, Tran Luu Quang, habla sobre la \"cifra récord sin precedentes\" de Ciudad Ho Chi Minh. - Vietnam.vn",
      "fuente": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR0htUGxMZ2tJcDF0dDZ3WldCUm52T2VxQzJQbTltN0d2VTBqdlNoalBKeC1KdjNUMmE2NXFHVG10TUN3UFBud1JMUzZrb2NONU5yekw0NEgtazZONzduaDlYNWhrVU1jcG1FMlRLd285b0ZaTk82SzVuU2tWSWVwQ3Ezcy1hYVEyaGhuUHJzMUV4RlU5THc?oc=5",
      "fecha": "2026-12-07"
+    },
+    {
+     "titulo": "Cifras impresionantes sobre los resultados del logro de los objetivos socioeconómicos de Ciudad Ho Chi Minh en 2026. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXZCZ242VUwzaXNtZF9NWFJ2UTRIT0s5T3kyek5OVmFNM2gxZ0xFdGdxeVBVYWJGMC1pTFg2Vl9ELUp2SGhUY2g0dElrNVVQNE03Q2V3aGxOaWVIdkFBaU1qWVNKalNaUVZuSXFWaFU4dEdiTjQzRnp5Nm55NmxnTi1iSEFYSnZZNlhvT1VJa0xOOVFRTTA2TFRxYVFwWHdJaExRc253dS00QW5PdFkySzVB?oc=5",
+     "fecha": "2026-12-08"
     },
     {
      "titulo": "El secretario del partido, Tran Luu Quang, dice: \"No pregunten '¿se puede hacer?, ¿se puede lograr?'\" - Vietnam.vn",
@@ -4317,10 +4317,10 @@
      "fecha": "2026-12-07"
     },
     {
-     "titulo": "Cifras impresionantes sobre los resultados del logro de los objetivos socioeconómicos de Ciudad Ho Chi Minh en 2026. - Vietnam.vn",
+     "titulo": "Resultados de los 4 partidos de cuartos de final - Vietnam.vn",
      "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXZCZ242VUwzaXNtZF9NWFJ2UTRIT0s5T3kyek5OVmFNM2gxZ0xFdGdxeVBVYWJGMC1pTFg2Vl9ELUp2SGhUY2g0dElrNVVQNE03Q2V3aGxOaWVIdkFBaU1qWVNKalNaUVZuSXFWaFU4dEdiTjQzRnp5Nm55NmxnTi1iSEFYSnZZNlhvT1VJa0xOOVFRTTA2TFRxYVFwWHdJaExRc253dS00QW5PdFkySzVB?oc=5",
-     "fecha": "2026-12-08"
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IdFJGOTFSVHZERUZYNkd4Qm53UldXUS1oY3h4VzItTnNWcExIaks0SVZSdFloeDd2dkhBVERmaWduN1o2T3c3dGthQl9sOFloczZ0Q1FvejdqaWc?oc=5",
+     "fecha": "2026-12-06"
     }
    ]
   },
@@ -4433,46 +4433,18 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
-   "id": "c10cf9c238ab",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-08",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-08T03:57-03:00"
-  },
-  {
-   "id": "5b53dd214aeb",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-08",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-08T03:57-03:00"
-  },
-  {
-   "id": "de95943d70ca",
+   "id": "f0c366407615",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages By Lynn - AUTO Connected Car News",
+   "texto": "demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages - AUTO Connected Car News",
    "fuente": "AUTO Connected Car News",
    "fecha": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSF8ycmo2UU5wUGVRaEtUb0xpdll2cDJOWEd5a0RsOS1weE1yTGRHTkRGMjhRRXVKNlh5Q0JvbXpCWm1FQjBZU3dEMTZBWHppT3pXUUxEZUUyOTFYbWZmV0FFWktwNjEyUDNvaG1iQndGWWpTVGZ3M0JYT3dua25MZDRRMlBoWWwxcmUwZnBSS2h4cENOWWwycmotalZHV0N0TEx0QmhCNDVycjJpdEw1RHk5QTVQSktwaTdBbWtoaGh5bFczWTBkTGs3Zjh0T2t2N3c?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-07T23:57-03:00"
+   "vista_desde": "2026-12-08T05:25-03:00"
   },
   {
    "id": "fbab59bfe1fe",
@@ -4626,20 +4598,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
-   "id": "af34fde77379",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "rebaja de analistas: Tesla (NASDAQ:TSLA) Shares Gap Down on Analyst Downgrade - MarketBeat",
-   "fuente": "MarketBeat",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUFLd001WFpQZjVuUldOQkJlcUJ6bzJMcHhDV2tRMTdKOUF5SzlKX3o0U2x4Z19yUW1Eb09RNG1mWmU4U3A0Q0pqMVlPQllNNW9BVDlPRVM0czY4Q2hRZXNIdmw0cUxETDhQRWtuUWFEZ29UbVdFUkh4ZjFNek1jREs0UVhfTTFtc1BBeUlnWWpOUHYtRUR2MzNFUV9qbk5zejRkZVFpckpSRnl3Mlhqbndxdmk?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-07T12:31-03:00"
   },
   {
    "id": "0b95d2a47878",

@@ -7,9 +7,9 @@
 - Inflación último mes (%): 2.2
 - TNA plazo fijo prom. (%): 20.59
 - Dólar oficial: 1645.0
-- Dólar MEP: 1659.4
+- Dólar MEP: 1662.9
 - Dólar CCL: 1749.1
-- Riesgo país (pb): 923.0
+- Riesgo país (pb): 951.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 6.04
 
@@ -42,8 +42,8 @@ Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.9%.
-- Riesgo país 923 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 951 pb.
 
 Propuesta para $ 150.000:
 
@@ -56,7 +56,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.742 sobre $ 400.000 aportados (+1.19%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 404.742 sobre $ 400.000 aportados (+1.19%); mismos aportes en MEP: $ 390.918.
 
 ## Perfil moderado
 
@@ -64,8 +64,8 @@ Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.9%.
-- Riesgo país 923 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 951 pb.
 
 Propuesta para $ 150.000:
 
@@ -79,7 +79,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 402.749 sobre $ 400.000 aportados (+0.69%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 402.749 sobre $ 400.000 aportados (+0.69%); mismos aportes en MEP: $ 390.918.
 
 ## Perfil riesgoso
 
@@ -87,8 +87,8 @@ Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.9%.
-- Riesgo país 923 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 951 pb.
 
 Propuesta para $ 150.000:
 
@@ -104,7 +104,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aportes en MEP: $ 390.096.
+Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aportes en MEP: $ 390.918.
 
 ## Especialistas de IEB vs detector
 
@@ -124,9 +124,7 @@ Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aporte
 - [ALTA] TSLA · investigación oficial: Tesla Resubmits FSD Exemption Request to South Korea's Transport Ministry Two Weeks After Rejection — But NHTSA Defect Probe Data Is Missing Again - BigGo Finance
 - [ALTA] WMT · investigación oficial: Why Walmart, United And More Are Under FTC Investigation For Surveillance Pricing - Engadget
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang
-- [MEDIA] NVDA · demandas: Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit
-- [MEDIA] NVDA · demandas: Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’
-- [MEDIA] TSLA · demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages By Lynn - AUTO Connected Car News
+- [MEDIA] TSLA · demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages - AUTO Connected Car News
 - [MEDIA] MX · El peso mexicano se debilita: +0.5% en 5 ruedas, +6.4% en un mes (afecta: MELI, WMT)
 - [MEDIA] AR · El dólar oficial subió 6.0% en el último mes (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
 - [MEDIA] JPM · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
@@ -136,12 +134,14 @@ Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aporte
 - [MEDIA] NVDA · demandas: Nvidia Board Sued by Investor for Rehiring Huang After Affairs - Bloomberg.com
 - [MEDIA] TSLA · rebaja de analistas: Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End - Electric Vehicles
 - [MEDIA] TSLA · rebaja de analistas: Tesla Received Its First Rating Downgrade Following the Collapse of the Deal with SpaceX - Oninvest
-- [MEDIA] TSLA · rebaja de analistas: Tesla (NASDAQ:TSLA) Shares Gap Down on Analyst Downgrade - MarketBeat
 - [MEDIA] TSLA · rebaja de analistas: Tesla (NASDAQ:TSLA) Stock Price Down 10.4% After Analyst Downgrade - MarketBeat
 - [MEDIA] KO · demandas: One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad - Music Business Worldwide
 - [MEDIA] BABA · demandas: A securities lawsuit alleges Alibaba failed to ... - Pluang
 - [MEDIA] BABA · demandas: A lawsuit alleges Alibaba misled investors abou... - Pluang
 - [MEDIA] AAPL · demandas: Apple Loses Early Appeal Bid in Multibillion-Dollar US Banks Lawsuit Over Apple Pay Fees - Andro-News
+- [MEDIA] MSFT · demandas: Federal Lawsuit Over Generators Puts Nebius Group's (NASDAQ: NBIS) $17.4 Billion Microsoft Deal At Risk - Foreign Policy Journal
+- [MEDIA] KO · demandas: Meta sued over click-fraud patents as Coca-Cola faces a suit over texts - PPC Land
+- [MEDIA] AAPL · demandas: Apple Loses Appeal Bid in Multibillion-Dollar Apple Pay Fees Lawsuit - The Mac Observer
 
 ## Empresas en las propuestas
 
@@ -153,10 +153,10 @@ Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aporte
 - GGAL: La señal de sobrevaloración de InvestingPro en Grupo Galicia anticipa una caída del 41% Por Investing.com - Investing.com España (Investing.com España, 2026-12-07)
 - GGAL: Las acciones de empresas argentinas muestran mayoría de bajas en Nueva York y sube el riesgo país - Diario Neuquino (Diario Neuquino, 2026-12-07)
 - GOOGL: Wall Street is sorting the AI trade by who can pay for it (Yahoo Finance, 2026-12-07)
+- GOOGL: Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness? (Yahoo Finance, 2026-12-08)
 - GOOGL: Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains (Yahoo Finance, 2026-12-08)
-- GOOGL: Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub (Yahoo Finance, 2026-12-08)
-- TRAN: Las acciones de Thien Long se dispararon hasta alcanzar el precio máximo tras una elevada oferta de un socio japonés. - Vietnam.vn (Vietnam.vn, 2026-12-07)
 - TRAN: El secretario del partido, Tran Luu Quang, habla sobre la "cifra récord sin precedentes" de Ciudad Ho Chi Minh. - Vietnam.vn (Vietnam.vn, 2026-12-07)
+- TRAN: Cifras impresionantes sobre los resultados del logro de los objetivos socioeconómicos de Ciudad Ho Chi Minh en 2026. - Vietnam.vn (Vietnam.vn, 2026-12-08)
 - TRAN: El secretario del partido, Tran Luu Quang, dice: "No pregunten '¿se puede hacer?, ¿se puede lograr?'" - Vietnam.vn (Vietnam.vn, 2026-12-07)
 
 ## Backtest de la regla de renta variable
@@ -207,5 +207,5 @@ Paper trading: valor $ 389.283 sobre $ 400.000 aportados (-2.68%); mismos aporte
 - data912_historia: ok
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 26 con noticias)
-- alertas: ok (6 altas, 36 medias, 14 bajas)
+- alertas: ok (6 altas, 33 medias, 14 bajas)
 - bcra_badlar_serie: ok
