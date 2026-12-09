@@ -9,7 +9,7 @@
 - Dólar oficial: 1645.0
 - Dólar MEP: 1662.9
 - Dólar CCL: 1749.1
-- Riesgo país (pb): 951.0
+- Riesgo país (pb): 898.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 6.04
 
@@ -43,7 +43,7 @@ Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 951 pb.
+- Riesgo país 898 pb.
 
 Propuesta para $ 150.000:
 
@@ -64,7 +64,7 @@ Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 951 pb.
+- Riesgo país 898 pb.
 
 Propuesta para $ 150.000:
 
@@ -84,7 +84,7 @@ Busca retorno en renta variable; acepta caídas fuertes.
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
 - Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 951 pb.
+- Riesgo país 898 pb.
 
 Propuesta para $ 150.000:
 
@@ -109,14 +109,17 @@ Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aporte
 ## Alertas
 
 - [ALTA] NVDA · investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor
-- [ALTA] NVDA · investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg.com
+- [ALTA] NVDA · investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg
 - [ALTA] AAPL · investigación oficial: Regulators Probe Privacy Implications of Apple Watch's Siri AI Recaps - PCMag UK
 - [ALTA] MSFT · investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!
 - [ALTA] NVDA · investigación oficial: Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos
 - [ALTA] WMT · fraude / irregularidades contables: Six face Florida fraud charges involving fake SNAP, EBT cards at Walmart - Florida Today
 - [ALTA] WMT · fraude / irregularidades contables: Uthmeier announces charges against 6 in Walmart, Sam’s Club EBT fraud scheme - Florida’s Voice
 - [ALTA] WMT · fraude / irregularidades contables: Florida AG: 6 charged in fraud scheme involving fake EBT cards at Walmart - WFLA
+- [ALTA] WMT · fraude / irregularidades contables: Florida AG: 6 arrested in EBT fraud scheme using counterfeit cards at Walmart, Sam’s Club - News4JAX
 - [ALTA] AAPL · investigación oficial: State Attorneys General Launch Probe Into Apple Watch’s Always-Listening AI Features - Gadget Review
+- [MEDIA] NVDA · demandas: Nvidia faces shareholder class-action lawsuit over CEO rehiring and alleged concealed affairs - KTVU
+- [MEDIA] NVDA · posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K): NVIDIA CEO resigns after affair - Hope College
 - [MEDIA] BABA · demandas: A securities lawsuit alleges Alibaba misled inv... - Pluang
 - [MEDIA] BR · El real brasileño se debilita: +3.7% en 5 ruedas, +3.8% en un mes (afecta: EEM, EWZ, MELI, PBR)
 - [MEDIA] MX · El peso mexicano se debilita: +1.6% en 5 ruedas, +7.2% en un mes (afecta: MELI, WMT)
@@ -130,9 +133,6 @@ Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aporte
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang
 - [MEDIA] TSLA · rebaja de analistas: Tesla Loses $152 a Share of SpaceX Premium in BNP Paribas Downgrade - Electric Vehicles
 - [MEDIA] TSLA · rebaja de analistas: Tesla stock falls after SpaceX merger cancellation triggers downgrade - Investing.com
-- [MEDIA] TSLA · demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages - AUTO Connected Car News
-- [MEDIA] TSLA · rebaja de analistas: Tesla (NASDAQ:TSLA) Stock Gets Downgrade from BNP Paribas Exane - MarketBeat
-- [MEDIA] JPM · rebaja de analistas: JPMorgan Chase & Co. (NYSE:JPM) Stock Falls 1% Following Analyst Downgrade - MarketBeat
 
 ## Backtest de la regla de renta variable
 
@@ -182,5 +182,5 @@ Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aporte
 - data912_historia: ok
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (9 altas, 35 medias, 10 bajas)
+- alertas: ok (10 altas, 37 medias, 11 bajas)
 - bcra_badlar_serie: ok

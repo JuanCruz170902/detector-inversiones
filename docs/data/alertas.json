@@ -253,7 +253,10 @@
   "fc194e107e1a": "2026-12-09T02:05-03:00",
   "4d93d6c7e217": "2026-12-09T02:05-03:00",
   "191a06315ef2": "2026-12-09T02:05-03:00",
-  "1ceeab4e807b": "2026-12-09T02:05-03:00"
+  "1ceeab4e807b": "2026-12-09T02:05-03:00",
+  "ce6be3aed584": "2026-12-09T04:50-03:00",
+  "e9df43efdd75": "2026-12-09T04:50-03:00",
+  "8c3aedc9ed9c": "2026-12-09T04:50-03:00"
  },
  "actuales": [
   {
@@ -271,18 +274,18 @@
    "vista_desde": "2026-12-09T02:05-03:00"
   },
   {
-   "id": "4d93d6c7e217",
+   "id": "ce6be3aed584",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg.com",
-   "fuente": "Bloomberg.com",
+   "texto": "investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg",
+   "fuente": "Bloomberg",
    "fecha": "2026-12-09",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTRlcHk4cExBZ1ctNkYwNGxkdEhocGlHRWprY3hRUzN1VnF2ZzN1NURyZ2tLOEViUXpSRHJPU1ZSWUlUdlVfbFlJUkZ0b1E3T0RXc3Bjako5Slh6TElvbTlsV2lWa0N3dE9aUHNybk92M1h2UGZRbUNUMTF2MGUwY01lcmNyNEQwUzJVQ0swR09Pb1cydW1wdDRrSTFxWUx4U0E?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-09T02:05-03:00"
+   "vista_desde": "2026-12-09T04:50-03:00"
   },
   {
    "id": "58f22dcd6de5",
@@ -369,6 +372,20 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
+   "id": "3195508caf74",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "fraude / irregularidades contables: Florida AG: 6 arrested in EBT fraud scheme using counterfeit cards at Walmart, Sam’s Club - News4JAX",
+   "fuente": "News4JAX",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2FILWFFYm44Tjh6X2NtZGlmRWJIZWRvc1ZzSmhFM0lCUzFQQ1FJQW5XX0g4aUpCRlpOZGJEZHgzSU9oZkVGa3JUcWRCVGVzNmxTZ2lWbkZxbUdGMlhXbWxwLU9UMlhGeTNPTTFWNy1OemJiUURuMmRtMlRhSmxJU0ZOVGhMR3RvSVpBOVNPc2IzUVNWRzdHeHBTWEpSQ2lKN0RBZUN0dE9VMU5MbzZKTTFwWHJ2YUJIbE9FTjI1MDN1TkZSYVpV?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-08T21:04-03:00"
+  },
+  {
    "id": "b916c731b831",
    "tipo": "noticia",
    "nivel": "alta",
@@ -381,6 +398,34 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-08T03:57-03:00"
+  },
+  {
+   "id": "e9df43efdd75",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "demandas: Nvidia faces shareholder class-action lawsuit over CEO rehiring and alleged concealed affairs - KTVU",
+   "fuente": "KTVU",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmNpam1scHlWRlQ5Vmd0S1ptWTctdlYxZXdGM25xcldOS2pQZEdZeUtMb3BPT1BWd3EyMkVOUzZIZkpRd1JLMnRzeDhib3NFVzhBMW9nTXVLNHBBU3J4R29JX0daeW45dXlVd3JIVWdJZVE3N0V0T0VRczd3N2dBeEJTc0dYY05HeDlycDQxS2E1aGJJNVFMWkxQaUxTdGRxbS13ZFVWTC1JeUxiaG5QUlJEMzZYUdIBuwFBVV95cUxOZGkwaktzS2IzYnNPNGwwSTRkTnphUXFrZEdLMWNDa3lGejBFTkc5djg3V29kb2F1cER6d2Zyczd0eWhkcVFxb05ubk5Gd1d4d1h2RHk0dy1PSW9KWlVvQjFvN2dmQkZmUE1ieEZDeVBQcmUtWGd5djh5YXVmbFVPV050SE4zRHpwSnRJSWNkM1djOW83T1FRTV91UEhHd2NIMEtFOGNGR01WZVhaMWdDYmVrbGk5OThIel9V?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T04:50-03:00"
+  },
+  {
+   "id": "8c3aedc9ed9c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K): NVIDIA CEO resigns after affair - Hope College",
+   "fuente": "Hope College",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GdF80bDc4Y2ozSXpPMElLZ1F6ckdySTNjdnRoX3dwbHFVbXJ3bVlueWVqNVUyMWJUWm1CanFiQlZtakRaT0RaeDRhVUdzUENUaDd0eXprWk1EODFheTNIaDRvZlVwMDRfLTczeTVuR3FHM0E?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T04:50-03:00"
   },
   {
    "id": "1ceeab4e807b",
@@ -917,6 +962,20 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
+   "id": "afbca7b5cee9",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "PAMP",
+   "texto": "despidos: Pampa Energía: despidos injustificados, 2 años sin actualización salarial y un conflicto que escala en una de las empresas más importantes de Argentina - InfoGremiales",
+   "fuente": "InfoGremiales",
+   "fecha": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMEMtdzFMbWlJYzRISG1hdXRCSVk3cmJtb09hZjdsTW9feV9XdjBRekY2QTVYRVJfSThuUlhaclloRG4waUJsamJLWVdRUTBlTmF0TFBucEFqS2FSTVJVYXBrUGpEczVPWXFSaVpiMFY3TXFaOUg3Wm4zdkcxT1p3U0NZdFNkSjZJMjNjdm1BRVZ3OEphendJdEJnbzB1Yjk5aXIwT2drQjZPR3BXOURwemhBQ1ctQVRDejdaZ2VPRWtRdllsaEFMbGxGY0E2R05kQlZYaGJ3VHBZVkNMY3FaQktWMmtueTVKd2NKbEN4M3VwbjdZRE1tSVJieVMwQTZma2czaGFpeUxzU3ZBR3ZaXw?oc=5",
+   "afecta": [
+    "PAMP"
+   ],
+   "vista_desde": "2026-12-07T23:57-03:00"
+  },
+  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -1043,5 +1102,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-09T02:05-03:00"
+ "actualizado": "2026-12-09T04:50-03:00"
 }
