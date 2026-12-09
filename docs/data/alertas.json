@@ -249,9 +249,41 @@
   "fb0bd7e88088": "2026-12-08T21:04-03:00",
   "e37a0b26092c": "2026-12-08T21:04-03:00",
   "d018a29a5557": "2026-12-08T21:04-03:00",
-  "724543f10778": "2026-12-08T21:04-03:00"
+  "724543f10778": "2026-12-08T21:04-03:00",
+  "fc194e107e1a": "2026-12-09T02:05-03:00",
+  "4d93d6c7e217": "2026-12-09T02:05-03:00",
+  "191a06315ef2": "2026-12-09T02:05-03:00",
+  "1ceeab4e807b": "2026-12-09T02:05-03:00"
  },
  "actuales": [
+  {
+   "id": "fc194e107e1a",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor",
+   "fuente": "Semafor",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTVBdDBnZDdSUU1ydl9ZZXQwa2RyaWtkaHpnbzk5eUxQVnRHbDBNaDFFd1FWV0FnMlJ3MzZ5bml2TFAzamRKeHVRZEw3RzVwWjlsSkRTUjkxMWFwS2R0aFVOSFNPYlBGcVAyWENRRGEzLUN2bV9BVU9uLS1NUEVDQ3QzUnZEbUlZYmhGM1lLSWw0NGxEa2o0MTNSdEg1S3M?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
+  },
+  {
+   "id": "4d93d6c7e217",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg.com",
+   "fuente": "Bloomberg.com",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTRlcHk4cExBZ1ctNkYwNGxkdEhocGlHRWprY3hRUzN1VnF2ZzN1NURyZ2tLOEViUXpSRHJPU1ZSWUlUdlVfbFlJUkZ0b1E3T0RXc3Bjako5Slh6TElvbTlsV2lWa0N3dE9aUHNybk92M1h2UGZRbUNUMTF2MGUwY01lcmNyNEQwUzJVQ0swR09Pb1cydW1wdDRrSTFxWUx4U0E?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
+  },
   {
    "id": "58f22dcd6de5",
    "tipo": "noticia",
@@ -261,20 +293,6 @@
    "fuente": "PCMag UK",
    "fecha": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQekFQbm50VDJsSkllc3I0OHIxMmY4al9FTWhyaUFRc0NFUUk5X0RHX2ZFdTNCVnNuTVkwRjVuTU9HbzB1X184Z1JQSnZxdGVyQklqSy1Ea2pJN2lGTFJTZUpRalJDVUF6X1dLcHpYRE9CMkFwMVpiZ3FRSGJ2OUZpU0VETUQ4YVhhOFlyT2tyZGY1X1N6Sjk2VVZTZ3ZjYWRT?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
-   "id": "5ebb040ae05a",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "AAPL",
-   "texto": "investigación oficial: MacBook Pro OLED causes eye strain: 240Hz PWM & Apple probe - Andro-News",
-   "fuente": "Andro-News",
-   "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXZOeFplVi1uQWNsY2NGendGYXFDUUZ3ekdNc09sQnV5cWFLSG01VjR5UThhZmRhaGNlWlRzOUR6X3VSTjN6cGxEREVsOG5oNkhYdU85U1FwODhCQmRQeU1DVEdtY0hsZXhkZGk5WEI5c0pCN0xtZVdWSjhUaHNWajN3?oc=5",
    "afecta": [
     "AAPL"
    ],
@@ -323,20 +341,6 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "3195508caf74",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "WMT",
-   "texto": "fraude / irregularidades contables: Florida AG: 6 arrested in EBT fraud scheme using counterfeit cards at Walmart, Sam’s Club - News4JAX",
-   "fuente": "News4JAX",
-   "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2FILWFFYm44Tjh6X2NtZGlmRWJIZWRvc1ZzSmhFM0lCUzFQQ1FJQW5XX0g4aUpCRlpOZGJEZHgzSU9oZkVGa3JUcWRCVGVzNmxTZ2lWbkZxbUdGMlhXbWxwLU9UMlhGeTNPTTFWNy1OemJiUURuMmRtMlRhSmxJU0ZOVGhMR3RvSVpBOVNPc2IzUVNWRzdHeHBTWEpSQ2lKN0RBZUN0dE9VMU5MbzZKTTFwWHJ2YUJIbE9FTjI1MDN1TkZSYVpV?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
    "id": "fb0bd7e88088",
    "tipo": "noticia",
    "nivel": "alta",
@@ -363,6 +367,34 @@
     "WMT"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
+  },
+  {
+   "id": "b916c731b831",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "AAPL",
+   "texto": "investigación oficial: State Attorneys General Launch Probe Into Apple Watch’s Always-Listening AI Features - Gadget Review",
+   "fuente": "Gadget Review",
+   "fecha": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUdleWQ2OXR6enNoU0ZZNGJuYmw0Wm1ZVnBrVjBPX2dCNjBlMng3eDN2dmk3cmZMOVBuRmJzU1lBV3JZSWFpRUdYaWRLMjNXYkFhbi1FVkd3cEVFQlBpTjF3TFBLVTZld3hvdWNmY0pfQXRGNTBwenYtWVJ5ZEVDZjFyTHF3VHZEejlxNXVEMnlCN19Nc3N3ekM4bXMtbXpkeUhWTkxXRXg2MGt0UWZpblFR?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-08T03:57-03:00"
+  },
+  {
+   "id": "1ceeab4e807b",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: A securities lawsuit alleges Alibaba misled inv... - Pluang",
+   "fuente": "Pluang",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNW1KVTdWSHZNbWhsbWxBU1ZIZUpEWkRQQWgtdG5UVDVORHRnQ283ZzF3WHB6anZoenJwMnNtODJmMmVjUVFESzNaSC1vVi1nbGJQaGMzTUtVMVRPYUVHZVZPODNTbnRZQm50YkVwRVNQbGJNTUVVS1FTazhTTEQ5RFVRcVd2cExBcmdLTXVFY3lUNzZzQ3FOeQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
   },
   {
    "id": "8622f4958aba",
@@ -535,16 +567,16 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
-   "id": "13f00db91a08",
+   "id": "65004a76db7b",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia board sued by investor for rehiring Huang after affairs - Yahoo Finance",
-   "fuente": "Yahoo Finance",
+   "sujeto": "TSLA",
+   "texto": "rebaja de analistas: Tesla Loses $152 a Share of SpaceX Premium in BNP Paribas Downgrade - Electric Vehicles",
+   "fuente": "Electric Vehicles",
    "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUxBRDJnTFJVdXJzdGduN1RpdmhCVHhhWEN1TU1zWHp2Q1lqMHBXYzJ0MzZpTzhlTTBrRHpoQXZoRFlVSlJtQ2hYeUJxT3BGNGp3Z2NjNm14azlFWkJyQWxCc3o3ejFkazNudjhKNmtJWms3MnZjVlZ4V1VEWjM0WWFiR29yZnJjbnJpMWFmSmtaM3lJNUNsUnlYa0lFN0tSVGtOaw?oc=5",
    "afecta": [
-    "NVDA"
+    "TSLA"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
   },
@@ -563,20 +595,6 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "65004a76db7b",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "rebaja de analistas: Tesla Loses $152 a Share of SpaceX Premium in BNP Paribas Downgrade - Electric Vehicles",
-   "fuente": "Electric Vehicles",
-   "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUxBRDJnTFJVdXJzdGduN1RpdmhCVHhhWEN1TU1zWHp2Q1lqMHBXYzJ0MzZpTzhlTTBrRHpoQXZoRFlVSlJtQ2hYeUJxT3BGNGp3Z2NjNm14azlFWkJyQWxCc3o3ejFkazNudjhKNmtJWms3MnZjVlZ4V1VEWjM0WWFiR29yZnJjbnJpMWFmSmtaM3lJNUNsUnlYa0lFN0tSVGtOaw?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
    "id": "f0c366407615",
    "tipo": "noticia",
    "nivel": "media",
@@ -589,6 +607,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-08T05:25-03:00"
+  },
+  {
+   "id": "191a06315ef2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "rebaja de analistas: Tesla (NASDAQ:TSLA) Stock Gets Downgrade from BNP Paribas Exane - MarketBeat",
+   "fuente": "MarketBeat",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUJEWW1MUDFrWG1iUHBZYTdIckgyOFBWSE9IQmFicXZybXdGZE43c3RLWVpoWktrUW1Sc3FkMHhBbXl4U3JNOXNKakRvRFB6SXhJNV9iWXJJaThDTFFYVFdoN3BRcDNIRFMwemZjc002dEplZURJWDh6cDNRa2Z6dWdhb25BZXlsSDFXaVRZVHJDRVAybkhVVkhPeTlqRWl5OU9wdlVuSmhyNUk1NGIxczAtakgyVVp4X3I4NGxzT2U?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
   },
   {
    "id": "8af5abf0e505",
@@ -645,20 +677,6 @@
     "JPM"
    ],
    "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
-   "id": "8001cd0676ad",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple maneuvers in wallet lawsuit - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXc0OHIyZ0NhT3RROVNYcUI0UkdadG9sNFRzWlNGa0FBenQwd1B5MEdPY2p3enVzbEpQdzRHVkhWcjJ1TXdvN0h3TnBXMDdqWVpSNjByX29ISTFfaVdDRnJXTVlKNGRzMUFmYXc0RmdabXRrT1R3S3h5a0JQRzZQMTB2Nzc2Tm8wRHhfWW8xbDVPNDloWFE?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-08T03:57-03:00"
   },
   {
    "id": "40dab957fe97",
@@ -899,20 +917,6 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
-   "id": "afbca7b5cee9",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "PAMP",
-   "texto": "despidos: Pampa Energía: despidos injustificados, 2 años sin actualización salarial y un conflicto que escala en una de las empresas más importantes de Argentina - InfoGremiales",
-   "fuente": "InfoGremiales",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMEMtdzFMbWlJYzRISG1hdXRCSVk3cmJtb09hZjdsTW9feV9XdjBRekY2QTVYRVJfSThuUlhaclloRG4waUJsamJLWVdRUTBlTmF0TFBucEFqS2FSTVJVYXBrUGpEczVPWXFSaVpiMFY3TXFaOUg3Wm4zdkcxT1p3U0NZdFNkSjZJMjNjdm1BRVZ3OEphendJdEJnbzB1Yjk5aXIwT2drQjZPR3BXOURwemhBQ1ctQVRDejdaZ2VPRWtRdllsaEFMbGxGY0E2R05kQlZYaGJ3VHBZVkNMY3FaQktWMmtueTVKd2NKbEN4M3VwbjdZRE1tSVJieVMwQTZma2czaGFpeUxzU3ZBR3ZaXw?oc=5",
-   "afecta": [
-    "PAMP"
-   ],
-   "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -1039,5 +1043,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-08T21:04-03:00"
+ "actualizado": "2026-12-09T02:05-03:00"
 }
