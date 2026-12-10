@@ -275,9 +275,24 @@
   "cfcaf4f571d4": "2026-12-10T06:03-03:00",
   "499ee8cf8fbf": "2026-12-10T06:03-03:00",
   "c403895e0176": "2026-12-10T06:03-03:00",
-  "78f83f876315": "2026-12-10T06:03-03:00"
+  "78f83f876315": "2026-12-10T06:03-03:00",
+  "237e07d6eac7": "2026-12-10T08:25-03:00"
  },
  "actuales": [
+  {
+   "id": "237e07d6eac7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews",
+   "fuente": "InvestmentNews",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnBzbERmTHJGQ3lfSmJZaVd2SU9mSFA0TWNTd2Rhbk1EQjBMVS0zYVd6TmtkRjl1WEZvRDhyU0dNc0g3c2JtRWd4ZkQyUTRZN1paVVdGN0U5cW9PeWFCYkJoTmlUbXd4Rk9RS0FtM0FCbTdZRHRNa1A3LXZqN1NFOUdpRFlseEZZYWhLOU9ta245YjZ0dWJCZ21tbk1QTkxwRk1yM21Sc096cjQ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-10T08:25-03:00"
+  },
   {
    "id": "c403895e0176",
    "tipo": "noticia",
@@ -307,28 +322,42 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "499ee8cf8fbf",
+   "id": "4e2b5a368d5a",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "MSFT",
-   "texto": "investigación oficial: Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians - The Defense Post",
-   "fuente": "The Defense Post",
+   "sujeto": "AMZN",
+   "texto": "fraude / irregularidades contables: Former Amazon Employee Pleads Guilty to $24M Invoice Fraud Scheme - edhat",
+   "fuente": "edhat",
    "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWExMlotdXZJbHlxWWlWZ2lJRmxUX2JOMTdLaFNWeTZTcGhHbEtQM2JaRVhjbkZqa3ZjOXd6cTBuZUlPVzlyUHA1Yk1ISzVCcWpRWFQ0bC1PVGFUN1pqeTJ2WTlPblBaSTZWNW5aRl9fNjZQN3BXYTd2eFQ0V0ZQY3lkQktUdEw4c0dnVWZwR3F0dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUlKeVk5Vi1UVjdMRS1KSFN3ZS1ORVFNLXlLYm8tSmRyUXVmTEF1alFFeXJjbk94aUp6cGd3d25GUVhOZXVLUm41OVNrWkgtSHRsZUItMXl1ZGdRNGNpbDJ2UlFjZTk3QkhBNnJjWksxZ1piMnJZRnpRZFhYOE43ajJNQWthWVN1eVZBZ0VNMmV6ZnMtQm1ITlo4UjM3VXhWcnM0X3RFa0xlbjhnMXNaZXhiWklfQ1RuRThz?oc=5",
    "afecta": [
-    "MSFT"
+    "AMZN"
    ],
-   "vista_desde": "2026-12-10T06:03-03:00"
+   "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "e67f9a20b945",
+   "id": "fc194e107e1a",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe - Business Insider",
-   "fuente": "Business Insider",
+   "texto": "investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor",
+   "fuente": "Semafor",
    "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTVBdDBnZDdSUU1ydl9ZZXQwa2RyaWtkaHpnbzk5eUxQVnRHbDBNaDFFd1FWV0FnMlJ3MzZ5bml2TFAzamRKeHVRZEw3RzVwWjlsSkRTUjkxMWFwS2R0aFVOSFNPYlBGcVAyWENRRGEzLUN2bV9BVU9uLS1NUEVDQ3QzUnZEbUlZYmhGM1lLSWw0NGxEa2o0MTNSdEg1S3M?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
+  },
+  {
+   "id": "a2258317bc02",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: DOJ charges multiple in Nvidia chips probe - 11Alive.com",
+   "fuente": "11Alive.com",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTTVneXFkOVdOMGo2WU9rU0NCS0p3Wlo0Y0ZPd1ZwN3JGQ3JUSUU1MXM1clpwWjNiV2ZTTGRrLTkwRkpvOHFmYUVkTjF2cVVucDZ4NWV0Nl9ueFNxdDlfNzVoR1hCTURJRnNUb09INVEyS1dWcVRHclpad2tnbTVGT09pNklUR0txTEwwLURrYndPVFZzWXVJTjlqRXVYWWg2V3JHdExZcV9kOE5NM3JnaTVtWTg5SnRKVFRWWDdGemcwR2RzcmFZNHpfREdzT1lXNjd0U182clVocVp4?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -782,20 +811,6 @@
    "vista_desde": "2026-12-07T23:57-03:00"
   },
   {
-   "id": "7cfdc21a9547",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDd4SnJ0aTNMam5NVzlWMGlBM19vZFV5Ql80TnBnLUV6QW1vMUw5VkpzLUZxUnRuUUtFTnExNVVPTnpYbFVIUF9hTmlUeFlBRTg0ZDc1OEFPRGdlVXBUM2xGUERFLURWSkpFb1o3ZW5YNV8wSlVOUUZnaGthaXZIUHg0M1dkMHlIX1p1UzZDanE4WUtHRkxQa0g4WDlXRWtXT1pNcnhNNnZ5UGxmM1puT0xhTHM2OFZfR2dwbm1R?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
    "id": "81909d3782a9",
    "tipo": "noticia",
    "nivel": "media",
@@ -1104,5 +1119,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-10T06:03-03:00"
+ "actualizado": "2026-12-10T08:25-03:00"
 }

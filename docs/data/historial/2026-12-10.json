@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T09:03:03+00:00",
+ "generado": "2026-12-10T11:25:51+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -18,20 +18,20 @@
   "data912_cedears": "ok",
   "data912_historia": "ok",
   "data912_usa": "ok",
-  "sec_y_noticias": "ok (30 balances, 28 con noticias); 3 errores",
-  "alertas": "ok (11 altas, 36 medias, 10 bajas)",
+  "sec_y_noticias": "ok (30 balances, 30 con noticias)",
+  "alertas": "ok (13 altas, 35 medias, 10 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
   "inflacion_mensual": 2.2,
   "inflacion_fecha": "2026-10-31",
   "inflacion_3m_prom": 1.93,
-  "tna_plazo_fijo": 20.71,
-  "dolar_oficial": 1645.0,
-  "dolar_mep": 1662.9,
-  "dolar_ccl": 1749.1,
-  "dolar_blue": 1660.0,
-  "riesgo_pais": 898.0,
+  "tna_plazo_fijo": 20.75,
+  "dolar_oficial": 1650.0,
+  "dolar_mep": 1674.4,
+  "dolar_ccl": 1755.2,
+  "dolar_blue": 1675.0,
+  "riesgo_pais": 911.0,
   "bcra_a3500": 1624.4364,
   "bcra_badlar": 22.0625,
   "bcra_inflacion_mensual": 2.2,
@@ -47,16 +47,16 @@
    "descripcion": "Preservar poder de compra en pesos con riesgo bajo. Sin acciones.",
    "senales": {
     "notas": [
-     "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 898 pb."
+     "Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
+     "Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.",
+     "Brecha MEP/oficial 1.5%.",
+     "Riesgo país 911 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.47,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0109,
+    "brecha": 0.0148,
     "brecha_alta": false
    },
    "propuesta": {
@@ -73,13 +73,13 @@
       "bucket": "tasa_fija",
       "ticker": "T31Y7",
       "monto": 60000.0,
-      "precio": 132.84,
+      "precio": 132.55,
       "score": null,
-      "tir": 32.07,
+      "tir": 32.9,
       "vencimiento": "2027-05-31",
-      "cantidad": 45131,
+      "cantidad": 45229,
       "unidad": "VN",
-      "monto_bruto": 59952.02,
+      "monto_bruto": 59951.04,
       "costo": 47.96
      },
      {
@@ -97,27 +97,27 @@
      },
      {
       "bucket": "cer",
-      "ticker": "TZXM7",
+      "ticker": "TZXY7",
       "monto": 30000.0,
-      "precio": 240.0,
+      "precio": 130.0,
       "score": null,
-      "tir": 2.54,
-      "vencimiento": "2027-03-31",
-      "cantidad": 12490,
+      "tir": 4.71,
+      "vencimiento": "2027-05-31",
+      "cantidad": 23058,
       "unidad": "VN",
-      "monto_bruto": 29976.0,
+      "monto_bruto": 29975.4,
       "costo": 23.98
      },
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 16427.71,
+      "monto_bruto": 16429.29,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 133465.52,
-    "liquidez": 16427.71,
+    "invertido": 133463.94,
+    "liquidez": 16429.29,
     "costos": 106.77
    },
    "candidatos": {
@@ -125,15 +125,15 @@
      {
       "ticker": "T31Y7",
       "tipo": "tasa_fija",
-      "precio": 132.84,
-      "volumen": 6643243957,
-      "vol_ars": 8800693313.12,
+      "precio": 132.55,
+      "volumen": 5999379525,
+      "vol_ars": 7967951313.1,
       "vencimiento": "2027-05-31",
       "dias": 172,
-      "tea": 32.07,
-      "tem": 2.35,
-      "ajuste": 31.1272837179,
-      "residuo_pb": 94.0,
+      "tea": 32.9,
+      "tem": 2.4,
+      "ajuste": 31.3496725034,
+      "residuo_pb": 155.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -141,15 +141,15 @@
      {
       "ticker": "T30A7",
       "tipo": "tasa_fija",
-      "precio": 141.45,
-      "volumen": 23392306131,
-      "vol_ars": 33064270160.51,
+      "precio": 141.65,
+      "volumen": 18782226144,
+      "vol_ars": 26604663923.69,
       "vencimiento": "2027-04-30",
       "dias": 141,
-      "tea": 31.48,
-      "tem": 2.31,
-      "ajuste": 30.8461132214,
-      "residuo_pb": 63.0,
+      "tea": 31.25,
+      "tem": 2.29,
+      "ajuste": 31.0692294979,
+      "residuo_pb": 18.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -158,46 +158,14 @@
       "ticker": "S16F7",
       "tipo": "tasa_fija",
       "precio": 100.65,
-      "volumen": 22873448282,
-      "vol_ars": 23005960850.15,
+      "volumen": 11437355647,
+      "vol_ars": 11524183679.28,
       "vencimiento": "2027-02-16",
       "dias": 68,
-      "tea": 29.35,
-      "tem": 2.17,
-      "ajuste": 29.8143642806,
-      "residuo_pb": -46.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "S29E7",
-      "tipo": "tasa_fija",
-      "precio": 107.8,
-      "volumen": 89479711344,
-      "vol_ars": 96363339789.73,
-      "vencimiento": "2027-01-29",
-      "dias": 50,
-      "tea": 28.84,
-      "tem": 2.13,
-      "ajuste": 29.379333684,
-      "residuo_pb": -54.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "T15E7",
-      "tipo": "tasa_fija",
-      "precio": 157.1,
-      "volumen": 71492319132,
-      "vol_ars": 112284603552.82,
-      "vencimiento": "2027-01-15",
-      "dias": 36,
-      "tea": 28.18,
-      "tem": 2.09,
-      "ajuste": 28.9145648016,
-      "residuo_pb": -73.0,
+      "tea": 29.83,
+      "tem": 2.2,
+      "ajuste": 30.0401500699,
+      "residuo_pb": -21.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -205,15 +173,47 @@
      {
       "ticker": "S26F7",
       "tipo": "tasa_fija",
-      "precio": 102.65,
-      "volumen": 21391164914,
-      "vol_ars": 21905483937.97,
+      "precio": 102.5,
+      "volumen": 2612720262,
+      "vol_ars": 2679883672.0,
       "vencimiento": "2027-02-26",
       "dias": 78,
-      "tea": 28.46,
-      "tem": 2.11,
-      "ajuste": 30.0084769822,
-      "residuo_pb": -155.0,
+      "tea": 29.76,
+      "tem": 2.19,
+      "ajuste": 30.2337605308,
+      "residuo_pb": -47.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "S29E7",
+      "tipo": "tasa_fija",
+      "precio": 107.89,
+      "volumen": 96626686893,
+      "vol_ars": 104219897172.14,
+      "vencimiento": "2027-01-29",
+      "dias": 50,
+      "tea": 28.71,
+      "tem": 2.13,
+      "ajuste": 29.6062450569,
+      "residuo_pb": -90.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "T15E7",
+      "tipo": "tasa_fija",
+      "precio": 157.26,
+      "volumen": 11283411978,
+      "vol_ars": 17743409666.38,
+      "vencimiento": "2027-01-15",
+      "dias": 36,
+      "tea": 27.74,
+      "tem": 2.06,
+      "ajuste": 29.1426787019,
+      "residuo_pb": -140.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -222,14 +222,14 @@
       "ticker": "S16L7",
       "tipo": "tasa_fija",
       "precio": 101.2,
-      "volumen": 6622310268,
-      "vol_ars": 6699084576.61,
+      "volumen": 40812371433,
+      "vol_ars": 41330322375.47,
       "vencimiento": "2027-07-16",
       "dias": 218,
-      "tea": 33.66,
-      "tem": 2.45,
-      "ajuste": 31.4625931054,
-      "residuo_pb": 220.0,
+      "tea": 33.84,
+      "tem": 2.46,
+      "ajuste": 31.6841143225,
+      "residuo_pb": 216.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -237,15 +237,15 @@
      {
       "ticker": "T30J7",
       "tipo": "tasa_fija",
-      "precio": 133.19,
-      "volumen": 2525370305,
-      "vol_ars": 3348340844.78,
+      "precio": 133.28,
+      "volumen": 5360362943,
+      "vol_ars": 7144555611.94,
       "vencimiento": "2027-06-30",
       "dias": 202,
-      "tea": 32.93,
+      "tea": 32.96,
       "tem": 2.4,
-      "ajuste": 31.3547463206,
-      "residuo_pb": 158.0,
+      "ajuste": 31.5765465769,
+      "residuo_pb": 138.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -253,16 +253,61 @@
     ],
     "cer": [
      {
+      "ticker": "TZXY7",
+      "tipo": "cer",
+      "precio": 130.0,
+      "volumen": 19175225,
+      "vol_ars": 24927792.5,
+      "vencimiento": "2027-05-31",
+      "dias": 172,
+      "tir": 4.71,
+      "ajuste": 4.9918633698,
+      "residuo_pb": -28.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
       "ticker": "TZXM7",
       "tipo": "cer",
-      "precio": 240.0,
-      "volumen": 86097647,
-      "vol_ars": 206634352.8,
+      "precio": 239.95,
+      "volumen": 297507490,
+      "vol_ars": 713869222.255,
       "vencimiento": "2027-03-31",
       "dias": 111,
-      "tir": 2.54,
-      "ajuste": 4.1999356377,
-      "residuo_pb": -166.0,
+      "tir": 3.62,
+      "ajuste": 4.0726524841,
+      "residuo_pb": -45.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "TZXA7",
+      "tipo": "cer",
+      "precio": 132.7,
+      "volumen": 2105022564,
+      "vol_ars": 2793364942.428,
+      "vencimiento": "2027-04-30",
+      "dias": 141,
+      "tir": 3.43,
+      "ajuste": 4.5747540177,
+      "residuo_pb": -114.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "X29E7",
+      "tipo": "cer",
+      "precio": 107.32,
+      "volumen": 295000000,
+      "vol_ars": 316593999.99999994,
+      "vencimiento": "2027-01-29",
+      "dias": 50,
+      "tir": 1.07,
+      "ajuste": 2.3988235057,
+      "residuo_pb": -133.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -270,29 +315,14 @@
      {
       "ticker": "TZXM8",
       "tipo": "cer",
-      "precio": 105.3,
-      "volumen": 239966926,
-      "vol_ars": 252685173.07799998,
+      "precio": 104.75,
+      "volumen": 780468649,
+      "vol_ars": 817540909.8275,
       "vencimiento": "2028-03-31",
       "dias": 477,
-      "tir": 10.84,
-      "ajuste": 8.4310336379,
-      "residuo_pb": 241.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS8",
-      "tipo": "cer",
-      "precio": 99.25,
-      "volumen": 49999237,
-      "vol_ars": 49624242.7225,
-      "vencimiento": "2028-09-30",
-      "dias": 660,
-      "tir": 11.49,
-      "ajuste": 9.3733856352,
-      "residuo_pb": 212.0,
+      "tir": 11.56,
+      "ajuste": 7.1327122732,
+      "residuo_pb": 443.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -300,29 +330,14 @@
      {
       "ticker": "TZXD8",
       "tipo": "cer",
-      "precio": 88.81,
-      "volumen": 24360067,
-      "vol_ars": 21634175.5027,
+      "precio": 89.5,
+      "volumen": 499835842,
+      "vol_ars": 447353078.59,
       "vencimiento": "2028-12-15",
       "dias": 736,
-      "tir": 11.38,
-      "ajuste": 9.6896770673,
-      "residuo_pb": 169.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXD7",
-      "tipo": "cer",
-      "precio": 294.45,
-      "volumen": 98349615,
-      "vol_ars": 289590441.3675,
-      "vencimiento": "2027-12-15",
-      "dias": 370,
-      "tir": 9.33,
-      "ajuste": 7.6938827078,
-      "residuo_pb": 164.0,
+      "tir": 11.13,
+      "ajuste": 8.0430017883,
+      "residuo_pb": 309.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -330,44 +345,29 @@
      {
       "ticker": "TX28",
       "tipo": "cer",
-      "precio": 1431.0,
-      "volumen": 49308253,
-      "vol_ars": 705601100.43,
+      "precio": 1427.5,
+      "volumen": 72789100,
+      "vol_ars": 1039064402.5,
       "vencimiento": "2028-11-09",
       "dias": 700,
-      "tir": 9.87,
-      "ajuste": 9.5441416456,
-      "residuo_pb": 33.0,
+      "tir": 10.42,
+      "ajuste": 7.9377461095,
+      "residuo_pb": 248.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "TZXO7",
+      "ticker": "TXMD8",
       "tipo": "cer",
-      "precio": 104.5,
-      "volumen": 495000000,
-      "vol_ars": 517275000.0,
-      "vencimiento": "2027-10-29",
-      "dias": 323,
-      "tir": 6.39,
-      "ajuste": 7.2996419973,
-      "residuo_pb": -91.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS7",
-      "tipo": "cer",
-      "precio": 115.4,
-      "volumen": 498379148,
-      "vol_ars": 575129536.792,
-      "vencimiento": "2027-09-30",
-      "dias": 294,
-      "tir": 5.88,
-      "ajuste": 7.0266420343,
-      "residuo_pb": -115.0,
+      "precio": 97.55,
+      "volumen": 499586574,
+      "vol_ars": 487346702.937,
+      "vencimiento": "2028-12-15",
+      "dias": 736,
+      "tir": 7.27,
+      "ajuste": 8.0430017883,
+      "residuo_pb": -77.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -384,9 +384,9 @@
       "vencimiento": "2027-01-15",
       "dias": 36.0,
       "liquido": true,
-      "tea_fija_equiv": 28.18,
-      "a3500_breakeven": 1652.47,
-      "devaluacion_be_mensual": 1.44,
+      "tea_fija_equiv": 27.74,
+      "a3500_breakeven": 1651.91,
+      "devaluacion_be_mensual": 1.41,
       "apto": true,
       "motivo_descarte": ""
      },
@@ -400,9 +400,9 @@
       "vencimiento": "2027-01-29",
       "dias": 50.0,
       "liquido": true,
-      "tea_fija_equiv": 28.84,
-      "a3500_breakeven": 1666.87,
-      "devaluacion_be_mensual": 1.56,
+      "tea_fija_equiv": 28.71,
+      "a3500_breakeven": 1666.64,
+      "devaluacion_be_mensual": 1.55,
       "apto": true,
       "motivo_descarte": ""
      },
@@ -416,9 +416,9 @@
       "vencimiento": "2027-03-31",
       "dias": 111.0,
       "liquido": true,
-      "tea_fija_equiv": 30.26,
-      "a3500_breakeven": 1750.2,
-      "devaluacion_be_mensual": 2.04,
+      "tea_fija_equiv": 30.65,
+      "a3500_breakeven": 1751.78,
+      "devaluacion_be_mensual": 2.06,
       "apto": true,
       "motivo_descarte": ""
      },
@@ -432,9 +432,9 @@
       "vencimiento": "2027-05-10",
       "dias": 151.0,
       "liquido": false,
-      "tea_fija_equiv": 31.68,
-      "a3500_breakeven": 1804.16,
-      "devaluacion_be_mensual": 2.11,
+      "tea_fija_equiv": 31.82,
+      "a3500_breakeven": 1804.93,
+      "devaluacion_be_mensual": 2.12,
       "apto": false,
       "motivo_descarte": "poca liquidez"
      },
@@ -448,9 +448,9 @@
       "vencimiento": "2027-03-12",
       "dias": 92.0,
       "liquido": false,
-      "tea_fija_equiv": 29.3,
-      "a3500_breakeven": 1760.31,
-      "devaluacion_be_mensual": 2.65,
+      "tea_fija_equiv": 30.18,
+      "a3500_breakeven": 1763.3,
+      "devaluacion_be_mensual": 2.71,
       "apto": false,
       "motivo_descarte": "poca liquidez"
      }
@@ -461,16 +461,16 @@
    "descripcion": "Mayormente renta fija, con una parte en dólares y CEDEARs de índices.",
    "senales": {
     "notas": [
-     "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 898 pb."
+     "Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
+     "Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.",
+     "Brecha MEP/oficial 1.5%.",
+     "Riesgo país 911 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.47,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0109,
+    "brecha": 0.0148,
     "brecha_alta": false
    },
    "propuesta": {
@@ -488,13 +488,13 @@
       "bucket": "tasa_fija",
       "ticker": "T31Y7",
       "monto": 45000.0,
-      "precio": 132.84,
+      "precio": 132.55,
       "score": null,
-      "tir": 32.07,
+      "tir": 32.9,
       "vencimiento": "2027-05-31",
-      "cantidad": 33848,
+      "cantidad": 33922,
       "unidad": "VN",
-      "monto_bruto": 44963.68,
+      "monto_bruto": 44963.61,
       "costo": 35.97
      },
      {
@@ -539,13 +539,13 @@
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 33418.13,
+      "monto_bruto": 33418.2,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 116488.68,
-    "liquidez": 33418.13,
+    "invertido": 116488.61,
+    "liquidez": 33418.2,
     "costos": 93.19
    },
    "candidatos": {
@@ -553,15 +553,15 @@
      {
       "ticker": "T31Y7",
       "tipo": "tasa_fija",
-      "precio": 132.84,
-      "volumen": 6643243957,
-      "vol_ars": 8800693313.12,
+      "precio": 132.55,
+      "volumen": 5999379525,
+      "vol_ars": 7967951313.1,
       "vencimiento": "2027-05-31",
       "dias": 172,
-      "tea": 32.07,
-      "tem": 2.35,
-      "ajuste": 31.1272837179,
-      "residuo_pb": 94.0,
+      "tea": 32.9,
+      "tem": 2.4,
+      "ajuste": 31.3496725034,
+      "residuo_pb": 155.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -569,15 +569,15 @@
      {
       "ticker": "T30A7",
       "tipo": "tasa_fija",
-      "precio": 141.45,
-      "volumen": 23392306131,
-      "vol_ars": 33064270160.51,
+      "precio": 141.65,
+      "volumen": 18782226144,
+      "vol_ars": 26604663923.69,
       "vencimiento": "2027-04-30",
       "dias": 141,
-      "tea": 31.48,
-      "tem": 2.31,
-      "ajuste": 30.8461132214,
-      "residuo_pb": 63.0,
+      "tea": 31.25,
+      "tem": 2.29,
+      "ajuste": 31.0692294979,
+      "residuo_pb": 18.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -586,46 +586,14 @@
       "ticker": "S16F7",
       "tipo": "tasa_fija",
       "precio": 100.65,
-      "volumen": 22873448282,
-      "vol_ars": 23005960850.15,
+      "volumen": 11437355647,
+      "vol_ars": 11524183679.28,
       "vencimiento": "2027-02-16",
       "dias": 68,
-      "tea": 29.35,
-      "tem": 2.17,
-      "ajuste": 29.8143642806,
-      "residuo_pb": -46.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "S29E7",
-      "tipo": "tasa_fija",
-      "precio": 107.8,
-      "volumen": 89479711344,
-      "vol_ars": 96363339789.73,
-      "vencimiento": "2027-01-29",
-      "dias": 50,
-      "tea": 28.84,
-      "tem": 2.13,
-      "ajuste": 29.379333684,
-      "residuo_pb": -54.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "T15E7",
-      "tipo": "tasa_fija",
-      "precio": 157.1,
-      "volumen": 71492319132,
-      "vol_ars": 112284603552.82,
-      "vencimiento": "2027-01-15",
-      "dias": 36,
-      "tea": 28.18,
-      "tem": 2.09,
-      "ajuste": 28.9145648016,
-      "residuo_pb": -73.0,
+      "tea": 29.83,
+      "tem": 2.2,
+      "ajuste": 30.0401500699,
+      "residuo_pb": -21.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -633,15 +601,47 @@
      {
       "ticker": "S26F7",
       "tipo": "tasa_fija",
-      "precio": 102.65,
-      "volumen": 21391164914,
-      "vol_ars": 21905483937.97,
+      "precio": 102.5,
+      "volumen": 2612720262,
+      "vol_ars": 2679883672.0,
       "vencimiento": "2027-02-26",
       "dias": 78,
-      "tea": 28.46,
-      "tem": 2.11,
-      "ajuste": 30.0084769822,
-      "residuo_pb": -155.0,
+      "tea": 29.76,
+      "tem": 2.19,
+      "ajuste": 30.2337605308,
+      "residuo_pb": -47.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "S29E7",
+      "tipo": "tasa_fija",
+      "precio": 107.89,
+      "volumen": 96626686893,
+      "vol_ars": 104219897172.14,
+      "vencimiento": "2027-01-29",
+      "dias": 50,
+      "tea": 28.71,
+      "tem": 2.13,
+      "ajuste": 29.6062450569,
+      "residuo_pb": -90.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "T15E7",
+      "tipo": "tasa_fija",
+      "precio": 157.26,
+      "volumen": 11283411978,
+      "vol_ars": 17743409666.38,
+      "vencimiento": "2027-01-15",
+      "dias": 36,
+      "tea": 27.74,
+      "tem": 2.06,
+      "ajuste": 29.1426787019,
+      "residuo_pb": -140.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -650,14 +650,14 @@
       "ticker": "S16L7",
       "tipo": "tasa_fija",
       "precio": 101.2,
-      "volumen": 6622310268,
-      "vol_ars": 6699084576.61,
+      "volumen": 40812371433,
+      "vol_ars": 41330322375.47,
       "vencimiento": "2027-07-16",
       "dias": 218,
-      "tea": 33.66,
-      "tem": 2.45,
-      "ajuste": 31.4625931054,
-      "residuo_pb": 220.0,
+      "tea": 33.84,
+      "tem": 2.46,
+      "ajuste": 31.6841143225,
+      "residuo_pb": 216.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -665,15 +665,15 @@
      {
       "ticker": "T30J7",
       "tipo": "tasa_fija",
-      "precio": 133.19,
-      "volumen": 2525370305,
-      "vol_ars": 3348340844.78,
+      "precio": 133.28,
+      "volumen": 5360362943,
+      "vol_ars": 7144555611.94,
       "vencimiento": "2027-06-30",
       "dias": 202,
-      "tea": 32.93,
+      "tea": 32.96,
       "tem": 2.4,
-      "ajuste": 31.3547463206,
-      "residuo_pb": 158.0,
+      "ajuste": 31.5765465769,
+      "residuo_pb": 138.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -681,16 +681,61 @@
     ],
     "cer": [
      {
+      "ticker": "TZXY7",
+      "tipo": "cer",
+      "precio": 130.0,
+      "volumen": 19175225,
+      "vol_ars": 24927792.5,
+      "vencimiento": "2027-05-31",
+      "dias": 172,
+      "tir": 4.71,
+      "ajuste": 4.9918633698,
+      "residuo_pb": -28.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
       "ticker": "TZXM7",
       "tipo": "cer",
-      "precio": 240.0,
-      "volumen": 86097647,
-      "vol_ars": 206634352.8,
+      "precio": 239.95,
+      "volumen": 297507490,
+      "vol_ars": 713869222.255,
       "vencimiento": "2027-03-31",
       "dias": 111,
-      "tir": 2.54,
-      "ajuste": 4.1999356377,
-      "residuo_pb": -166.0,
+      "tir": 3.62,
+      "ajuste": 4.0726524841,
+      "residuo_pb": -45.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "TZXA7",
+      "tipo": "cer",
+      "precio": 132.7,
+      "volumen": 2105022564,
+      "vol_ars": 2793364942.428,
+      "vencimiento": "2027-04-30",
+      "dias": 141,
+      "tir": 3.43,
+      "ajuste": 4.5747540177,
+      "residuo_pb": -114.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "X29E7",
+      "tipo": "cer",
+      "precio": 107.32,
+      "volumen": 295000000,
+      "vol_ars": 316593999.99999994,
+      "vencimiento": "2027-01-29",
+      "dias": 50,
+      "tir": 1.07,
+      "ajuste": 2.3988235057,
+      "residuo_pb": -133.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -698,29 +743,14 @@
      {
       "ticker": "TZXM8",
       "tipo": "cer",
-      "precio": 105.3,
-      "volumen": 239966926,
-      "vol_ars": 252685173.07799998,
+      "precio": 104.75,
+      "volumen": 780468649,
+      "vol_ars": 817540909.8275,
       "vencimiento": "2028-03-31",
       "dias": 477,
-      "tir": 10.84,
-      "ajuste": 8.4310336379,
-      "residuo_pb": 241.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS8",
-      "tipo": "cer",
-      "precio": 99.25,
-      "volumen": 49999237,
-      "vol_ars": 49624242.7225,
-      "vencimiento": "2028-09-30",
-      "dias": 660,
-      "tir": 11.49,
-      "ajuste": 9.3733856352,
-      "residuo_pb": 212.0,
+      "tir": 11.56,
+      "ajuste": 7.1327122732,
+      "residuo_pb": 443.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -728,29 +758,14 @@
      {
       "ticker": "TZXD8",
       "tipo": "cer",
-      "precio": 88.81,
-      "volumen": 24360067,
-      "vol_ars": 21634175.5027,
+      "precio": 89.5,
+      "volumen": 499835842,
+      "vol_ars": 447353078.59,
       "vencimiento": "2028-12-15",
       "dias": 736,
-      "tir": 11.38,
-      "ajuste": 9.6896770673,
-      "residuo_pb": 169.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXD7",
-      "tipo": "cer",
-      "precio": 294.45,
-      "volumen": 98349615,
-      "vol_ars": 289590441.3675,
-      "vencimiento": "2027-12-15",
-      "dias": 370,
-      "tir": 9.33,
-      "ajuste": 7.6938827078,
-      "residuo_pb": 164.0,
+      "tir": 11.13,
+      "ajuste": 8.0430017883,
+      "residuo_pb": 309.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -758,44 +773,29 @@
      {
       "ticker": "TX28",
       "tipo": "cer",
-      "precio": 1431.0,
-      "volumen": 49308253,
-      "vol_ars": 705601100.43,
+      "precio": 1427.5,
+      "volumen": 72789100,
+      "vol_ars": 1039064402.5,
       "vencimiento": "2028-11-09",
       "dias": 700,
-      "tir": 9.87,
-      "ajuste": 9.5441416456,
-      "residuo_pb": 33.0,
+      "tir": 10.42,
+      "ajuste": 7.9377461095,
+      "residuo_pb": 248.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
      },
      {
-      "ticker": "TZXO7",
+      "ticker": "TXMD8",
       "tipo": "cer",
-      "precio": 104.5,
-      "volumen": 495000000,
-      "vol_ars": 517275000.0,
-      "vencimiento": "2027-10-29",
-      "dias": 323,
-      "tir": 6.39,
-      "ajuste": 7.2996419973,
-      "residuo_pb": -91.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "TZXS7",
-      "tipo": "cer",
-      "precio": 115.4,
-      "volumen": 498379148,
-      "vol_ars": 575129536.792,
-      "vencimiento": "2027-09-30",
-      "dias": 294,
-      "tir": 5.88,
-      "ajuste": 7.0266420343,
-      "residuo_pb": -115.0,
+      "precio": 97.55,
+      "volumen": 499586574,
+      "vol_ars": 487346702.937,
+      "vencimiento": "2028-12-15",
+      "dias": 736,
+      "tir": 7.27,
+      "ajuste": 8.0430017883,
+      "residuo_pb": -77.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1039,16 +1039,16 @@
    "descripcion": "Busca retorno en renta variable; acepta caídas fuertes.",
    "senales": {
     "notas": [
-     "Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
-     "Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.",
-     "Brecha MEP/oficial 1.1%.",
-     "Riesgo país 898 pb."
+     "Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.",
+     "Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.",
+     "Brecha MEP/oficial 1.5%.",
+     "Riesgo país 911 pb."
     ],
     "prefiere": "tasa_fija",
     "tasa_real_mensual": -0.47,
     "tasa_real_negativa": true,
     "dl": "barata",
-    "brecha": 0.0109,
+    "brecha": 0.0148,
     "brecha_alta": false
    },
    "propuesta": {
@@ -1060,19 +1060,6 @@
      "acciones_arg": 0.4
     },
     "posiciones": [
-     {
-      "bucket": "cedears",
-      "ticker": "AMZN",
-      "monto": 22500.0,
-      "precio": 3085.0,
-      "score": 0.2675,
-      "tir": null,
-      "vencimiento": null,
-      "cantidad": 7,
-      "unidad": "acciones",
-      "monto_bruto": 21595.0,
-      "costo": 17.28
-     },
      {
       "bucket": "cedears",
       "ticker": "EEM",
@@ -1100,16 +1087,29 @@
       "costo": 16.93
      },
      {
+      "bucket": "cedears",
+      "ticker": "GOOGL",
+      "monto": 22500.0,
+      "precio": 8555.0,
+      "score": 0.0077,
+      "tir": null,
+      "vencimiento": null,
+      "cantidad": 2,
+      "unidad": "acciones",
+      "monto_bruto": 17110.0,
+      "costo": 13.69
+     },
+     {
       "bucket": "tasa_fija",
       "ticker": "T31Y7",
       "monto": 22500.0,
-      "precio": 132.84,
+      "precio": 132.55,
       "score": null,
-      "tir": 32.07,
+      "tir": 32.9,
       "vencimiento": "2027-05-31",
-      "cantidad": 16924,
+      "cantidad": 16961,
       "unidad": "VN",
-      "monto_bruto": 22481.84,
+      "monto_bruto": 22481.81,
       "costo": 17.99
      },
      {
@@ -1141,29 +1141,29 @@
      {
       "bucket": "liquidez",
       "ticker": "CAUCION/FCI MM",
-      "monto_bruto": 26364.33,
+      "monto_bruto": 30852.95,
       "cantidad": null,
       "costo": 0
      }
     ],
-    "invertido": 123536.84,
-    "liquidez": 26364.33,
-    "costos": 98.83
+    "invertido": 119051.81,
+    "liquidez": 30852.95,
+    "costos": 95.24
    },
    "candidatos": {
     "tasa_fija": [
      {
       "ticker": "T31Y7",
       "tipo": "tasa_fija",
-      "precio": 132.84,
-      "volumen": 6643243957,
-      "vol_ars": 8800693313.12,
+      "precio": 132.55,
+      "volumen": 5999379525,
+      "vol_ars": 7967951313.1,
       "vencimiento": "2027-05-31",
       "dias": 172,
-      "tea": 32.07,
-      "tem": 2.35,
-      "ajuste": 31.1272837179,
-      "residuo_pb": 94.0,
+      "tea": 32.9,
+      "tem": 2.4,
+      "ajuste": 31.3496725034,
+      "residuo_pb": 155.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1171,15 +1171,15 @@
      {
       "ticker": "T30A7",
       "tipo": "tasa_fija",
-      "precio": 141.45,
-      "volumen": 23392306131,
-      "vol_ars": 33064270160.51,
+      "precio": 141.65,
+      "volumen": 18782226144,
+      "vol_ars": 26604663923.69,
       "vencimiento": "2027-04-30",
       "dias": 141,
-      "tea": 31.48,
-      "tem": 2.31,
-      "ajuste": 30.8461132214,
-      "residuo_pb": 63.0,
+      "tea": 31.25,
+      "tem": 2.29,
+      "ajuste": 31.0692294979,
+      "residuo_pb": 18.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1188,46 +1188,14 @@
       "ticker": "S16F7",
       "tipo": "tasa_fija",
       "precio": 100.65,
-      "volumen": 22873448282,
-      "vol_ars": 23005960850.15,
+      "volumen": 11437355647,
+      "vol_ars": 11524183679.28,
       "vencimiento": "2027-02-16",
       "dias": 68,
-      "tea": 29.35,
-      "tem": 2.17,
-      "ajuste": 29.8143642806,
-      "residuo_pb": -46.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "S29E7",
-      "tipo": "tasa_fija",
-      "precio": 107.8,
-      "volumen": 89479711344,
-      "vol_ars": 96363339789.73,
-      "vencimiento": "2027-01-29",
-      "dias": 50,
-      "tea": 28.84,
-      "tem": 2.13,
-      "ajuste": 29.379333684,
-      "residuo_pb": -54.0,
-      "liquido": true,
-      "apto": true,
-      "motivo_descarte": ""
-     },
-     {
-      "ticker": "T15E7",
-      "tipo": "tasa_fija",
-      "precio": 157.1,
-      "volumen": 71492319132,
-      "vol_ars": 112284603552.82,
-      "vencimiento": "2027-01-15",
-      "dias": 36,
-      "tea": 28.18,
-      "tem": 2.09,
-      "ajuste": 28.9145648016,
-      "residuo_pb": -73.0,
+      "tea": 29.83,
+      "tem": 2.2,
+      "ajuste": 30.0401500699,
+      "residuo_pb": -21.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1235,15 +1203,47 @@
      {
       "ticker": "S26F7",
       "tipo": "tasa_fija",
-      "precio": 102.65,
-      "volumen": 21391164914,
-      "vol_ars": 21905483937.97,
+      "precio": 102.5,
+      "volumen": 2612720262,
+      "vol_ars": 2679883672.0,
       "vencimiento": "2027-02-26",
       "dias": 78,
-      "tea": 28.46,
-      "tem": 2.11,
-      "ajuste": 30.0084769822,
-      "residuo_pb": -155.0,
+      "tea": 29.76,
+      "tem": 2.19,
+      "ajuste": 30.2337605308,
+      "residuo_pb": -47.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "S29E7",
+      "tipo": "tasa_fija",
+      "precio": 107.89,
+      "volumen": 96626686893,
+      "vol_ars": 104219897172.14,
+      "vencimiento": "2027-01-29",
+      "dias": 50,
+      "tea": 28.71,
+      "tem": 2.13,
+      "ajuste": 29.6062450569,
+      "residuo_pb": -90.0,
+      "liquido": true,
+      "apto": true,
+      "motivo_descarte": ""
+     },
+     {
+      "ticker": "T15E7",
+      "tipo": "tasa_fija",
+      "precio": 157.26,
+      "volumen": 11283411978,
+      "vol_ars": 17743409666.38,
+      "vencimiento": "2027-01-15",
+      "dias": 36,
+      "tea": 27.74,
+      "tem": 2.06,
+      "ajuste": 29.1426787019,
+      "residuo_pb": -140.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1252,14 +1252,14 @@
       "ticker": "S16L7",
       "tipo": "tasa_fija",
       "precio": 101.2,
-      "volumen": 6622310268,
-      "vol_ars": 6699084576.61,
+      "volumen": 40812371433,
+      "vol_ars": 41330322375.47,
       "vencimiento": "2027-07-16",
       "dias": 218,
-      "tea": 33.66,
-      "tem": 2.45,
-      "ajuste": 31.4625931054,
-      "residuo_pb": 220.0,
+      "tea": 33.84,
+      "tem": 2.46,
+      "ajuste": 31.6841143225,
+      "residuo_pb": 216.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1267,15 +1267,15 @@
      {
       "ticker": "T30J7",
       "tipo": "tasa_fija",
-      "precio": 133.19,
-      "volumen": 2525370305,
-      "vol_ars": 3348340844.78,
+      "precio": 133.28,
+      "volumen": 5360362943,
+      "vol_ars": 7144555611.94,
       "vencimiento": "2027-06-30",
       "dias": 202,
-      "tea": 32.93,
+      "tea": 32.96,
       "tem": 2.4,
-      "ajuste": 31.3547463206,
-      "residuo_pb": 158.0,
+      "ajuste": 31.5765465769,
+      "residuo_pb": 138.0,
       "liquido": true,
       "apto": true,
       "motivo_descarte": ""
@@ -1591,127 +1591,127 @@
    {
     "ticker": "T15E7",
     "tipo": "tasa_fija",
-    "precio": 157.1,
-    "volumen": 71492319132,
-    "vol_ars": 112284603552.82,
+    "precio": 157.26,
+    "volumen": 11283411978,
+    "vol_ars": 17743409666.38,
     "vencimiento": "2027-01-15",
     "dias": 36,
-    "tea": 28.18,
-    "tem": 2.09,
-    "ajuste": 28.9145648016,
-    "residuo_pb": -73.0,
+    "tea": 27.74,
+    "tem": 2.06,
+    "ajuste": 29.1426787019,
+    "residuo_pb": -140.0,
     "liquido": true
    },
    {
     "ticker": "S29E7",
     "tipo": "tasa_fija",
-    "precio": 107.8,
-    "volumen": 89479711344,
-    "vol_ars": 96363339789.73,
+    "precio": 107.89,
+    "volumen": 96626686893,
+    "vol_ars": 104219897172.14,
     "vencimiento": "2027-01-29",
     "dias": 50,
-    "tea": 28.84,
+    "tea": 28.71,
     "tem": 2.13,
-    "ajuste": 29.379333684,
-    "residuo_pb": -54.0,
+    "ajuste": 29.6062450569,
+    "residuo_pb": -90.0,
     "liquido": true
    },
    {
     "ticker": "S16F7",
     "tipo": "tasa_fija",
     "precio": 100.65,
-    "volumen": 22873448282,
-    "vol_ars": 23005960850.15,
+    "volumen": 11437355647,
+    "vol_ars": 11524183679.28,
     "vencimiento": "2027-02-16",
     "dias": 68,
-    "tea": 29.35,
-    "tem": 2.17,
-    "ajuste": 29.8143642806,
-    "residuo_pb": -46.0,
+    "tea": 29.83,
+    "tem": 2.2,
+    "ajuste": 30.0401500699,
+    "residuo_pb": -21.0,
     "liquido": true
    },
    {
     "ticker": "S26F7",
     "tipo": "tasa_fija",
-    "precio": 102.65,
-    "volumen": 21391164914,
-    "vol_ars": 21905483937.97,
+    "precio": 102.5,
+    "volumen": 2612720262,
+    "vol_ars": 2679883672.0,
     "vencimiento": "2027-02-26",
     "dias": 78,
-    "tea": 28.46,
-    "tem": 2.11,
-    "ajuste": 30.0084769822,
-    "residuo_pb": -155.0,
+    "tea": 29.76,
+    "tem": 2.19,
+    "ajuste": 30.2337605308,
+    "residuo_pb": -47.0,
     "liquido": true
    },
    {
     "ticker": "T30A7",
     "tipo": "tasa_fija",
-    "precio": 141.45,
-    "volumen": 23392306131,
-    "vol_ars": 33064270160.51,
+    "precio": 141.65,
+    "volumen": 18782226144,
+    "vol_ars": 26604663923.69,
     "vencimiento": "2027-04-30",
     "dias": 141,
-    "tea": 31.48,
-    "tem": 2.31,
-    "ajuste": 30.8461132214,
-    "residuo_pb": 63.0,
+    "tea": 31.25,
+    "tem": 2.29,
+    "ajuste": 31.0692294979,
+    "residuo_pb": 18.0,
     "liquido": true
    },
    {
     "ticker": "T31Y7",
     "tipo": "tasa_fija",
-    "precio": 132.84,
-    "volumen": 6643243957,
-    "vol_ars": 8800693313.12,
+    "precio": 132.55,
+    "volumen": 5999379525,
+    "vol_ars": 7967951313.1,
     "vencimiento": "2027-05-31",
     "dias": 172,
-    "tea": 32.07,
-    "tem": 2.35,
-    "ajuste": 31.1272837179,
-    "residuo_pb": 94.0,
+    "tea": 32.9,
+    "tem": 2.4,
+    "ajuste": 31.3496725034,
+    "residuo_pb": 155.0,
     "liquido": true
    },
    {
     "ticker": "T30J7",
     "tipo": "tasa_fija",
-    "precio": 133.19,
-    "volumen": 2525370305,
-    "vol_ars": 3348340844.78,
+    "precio": 133.28,
+    "volumen": 5360362943,
+    "vol_ars": 7144555611.94,
     "vencimiento": "2027-06-30",
     "dias": 202,
-    "tea": 32.93,
+    "tea": 32.96,
     "tem": 2.4,
-    "ajuste": 31.3547463206,
-    "residuo_pb": 158.0,
+    "ajuste": 31.5765465769,
+    "residuo_pb": 138.0,
     "liquido": true
    },
    {
     "ticker": "S16L7",
     "tipo": "tasa_fija",
     "precio": 101.2,
-    "volumen": 6622310268,
-    "vol_ars": 6699084576.61,
+    "volumen": 40812371433,
+    "vol_ars": 41330322375.47,
     "vencimiento": "2027-07-16",
     "dias": 218,
-    "tea": 33.66,
-    "tem": 2.45,
-    "ajuste": 31.4625931054,
-    "residuo_pb": 220.0,
+    "tea": 33.84,
+    "tem": 2.46,
+    "ajuste": 31.6841143225,
+    "residuo_pb": 216.0,
     "liquido": true
    },
    {
     "ticker": "TY30P",
     "tipo": "tasa_fija",
-    "precio": 100.3,
-    "volumen": 10574724045,
-    "vol_ars": 10592262883.11,
+    "precio": 100.4,
+    "volumen": 22426445580,
+    "vol_ars": 22510621346.17,
     "vencimiento": "2030-05-30",
     "dias": 1267,
-    "tea": 31.89,
+    "tea": 31.88,
     "tem": 2.33,
-    "ajuste": 33.9525238864,
-    "residuo_pb": -206.0,
+    "ajuste": 34.1676027398,
+    "residuo_pb": -229.0,
     "liquido": true
    }
   ],
@@ -1719,340 +1719,340 @@
    {
     "ticker": "X29E7",
     "tipo": "cer",
-    "precio": 107.15,
-    "volumen": 100000,
-    "vol_ars": 107150.0,
+    "precio": 107.32,
+    "volumen": 295000000,
+    "vol_ars": 316593999.99999994,
     "vencimiento": "2027-01-29",
     "dias": 50,
-    "tir": 0.09,
-    "ajuste": 1.8855578374,
-    "residuo_pb": -180.0,
-    "liquido": false
+    "tir": 1.07,
+    "ajuste": 2.3988235057,
+    "residuo_pb": -133.0,
+    "liquido": true
    },
    {
     "ticker": "TZXM7",
     "tipo": "cer",
-    "precio": 240.0,
-    "volumen": 86097647,
-    "vol_ars": 206634352.8,
+    "precio": 239.95,
+    "volumen": 297507490,
+    "vol_ars": 713869222.255,
     "vencimiento": "2027-03-31",
     "dias": 111,
-    "tir": 2.54,
-    "ajuste": 4.1999356377,
-    "residuo_pb": -166.0,
+    "tir": 3.62,
+    "ajuste": 4.0726524841,
+    "residuo_pb": -45.0,
     "liquido": true
    },
    {
     "ticker": "TZXA7",
     "tipo": "cer",
-    "precio": 132.95,
-    "volumen": 5295007,
-    "vol_ars": 7039711.8065,
+    "precio": 132.7,
+    "volumen": 2105022564,
+    "vol_ars": 2793364942.428,
     "vencimiento": "2027-04-30",
     "dias": 141,
-    "tir": 2.14,
-    "ajuste": 4.8941837704,
-    "residuo_pb": -275.0,
-    "liquido": false
+    "tir": 3.43,
+    "ajuste": 4.5747540177,
+    "residuo_pb": -114.0,
+    "liquido": true
    },
    {
     "ticker": "TZXY7",
     "tipo": "cer",
-    "precio": 129.95,
-    "volumen": 16000,
-    "vol_ars": 20792.0,
+    "precio": 130.0,
+    "volumen": 19175225,
+    "vol_ars": 24927792.5,
     "vencimiento": "2027-05-31",
     "dias": 172,
-    "tir": 4.13,
-    "ajuste": 5.4709145101,
-    "residuo_pb": -134.0,
-    "liquido": false
+    "tir": 4.71,
+    "ajuste": 4.9918633698,
+    "residuo_pb": -28.0,
+    "liquido": true
    },
    {
     "ticker": "TZX27",
     "tipo": "cer",
-    "precio": 426.5,
-    "volumen": 551452,
-    "vol_ars": 2351942.78,
+    "precio": 426.65,
+    "volumen": 2056648,
+    "vol_ars": 8774688.692,
     "vencimiento": "2027-06-30",
     "dias": 202,
-    "tir": 4.08,
-    "ajuste": 5.9374807988,
-    "residuo_pb": -186.0,
+    "tir": 4.58,
+    "ajuste": 5.3292984136,
+    "residuo_pb": -75.0,
     "liquido": false
    },
    {
     "ticker": "TZXS7",
     "tipo": "cer",
-    "precio": 115.4,
-    "volumen": 498379148,
-    "vol_ars": 575129536.792,
+    "precio": 114.5,
+    "volumen": 0,
+    "vol_ars": 0.0,
     "vencimiento": "2027-09-30",
     "dias": 294,
-    "tir": 5.88,
-    "ajuste": 7.0266420343,
-    "residuo_pb": -115.0,
-    "liquido": true
+    "tir": 7.32,
+    "ajuste": 6.1170132102,
+    "residuo_pb": 120.0,
+    "liquido": false
    },
    {
     "ticker": "TZXO7",
     "tipo": "cer",
-    "precio": 104.5,
-    "volumen": 495000000,
-    "vol_ars": 517275000.0,
+    "precio": 104.3,
+    "volumen": 0,
+    "vol_ars": 0.0,
     "vencimiento": "2027-10-29",
     "dias": 323,
-    "tir": 6.39,
-    "ajuste": 7.2996419973,
-    "residuo_pb": -91.0,
-    "liquido": true
+    "tir": 6.99,
+    "ajuste": 6.3144551529,
+    "residuo_pb": 68.0,
+    "liquido": false
    },
    {
     "ticker": "TZXD7",
     "tipo": "cer",
-    "precio": 294.45,
-    "volumen": 98349615,
-    "vol_ars": 289590441.3675,
+    "precio": 293.75,
+    "volumen": 3124936,
+    "vol_ars": 9179499.5,
     "vencimiento": "2027-12-15",
     "dias": 370,
-    "tir": 9.33,
-    "ajuste": 7.6938827078,
-    "residuo_pb": 164.0,
-    "liquido": true
+    "tir": 9.93,
+    "ajuste": 6.5995821212,
+    "residuo_pb": 333.0,
+    "liquido": false
    },
    {
     "ticker": "TZXM8",
     "tipo": "cer",
-    "precio": 105.3,
-    "volumen": 239966926,
-    "vol_ars": 252685173.07799998,
+    "precio": 104.75,
+    "volumen": 780468649,
+    "vol_ars": 817540909.8275,
     "vencimiento": "2028-03-31",
     "dias": 477,
-    "tir": 10.84,
-    "ajuste": 8.4310336379,
-    "residuo_pb": 241.0,
+    "tir": 11.56,
+    "ajuste": 7.1327122732,
+    "residuo_pb": 443.0,
     "liquido": true
    },
    {
     "ticker": "TXMJ8",
     "tipo": "cer",
-    "precio": 105.1,
-    "volumen": 0,
-    "vol_ars": 0.0,
+    "precio": 104.75,
+    "volumen": 35770321,
+    "vol_ars": 37469411.2475,
     "vencimiento": "2028-06-30",
     "dias": 568,
-    "tir": 6.1,
-    "ajuste": 8.9377397478,
-    "residuo_pb": -284.0,
-    "liquido": false
+    "tir": 6.54,
+    "ajuste": 7.4991776662,
+    "residuo_pb": -96.0,
+    "liquido": true
    },
    {
     "ticker": "TZX28",
     "tipo": "cer",
-    "precio": 366.65,
-    "volumen": 2641240,
-    "vol_ars": 9684106.459999999,
+    "precio": 366.55,
+    "volumen": 3838570,
+    "vol_ars": 14070278.335,
     "vencimiento": "2028-06-30",
     "dias": 568,
-    "tir": 11.77,
-    "ajuste": 8.9377397478,
-    "residuo_pb": 283.0,
+    "tir": 12.02,
+    "ajuste": 7.4991776662,
+    "residuo_pb": 452.0,
     "liquido": false
    },
    {
     "ticker": "TZXS8",
     "tipo": "cer",
-    "precio": 99.25,
-    "volumen": 49999237,
-    "vol_ars": 49624242.7225,
+    "precio": 99.18,
+    "volumen": 88274,
+    "vol_ars": 87550.1532,
     "vencimiento": "2028-09-30",
     "dias": 660,
-    "tir": 11.49,
-    "ajuste": 9.3733856352,
-    "residuo_pb": 212.0,
-    "liquido": true
+    "tir": 11.73,
+    "ajuste": 7.8142501279,
+    "residuo_pb": 392.0,
+    "liquido": false
    },
    {
     "ticker": "TX28",
     "tipo": "cer",
-    "precio": 1431.0,
-    "volumen": 49308253,
-    "vol_ars": 705601100.43,
+    "precio": 1427.5,
+    "volumen": 72789100,
+    "vol_ars": 1039064402.5,
     "vencimiento": "2028-11-09",
     "dias": 700,
-    "tir": 9.87,
-    "ajuste": 9.5441416456,
-    "residuo_pb": 33.0,
+    "tir": 10.42,
+    "ajuste": 7.9377461095,
+    "residuo_pb": 248.0,
     "liquido": true
    },
    {
     "ticker": "TXMD8",
     "tipo": "cer",
-    "precio": 97.35,
-    "volumen": 0,
-    "vol_ars": 0.0,
+    "precio": 97.55,
+    "volumen": 499586574,
+    "vol_ars": 487346702.937,
     "vencimiento": "2028-12-15",
     "dias": 736,
-    "tir": 7.21,
-    "ajuste": 9.6896770673,
-    "residuo_pb": -248.0,
-    "liquido": false
+    "tir": 7.27,
+    "ajuste": 8.0430017883,
+    "residuo_pb": -77.0,
+    "liquido": true
    },
    {
     "ticker": "TZXD8",
     "tipo": "cer",
-    "precio": 88.81,
-    "volumen": 24360067,
-    "vol_ars": 21634175.5027,
+    "precio": 89.5,
+    "volumen": 499835842,
+    "vol_ars": 447353078.59,
     "vencimiento": "2028-12-15",
     "dias": 736,
-    "tir": 11.38,
-    "ajuste": 9.6896770673,
-    "residuo_pb": 169.0,
+    "tir": 11.13,
+    "ajuste": 8.0430017883,
+    "residuo_pb": 309.0,
     "liquido": true
    },
    {
     "ticker": "TZXM9",
     "tipo": "cer",
-    "precio": 96.2,
-    "volumen": 1141650,
-    "vol_ars": 1098267.3,
+    "precio": 95.11,
+    "volumen": 7511313,
+    "vol_ars": 7144009.794299999,
     "vencimiento": "2029-03-28",
     "dias": 839,
-    "tir": 10.24,
-    "ajuste": 10.0697846902,
-    "residuo_pb": 17.0,
+    "tir": 10.94,
+    "ajuste": 8.3179072744,
+    "residuo_pb": 262.0,
     "liquido": false
    },
    {
     "ticker": "TXMJ9",
     "tipo": "cer",
-    "precio": 96.9,
-    "volumen": 1160000,
-    "vol_ars": 1124040.0,
+    "precio": 96.5,
+    "volumen": 0,
+    "vol_ars": 0.0,
     "vencimiento": "2029-06-29",
     "dias": 932,
-    "tir": 7.68,
-    "ajuste": 10.3748506192,
-    "residuo_pb": -269.0,
+    "tir": 7.99,
+    "ajuste": 8.5385403068,
+    "residuo_pb": -55.0,
     "liquido": false
    },
    {
     "ticker": "TXMD9",
     "tipo": "cer",
-    "precio": 91.25,
-    "volumen": 0,
-    "vol_ars": 0.0,
+    "precio": 90.9,
+    "volumen": 499750000,
+    "vol_ars": 454272750.0,
     "vencimiento": "2029-12-14",
     "dias": 1100,
-    "tir": 7.04,
-    "ajuste": 10.8558092291,
-    "residuo_pb": -382.0,
-    "liquido": false
+    "tir": 7.29,
+    "ajuste": 8.8863843185,
+    "residuo_pb": -160.0,
+    "liquido": true
    },
    {
     "ticker": "TXMJ0",
     "tipo": "cer",
-    "precio": 88.5,
-    "volumen": 373000000,
-    "vol_ars": 330105000.0,
+    "precio": 87.9,
+    "volumen": 246997795,
+    "vol_ars": 217111061.805,
     "vencimiento": "2030-06-28",
     "dias": 1296,
-    "tir": 6.87,
-    "ajuste": 11.3316596369,
-    "residuo_pb": -446.0,
+    "tir": 7.16,
+    "ajuste": 9.2305339218,
+    "residuo_pb": -207.0,
     "liquido": true
    },
    {
     "ticker": "TX31",
     "tipo": "cer",
-    "precio": 1447.0,
-    "volumen": 259684,
-    "vol_ars": 3757627.48,
+    "precio": 1452.0,
+    "volumen": 868650,
+    "vol_ars": 12612798.0,
     "vencimiento": "2031-12-01",
     "dias": 1817,
-    "tir": 13.33,
-    "ajuste": 12.3122626501,
-    "residuo_pb": 102.0,
+    "tir": 13.32,
+    "ajuste": 9.9397360839,
+    "residuo_pb": 338.0,
     "liquido": false
    },
    {
     "ticker": "DICP",
     "tipo": "cer",
-    "precio": 49610.0,
+    "precio": 49005.0,
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2034-01-02",
     "dias": 2580,
-    "tir": 12.09,
-    "ajuste": 13.3297166623,
-    "residuo_pb": -124.0,
+    "tir": 12.71,
+    "ajuste": 10.6755900182,
+    "residuo_pb": 203.0,
     "liquido": false
    },
    {
     "ticker": "DIP0",
     "tipo": "cer",
-    "precio": 49200.0,
-    "volumen": 990,
-    "vol_ars": 487080.0,
+    "precio": 49375.0,
+    "volumen": 28319,
+    "vol_ars": 13982506.25,
     "vencimiento": "2034-01-02",
     "dias": 2580,
-    "tir": 12.42,
-    "ajuste": 13.3297166623,
-    "residuo_pb": -91.0,
+    "tir": 12.41,
+    "ajuste": 10.6755900182,
+    "residuo_pb": 173.0,
     "liquido": false
    },
    {
     "ticker": "DICPD",
     "tipo": "cer",
-    "precio": 28.67,
+    "precio": 30.15,
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2034-01-02",
     "dias": 2580,
     "tir": 0.0,
-    "ajuste": 13.3297166623,
-    "residuo_pb": -1333.0,
+    "ajuste": 10.6755900182,
+    "residuo_pb": -1068.0,
     "liquido": false
    },
    {
     "ticker": "PAP0",
     "tipo": "cer",
-    "precio": 32750.0,
+    "precio": 32670.0,
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2038-12-31",
     "dias": 4404,
-    "tir": 12.45,
-    "ajuste": 14.8814931785,
-    "residuo_pb": -243.0,
+    "tir": 12.56,
+    "ajuste": 11.7978823685,
+    "residuo_pb": 76.0,
     "liquido": false
    },
    {
     "ticker": "PARP",
     "tipo": "cer",
-    "precio": 32840.0,
-    "volumen": 967,
-    "vol_ars": 317562.8,
+    "precio": 32300.0,
+    "volumen": 4322,
+    "vol_ars": 1396006.0,
     "vencimiento": "2038-12-31",
     "dias": 4404,
-    "tir": 12.38,
-    "ajuste": 14.8814931785,
-    "residuo_pb": -250.0,
+    "tir": 12.75,
+    "ajuste": 11.7978823685,
+    "residuo_pb": 95.0,
     "liquido": false
    },
    {
     "ticker": "CUAP",
     "tipo": "cer",
-    "precio": 38705.0,
-    "volumen": 84,
-    "vol_ars": 32512.2,
+    "precio": 39400.0,
+    "volumen": 71519,
+    "vol_ars": 28178486.0,
     "vencimiento": "2046-01-02",
     "dias": 6963,
-    "tir": 11.54,
-    "ajuste": 16.2108980903,
-    "residuo_pb": -467.0,
-    "liquido": false
+    "tir": 11.37,
+    "ajuste": 12.759348757,
+    "residuo_pb": -139.0,
+    "liquido": true
    }
   ],
   "dollar_linked": [
@@ -2066,9 +2066,9 @@
     "vencimiento": "2027-01-15",
     "dias": 36.0,
     "liquido": true,
-    "tea_fija_equiv": 28.18,
-    "a3500_breakeven": 1652.47,
-    "devaluacion_be_mensual": 1.44
+    "tea_fija_equiv": 27.74,
+    "a3500_breakeven": 1651.91,
+    "devaluacion_be_mensual": 1.41
    },
    {
     "ticker": "D29E7",
@@ -2080,9 +2080,9 @@
     "vencimiento": "2027-01-29",
     "dias": 50.0,
     "liquido": true,
-    "tea_fija_equiv": 28.84,
-    "a3500_breakeven": 1666.87,
-    "devaluacion_be_mensual": 1.56
+    "tea_fija_equiv": 28.71,
+    "a3500_breakeven": 1666.64,
+    "devaluacion_be_mensual": 1.55
    },
    {
     "ticker": "D12M7",
@@ -2094,9 +2094,9 @@
     "vencimiento": "2027-03-12",
     "dias": 92.0,
     "liquido": false,
-    "tea_fija_equiv": 29.3,
-    "a3500_breakeven": 1760.31,
-    "devaluacion_be_mensual": 2.65
+    "tea_fija_equiv": 30.18,
+    "a3500_breakeven": 1763.3,
+    "devaluacion_be_mensual": 2.71
    },
    {
     "ticker": "D31M7",
@@ -2108,9 +2108,9 @@
     "vencimiento": "2027-03-31",
     "dias": 111.0,
     "liquido": true,
-    "tea_fija_equiv": 30.26,
-    "a3500_breakeven": 1750.2,
-    "devaluacion_be_mensual": 2.04
+    "tea_fija_equiv": 30.65,
+    "a3500_breakeven": 1751.78,
+    "devaluacion_be_mensual": 2.06
    },
    {
     "ticker": "D10Y7",
@@ -2122,9 +2122,9 @@
     "vencimiento": "2027-05-10",
     "dias": 151.0,
     "liquido": false,
-    "tea_fija_equiv": 31.68,
-    "a3500_breakeven": 1804.16,
-    "devaluacion_be_mensual": 2.11
+    "tea_fija_equiv": 31.82,
+    "a3500_breakeven": 1804.93,
+    "devaluacion_be_mensual": 2.12
    }
   ],
   "hard_dollar": [
@@ -2296,51 +2296,87 @@
   ],
   "breakevens": [
    {
+    "dias": 36,
+    "fija": "T15E7",
+    "cer": "X29E7",
+    "tea_fija": 27.74,
+    "tir_real_cer": 1.07,
+    "inflacion_be_anual": 26.39,
+    "inflacion_be_mensual": 1.97
+   },
+   {
+    "dias": 50,
+    "fija": "S29E7",
+    "cer": "X29E7",
+    "tea_fija": 28.71,
+    "tir_real_cer": 1.07,
+    "inflacion_be_anual": 27.35,
+    "inflacion_be_mensual": 2.03
+   },
+   {
     "dias": 68,
     "fija": "S16F7",
-    "cer": "TZXM7",
-    "tea_fija": 29.35,
-    "tir_real_cer": 2.54,
-    "inflacion_be_anual": 26.15,
-    "inflacion_be_mensual": 1.95
+    "cer": "X29E7",
+    "tea_fija": 29.83,
+    "tir_real_cer": 1.07,
+    "inflacion_be_anual": 28.46,
+    "inflacion_be_mensual": 2.11
    },
    {
     "dias": 78,
     "fija": "S26F7",
-    "cer": "TZXM7",
-    "tea_fija": 28.46,
-    "tir_real_cer": 2.54,
-    "inflacion_be_anual": 25.28,
-    "inflacion_be_mensual": 1.9
+    "cer": "X29E7",
+    "tea_fija": 29.76,
+    "tir_real_cer": 1.07,
+    "inflacion_be_anual": 28.39,
+    "inflacion_be_mensual": 2.1
    },
    {
     "dias": 141,
     "fija": "T30A7",
-    "cer": "TZXM7",
-    "tea_fija": 31.48,
-    "tir_real_cer": 2.54,
-    "inflacion_be_anual": 28.22,
-    "inflacion_be_mensual": 2.09
+    "cer": "TZXA7",
+    "tea_fija": 31.25,
+    "tir_real_cer": 3.43,
+    "inflacion_be_anual": 26.9,
+    "inflacion_be_mensual": 2.0
+   },
+   {
+    "dias": 172,
+    "fija": "T31Y7",
+    "cer": "TZXY7",
+    "tea_fija": 32.9,
+    "tir_real_cer": 4.71,
+    "inflacion_be_anual": 26.92,
+    "inflacion_be_mensual": 2.01
+   },
+   {
+    "dias": 202,
+    "fija": "T30J7",
+    "cer": "TZXY7",
+    "tea_fija": 32.96,
+    "tir_real_cer": 4.71,
+    "inflacion_be_anual": 26.98,
+    "inflacion_be_mensual": 2.01
    },
    {
     "dias": 1267,
     "fija": "TY30P",
     "cer": "TXMJ0",
-    "tea_fija": 31.89,
-    "tir_real_cer": 6.87,
-    "inflacion_be_anual": 23.41,
-    "inflacion_be_mensual": 1.77
+    "tea_fija": 31.88,
+    "tir_real_cer": 7.16,
+    "inflacion_be_anual": 23.07,
+    "inflacion_be_mensual": 1.74
    }
   ],
   "senales": {
    "breakeven": {
-    "inflacion_implicita_mensual": 1.98,
+    "inflacion_implicita_mensual": 2.03,
     "inflacion_esperada_mensual": 1.77,
-    "diferencia_pp": 0.21,
+    "diferencia_pp": 0.26,
     "prefiere": "tasa_fija"
    },
    "dl": {
-    "implicita_mensual": 1.96,
+    "implicita_mensual": 1.97,
     "reciente_mensual": 5.31,
     "estado": "barata"
    }
@@ -2393,6 +2429,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
@@ -2405,15 +2447,9 @@
      "fecha": "2026-12-09"
     },
     {
-     "titulo": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+     "titulo": "Morgan Stanley Raises Its Apple Target to $373. Is It Still Too Low?",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+     "link": "https://www.tikr.com/blog/morgan-stanley-raises-its-apple-target-to-373-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261210-f9wvm499&.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -2464,9 +2500,21 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "Brad Smith: Daily Life Has “More Safety Requirements” Than the Most Powerful AI Model. Rules Are Coming",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp&.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
@@ -2474,18 +2522,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
      "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "Microsoft Security Shock Puts Check Point Stock In Focus",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
-     "fecha": "2026-12-09"
     }
    ]
   },
@@ -2541,21 +2577,21 @@
      "fecha": "2026-12-09"
     },
     {
-     "titulo": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+     "titulo": "Why the Fed may be 'fighting the wrong battle' with higher rates",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html?.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
-     "titulo": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+     "titulo": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
-     "titulo": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+     "titulo": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/zwc-partners-portfolio-company-gentle-105700653.html?.tsrc=rss",
      "fecha": "2026-12-10"
     }
    ]
@@ -2610,27 +2646,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "New York City to Vote on Legislation Restricting Amazon’s Control Over Third-Party Delivery Workers",
+     "fuente": "Yahoo Finance",
+     "link": "https://investorshub.advfn.com/market-news/article/41612/new-york-city-to-vote-on-legislation-restricting-amazons-control-over-third-party-delivery-workers?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
-     "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/economy/policy/articles/obrien-york-city-council-history-080000233.html?.tsrc=rss",
-     "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "Amazon's latest grocery move puts Walmart and Costco on notice",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
-     "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "Is Amazon Stock a Buy After AWS re:Invent?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
      "fecha": "2026-12-10"
     }
    ]
@@ -2694,27 +2730,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+     "titulo": "Nvidia just put a giant warning label on its own stock",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html?.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
-     "titulo": "Asian stocks lifted by Fed rate optimism after latest hike",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
+     "titulo": "Nvidia chip prices surge in China black market amid U.S. export curbs",
+     "fuente": "Bloomberg",
+     "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html?.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
-     "titulo": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
+     "titulo": "The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back.",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
+     "link": "https://www.ibtimes.com/apollo-ceo-warns-ai-industry-nvidia-dependence-3810711?.tsrc=rss",
      "fecha": "2026-12-10"
     },
     {
-     "titulo": "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
+     "titulo": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-cuts-jensen-huang-odds-nvidia-ceo-sees-decision-within-4-weeks/cN5ZwhSR9Dy?.tsrc=rss",
+     "link": "https://investorshub.advfn.com/market-news/article/41616/nvidia-reduces-jensen-huangs-salary-to-1-as-regulatory-filings-detail-export-control-governance-and-ai-financing-risks?.tsrc=rss",
      "fecha": "2026-12-10"
     }
    ]
@@ -2768,6 +2804,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "EU Court Rejects Meta’s Challenge to Information Requests in Two Antitrust Investigations",
+     "fuente": "Yahoo Finance",
+     "link": "https://investorshub.advfn.com/market-news/article/41614/eu-court-rejects-metas-challenge-to-information-requests-in-two-antitrust-investigations?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
      "fuente": "Yahoo Finance",
      "link": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702?.tsrc=rss",
@@ -2777,18 +2825,6 @@
      "titulo": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/the-market-still-doesnt-give-meta-credit-for-muse-says-morgan-stanley-bank-of-america-estimates-5-85-million-daily-users?ref=yahoofinance&tlnk=yf-261209-vvmr5hvc&.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -2844,6 +2880,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Eldorado Gold Releases Updated Mineral Reserve and Mineral Resource Statement; Highlights Growth at the Lamaque Complex and Announces Inaugural Inferred Mineral Resource at Tesla",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/eldorado-gold-releases-updated-mineral-110000183.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
      "fuente": "Yahoo Finance",
      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
@@ -2853,18 +2901,6 @@
      "titulo": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
      "fuente": "Yahoo Finance",
      "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
-     "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
-     "fecha": "2026-12-10"
-    },
-    {
-     "titulo": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
      "fecha": "2026-12-10"
     }
    ]
@@ -2921,6 +2957,12 @@
      "fecha": "2026-12-10"
     },
     {
+     "titulo": "Jim Cramer Feels “Very Strongly That AMD Should Be Bought.” Nvidia’s Mess Is AMD’s Opening",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/jim-cramer-feels-very-strongly-that-amd-should-be-bought-nvidias-mess-is-amds-opening?ref=yahoofinance&tlnk=yf-261210-5gcxcj3g&.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
      "fuente": "Yahoo Finance",
      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
@@ -2930,12 +2972,6 @@
      "titulo": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -3056,6 +3092,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Coca Cola (KO) Brings Howard G. Buffett Back To Its Board",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brings-howard-101331254.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
+     "titulo": "Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2026/12/10/coca-cola-yield-22-percent-safest-dividend-stock-buy-2027-ko/?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Board of Directors of The Coca-Cola Company Elects New Officer",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html?.tsrc=rss",
@@ -3065,18 +3113,6 @@
      "titulo": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/howard-g-buffett-rejoin-board-191500379.html?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -3197,6 +3233,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "The wave of cyberattack news may lull the public into a sense of security: BofA",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
      "fuente": "Yahoo Finance",
      "link": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/?.tsrc=rss",
@@ -3212,12 +3254,6 @@
      "titulo": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.marketbeat.com/instant-alerts/event-jpmorgan-chase-co-raises-2027-expense-outlook-to-117-billion-as-investment-plans-grow-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -3326,6 +3362,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+     "fecha": "2026-12-10"
+    },
+    {
      "titulo": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
@@ -3341,12 +3383,6 @@
      "titulo": "Base Power Announces $500 Million Tax Equity Investment With Walmart to Bring Affordable, Reliable Power to More Homes",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/power-announces-500-million-tax-213000258.html?.tsrc=rss",
-     "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html?.tsrc=rss",
      "fecha": "2026-12-09"
     }
    ]
@@ -3748,6 +3784,32 @@
    },
    "alertas": [
     "pérdidas en los últimos 12 meses"
+   ],
+   "noticias": [
+    {
+     "titulo": "Precio de las acciones, noticias, cotización e historial de YPF Nov 2027 65.000 call (YPF271119C00065000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cHRSVVIwUEtUel9CdVBlYy12elRJX1ZVeWYzMHgyMmF4OUVhUUFETFpuVl9XMEcycmpmUW9HSEFPY3JLN1l3SmFfNmJLVzIyMy1sX0tnbjlodEJPWVB1SmJjV2U0NXFoaXc?oc=5",
+     "fecha": "2026-12-08"
+    },
+    {
+     "titulo": "Precio de las acciones, noticias, cotización e historial de YPF Dec 2026 55.000 put (YPF261218P00055000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRnZnYkVQMUpoSVhwRE9rY2pmM1ViNXNzSWxQTm9qc1B1MHF0aUpCNTZqOFVWbktHTURzNU1FZmJxa015UURob2hPMFVIelhRM09QX1NNUXZzM3lpbnpYSVVQRDdjc2xjaGc?oc=5",
+     "fecha": "2026-12-08"
+    },
+    {
+     "titulo": "Precios históricos de acciones y datos de YPF Dec 2026 39.000 put (YPF261218P00039000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUnlqS0dDczRSdnhXNFltS0xlb3pfQXNqdWJHNFZLZFNuanhWUE0xSjg0MWxWaG8zY0Y4bmQwYWNxakxUQUhYUlhMc09pYU1Hc0ZHV0tHYlhVTjBsaWppbkxmaGpFN042eS1ZYWZOUWdWem1r?oc=5",
+     "fecha": "2026-12-06"
+    },
+    {
+     "titulo": "Precio de las acciones, noticias, cotización e historial de YPF Dec 2026 60.000 call (YPF261218C00060000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42d0V5a3VBTDBRZzBkS2NyWHVWRzgwYm9rZGg4TDAxVDBOMGU2cERKRVFvcVRHRmZwblZSRmVLM2Z6VUQwdHVObDJwMmY1SVQ5VkJ2NkZQbWxsemp3amxPbS1rS3FWX0cxQ3c?oc=5",
+     "fecha": "2026-12-08"
+    }
    ]
   },
   "PAMP": {
@@ -3986,16 +4048,16 @@
      "fecha": "2026-12-10"
     },
     {
+     "titulo": "El riesgo país volvió a superar los 900 puntos y cerró en 911 | 9 de diciembre de 2026 - Hoy Día Córdoba",
+     "fuente": "Hoy Día Córdoba",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xWmZJX3lqemhTVXhyY2hQWGFSQjBnRGpCclJXSzhfalZaYXhWdWZxdlE2bF9SZk5JVVFYXzZUdDdrVzdBdEFZbEhManlUbW54NVh5ODZnVUliNG5UQ3BlZ2MtdnlLUU3SAWxBVV95cUxPTU9WSWxmbWljSmdvYlIyRzlCcjNFQnJBenpBa0RmNFpaSUc1UjFuTDlHbHpJcW51Q0dlQlg1M2FuUi01d3g1TGZkM183eGFzSlFWSWhwTDZXQTFPS2Y1ZUxBTVJnZDFpTlVtXzA?oc=5",
+     "fecha": "2026-12-09"
+    },
+    {
      "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones argentinas subieron tras el aumento de tasas de la Fed - Infobae",
      "fuente": "Infobae",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT1Y1WXlPV0dnX0NSSWNlYkZqTy1XTkN4enJtSGxRUHNyQUtham9rMUJVaTloSld4MEdMOXBCelVPRHNLSlZOU2pRX2F5UG42MHdoaG5pMzd2SnhqWjdRXzNWWlc5Wl83RWF5blBHOE9FWVBDZlBzemNwdDdoY1huemljbXBzTERTZzRWWlhqUWVQTEg3TnI4WGxjUFQtLW1XU3htcHBZNHVVU2J2SFQ2allsN1E0TlBLU2pZSWNyakZjSFdSeG1OSERKSThGNk5HVy1LREVOZTFabWdUR1BfSlcxcWstdkhvVXhKYlpHOTl4dmvSAY4CQVVfeXFMUC1GS1JQMXdRcklZckdjWWN5QVE3NUY5aFJqSVlWLTFoc1ZFZnJOLXY3SU9laVYxOEVRVTVPU09vQUdNZDB3WHlzQjBRY3NhVnYtX3BsVWdVbzJycExjTXJlQ2VDWWxkenhuLXE4UGRsOW1QVkdITFVPbEQxOGZ0d1BKY2I2cEVnZ2xSMGtST2czZ2NhdE5lWjRWSExGUE9ReFBibEk2bjZpSk50STIzWElLR3VSeW5EaVB1OG9kZzl1T09QbnYwZDlKekVYenBodndRYXN4S1BqTnRUVlk1cE83OW9mbTlvR1ZkOXdGMWJmejJGeTAxVTRDX21TM3FLcWlUZDkzSU1wUVU2aW5n?oc=5",
      "fecha": "2026-12-09"
-    },
-    {
-     "titulo": "El riesgo país volvió a superar los 900 puntos y cerró en 911 | 9 de diciembre de 2026 - Hoy Día Córdoba",
-     "fuente": "Hoy Día Córdoba",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xWmZJX3lqemhTVXhyY2hQWGFSQjBnRGpCclJXSzhfalZaYXhWdWZxdlE2bF9SZk5JVVFYXzZUdDdrVzdBdEFZbEhManlUbW54NVh5ODZnVUliNG5UQ3BlZ2MtdnlLUU3SAWxBVV95cUxPTU9WSWxmbWljSmdvYlIyRzlCcjNFQnJBenpBa0RmNFpaSUc1UjFuTDlHbHpJcW51Q0dlQlg1M2FuUi01d3g1TGZkM183eGFzSlFWSWhwTDZXQTFPS2Y1ZUxBTVJnZDFpTlVtXzA?oc=5",
-     "fecha": "2026-12-10"
     },
     {
      "titulo": "La Bolsa porteña logró un avance mayor a 2% en la apertura semanal - Somos Pymes",
@@ -4273,6 +4335,10 @@
    "ticker": "TXAR",
    "noticias": []
   },
+  "ALUA": {
+   "ticker": "ALUA",
+   "noticias": []
+  },
   "TGNO4": {
    "ticker": "TGNO4",
    "noticias": []
@@ -4301,16 +4367,27 @@
      "fecha": "2026-12-07"
     },
     {
-     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, recibe al presidente de la Entidad Suprema de Auditoría de Kazajstán. - Vietnam.vn",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmloS2JGcXhFckFUQm5RTUk4cWRjdm5Zb1JfWHBmTWtNV3ptY2dXbWZrTHA4NlZVNFF2SnRQMW1UOHVicGY2TDcycTBQLS1RQ2hrNExKQzFDWExZZlB1U0EwdncwRml3X01KNF9JRFNrbFY1dGJCZF9jQl9wNWhXYW9kdUpWdUwwTjEyM2ZjVndqRDY1NlBYcjViemJYaVNmb0YyQUpWWFRsN3pTTkE?oc=5",
-     "fecha": "2026-12-09"
-    },
-    {
      "titulo": "El director ejecutivo de APG Securities quiere aumentar su participación accionaria a 1 millón de acciones. - Vietnam.vn",
      "fuente": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFJNRHpKN01TWTV4UnR5Vmp1Q3hfYWNpclZXQW8yMHpkM00xWU5WNVN2Tk42dS1aSVEwTE1OaHNQT3FkcVA3U1UzUGdza3JGdW5kVm5mQ2E2VGVudExhclhjRzB2b2l2X1ZQMnhMZlRma0NmVEtQSnVIVllGMndDNWt4WU42OTV4bW1UMEdwdHZKX2kwU3J4Mw?oc=5",
      "fecha": "2026-12-08"
+    },
+    {
+     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, recibe al presidente de la Entidad Suprema de Auditoría de Kazajstán. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmloS2JGcXhFckFUQm5RTUk4cWRjdm5Zb1JfWHBmTWtNV3ptY2dXbWZrTHA4NlZVNFF2SnRQMW1UOHVicGY2TDcycTBQLS1RQ2hrNExKQzFDWExZZlB1U0EwdncwRml3X01KNF9JRFNrbFY1dGJCZF9jQl9wNWhXYW9kdUpWdUwwTjEyM2ZjVndqRDY1NlBYcjViemJYaVNmb0YyQUpWWFRsN3pTTkE?oc=5",
+     "fecha": "2026-12-09"
+    }
+   ]
+  },
+  "VALO": {
+   "ticker": "VALO",
+   "noticias": [
+    {
+     "titulo": "Suben las acciones locales y el riesgo país gira hacia la baja mientras el mercado espera a la Fed - Diario Neuquino",
+     "fuente": "Diario Neuquino",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQallBUnMwYkxMRGJMdHE5N2NfVWUteHRRa0syazFCQXFScHBJZmVFdXRpSFdobTZyU0pOemlmQU42U1B4akNzUGRqYnBzaEp5by1vdnhuUGpDWmw3b1g1SGdtUGNpbDRURW1xTnlldVVTeHBySjNWTGtCdmFTWEw1VU1IZU40a1lxdG12U21oSko4MWRxaEsta2NFV0lnQzU0TkwzXzE2RXFFTjlFWXU2UUNfNzVKT3FVWlZ3ZTZHSWpXLVBjdmYxQw?oc=5",
+     "fecha": "2026-12-09"
     }
    ]
   },
@@ -4320,6 +4397,20 @@
   }
  },
  "alertas": [
+  {
+   "id": "237e07d6eac7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews",
+   "fuente": "InvestmentNews",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnBzbERmTHJGQ3lfSmJZaVd2SU9mSFA0TWNTd2Rhbk1EQjBMVS0zYVd6TmtkRjl1WEZvRDhyU0dNc0g3c2JtRWd4ZkQyUTRZN1paVVdGN0U5cW9PeWFCYkJoTmlUbXd4Rk9RS0FtM0FCbTdZRHRNa1A3LXZqN1NFOUdpRFlseEZZYWhLOU9ta245YjZ0dWJCZ21tbk1QTkxwRk1yM21Sc096cjQ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-10T08:25-03:00"
+  },
   {
    "id": "c403895e0176",
    "tipo": "noticia",
@@ -4349,28 +4440,42 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "499ee8cf8fbf",
+   "id": "4e2b5a368d5a",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "MSFT",
-   "texto": "investigación oficial: Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians - The Defense Post",
-   "fuente": "The Defense Post",
+   "sujeto": "AMZN",
+   "texto": "fraude / irregularidades contables: Former Amazon Employee Pleads Guilty to $24M Invoice Fraud Scheme - edhat",
+   "fuente": "edhat",
    "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWExMlotdXZJbHlxWWlWZ2lJRmxUX2JOMTdLaFNWeTZTcGhHbEtQM2JaRVhjbkZqa3ZjOXd6cTBuZUlPVzlyUHA1Yk1ISzVCcWpRWFQ0bC1PVGFUN1pqeTJ2WTlPblBaSTZWNW5aRl9fNjZQN3BXYTd2eFQ0V0ZQY3lkQktUdEw4c0dnVWZwR3F0dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUlKeVk5Vi1UVjdMRS1KSFN3ZS1ORVFNLXlLYm8tSmRyUXVmTEF1alFFeXJjbk94aUp6cGd3d25GUVhOZXVLUm41OVNrWkgtSHRsZUItMXl1ZGdRNGNpbDJ2UlFjZTk3QkhBNnJjWksxZ1piMnJZRnpRZFhYOE43ajJNQWthWVN1eVZBZ0VNMmV6ZnMtQm1ITlo4UjM3VXhWcnM0X3RFa0xlbjhnMXNaZXhiWklfQ1RuRThz?oc=5",
    "afecta": [
-    "MSFT"
+    "AMZN"
    ],
-   "vista_desde": "2026-12-10T06:03-03:00"
+   "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "e67f9a20b945",
+   "id": "fc194e107e1a",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe - Business Insider",
-   "fuente": "Business Insider",
+   "texto": "investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor",
+   "fuente": "Semafor",
    "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTVBdDBnZDdSUU1ydl9ZZXQwa2RyaWtkaHpnbzk5eUxQVnRHbDBNaDFFd1FWV0FnMlJ3MzZ5bml2TFAzamRKeHVRZEw3RzVwWjlsSkRTUjkxMWFwS2R0aFVOSFNPYlBGcVAyWENRRGEzLUN2bV9BVU9uLS1NUEVDQ3QzUnZEbUlZYmhGM1lLSWw0NGxEa2o0MTNSdEg1S3M?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-09T02:05-03:00"
+  },
+  {
+   "id": "a2258317bc02",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: DOJ charges multiple in Nvidia chips probe - 11Alive.com",
+   "fuente": "11Alive.com",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTTVneXFkOVdOMGo2WU9rU0NCS0p3Wlo0Y0ZPd1ZwN3JGQ3JUSUU1MXM1clpwWjNiV2ZTTGRrLTkwRkpvOHFmYUVkTjF2cVVucDZ4NWV0Nl9ueFNxdDlfNzVoR1hCTURJRnNUb09INVEyS1dWcVRHclpad2tnbTVGT09pNklUR0txTEwwLURrYndPVFZzWXVJTjlqRXVYWWg2V3JHdExZcV9kOE5NM3JnaTVtWTg5SnRKVFRWWDdGemcwR2RzcmFZNHpfREdzT1lXNjd0U182clVocVp4?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -4820,20 +4925,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
    "afecta": [
     "JPM"
-   ],
-   "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
-   "id": "7cfdc21a9547",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDd4SnJ0aTNMam5NVzlWMGlBM19vZFV5Ql80TnBnLUV6QW1vMUw5VkpzLUZxUnRuUUtFTnExNVVPTnpYbFVIUF9hTmlUeFlBRTg0ZDc1OEFPRGdlVXBUM2xGUERFLURWSkpFb1o3ZW5YNV8wSlVOUUZnaGthaXZIUHg0M1dkMHlIX1p1UzZDanE4WUtHRkxQa0g4WDlXRWtXT1pNcnhNNnZ5UGxmM1puT0xhTHM2OFZfR2dwbm1R?oc=5",
-   "afecta": [
-    "NVDA"
    ],
    "vista_desde": "2026-12-07T23:57-03:00"
   },

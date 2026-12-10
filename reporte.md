@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 2.2
-- TNA plazo fijo prom. (%): 20.71
-- Dólar oficial: 1645.0
-- Dólar MEP: 1662.9
-- Dólar CCL: 1749.1
-- Riesgo país (pb): 898.0
+- TNA plazo fijo prom. (%): 20.75
+- Dólar oficial: 1650.0
+- Dólar MEP: 1674.4
+- Dólar CCL: 1755.2
+- Riesgo país (pb): 911.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 5.31
 
@@ -17,10 +17,14 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S16F7 | 29.35% | TZXM7 | 2.54% | 1.95% |
-| S26F7 | 28.46% | TZXM7 | 2.54% | 1.9% |
-| T30A7 | 31.48% | TZXM7 | 2.54% | 2.09% |
-| TY30P | 31.89% | TXMJ0 | 6.87% | 1.77% |
+| T15E7 | 27.74% | X29E7 | 1.07% | 1.97% |
+| S29E7 | 28.71% | X29E7 | 1.07% | 2.03% |
+| S16F7 | 29.83% | X29E7 | 1.07% | 2.11% |
+| S26F7 | 29.76% | X29E7 | 1.07% | 2.1% |
+| T30A7 | 31.25% | TZXA7 | 3.43% | 2.0% |
+| T31Y7 | 32.9% | TZXY7 | 4.71% | 2.01% |
+| T30J7 | 32.96% | TZXY7 | 4.71% | 2.01% |
+| TY30P | 31.88% | TXMJ0 | 7.16% | 1.74% |
 
 ## Soberanos en dólares
 
@@ -40,38 +44,38 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 898 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.5%.
+- Riesgo país 911 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 45131 VN | $ 59.952 | $ 48 |
+| tasa_fija | T31Y7 | 45229 VN | $ 59.951 | $ 48 |
 | dollar_linked | D15E7 | 27 VN | $ 43.538 | $ 35 |
-| cer | TZXM7 | 12490 VN | $ 29.976 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 16.428 | $ 0 |
+| cer | TZXY7 | 23058 VN | $ 29.975 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 16.429 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 403.533 sobre $ 400.000 aportados (+0.88%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 403.533 sobre $ 400.000 aportados (+0.88%); mismos aportes en MEP: $ 393.622.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 898 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.5%.
+- Riesgo país 911 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 33848 VN | $ 44.964 | $ 36 |
+| tasa_fija | T31Y7 | 33922 VN | $ 44.964 | $ 36 |
 | hard_dollar | AL30 | 35 VN | $ 29.715 | $ 24 |
 | cedears_etf | EEM | 1 acciones | $ 20.650 | $ 17 |
 | cedears_etf | SPY | 1 acciones | $ 21.160 | $ 17 |
@@ -79,32 +83,32 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 403.105 sobre $ 400.000 aportados (+0.78%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 403.105 sobre $ 400.000 aportados (+0.78%); mismos aportes en MEP: $ 393.622.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 898 pb.
+- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.97% mensual vs 5.31% del último mes → cobertura barata.
+- Brecha MEP/oficial 1.5%.
+- Riesgo país 911 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | AMZN | 7 acciones | $ 21.595 | $ 17 |
 | cedears | EEM | 1 acciones | $ 20.650 | $ 17 |
 | cedears | SPY | 1 acciones | $ 21.160 | $ 17 |
-| tasa_fija | T31Y7 | 16924 VN | $ 22.482 | $ 18 |
+| cedears | GOOGL | 2 acciones | $ 17.110 | $ 14 |
+| tasa_fija | T31Y7 | 16961 VN | $ 22.482 | $ 18 |
 | acciones_arg | GGAL | 4 acciones | $ 19.090 | $ 15 |
 | acciones_arg | BMA | 2 acciones | $ 18.560 | $ 15 |
-| liquidez | CAUCION/FCI MM |  | $ 26.364 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 30.853 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aportes en MEP: $ 393.622.
 
 ## Especialistas de IEB vs detector
 
@@ -117,10 +121,12 @@ Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aporte
 
 ## Alertas
 
+- [ALTA] NVDA · investigación oficial: Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews
 - [ALTA] META · investigación oficial: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp
 - [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
-- [ALTA] MSFT · investigación oficial: Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians - The Defense Post
-- [ALTA] NVDA · investigación oficial: Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe - Business Insider
+- [ALTA] AMZN · fraude / irregularidades contables: Former Amazon Employee Pleads Guilty to $24M Invoice Fraud Scheme - edhat
+- [ALTA] NVDA · investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor
+- [ALTA] NVDA · investigación oficial: DOJ charges multiple in Nvidia chips probe - 11Alive.com
 - [ALTA] META · investigación oficial: UK CMA launches antitrust probe into Meta blocking rival AI agents on WhatsApp - MLQ.ai
 - [ALTA] TSLA · investigación oficial: Tesla avoids recall of 2.2 million vehicles after federal acceleration probe - Austin American-Statesman
 - [ALTA] AMD · fraude / irregularidades contables: AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law - GlobeNewswire
@@ -140,22 +146,20 @@ Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aporte
 - [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
 - [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
 - [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
-- [MEDIA] META · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- [MEDIA] AMD · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 
 ## Empresas en las propuestas
 
 | Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
 |---|---|---|---|---|---|
-| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 20.8 | – |
 | BMA (Macro Bank Inc.) | 2024-12-31 20-F | – | 8% | – | último dato en la SEC: 2024-12-31 |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
-- AMZN: Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen? (Yahoo Finance, 2026-12-10)
-- AMZN: O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT' (Yahoo Finance, 2026-12-10)
-- AMZN: Amazon's latest grocery move puts Walmart and Costco on notice (Yahoo Finance, 2026-12-10)
+| GOOGL (Alphabet Inc.) | 2026-09-30 10-Q | 50.0% | 35% | 14.8 | – |
 - BMA: El valor razonable de InvestingPro anticipó la caída del 37% de Banco Macro Por Investing.com - Investing.com España (Investing.com España, 2026-12-08)
 - GGAL: Las acciones argentinas vuelan en la Bolsa, pero el riesgo país cruza una barrera clave - Rosario3 (Rosario3, 2026-12-09)
 - GGAL: La señal de sobrevaloración de InvestingPro en Grupo Galicia anticipa una caída del 41% Por Investing.com - Investing.com España (Investing.com España, 2026-12-07)
+- GOOGL: Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide (Yahoo Finance, 2026-12-09)
+- GOOGL: Why the Fed may be 'fighting the wrong battle' with higher rates (Yahoo Finance, 2026-12-10)
+- GOOGL: N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery (Yahoo Finance, 2026-12-10)
 
 ## Backtest de la regla de renta variable
 
@@ -204,6 +208,6 @@ Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 28 con noticias); 3 errores
-- alertas: ok (11 altas, 36 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 30 con noticias)
+- alertas: ok (13 altas, 35 medias, 10 bajas)
 - bcra_badlar_serie: ok
