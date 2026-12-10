@@ -1,17 +1,17 @@
-# Detector de oportunidades — 2026-12-09
+# Detector de oportunidades — 2026-12-10
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
 ## Contexto macro
 
 - Inflación último mes (%): 2.2
-- TNA plazo fijo prom. (%): 20.59
+- TNA plazo fijo prom. (%): 20.71
 - Dólar oficial: 1645.0
 - Dólar MEP: 1662.9
 - Dólar CCL: 1749.1
 - Riesgo país (pb): 898.0
 - Inflación esperada mensual (%): 1.77
-- Devaluación A3500 último mes (%): 6.04
+- Devaluación A3500 último mes (%): 5.31
 
 ## Curva en pesos: inflación implícita
 
@@ -24,24 +24,24 @@
 
 ## Soberanos en dólares
 
-- AL30: TIR 16.16% · duration 1.63 · paridad 79.5% · precio USD 50.88
-- AE38: TIR 15.76% · duration 3.95 · paridad 66.7% · precio USD 66.72
-- AL35: TIR 14.86% · duration 4.99 · paridad 63.5% · precio USD 63.49
-- AL41: TIR 14.38% · duration 5.14 · paridad 59.9% · precio USD 59.85
-- GD30: TIR 13.97% · duration 1.66 · paridad 82.0% · precio USD 52.5
-- AL29: TIR 13.76% · duration 1.23 · paridad 86.3% · precio USD 51.76
-- GD35: TIR 13.46% · duration 5.05 · paridad 67.5% · precio USD 67.52
-- GD38: TIR 13.39% · duration 4.13 · paridad 72.5% · precio USD 72.52
-- GD41: TIR 13.01% · duration 5.31 · paridad 63.8% · precio USD 63.76
-- GD29: TIR 12.99% · duration 1.24 · paridad 87.0% · precio USD 52.2
-- GD46: TIR 11.77% · duration 5.71 · paridad 67.4% · precio USD 61.25
+- AL30: TIR 15.73% · duration 1.63 · paridad 80.0% · precio USD 51.21
+- GD30: TIR 13.99% · duration 1.65 · paridad 82.0% · precio USD 52.5
+- AL29: TIR 13.11% · duration 1.23 · paridad 86.9% · precio USD 52.15
+- GD29: TIR 11.04% · duration 1.25 · paridad 88.9% · precio USD 53.36
+- AE38: TIR 15.39% · duration 3.97 · paridad 67.6% · precio USD 67.6
+- AL35: TIR 14.47% · duration 5.0 · paridad 64.6% · precio USD 64.6
+- AL41: TIR 13.98% · duration 5.19 · paridad 61.0% · precio USD 60.98
+- GD35: TIR 13.1% · duration 5.06 · paridad 68.6% · precio USD 68.62
+- GD38: TIR 13.03% · duration 4.15 · paridad 73.5% · precio USD 73.5
+- GD41: TIR 12.56% · duration 5.36 · paridad 65.2% · precio USD 65.15
+- GD46: TIR 11.9% · duration 5.69 · paridad 67.0% · precio USD 60.88
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
 - Riesgo país 898 pb.
 
@@ -50,19 +50,20 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T31Y7 | 45131 VN | $ 59.952 | $ 48 |
+| dollar_linked | D15E7 | 27 VN | $ 43.538 | $ 35 |
 | cer | TZXM7 | 12490 VN | $ 29.976 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 60.000 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 16.428 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.772 sobre $ 400.000 aportados (+1.19%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 403.533 sobre $ 400.000 aportados (+0.88%); mismos aportes en MEP: $ 390.918.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
 - Riesgo país 898 pb.
 
@@ -71,18 +72,21 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | tasa_fija | T31Y7 | 33848 VN | $ 44.964 | $ 36 |
-| liquidez | CAUCION/FCI MM |  | $ 105.000 | $ 0 |
+| hard_dollar | AL30 | 35 VN | $ 29.715 | $ 24 |
+| cedears_etf | EEM | 1 acciones | $ 20.650 | $ 17 |
+| cedears_etf | SPY | 1 acciones | $ 21.160 | $ 17 |
+| liquidez | CAUCION/FCI MM |  | $ 33.418 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 402.818 sobre $ 400.000 aportados (+0.70%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 403.105 sobre $ 400.000 aportados (+0.78%); mismos aportes en MEP: $ 390.918.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 1.98% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 2.00% mensual vs 6.04% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.96% mensual vs 5.31% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
 - Riesgo país 898 pb.
 
@@ -90,77 +94,96 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
+| cedears | AMZN | 7 acciones | $ 21.595 | $ 17 |
+| cedears | EEM | 1 acciones | $ 20.650 | $ 17 |
+| cedears | SPY | 1 acciones | $ 21.160 | $ 17 |
 | tasa_fija | T31Y7 | 16924 VN | $ 22.482 | $ 18 |
-| liquidez | CAUCION/FCI MM |  | $ 127.500 | $ 0 |
+| acciones_arg | GGAL | 4 acciones | $ 19.090 | $ 15 |
+| acciones_arg | BMA | 2 acciones | $ 18.560 | $ 15 |
+| liquidez | CAUCION/FCI MM |  | $ 26.364 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aportes en MEP: $ 390.918.
+Paper trading: valor $ 391.847 sobre $ 400.000 aportados (-2.04%); mismos aportes en MEP: $ 390.918.
 
 ## Especialistas de IEB vs detector
 
 | Activo | IEB | Detector | ¿Coinciden? |
 |---|---|---|---|
-| Merval USD (CCL) | alcista: Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027 (2026-12-04) | alertas de país: El dólar oficial subió 6.0% en el último mes | **no** |
-| S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | descartado (poca liquidez); momentum 12m +26% | **no** |
-| Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | descartado (poca liquidez); momentum 12m +24% | **no** |
-| Bonos soberanos | alcista: Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis (2026-12-04) | sin posición | parcial |
+| Merval USD (CCL) | alcista: Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027 (2026-12-04) | alertas de país: El dólar oficial subió 5.3% en el último mes | **no** |
+| S&P 500 | rebote: Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso (2026-11-30) | en la propuesta (SPY); momentum 12m +23% | sí |
+| Nasdaq 100 | rebote: Frenó en 24.910 (máximo 31.360) y rebota (2026-11-30) | apto pero no propuesto; momentum 12m +22% | sí |
+| Bonos soberanos | alcista: Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis (2026-12-04) | en la propuesta moderada (AL30, TIR 15.73%) | sí |
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: Rounds zeroes in on Commerce Department in Nvidia probe - Semafor
-- [ALTA] NVDA · investigación oficial: Watch Toomey Says Nvidia Probe Has ‘A Long Way to Go’ - Bloomberg
-- [ALTA] AAPL · investigación oficial: Regulators Probe Privacy Implications of Apple Watch's Siri AI Recaps - PCMag UK
-- [ALTA] MSFT · investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!
-- [ALTA] NVDA · investigación oficial: Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos
+- [ALTA] META · investigación oficial: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp
+- [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
+- [ALTA] MSFT · investigación oficial: Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians - The Defense Post
+- [ALTA] NVDA · investigación oficial: Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe - Business Insider
+- [ALTA] META · investigación oficial: UK CMA launches antitrust probe into Meta blocking rival AI agents on WhatsApp - MLQ.ai
+- [ALTA] TSLA · investigación oficial: Tesla avoids recall of 2.2 million vehicles after federal acceleration probe - Austin American-Statesman
+- [ALTA] AMD · fraude / irregularidades contables: AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law - GlobeNewswire
 - [ALTA] WMT · fraude / irregularidades contables: Six face Florida fraud charges involving fake SNAP, EBT cards at Walmart - Florida Today
+- [ALTA] WMT · investigación oficial: The Biz: Bad Bunny Leads Spotify Rankings; Goldenvoice, Coachella Sue Walmart; State AGs Probe LN Data Breach - Pollstar News
+- [ALTA] MSFT · investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!
 - [ALTA] WMT · fraude / irregularidades contables: Uthmeier announces charges against 6 in Walmart, Sam’s Club EBT fraud scheme - Florida’s Voice
-- [ALTA] WMT · fraude / irregularidades contables: Florida AG: 6 charged in fraud scheme involving fake EBT cards at Walmart - WFLA
-- [ALTA] WMT · fraude / irregularidades contables: Florida AG: 6 arrested in EBT fraud scheme using counterfeit cards at Walmart, Sam’s Club - News4JAX
-- [ALTA] AAPL · investigación oficial: State Attorneys General Launch Probe Into Apple Watch’s Always-Listening AI Features - Gadget Review
-- [MEDIA] NVDA · demandas: Nvidia faces shareholder class-action lawsuit over CEO rehiring and alleged concealed affairs - KTVU
-- [MEDIA] NVDA · posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K): NVIDIA CEO resigns after affair - Hope College
+- [MEDIA] NVDA · demandas: Nvidia customer Super Micro fired employee who flagged China chip deal, lawsuit alleges - NBC News
+- [MEDIA] MX · El peso mexicano se debilita: +0.9% en 5 ruedas, +6.1% en un mes (afecta: MELI, WMT)
+- [MEDIA] AR · El dólar oficial subió 5.3% en el último mes (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
+- [MEDIA] AAPL · demandas: Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit - 9to5Mac
+- [MEDIA] AAPL · demandas: Own an iPhone? Time Is Running Out for You to Claim Up to $95 From Apple’s AI Lawsuit Settlement - money.com
+- [MEDIA] MSFT · demandas: Microsoft and 2 AI Firms Hit with Class-Action Lawsuit Over Data Center Noise - LevelUp
+- [MEDIA] TSLA · demandas: Tesla fires worker who flagged supervisor’s AI stalking, lawsuit claims - Human Resources Director
+- [MEDIA] TSLA · demandas: Tesla facing wrongful death lawsuit for fiery Thomas County crash in 2024 - WCTV
 - [MEDIA] BABA · demandas: A securities lawsuit alleges Alibaba misled inv... - Pluang
-- [MEDIA] BR · El real brasileño se debilita: +3.7% en 5 ruedas, +3.8% en un mes (afecta: EEM, EWZ, MELI, PBR)
-- [MEDIA] MX · El peso mexicano se debilita: +1.6% en 5 ruedas, +7.2% en un mes (afecta: MELI, WMT)
-- [MEDIA] AR · El dólar oficial subió 6.0% en el último mes (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
+- [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
 - [MEDIA] META · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 - [MEDIA] AMD · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- [MEDIA] AAPL · demandas: Apple accused of scanning physical books for AI training in US copyright lawsuit - The Bookseller
-- [MEDIA] AAPL · demandas: Federal Appeals Court Rejects Apple's Challenge to Class Certification of Antitrust Lawsuit Brought by 3 CUs - Credit Union Daily
-- [MEDIA] MSFT · regulación / multas: EU antitrust investigation concludes Microsoft and Amazon are "gatekeepers" - Data Center Dynamics
-- [MEDIA] GOOGL · rebaja de analistas: Alphabet: The House Doesn't Always Win (Rating Downgrade) (NASDAQ:GOOG) - Seeking Alpha
-- [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang
-- [MEDIA] TSLA · rebaja de analistas: Tesla Loses $152 a Share of SpaceX Premium in BNP Paribas Downgrade - Electric Vehicles
-- [MEDIA] TSLA · rebaja de analistas: Tesla stock falls after SpaceX merger cancellation triggers downgrade - Investing.com
+
+## Empresas en las propuestas
+
+| Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
+|---|---|---|---|---|---|
+| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 20.8 | – |
+| BMA (Macro Bank Inc.) | 2024-12-31 20-F | – | 8% | – | último dato en la SEC: 2024-12-31 |
+| GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
+- AMZN: Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen? (Yahoo Finance, 2026-12-10)
+- AMZN: O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT' (Yahoo Finance, 2026-12-10)
+- AMZN: Amazon's latest grocery move puts Walmart and Costco on notice (Yahoo Finance, 2026-12-10)
+- BMA: El valor razonable de InvestingPro anticipó la caída del 37% de Banco Macro Por Investing.com - Investing.com España (Investing.com España, 2026-12-08)
+- GGAL: Las acciones argentinas vuelan en la Bolsa, pero el riesgo país cruza una barrera clave - Rosario3 (Rosario3, 2026-12-09)
+- GGAL: La señal de sobrevaloración de InvestingPro en Grupo Galicia anticipa una caída del 41% Por Investing.com - Investing.com España (Investing.com España, 2026-12-07)
 
 ## Backtest de la regla de renta variable
 
 | Caso | Período | Estrategia (anual) | Benchmark (anual) | Máx. caída estrategia |
 |---|---|---|---|---|
-| moderado_cedears_etf | 2023-09-30 a 2026-12-31 | +48.6% | +46.4% (SPY) | -14.5% |
-| riesgoso_cedears | 2023-02-28 a 2026-12-31 | +87.1% | +72.1% (SPY) | -16.9% |
-| riesgoso_acciones_arg | 2023-01-31 a 2026-12-31 | +41.2% | +81.6% (igual peso del universo) | -50.8% |
+| moderado_cedears_etf | 2023-09-30 a 2026-12-31 | +50.2% | +46.8% (SPY) | -14.5% |
+| riesgoso_cedears | 2023-02-28 a 2026-12-31 | +87.1% | +72.5% (SPY) | -16.9% |
+| riesgoso_acciones_arg | 2023-01-31 a 2026-12-31 | +41.8% | +82.3% (igual peso del universo) | -50.7% |
 
 ### Variantes de la regla
 
 | Caso | Variante | Anual | Vol | Máx. caída | Anual/Vol | Benchmark anual | Bench Anual/Vol |
 |---|---|---|---|---|---|---|---|
-| moderado_cedears_etf | actual (12m) | +48.6% | 23.0% | -14.5% | 2.11 | +46.4% | 1.6 |
-| moderado_cedears_etf | v0.1 (3m+6m / vol, RSI) | +41.3% | 21.8% | -19.6% | 1.89 | +46.4% | 1.6 |
-| moderado_cedears_etf | 6m+12m / vol | +46.7% | 22.1% | -15.9% | 2.12 | +46.4% | 1.6 |
-| moderado_cedears_etf | actual, top 5 | +61.2% | 20.2% | -12.3% | 3.03 | +72.1% | 2.16 |
-| moderado_cedears_etf | actual, sin filtros | +45.6% | 24.6% | -14.4% | 1.86 | +46.4% | 1.6 |
-| riesgoso_cedears | actual (12m) | +87.1% | 45.1% | -16.9% | 1.93 | +72.1% | 2.16 |
-| riesgoso_cedears | v0.1 (3m+6m / vol, RSI) | +51.4% | 39.2% | -20.4% | 1.31 | +72.1% | 2.16 |
-| riesgoso_cedears | 6m+12m / vol | +71.4% | 34.0% | -14.5% | 2.1 | +72.1% | 2.16 |
-| riesgoso_cedears | actual, top 5 | +82.1% | 44.2% | -14.4% | 1.86 | +72.1% | 2.16 |
-| riesgoso_cedears | actual, sin filtros | +87.5% | 45.5% | -16.9% | 1.92 | +72.1% | 2.16 |
-| riesgoso_acciones_arg | actual (12m) | +41.2% | 63.1% | -50.8% | 0.65 | +81.6% | 1.31 |
-| riesgoso_acciones_arg | v0.1 (3m+6m / vol, RSI) | +26.5% | 51.6% | -58.2% | 0.51 | +81.6% | 1.31 |
-| riesgoso_acciones_arg | 6m+12m / vol | +47.4% | 53.3% | -49.5% | 0.89 | +81.6% | 1.31 |
-| riesgoso_acciones_arg | actual, top 5 | +49.4% | 55.9% | -53.0% | 0.88 | +81.6% | 1.31 |
-| riesgoso_acciones_arg | actual, sin filtros | +42.7% | 57.5% | -51.7% | 0.74 | +81.6% | 1.31 |
+| moderado_cedears_etf | actual (12m) | +50.2% | 22.7% | -14.5% | 2.21 | +46.8% | 1.62 |
+| moderado_cedears_etf | v0.1 (3m+6m / vol, RSI) | +41.9% | 21.8% | -19.6% | 1.93 | +46.8% | 1.62 |
+| moderado_cedears_etf | 6m+12m / vol | +47.3% | 22.0% | -15.9% | 2.15 | +46.8% | 1.62 |
+| moderado_cedears_etf | actual, top 5 | +62.2% | 20.0% | -12.3% | 3.1 | +72.5% | 2.18 |
+| moderado_cedears_etf | actual, sin filtros | +47.3% | 24.3% | -14.4% | 1.95 | +46.8% | 1.62 |
+| riesgoso_cedears | actual (12m) | +87.1% | 45.1% | -16.9% | 1.93 | +72.5% | 2.18 |
+| riesgoso_cedears | v0.1 (3m+6m / vol, RSI) | +51.2% | 39.2% | -20.4% | 1.31 | +72.5% | 2.18 |
+| riesgoso_cedears | 6m+12m / vol | +71.2% | 34.0% | -14.5% | 2.09 | +72.5% | 2.18 |
+| riesgoso_cedears | actual, top 5 | +82.3% | 44.2% | -14.4% | 1.86 | +72.5% | 2.18 |
+| riesgoso_cedears | actual, sin filtros | +87.6% | 45.5% | -16.9% | 1.92 | +72.5% | 2.18 |
+| riesgoso_acciones_arg | actual (12m) | +41.8% | 63.1% | -50.7% | 0.66 | +82.3% | 1.32 |
+| riesgoso_acciones_arg | v0.1 (3m+6m / vol, RSI) | +26.3% | 51.6% | -58.2% | 0.51 | +82.3% | 1.32 |
+| riesgoso_acciones_arg | 6m+12m / vol | +47.4% | 53.3% | -49.5% | 0.89 | +82.3% | 1.32 |
+| riesgoso_acciones_arg | actual, top 5 | +50.0% | 55.9% | -52.9% | 0.89 | +82.3% | 1.32 |
+| riesgoso_acciones_arg | actual, sin filtros | +43.2% | 57.5% | -51.6% | 0.75 | +82.3% | 1.32 |
 
 ## Estado de fuentes
 
@@ -173,7 +196,7 @@ Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aporte
 - bcra_a3500_serie: ok
 - bcra: ok
 - data912_mep: ok
-- calendario_balances: ok (nasdaq, 148 empresas)
+- calendario_balances: ok (nasdaq, 125 empresas)
 - data912_bonos: ok
 - data912_letras: ok
 - data912_ons: ok
@@ -181,6 +204,6 @@ Paper trading: valor $ 390.600 sobre $ 400.000 aportados (-2.35%); mismos aporte
 - data912_cedears: ok
 - data912_historia: ok
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (10 altas, 37 medias, 11 bajas)
+- sec_y_noticias: ok (30 balances, 28 con noticias); 3 errores
+- alertas: ok (11 altas, 36 medias, 10 bajas)
 - bcra_badlar_serie: ok

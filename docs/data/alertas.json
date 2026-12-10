@@ -271,9 +271,27 @@
   "cba7b242e689": "2026-12-10T01:07-03:00",
   "dad7a91c003b": "2026-12-10T01:07-03:00",
   "9c16b176f0e9": "2026-12-10T01:07-03:00",
-  "0444f9e9f1fe": "2026-12-10T01:07-03:00"
+  "0444f9e9f1fe": "2026-12-10T01:07-03:00",
+  "cfcaf4f571d4": "2026-12-10T06:03-03:00",
+  "499ee8cf8fbf": "2026-12-10T06:03-03:00",
+  "c403895e0176": "2026-12-10T06:03-03:00",
+  "78f83f876315": "2026-12-10T06:03-03:00"
  },
  "actuales": [
+  {
+   "id": "c403895e0176",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "META",
+   "texto": "investigación oficial: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-10",
+   "link": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702?.tsrc=rss",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-10T06:03-03:00"
+  },
   {
    "id": "42dd09391df1",
    "tipo": "evento",
@@ -289,18 +307,18 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "4e2b5a368d5a",
+   "id": "499ee8cf8fbf",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "AMZN",
-   "texto": "fraude / irregularidades contables: Former Amazon Employee Pleads Guilty to $24M Invoice Fraud Scheme - edhat",
-   "fuente": "edhat",
+   "sujeto": "MSFT",
+   "texto": "investigación oficial: Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians - The Defense Post",
+   "fuente": "The Defense Post",
    "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUlKeVk5Vi1UVjdMRS1KSFN3ZS1ORVFNLXlLYm8tSmRyUXVmTEF1alFFeXJjbk94aUp6cGd3d25GUVhOZXVLUm41OVNrWkgtSHRsZUItMXl1ZGdRNGNpbDJ2UlFjZTk3QkhBNnJjWksxZ1piMnJZRnpRZFhYOE43ajJNQWthWVN1eVZBZ0VNMmV6ZnMtQm1ITlo4UjM3VXhWcnM0X3RFa0xlbjhnMXNaZXhiWklfQ1RuRThz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWExMlotdXZJbHlxWWlWZ2lJRmxUX2JOMTdLaFNWeTZTcGhHbEtQM2JaRVhjbkZqa3ZjOXd6cTBuZUlPVzlyUHA1Yk1ISzVCcWpRWFQ0bC1PVGFUN1pqeTJ2WTlPblBaSTZWNW5aRl9fNjZQN3BXYTd2eFQ0V0ZQY3lkQktUdEw4c0dnVWZwR3F0dw?oc=5",
    "afecta": [
-    "AMZN"
+    "MSFT"
    ],
-   "vista_desde": "2026-12-10T01:07-03:00"
+   "vista_desde": "2026-12-10T06:03-03:00"
   },
   {
    "id": "e67f9a20b945",
@@ -311,20 +329,6 @@
    "fuente": "Business Insider",
    "fecha": "2026-12-09",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-10T01:07-03:00"
-  },
-  {
-   "id": "a2258317bc02",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: DOJ charges multiple in Nvidia chips probe - 11Alive.com",
-   "fuente": "11Alive.com",
-   "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTTVneXFkOVdOMGo2WU9rU0NCS0p3Wlo0Y0ZPd1ZwN3JGQ3JUSUU1MXM1clpwWjNiV2ZTTGRrLTkwRkpvOHFmYUVkTjF2cVVucDZ4NWV0Nl9ueFNxdDlfNzVoR1hCTURJRnNUb09INVEyS1dWcVRHclpad2tnbTVGT09pNklUR0txTEwwLURrYndPVFZzWXVJTjlqRXVYWWg2V3JHdExZcV9kOE5NM3JnaTVtWTg5SnRKVFRWWDdGemcwR2RzcmFZNHpfREdzT1lXNjd0U182clVocVp4?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -353,20 +357,6 @@
    "fuente": "Austin American-Statesman",
    "fecha": "2026-12-09",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXlPZVpueTFxc3RicERIQVYyRWZWMGNFM0FFb3FwUjlaOXpBM1Q3Y05HY0xLdGNTUmo5d0Vxeld6WnJUcFBMQlhhek53TllmYmhuNGZNUnVyLWw5N3lsVkF4X25ab2w5d2JpanhqZ29TTjROX2hRN1dZV0wtWmgzMDhWbTV2RVl6eksxandNSzhTeS1FRlhIZzgxcw?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-10T01:07-03:00"
-  },
-  {
-   "id": "cba7b242e689",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla Avoids Recall of 2.2 Million Vehicles After Federal Acceleration Probe - Yahoo",
-   "fuente": "Yahoo",
-   "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rdFZqU0ItajhnN1FYWkRzN29JdEZnN19jUGtIOERHUVM4d2hWMFRqSzM4UUlTQXFsV3I3dklFUnJsNUYwR2VLS3RwSkNObjJ6YW12aUtMSUg2c3V1R08zTnpOakU3bWx5WGpQdGlYN19oMm5CR0hYSVZJeDc?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -413,6 +403,20 @@
     "WMT"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "86e7eba41b1f",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "MSFT",
+   "texto": "investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!",
+   "fuente": "Democracy Now!",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGJFRXNLcURTYjFzQ0JIZDBUbHI2T3RubEpydmJTV1lSSlRZUjJ1TnZFckdmMEdpM2cwVWZ1X3dEWjNBRnZSV2VINzA1RmVOSlI3dFhkeG55VnlLWlJyRldaQUVhMHJYNFNRQ1lzVGx3Zm96djJfam11Ymk0Ym9oTkdXbzduS3NUblFlZXY5NUdVV2t5ampTSFVMY1pQU0JOSTBfRXVsR2otdk9LX0ozSjFxTnQ2d2xXMDIzTWd1Y2R3RlU?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
    "id": "fb0bd7e88088",
@@ -462,7 +466,7 @@
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
-   "texto": "El dólar oficial subió 6.0% en el último mes",
+   "texto": "El dólar oficial subió 5.3% en el último mes",
    "fuente": "BCRA",
    "fecha": "2026-12-10",
    "link": null,
@@ -526,6 +530,20 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
+   "id": "cfcaf4f571d4",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: Microsoft and 2 AI Firms Hit with Class-Action Lawsuit Over Data Center Noise - LevelUp",
+   "fuente": "LevelUp",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZS1QQ0tnTHJNb3VYaHF2UUZ2R2pySW9xYVMxMW5qVlJtS28xaVJsSWg4bHExakJBczlwUFlDV1J4NG4wd3RINkJaRFZ1UDc2RUcwNDF0blJhMmZYVUpteDRQeFJiRFRrdUtLWlphM3hzZWlleUxwQmhwVkRYMEFlbEhNdWl0QmtMUnVCaVREQkdfenZUbDBSX3JDRGdMUW1xRDNtVVRiMGoxZUxhVmVn?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-10T06:03-03:00"
+  },
+  {
    "id": "eac822fc9d47",
    "tipo": "noticia",
    "nivel": "media",
@@ -568,6 +586,48 @@
    "vista_desde": "2026-12-09T02:05-03:00"
   },
   {
+   "id": "78f83f876315",
+   "tipo": "contable",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "Piotroski F 3/8: fundamentos en deterioro",
+   "fuente": "SEC 10-Q hasta 2026-10-25",
+   "fecha": "2026-12-09",
+   "link": null,
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-10T06:03-03:00"
+  },
+  {
+   "id": "4140a22d4fa2",
+   "tipo": "contable",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "ganancias con poca caja (accruals 18% del activo)",
+   "fuente": "SEC 10-Q hasta 2026-10-25",
+   "fecha": "2026-12-09",
+   "link": null,
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
+   "id": "c3216beeaa17",
+   "tipo": "contable",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "créditos por ventas crecen 49 pp más que las ventas",
+   "fuente": "SEC 10-Q hasta 2026-10-25",
+   "fecha": "2026-12-09",
+   "link": null,
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-11-30T11:19-03:00"
+  },
+  {
    "id": "404aec2742d4",
    "tipo": "evento",
    "nivel": "media",
@@ -592,6 +652,20 @@
    "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
    "afecta": [
     "AMD"
+   ],
+   "vista_desde": "2026-12-08T21:04-03:00"
+  },
+  {
+   "id": "a9752864ca46",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "regulación / multas: EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\" - Data Center Dynamics",
+   "fuente": "Data Center Dynamics",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWhWVnliLXhWODNHUnJvQmhxTHdaQ2U0Y1hfNWl0Vlg5YzB2SEZ1R1A5QUc1dVRDVTY5WThaOGdCMHJFS2ViU25pR3QzVzN3Y180Ujk2ckNZNm5iaExpczVmQTk5Ukt0QU5wR3RVNi1DVWN3VFBJQ24xLXRNbmozWVp4N1JNeUdFMTJGWVRvS2Ztd1V6dmFkaHk1TXRaSFMzY09qUUlLLUd4engycWxLcnRnRldESUhZ?oc=5",
+   "afecta": [
+    "MSFT"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
   },
@@ -636,6 +710,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
+  },
+  {
+   "id": "f0c366407615",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla Loses Tentative Ruling in California Racial Bias Lawsuit, Facing Uncapped Damages - AUTO Connected Car News",
+   "fuente": "AUTO Connected Car News",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSF8ycmo2UU5wUGVRaEtUb0xpdll2cDJOWEd5a0RsOS1weE1yTGRHTkRGMjhRRXVKNlh5Q0JvbXpCWm1FQjBZU3dEMTZBWHppT3pXUUxEZUUyOTFYbWZmV0FFWktwNjEyUDNvaG1iQndGWWpTVGZ3M0JYT3dua25MZDRRMlBoWWwxcmUwZnBSS2h4cENOWWwycmotalZHV0N0TEx0QmhCNDVycjJpdEw1RHk5QTVQSktwaTdBbWtoaGh5bFczWTBkTGs3Zjh0T2t2N3c?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-08T05:25-03:00"
   },
   {
    "id": "8af5abf0e505",
@@ -834,48 +922,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "4140a22d4fa2",
-   "tipo": "contable",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "ganancias con poca caja (accruals 18% del activo)",
-   "fuente": "SEC 10-Q hasta 2026-07-26",
-   "fecha": "2026-08-26",
-   "link": null,
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "c3216beeaa17",
-   "tipo": "contable",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "créditos por ventas crecen 43 pp más que las ventas",
-   "fuente": "SEC 10-Q hasta 2026-07-26",
-   "fecha": "2026-08-26",
-   "link": null,
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "c018bc7432d0",
-   "tipo": "contable",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "inventarios crecen 28 pp más que las ventas",
-   "fuente": "SEC 10-Q hasta 2026-07-26",
-   "fecha": "2026-08-26",
-   "link": null,
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
    "id": "381a4612d0cd",
    "tipo": "contable",
    "nivel": "media",
@@ -1058,5 +1104,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-10T01:07-03:00"
+ "actualizado": "2026-12-10T06:03-03:00"
 }
