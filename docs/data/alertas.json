@@ -297,7 +297,8 @@
   "79d470b0ff4a": "2026-12-11T09:14-03:00",
   "cd1b5f509c89": "2026-12-11T09:14-03:00",
   "98b0baaf70eb": "2026-12-11T09:14-03:00",
-  "1b0d1c0b743b": "2026-12-11T10:47-03:00"
+  "1b0d1c0b743b": "2026-12-11T10:47-03:00",
+  "ef34df827e44": "2026-12-11T11:28-03:00"
  },
  "actuales": [
   {
@@ -385,6 +386,20 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
+   "id": "ce7fbf8ee18a",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "META",
+   "texto": "investigación oficial: UK CMA launches antitrust probe into Meta blocking rival AI agents on WhatsApp - MLQ.ai",
+   "fuente": "MLQ.ai",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYzlFTFZCMFZoejgyMzhTSF93VzQ2T2hSdTh5YXFjUllwWFN2X0tXRFdzcXpYUnhDYUEtRjVkWjlwU01NbEQ0LXpfWEJxemlWTXdjN2RtWXVTVlpWYTAzYzBNd0RLQWdTVGN0OW1DbmRudWtiajhEblQteWNKRkRXUE5ZM0I2UHZkVkRJWVBLUjFTbV91NXZMNnVWNHFPYUNN?oc=5",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
    "id": "33956efff56c",
    "tipo": "noticia",
    "nivel": "alta",
@@ -439,6 +454,20 @@
     "WMT"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "86e7eba41b1f",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "MSFT",
+   "texto": "investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!",
+   "fuente": "Democracy Now!",
+   "fecha": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGJFRXNLcURTYjFzQ0JIZDBUbHI2T3RubEpydmJTV1lSSlRZUjJ1TnZFckdmMEdpM2cwVWZ1X3dEWjNBRnZSV2VINzA1RmVOSlI3dFhkeG55VnlLWlJyRldaQUVhMHJYNFNRQ1lzVGx3Zm96djJfam11Ymk0Ym9oTkdXbzduS3NUblFlZXY5NUdVV2t5ampTSFVMY1pQU0JOSTBfRXVsR2otdk9LX0ozSjFxTnQ2d2xXMDIzTWd1Y2R3RlU?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
    "id": "fb0bd7e88088",
@@ -506,6 +535,7 @@
    "fecha": "2026-12-11",
    "link": null,
    "afecta": [
+    "EWW",
     "MELI",
     "WMT"
    ],
@@ -550,6 +580,38 @@
     "YPFD"
    ],
    "vista_desde": "2026-12-07T12:31-03:00"
+  },
+  {
+   "id": "ef34df827e44",
+   "tipo": "sector",
+   "nivel": "media",
+   "sujeto": "petroleo",
+   "texto": "El sector petróleo cae hoy -3.1% mediana (5 papeles; el peor CVX -3.8%)",
+   "fuente": "BYMA (data912)",
+   "fecha": "2026-12-11",
+   "link": null,
+   "afecta": [
+    "CVX",
+    "PBR",
+    "XLE",
+    "XOM",
+    "YPFD"
+   ],
+   "vista_desde": "2026-12-11T11:28-03:00"
+  },
+  {
+   "id": "92f15ba8c564",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple iPhone lawsuit claim deadline: eligibility, settlement and payouts - Beinsure",
+   "fuente": "Beinsure",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lV2F4VE9DNWt5T0FQSnRTOERXNGNTWE1WRkJvOEZIX2MzOE1Ta2hxc2RiRF8zdUNKZnFCMTlZSlpXT3E1RG5UU0FFcW93RTN0bFplaUFpYUY1UEs5by1CWEt5WEU5OEhoTXVFQTdrQQ?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
    "id": "24691e42a1d2",
@@ -748,20 +810,6 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "a9752864ca46",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "regulación / multas: EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\" - Data Center Dynamics",
-   "fuente": "Data Center Dynamics",
-   "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWhWVnliLXhWODNHUnJvQmhxTHdaQ2U0Y1hfNWl0Vlg5YzB2SEZ1R1A5QUc1dVRDVTY5WThaOGdCMHJFS2ViU25pR3QzVzN3Y180Ujk2ckNZNm5iaExpczVmQTk5Ukt0QU5wR3RVNi1DVWN3VFBJQ24xLXRNbmozWVp4N1JNeUdFMTJGWVRvS2Ztd1V6dmFkaHk1TXRaSFMzY09qUUlLLUd4engycWxLcnRnRldESUhZ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
    "id": "b19cfdf52dd6",
    "tipo": "noticia",
    "nivel": "media",
@@ -814,20 +862,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZm9FSkJsOE51TDZfSWs3bHNIQ0t5WlpjQVZONFRVOUVlX29vLUoyZUE4cng0dzZTb0ZfTjJTYTVsS2lyQVN6UWxpWlhOQUZSRWhaenZKU21ud2hFaEJKdm5wSVFpWGNrUlFCWk50eV92UWN2WmhYdVhVdmtyQWpJUDFRNFBOR3pRRGlPTWc0Zk45NWQydFZwWkRNZnp5UEpqN28wVGx6RFdCblFULTRKTkhkaEp3OTNxaE5TM2RUQ0VqaEtNN2F3ZEtETQ?oc=5",
    "afecta": [
     "CVX"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
-   "id": "724543f10778",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: A shareholder lawsuit alleges Alibaba understat... - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV21PSG9mRm5pWmlrMVljcTA3aEc1ZDNFUzczRUM2cll5bC16V1NQU2lER2ZZbWxRa0oyM1FiaUF0YUszdDI1VEhJUkZISHFicXVQcVFQTG0tWTJCcFB0dUUwWDlyVEZDVTM5aFVSUk95WVowcHNBSlk3MFZncmZpN1lha2p1Qy1xTUE?oc=5",
-   "afecta": [
-    "BABA"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
   },
@@ -1154,5 +1188,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-11T10:47-03:00"
+ "actualizado": "2026-12-11T11:28-03:00"
 }
