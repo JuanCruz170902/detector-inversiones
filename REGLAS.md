@@ -86,7 +86,7 @@ Se calculan, para los últimos 12 meses:
 
 ## 5. Ejecución realista
 
-- **Comisiones:** IEB+ (desde dic-2026): sin comisión por operación; se mantiene ~0,08% de derechos de mercado por prudencia hasta confirmarlo con un boleto real. El plan Investor cuesta $2.500 + IVA por mes ($3.025), que se informa aparte en la propuesta (≈2% del aporte de $150.000). La prueba semanal del 25/11 se hizo con las comisiones de Cocos (0,45% acciones/CEDEARs, 0,15% bonos).
+- **Comisiones:** IEB+ (desde dic-2026): sin comisión por operación; se mantiene ~0,08% de derechos de mercado por prudencia hasta confirmarlo con un boleto real. El plan Investor cuesta $5.000 + IVA por mes calendario ($6.050, según el mail de IEB+ del 11/12/2026; antes figuraba $2.500 + IVA): se debita del saldo el día hábil siguiente a la primera operación del mes y no se cobra si ese mes no se opera. Se informa aparte en la propuesta (≈4% del aporte de $150.000). El plan Rookie no permite operar en el mercado local. La prueba semanal del 25/11 se hizo con las comisiones de Cocos (0,45% acciones/CEDEARs, 0,15% bonos).
 - **Cantidades enteras:** bonos y letras cotizan cada 100 VN. Lo que no alcanza para una unidad queda en liquidez.
 - **Tamaño de posición:** ticket mínimo de $20.000. Posiciones más chicas, o que excedan el máximo de posiciones, van a liquidez.
 

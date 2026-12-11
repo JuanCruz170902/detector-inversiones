@@ -18,7 +18,7 @@ broker:
   comision_bonos: 0.0        # ídem bonos y letras
   derechos_mercado: 0.0008   # BYMA, aprox. Se deja por prudencia: confirmar en el primer boleto de IEB+
   iva_sobre_comision: 0.21
-  abono_mensual: 3025        # plan Investor: $2.500 + IVA por mes (Rookie es gratis hasta $250.000 operados y después pasa solo a Investor)
+  abono_mensual: 6050        # plan Investor: $5.000 + IVA por mes calendario (mail de IEB+ 11/12/2026); se debita el día hábil siguiente a la primera operación del mes; si no se opera, no se cobra. Rookie no opera mercado local
   ticket_minimo: 20000       # no abrir posiciones más chicas que esto (ARS)
 
 perfiles:
