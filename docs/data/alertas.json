@@ -296,7 +296,8 @@
   "89b280e16409": "2026-12-11T07:40-03:00",
   "79d470b0ff4a": "2026-12-11T09:14-03:00",
   "cd1b5f509c89": "2026-12-11T09:14-03:00",
-  "98b0baaf70eb": "2026-12-11T09:14-03:00"
+  "98b0baaf70eb": "2026-12-11T09:14-03:00",
+  "1b0d1c0b743b": "2026-12-11T10:47-03:00"
  },
  "actuales": [
   {
@@ -326,6 +327,20 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-11T07:40-03:00"
+  },
+  {
+   "id": "1b0d1c0b743b",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Lutnick And Blanche Defend Nvidia Probe Amid China Smuggling Revelations - Newsweek",
+   "fuente": "Newsweek",
+   "fecha": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcjFSa0ctYnFrTVFMamNDclZwcFh5amI3amh0RDI4YXdMS0dIUWU5Q0FBcVBPWHdwYmtZRHM4SHRxQU9QSG0xLXhmX0hoazNqUm1jS1QwbGY1dXZBcmRwajhrUjJBeDR6V2k1ZnlLSnl1MWxEZGZDamJnUnFLcHl5NVItZ2tQME9zV043VmwxdDZwaEJMVWdHRDZZelkxcWNHVl92STIwcw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-11T10:47-03:00"
   },
   {
    "id": "237e07d6eac7",
@@ -368,20 +383,6 @@
     "AMZN"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
-  },
-  {
-   "id": "21bcb4e7b8a4",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia saga continues as DOJ reportedly opens probe into Alice Huang - Mashable",
-   "fuente": "Mashable",
-   "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibGlEMjJmVXNiZXB5TEpjcFY5YjhISGs5R3BVaDlIV2FOdGloZkFka0ZVVGhUU1VYTjJBbVB3eWMzZi1UTExfemYwakUzZnM1S2l0LW42eVpCUFI4LUdfdjgxblA?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
    "id": "33956efff56c",
@@ -468,20 +469,6 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "cd1b5f509c89",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "rebaja de analistas: UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-11",
-   "link": "https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9?.tsrc=rss",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-11T09:14-03:00"
-  },
-  {
    "id": "3514ac8b0397",
    "tipo": "mercado",
    "nivel": "media",
@@ -563,20 +550,6 @@
     "YPFD"
    ],
    "vista_desde": "2026-12-07T12:31-03:00"
-  },
-  {
-   "id": "92f15ba8c564",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple iPhone lawsuit claim deadline: eligibility, settlement and payouts - Beinsure",
-   "fuente": "Beinsure",
-   "fecha": "2026-12-10",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lV2F4VE9DNWt5T0FQSnRTOERXNGNTWE1WRkJvOEZIX2MzOE1Ta2hxc2RiRF8zdUNKZnFCMTlZSlpXT3E1RG5UU0FFcW93RTN0bFplaUFpYUY1UEs5by1CWEt5WEU5OEhoTXVFQTdrQQ?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
    "id": "24691e42a1d2",
@@ -1181,5 +1154,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-11T09:14-03:00"
+ "actualizado": "2026-12-11T10:47-03:00"
 }
