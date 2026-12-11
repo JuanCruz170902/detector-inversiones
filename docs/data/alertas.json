@@ -292,9 +292,24 @@
   "65b9c9c2247c": "2026-12-11T03:35-03:00",
   "6eb9d71cabb3": "2026-12-11T03:35-03:00",
   "3514ac8b0397": "2026-12-11T03:35-03:00",
-  "3ff4322f48b8": "2026-12-11T03:35-03:00"
+  "3ff4322f48b8": "2026-12-11T03:35-03:00",
+  "89b280e16409": "2026-12-11T07:40-03:00"
  },
  "actuales": [
+  {
+   "id": "89b280e16409",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia Stock Faces Export Probe And AI Project Funding Risks - Yahoo Finance",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1g1UjN0Ry1HZDJWZlZZOGRzaVBHS1o1ZmNSWFE4LVAwNXhXVWhWelpTNVdRazB3d3hacUN5QmtZeW1RUm5VakotdWs2TWIzTjUxTkgwU1JlX0xvWmxTMHFuX1FJZmNfNEh4S2pueFNjZTRBR3Nqa3l0dGNybkxfbExfWnU5M2tQUF9OVHZLTVpIY0l6S3ppNUVWRXU?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-11T07:40-03:00"
+  },
   {
    "id": "237e07d6eac7",
    "tipo": "noticia",
@@ -497,7 +512,7 @@
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
-   "texto": "El dólar oficial subió 5.3% en el último mes",
+   "texto": "El dólar oficial subió 5.4% en el último mes",
    "fuente": "BCRA",
    "fecha": "2026-12-11",
    "link": null,
@@ -561,20 +576,6 @@
    "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
-   "id": "64a84364325c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla Model X Sudden Acceleration Lawsuit Alleges Vehicle Defects Caused Serious Crash Injuries - AboutLawsuits.com",
-   "fuente": "AboutLawsuits.com",
-   "fecha": "2026-12-10",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdVFEOHRNS2l6STBJRkd4X1M5dkRzSmVVVk9qZi1yRWpTSXV6TjRJYjFIeGpXVThMMzNzcjFJSXpDWDItMTNlWEIyV09pYUhZWmtKZTgxblA4UFN3bnd6aTltWURBeWJ1Z01hU2FpdHJzWG55bUZ2SjB2Q25yelpraVd3YmpoVFVQVFp5VWN5cmt0RUVick9uQUhFdXg1alF1YzUzbElUZUhqZ2tzWDhOZmt2c1dZYTdPYUZNX0N2QQ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-11T03:35-03:00"
-  },
-  {
    "id": "7351c75a8d1d",
    "tipo": "noticia",
    "nivel": "media",
@@ -583,6 +584,20 @@
    "fuente": "BASENOR",
    "fecha": "2026-12-10",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmp3OEdRa2lnX2NKQm5ldUIxRGpsT0xLSmk5clRaRTI5UnpnVUFCS29VTm54S0ZBNENtd184NGEyeldXdnVTb0RIc2h3aWlYYWpZb3BuaHlyNjNmZkpjb0t5U2NSUVdiWUdLc0VpWkFQUzVsU1VwdVhjZHQ4WVpnbmtsQ1hPdHpYTFZBVk1FUEZ0Q05PT29fYlVzRlc0MTg2OWM1Z0IyUmktUQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-11T03:35-03:00"
+  },
+  {
+   "id": "64a84364325c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla Model X Sudden Acceleration Lawsuit Alleges Vehicle Defects Caused Serious Crash Injuries - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdVFEOHRNS2l6STBJRkd4X1M5dkRzSmVVVk9qZi1yRWpTSXV6TjRJYjFIeGpXVThMMzNzcjFJSXpDWDItMTNlWEIyV09pYUhZWmtKZTgxblA4UFN3bnd6aTltWURBeWJ1Z01hU2FpdHJzWG55bUZ2SjB2Q25yelpraVd3YmpoVFVQVFp5VWN5cmt0RUVick9uQUhFdXg1alF1YzUzbElUZUhqZ2tzWDhOZmt2c1dZYTdPYUZNX0N2QQ?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -743,16 +758,16 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "93d43fa67c5f",
+   "id": "a9752864ca46",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "rebaja de analistas: Alphabet: The House Doesn't Always Win (Rating Downgrade) (NASDAQ:GOOG) - Seeking Alpha",
-   "fuente": "Seeking Alpha",
+   "sujeto": "MSFT",
+   "texto": "regulación / multas: EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\" - Data Center Dynamics",
+   "fuente": "Data Center Dynamics",
    "fecha": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU25PMmlMUGxRRkdLYm1QX1FLaFpibGJJanFTMU5pNWc4S0ZyZXlHNDhTUVV2N3JIWkgxQmJHZmNMeUV0bDdwT0RNODdXZHBBRTAzZ0pVVFlCRFc5T3FrNEdOclFLWVUwN3R1elZaeU1SMTUzajdaV3lWSG5RSkpibVcyRm5vNWVHTkxKdHYxeFJKX3lzcVhfcFV3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWhWVnliLXhWODNHUnJvQmhxTHdaQ2U0Y1hfNWl0Vlg5YzB2SEZ1R1A5QUc1dVRDVTY5WThaOGdCMHJFS2ViU25pR3QzVzN3Y180Ujk2ckNZNm5iaExpczVmQTk5Ukt0QU5wR3RVNi1DVWN3VFBJQ24xLXRNbmozWVp4N1JNeUdFMTJGWVRvS2Ztd1V6dmFkaHk1TXRaSFMzY09qUUlLLUd4engycWxLcnRnRldESUhZ?oc=5",
    "afecta": [
-    "GOOGL"
+    "MSFT"
    ],
    "vista_desde": "2026-12-08T21:04-03:00"
   },
@@ -1135,5 +1150,5 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-11T03:35-03:00"
+ "actualizado": "2026-12-11T07:40-03:00"
 }
