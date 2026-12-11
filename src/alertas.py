@@ -376,15 +376,27 @@ def chequeo_rapido() -> tuple[dict, list[dict]]:
         res = F.bcra_serie(1, 45)
     except Exception:  # noqa: BLE001
         pass
-    sector = []
+    sector, precios = [], {}
     try:
         from . import seguimiento as SEG   # import local: seguimiento importa este módulo
         filas = F.panel("cedears") + F.panel("acciones")
         sector = SEG.alertas_sector(filas, exposicion(), _cfg_seguimiento())
+        try:
+            filas += F.panel("letras") + F.panel("bonos")
+        except Exception:  # noqa: BLE001
+            pass
+        for f in filas:   # precio y variación del día (en %) de todo el panel, para el seguimiento privado
+            t, c = f.get("symbol"), f.get("c")
+            if t and c:
+                precios[t] = {"precio": c, "var_dia": f.get("pct_change")}
     except Exception:  # noqa: BLE001
         pass
     nuevas = eventos_sec(tick) + noticias_riesgo(tick) + mercado(macro, rp, res) + sector + contables_previas
-    return registrar(nuevas, exposicion())
+    est, primeras = registrar(nuevas, exposicion())
+    if precios:
+        est["precios_dia"] = {"hora": datetime.now(ART).isoformat(timespec="minutes"), "precios": precios}
+        RUTA.write_text(json.dumps(est, ensure_ascii=False, indent=1), encoding="utf-8")
+    return est, primeras
 
 
 def texto_aviso(primeras: list[dict], minimo: str = "media") -> str | None:
