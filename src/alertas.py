@@ -381,11 +381,14 @@ def chequeo_rapido() -> tuple[dict, list[dict]]:
         from . import seguimiento as SEG   # import local: seguimiento importa este módulo
         filas = F.panel("cedears") + F.panel("acciones")
         sector = SEG.alertas_sector(filas, exposicion(), _cfg_seguimiento())
-        try:
-            filas += F.panel("letras") + F.panel("bonos")
+        universo = yaml.safe_load((RAIZ / "config" / "universo.yaml").read_text(encoding="utf-8"))
+        seguidos = set(exposicion()) | {t for k in ("cedears_etf", "cedears", "acciones_arg", "radar") for t in universo.get(k, [])}
+        filas = [f for f in filas if f.get("symbol") in seguidos]
+        try:   # renta fija en pesos (sin las especies en dólares)
+            filas += [f for f in F.panel("letras") + F.panel("bonos") if not str(f.get("symbol", "")).endswith(("D", "C"))]
         except Exception:  # noqa: BLE001
             pass
-        for f in filas:   # precio y variación del día (en %) de todo el panel, para el seguimiento privado
+        for f in filas:   # precio y variación del día (en %), para el seguimiento de la cartera (privado)
             t, c = f.get("symbol"), f.get("c")
             if t and c:
                 precios[t] = {"precio": c, "var_dia": f.get("pct_change")}
