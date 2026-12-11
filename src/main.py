@@ -28,6 +28,7 @@ from . import ieb as IEB
 from . import metricas as M
 from . import motor
 from . import paper
+from . import seguimiento as SEG
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "docs" / "data"
@@ -195,11 +196,11 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
             hd = hd.sort_values(["apto", "_c", "tir"], ascending=[False, False, False]).drop(columns="_c")
 
     # ---- renta variable: historia y métricas ----
-    met = {"cedears_etf": {}, "cedears": {}, "acciones_arg": {}}
-    series = {"cedears_etf": {}, "cedears": {}, "acciones_arg": {}}
+    met = {"cedears_etf": {}, "cedears": {}, "acciones_arg": {}, "radar": {}}
+    series = {"cedears_etf": {}, "cedears": {}, "acciones_arg": {}, "radar": {}}
     if con_historia:
-        for grupo, tipo in (("cedears_etf", "cedears"), ("cedears", "cedears"), ("acciones_arg", "stocks")):
-            for t in universo[grupo]:
+        for grupo, tipo in (("cedears_etf", "cedears"), ("cedears", "cedears"), ("acciones_arg", "stocks"), ("radar", "cedears")):
+            for t in universo.get(grupo, []):
                 barras = reg.tomar(f"hist_{t}", F.historia, tipo, t)
                 if not isinstance(barras, list) or not barras or not isinstance(barras[0], dict):
                     reg.estado[f"hist_{t}"] = "sin historia"  # ticker fuera de la lista de data912
@@ -236,8 +237,11 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
                 reservas = F.bcra_serie(1, 45)
             except Exception:  # noqa: BLE001
                 reservas = None
+            filas = [r for k in ("cedears", "acciones") if not paneles[k].empty
+                     for r in paneles[k].to_dict("records")]
             return (AL.eventos_sec(tick) + AL.noticias_riesgo(tick, nots) + AL.contables(emp)
-                    + AL.mercado(macro, rp, reservas))
+                    + AL.mercado(macro, rp, reservas)
+                    + SEG.alertas_sector(filas, AL.exposicion(), perfiles.get("seguimiento", {})))
         crudas = reg.tomar("alertas", _todas)
         if crudas is not None:
             expo = AL.exposicion()
@@ -285,6 +289,11 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
 
     resultado["empresas"] = emp
     resultado["alertas"] = alertas_hoy
+    if con_historia and not solo_perfil:
+        try:
+            resultado["seguimiento"] = armar_seguimiento(resultado, met, por_tk, paneles, universo, perfiles)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
     try:
         resultado["ieb"] = IEB.comparar(resultado)
     except Exception:  # noqa: BLE001
@@ -296,6 +305,35 @@ def correr(monto: float | None = None, solo_perfil: str | None = None, con_histo
     if guardar and not solo_perfil:
         guardar_salidas(resultado, paneles, macro)
     return resultado
+
+
+def armar_seguimiento(res: dict, met: dict, por_tk: dict, paneles: dict, universo: dict, perfiles: dict) -> dict:
+    """Semáforo por papel, sectores y mercados en crecimiento, oportunidades y precios del día.
+    Es genérico: la cartera real del usuario no está en el repo (el informe privado la cruza con esto)."""
+    cfg = perfiles.get("seguimiento", {})
+    expo = AL.exposicion()
+    todos = {t: m for g in ("cedears_etf", "cedears", "acciones_arg", "radar") for t, m in met.get(g, {}).items()}
+    sem = SEG.semaforo(todos, por_tk, cfg)
+    sec = SEG.sectores(todos, expo)
+    mer = SEG.mercados(todos, universo.get("mercados", {}), universo.get("acciones_arg", []))
+    cand = (res["perfiles"].get("riesgoso") or {}).get("candidatos", {})
+    top_hoy = [c["ticker"] for k in ("cedears", "acciones_arg") for c in cand.get(k, [])[:4] if c.get("apto")]
+    top_ayer = None
+    previo = SALIDA / "latest.json"
+    if previo.exists():
+        try:
+            top_ayer = json.loads(previo.read_text(encoding="utf-8")).get("seguimiento", {}).get("top")
+        except Exception:  # noqa: BLE001
+            pass
+    opo = SEG.oportunidades(todos, por_tk, expo, top_hoy, top_ayer, sec, mer, cfg)
+    precios = {}
+    for k, df in paneles.items():
+        if df.empty:
+            continue
+        for t, p, v in zip(df["ticker"], df["precio"], df.get("var_dia", pd.Series([None] * len(df)))):
+            if p and not (isinstance(p, float) and math.isnan(p)) and (k in ("cedears", "acciones") or not str(t).endswith(("D", "C"))):
+                precios[t] = {"precio": float(p), "var_dia": None if v is None or (isinstance(v, float) and math.isnan(v)) else float(v)}
+    return {"semaforo": sem, "sectores": sec, "mercados": mer, "oportunidades": opo, "top": top_hoy, "precios": precios}
 
 
 def filtrar_balances(df: pd.DataFrame, balances: dict[str, str]) -> pd.DataFrame:
@@ -492,8 +530,23 @@ def reporte_md(res: dict, estado: dict) -> str:
         for a in [a for a in al if a["nivel"] in ("alta", "media")][:25]:
             af = ", ".join(a.get("afecta") or [])
             L.append(f"- [{a['nivel'].upper()}] {a['sujeto']} · {a['texto']}" + (f" (afecta: {af})" if af and af != a["sujeto"] else ""))
+    sg = res.get("seguimiento") or {}
+    if sg.get("oportunidades"):
+        L += ["", "## Oportunidades (sectores, mercados y papeles)", ""]
+        L += [f"- **{o['tipo']}** · {o['texto']}" for o in sg["oportunidades"][:12]]
+    pct = lambda x: "–" if x is None else f"{x:+.1%}"  # noqa: E731
+    if sg.get("sectores"):
+        L += ["", "### Sectores (mediana, en pesos)", "", "| Sector | 1 mes | 3 meses | En tendencia | Mejores |", "|---|---|---|---|---|"]
+        L += [f"| {s['nombre']} | {pct(s['ret_1m'])} | {pct(s['ret_3m'])} | {s['en_tendencia']} | {', '.join(s['mejores'])} |" for s in sg["sectores"]]
+    if sg.get("mercados"):
+        L += ["", "### Mercados (en pesos, vía CEDEAR)", "", "| Mercado | 1 mes | 3 meses | 12 meses | Tendencia |", "|---|---|---|---|---|"]
+        L += [f"| {m['mercado']} ({m['ticker']}) | {pct(m['ret_1m'])} | {pct(m['ret_3m'])} | {pct(m['ret_12m'])} | {'alcista' if m['en_tendencia'] else 'bajista'} |" for m in sg["mercados"]]
+    malos = {t: v for t, v in (sg.get("semaforo") or {}).items() if v["estado"] == "revisar"}
+    if malos:
+        L += ["", "### Papeles a revisar (semáforo rojo)", ""]
+        L += [f"- {t}: {'; '.join(v['motivos'][:3])}" for t, v in sorted(malos.items())]
     E = res.get("empresas") or {}
-    en_prop = {x["ticker"] for p in res["perfiles"].values() for x in p["propuesta"]["posiciones"] if x.get("ticker") in E}
+    en_prop ={x["ticker"] for p in res["perfiles"].values() for x in p["propuesta"]["posiciones"] if x.get("ticker") in E}
     if en_prop:
         L += ["", "## Empresas en las propuestas", "", "| Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |", "|---|---|---|---|---|---|"]
         for t in sorted(en_prop):

@@ -112,6 +112,7 @@ def metricas_serie(s: pd.Series) -> dict | None:
         "rsi14": float(rsi.iloc[-1]) if not np.isnan(rsi.iloc[-1]) else np.nan,
         "sobre_sma200": bool(s.iloc[-1] > sma200) if not np.isnan(sma200) else None,
         "max_dd_6m": float((s.iloc[-126:] / pico - 1).min()),
+        "dist_max_6m": float(s.iloc[-1] / s.iloc[-126:].max() - 1),
     }
 
 

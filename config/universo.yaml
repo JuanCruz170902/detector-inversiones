@@ -10,3 +10,21 @@ acciones_arg: [GGAL, YPFD, PAMP, TXAR, ALUA, BMA, BBAR, CEPU, TGSU2, TGNO4,
                LOMA, CRES, EDN, SUPV, BYMA, COME, TRAN, VALO, MIRG]
 
 hard_dollar: [AL29, GD29, AL30, GD30, AL35, GD35, AE38, GD38, AL41, GD41, GD46]
+
+# Radar de sectores y mercados en crecimiento (src/seguimiento.py). NO son candidatos de la propuesta:
+# se siguen para detectar dónde hay momentum y avisarlo como oportunidad. Si data912 no tiene la historia
+# de alguno, se saltea solo.
+radar: [XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD, ABX, NEM, FCX, VALE, BHP, FXI, EWW, EWJ, INDA]
+
+# Mercados (índice de referencia → nombre) para el ranking de mercados en crecimiento.
+# "Argentina" se calcula con la mediana de las acciones argentinas del universo.
+mercados:
+  SPY: EE.UU. (S&P 500)
+  QQQ: EE.UU. tecnología (Nasdaq 100)
+  IWM: EE.UU. pymes (Russell 2000)
+  EEM: Emergentes
+  EWZ: Brasil
+  FXI: China
+  EWW: México
+  EWJ: Japón
+  INDA: India

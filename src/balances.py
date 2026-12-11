@@ -17,7 +17,7 @@ from datetime import date, timedelta
 import requests
 
 # ticker local (BYMA) → ticker en EE.UU. cuando difiere
-MAPA_EEUU = {"BRKB": "BRK.B", "YPFD": "YPF", "PAMP": "PAM", "TGSU2": "TGS", "CRES": "CRESY", "TXAR": None,
+MAPA_EEUU = {"BRKB": "BRK.B", "ABX": "B", "YPFD": "YPF", "PAMP": "PAM", "TGSU2": "TGS", "CRES": "CRESY", "TXAR": None,
              "ALUA": None, "TGNO4": None, "COME": None, "TRAN": None, "VALO": None, "MIRG": None, "BYMA": None}
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
      "Accept": "application/json, text/plain, */*", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}

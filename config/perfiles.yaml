@@ -10,6 +10,14 @@ filtro_calidad:
 alertas:
   excluir_niveles: [alta]                    # no proponer papeles con alertas altas propias
   excluir_tipos: [evento, noticia, contable] # (las de país/mercado ajustan la lectura, no excluyen solas)
+seguimiento:                 # semáforo por papel, alertas por sector y oportunidades (src/seguimiento.py)
+  caida_desde_max_vigilar: -0.12   # papel a más de 12% de su máximo de 6 meses → vigilar
+  caida_desde_max_revisar: -0.20   # a más de 20% y debajo de su media de 200 ruedas → revisar
+  ret_1m_vigilar: -0.08            # bajó más de 8% en un mes → vigilar
+  rsi_oportunidad: 40              # corrección en tendencia: RSI14 menor a esto, sobre la media de 200 y +10% en 12 meses
+  sector_dia_media: -0.03          # mediana de la variación diaria del sector: alerta media
+  sector_dia_alta: -0.05           # alerta alta
+  sector_dia_suba: 0.04            # suba fuerte del sector (aviso bajo)
 hard_dollar_duration_max: 3  # soberanos en USD: solo duration corta (más sensibles al riesgo país los largos)
 
 broker:

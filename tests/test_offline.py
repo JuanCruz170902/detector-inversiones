@@ -128,6 +128,8 @@ def test_punta_a_punta(monkeypatch):
         assert not any(x["ticker"] in ("AAPL", "GGAL") for x in p["propuesta"]["posiciones"])
     # TZXA7 no es líquido: no debe elegirse
     assert all(p["ticker"] != "TZXA7" for p in res["perfiles"]["conservador"]["propuesta"]["posiciones"])
+    sg = res["seguimiento"]
+    assert sg["semaforo"] and sg["precios"] and isinstance(sg["oportunidades"], list)
     est = paper.actualizar({"perfiles": {}}, {n: v["propuesta"] for n, v in res["perfiles"].items()},
                            {"SPY": 41000, "TZXM7": 25500}, 1700, 2.3, hoy="2026-11-24")
     assert est["perfiles"]["conservador"]["historial"][0]["aportado"] == 200000
@@ -260,3 +262,30 @@ def test_prueba_semanal(monkeypatch, tmp_path):
     # una valuación de madrugada corresponde a la rueda anterior
     monkeypatch.setattr(P, "ahora_art", lambda: datetime(2026, 11, 27, 0, 46, tzinfo=P.ART))
     assert P.valuar()["dias"][-1]["fecha"] == "2026-11-26"
+
+
+def test_seguimiento():
+    from src import seguimiento as SEG
+    sube = M.metricas_historia(barras(1, 0.004))
+    baja = M.metricas_historia(barras(2, -0.004))
+    met = {"AAA": sube, "BBB": sube, "CCC": baja, "DDD": baja, "EEE": None}
+    expo = {"AAA": ["US", "tecnologia"], "BBB": ["US", "tecnologia"], "CCC": ["AR", "bancos"], "DDD": ["AR", "bancos"]}
+    por_tk = {"CCC": [{"nivel": "alta", "tipo": "noticia", "texto": "fraude"}]}
+    sem = SEG.semaforo(met, por_tk)
+    assert sem["AAA"]["estado"] == "ok" and sem["CCC"]["estado"] == "revisar" and "EEE" not in sem
+    assert sem["DDD"]["estado"] in ("vigilar", "revisar")
+    sec = SEG.sectores(met, expo)
+    assert sec[0]["sector"] == "tecnologia" and sec[-1]["sector"] == "bancos"
+    mer = SEG.mercados(met, {"AAA": "EE.UU.", "CCC": "Argentina"}, [])
+    assert mer[0]["mercado"] == "EE.UU."
+    opo = SEG.oportunidades(met, por_tk, expo, ["AAA", "BBB"], ["AAA"], sec, mer)
+    tipos = {o["tipo"] for o in opo}
+    assert "sector en crecimiento" in tipos and "nuevo en el top" in tipos
+    assert all("CCC" not in o["tickers"] for o in opo)
+    # alertas por sector: data912 da la variación en %
+    filas = [{"symbol": "CCC", "pct_change": -6.0}, {"symbol": "DDD", "pct_change": -5.5},
+             {"symbol": "AAA", "pct_change": 0.5}, {"symbol": "BBB", "pct_change": 0.2}]
+    al = SEG.alertas_sector(filas, expo)
+    assert len(al) == 1 and al[0]["nivel"] == "alta" and al[0]["sujeto"] == "bancos"
+    from src import alertas as AL
+    assert AL.afectados(al[0], expo) == ["CCC", "DDD"]

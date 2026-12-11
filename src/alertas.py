@@ -276,7 +276,7 @@ def mercado(macro: dict | None = None, riesgo_pais_serie: list | None = None, re
 # ---------------------------------------------------------------- utilidades
 def alerta(tipo, nivel, sujeto, texto, fuente=None, fecha=None, link=None) -> dict:
     fecha = fecha or date.today().isoformat()
-    base = f"{tipo}|{sujeto}|{re.sub(r'[0-9.,%+-]', '', texto)[:80]}" if tipo in ("mercado", "pais", "contable") else f"{tipo}|{sujeto}|{texto[:120]}|{fecha}"
+    base = f"{tipo}|{sujeto}|{re.sub(r'[0-9.,%+-]', '', texto)[:80]}" if tipo in ("mercado", "pais", "contable", "sector") else f"{tipo}|{sujeto}|{texto[:120]}|{fecha}"
     return {"id": hashlib.sha1(base.encode()).hexdigest()[:12], "tipo": tipo, "nivel": nivel, "sujeto": sujeto,
             "texto": texto, "fuente": fuente, "fecha": fecha, "link": link}
 
@@ -288,7 +288,7 @@ def exposicion() -> dict[str, list[str]]:
 
 def afectados(a: dict, expo: dict[str, list[str]]) -> list[str]:
     """Instrumentos alcanzados por una alerta de país o sector."""
-    if a["tipo"] in ("pais", "mercado"):
+    if a["tipo"] in ("pais", "mercado", "sector"):
         if a["sujeto"] == "GLOBAL":
             return ["renta variable"]
         return sorted(t for t, paises in expo.items() if a["sujeto"] in paises)
@@ -354,6 +354,11 @@ def tickers_seguidos() -> list[str]:
     return [t for t in dict.fromkeys(tick) if t and "/" not in t and t not in etfs and not re.match(r"^[A-Z]\d{2}[A-Z]\d$|^(AL|GD|AE|TZX|TX)", t)]
 
 
+def _cfg_seguimiento() -> dict:
+    p = yaml.safe_load((RAIZ / "config" / "perfiles.yaml").read_text(encoding="utf-8"))
+    return p.get("seguimiento", {})
+
+
 def chequeo_rapido() -> tuple[dict, list[dict]]:
     """Corrida intradiaria: eventos SEC, noticias de riesgo y mercado/país. Conserva las contables del día."""
     tick = tickers_seguidos()
@@ -371,7 +376,14 @@ def chequeo_rapido() -> tuple[dict, list[dict]]:
         res = F.bcra_serie(1, 45)
     except Exception:  # noqa: BLE001
         pass
-    nuevas = eventos_sec(tick) + noticias_riesgo(tick) + mercado(macro, rp, res) + contables_previas
+    sector = []
+    try:
+        from . import seguimiento as SEG   # import local: seguimiento importa este módulo
+        filas = F.panel("cedears") + F.panel("acciones")
+        sector = SEG.alertas_sector(filas, exposicion(), _cfg_seguimiento())
+    except Exception:  # noqa: BLE001
+        pass
+    nuevas = eventos_sec(tick) + noticias_riesgo(tick) + mercado(macro, rp, res) + sector + contables_previas
     return registrar(nuevas, exposicion())
 
 
