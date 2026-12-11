@@ -6,10 +6,10 @@
 
 - Inflación último mes (%): 2.2
 - TNA plazo fijo prom. (%): 20.75
-- Dólar oficial: 1650.0
-- Dólar MEP: 1674.4
-- Dólar CCL: 1755.2
-- Riesgo país (pb): 911.0
+- Dólar oficial: 1655.0
+- Dólar MEP: 1659.1
+- Dólar CCL: 1756.3
+- Riesgo país (pb): 923.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 5.36
 
@@ -17,14 +17,15 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 27.74% | X29E7 | 1.07% | 1.97% |
-| S29E7 | 28.71% | X29E7 | 1.07% | 2.03% |
-| S16F7 | 29.83% | X29E7 | 1.07% | 2.11% |
-| S26F7 | 29.76% | X29E7 | 1.07% | 2.1% |
-| T30A7 | 31.25% | TZXA7 | 3.43% | 2.0% |
-| T31Y7 | 32.9% | TZXY7 | 4.71% | 2.01% |
-| T30J7 | 32.96% | TZXY7 | 4.71% | 2.01% |
-| TY30P | 31.88% | TXMJ0 | 7.16% | 1.74% |
+| T15E7 | 27.14% | X29E7 | 1.49% | 1.9% |
+| S29E7 | 28.05% | X29E7 | 1.49% | 1.96% |
+| S16F7 | 28.67% | X29E7 | 1.49% | 2.0% |
+| S26F7 | 28.72% | X29E7 | 1.49% | 2.0% |
+| T30A7 | 31.15% | TZXA7 | 4.77% | 1.89% |
+| T31Y7 | 32.76% | TZXY7 | 5.34% | 1.95% |
+| T30J7 | 32.93% | TZX27 | 5.07% | 1.98% |
+| S16L7 | 33.88% | TZX27 | 5.07% | 2.04% |
+| TY30P | 31.92% | TXMJ0 | 7.46% | 1.72% |
 
 ## Soberanos en dólares
 
@@ -44,55 +45,55 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.78% mensual vs 5.36% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.5%.
-- Riesgo país 911 pb.
+- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.74% mensual vs 5.36% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.2%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 45229 VN | $ 59.951 | $ 48 |
+| tasa_fija | T31Y7 | 45171 VN | $ 59.951 | $ 48 |
 | dollar_linked | D15E7 | 27 VN | $ 43.646 | $ 35 |
-| cer | TZXY7 | 23058 VN | $ 29.975 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 16.321 | $ 0 |
+| cer | TZXY7 | 23102 VN | $ 29.975 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 16.322 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 403.344 sobre $ 400.000 aportados (+0.84%); mismos aportes en MEP: $ 393.622.
+Paper trading: valor $ 403.344 sobre $ 400.000 aportados (+0.84%); mismos aportes en MEP: $ 390.025.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.78% mensual vs 5.36% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.5%.
-- Riesgo país 911 pb.
+- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.74% mensual vs 5.36% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.2%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 33922 VN | $ 44.964 | $ 36 |
+| tasa_fija | T31Y7 | 33878 VN | $ 44.963 | $ 36 |
 | hard_dollar | AL30 | 35 VN | $ 29.701 | $ 24 |
 | cedears_etf | EEM | 1 acciones | $ 20.000 | $ 16 |
 | cedears_etf | SPY | 1 acciones | $ 20.590 | $ 16 |
-| liquidez | CAUCION/FCI MM |  | $ 34.653 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 34.654 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 400.607 sobre $ 400.000 aportados (+0.15%); mismos aportes en MEP: $ 393.622.
+Paper trading: valor $ 400.607 sobre $ 400.000 aportados (+0.15%); mismos aportes en MEP: $ 390.025.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.03% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.78% mensual vs 5.36% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.5%.
-- Riesgo país 911 pb.
+- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.74% mensual vs 5.36% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.2%.
+- Riesgo país 923 pb.
 
 Propuesta para $ 150.000:
 
@@ -100,15 +101,15 @@ Propuesta para $ 150.000:
 |---|---|---|---|---|
 | cedears | XOM | 1 acciones | $ 28.200 | $ 23 |
 | cedears | CVX | 1 acciones | $ 22.970 | $ 18 |
-| tasa_fija | T31Y7 | 16961 VN | $ 22.482 | $ 18 |
+| tasa_fija | T31Y7 | 16939 VN | $ 22.481 | $ 18 |
 | acciones_arg | GGAL | 4 acciones | $ 19.500 | $ 16 |
 | acciones_arg | PAMP | 4 acciones | $ 17.830 | $ 14 |
 | acciones_arg | BMA | 2 acciones | $ 19.000 | $ 15 |
-| liquidez | CAUCION/FCI MM |  | $ 19.914 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 19.915 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 3.025 (≈2.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aportes en MEP: $ 393.622.
+Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aportes en MEP: $ 390.025.
 
 ## Especialistas de IEB vs detector
 
@@ -119,6 +120,7 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 
 ## Alertas
 
+- [ALTA] AAPL · investigación oficial: Apple Shares Probe Support as Signals Stay Cautious - TradingPedia
 - [ALTA] NVDA · investigación oficial: Nvidia Stock Faces Export Probe And AI Project Funding Risks - Yahoo Finance
 - [ALTA] NVDA · investigación oficial: Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews
 - [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
@@ -128,9 +130,9 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 - [ALTA] AMD · fraude / irregularidades contables: AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law - StreetInsider
 - [ALTA] WMT · fraude / irregularidades contables: Six face Florida fraud charges involving fake SNAP, EBT cards at Walmart - Florida Today
 - [ALTA] WMT · investigación oficial: The Biz: Bad Bunny Leads Spotify Rankings; Goldenvoice, Coachella Sue Walmart; State AGs Probe LN Data Breach - Pollstar News
-- [ALTA] MSFT · investigación oficial: Dutch Organizations Petition Dutch Gov’t to Probe Microsoft’s Work with Israel - Democracy Now!
 - [ALTA] WMT · fraude / irregularidades contables: Uthmeier announces charges against 6 in Walmart, Sam’s Club EBT fraud scheme - Florida’s Voice
 - [ALTA] WMT · fraude / irregularidades contables: Florida AG: 6 charged in fraud scheme involving fake EBT cards at Walmart - WFLA
+- [MEDIA] TSLA · rebaja de analistas: UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft
 - [MEDIA] GLOBAL · VIX en 26.2: volatilidad alta (más de 25) (afecta: renta variable)
 - [MEDIA] GLOBAL · VIX subió 42% en 5 ruedas (afecta: renta variable)
 - [MEDIA] MX · El peso mexicano se debilita: +0.8% en 5 ruedas, +6.0% en un mes (afecta: MELI, WMT)
@@ -143,7 +145,6 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 - [MEDIA] KO · rebaja de analistas: FTSE 100 movers: Coca-Cola HBC surges; Experian hit by downgrade - London South East
 - [MEDIA] NVDA · demandas: Nvidia faces shareholder class-action lawsuit over CEO rehiring and alleged concealed affairs - KTVU
 - [MEDIA] TSLA · demandas: Tesla fires worker who flagged supervisor’s AI stalking, lawsuit claims - Human Resources Director
-- [MEDIA] TSLA · demandas: Tesla facing wrongful death lawsuit for fiery Thomas County crash in 2024 - WCTV
 
 ## Empresas en las propuestas
 
@@ -155,11 +156,11 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
 | XOM (Exxonmobil Holdings Corp) | 2026-09-30 10-Q | 10.2% | 15% | 16.5 | – |
 - BMA: Banco Macro S.A.: precio objetivo a 12 meses sube a $99.67; potencial subida del 85% - TradingView (TradingView, 2026-12-11)
-- BMA: Banco Macro S.A.: precio objetivo a 12 meses sube a $99.67; potencial subida del 85% - TradingView (TradingView, 2026-12-11)
 - BMA: El valor razonable de InvestingPro anticipó la caída del 37% de Banco Macro Por Investing.com - Investing.com España (Investing.com España, 2026-12-08)
+- BMA: Banco Macro S.A.: precio objetivo a 12 meses sube a $99.67; potencial subida del 85% - TradingView (TradingView, 2026-12-11)
 - CVX: Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says (Yahoo Finance, 2026-12-10)
-- CVX: Chevron (CVX) Stock Moves -1.04%: What You Should Know (Yahoo Finance, 2026-12-10)
-- CVX: Chevron (CVX) Could Be 46% Below Fair Value Following Namibia Drilling Start (Yahoo Finance, 2026-12-10)
+- CVX: Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why. (Yahoo Finance, 2026-12-11)
+- CVX: Should You Buy Chevron Stock At About $210? (Yahoo Finance, 2026-12-11)
 - GGAL: Qué proyecta el grupo financiero de Costantini para acciones de Galicia - iProfesional (iProfesional, 2026-12-10)
 - GGAL: Las acciones argentinas vuelan en la Bolsa, pero el riesgo país cruza una barrera clave - Rosario3 (Rosario3, 2026-12-09)
 - PAMP: Las acciones de Pampa Energia caen a mínimos de 52 semanas en 60,04 dólares - Investing.com España (Investing.com España, 2026-12-08)
@@ -207,7 +208,7 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 - bcra_a3500_serie: ok
 - bcra: ok
 - data912_mep: ok
-- calendario_balances: ok (nasdaq, 110 empresas)
+- calendario_balances: ok (nasdaq, 116 empresas)
 - data912_bonos: ok
 - data912_letras: ok
 - data912_ons: ok
@@ -216,5 +217,5 @@ Paper trading: valor $ 389.449 sobre $ 400.000 aportados (-2.64%); mismos aporte
 - data912_historia: ok
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 29 con noticias)
-- alertas: ok (12 altas, 33 medias, 14 bajas)
+- alertas: ok (12 altas, 35 medias, 14 bajas)
 - bcra_badlar_serie: ok
