@@ -313,7 +313,11 @@
   "692a3857a9bd": "2026-12-12T03:32-03:00",
   "581e21c74a6c": "2026-12-12T03:32-03:00",
   "f79da2c62771": "2026-12-12T03:32-03:00",
-  "34066681c935": "2026-12-12T03:32-03:00"
+  "34066681c935": "2026-12-12T03:32-03:00",
+  "17ab99ce9482": "2026-12-12T07:47-03:00",
+  "cf132154c52c": "2026-12-12T07:47-03:00",
+  "1d242c63d437": "2026-12-12T07:47-03:00",
+  "a4ef26f8b74c": "2026-12-12T07:47-03:00"
  },
  "actuales": [
   {
@@ -331,46 +335,18 @@
    "vista_desde": "2026-12-12T03:32-03:00"
   },
   {
-   "id": "b3468036e147",
+   "id": "237e07d6eac7",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia faces new probe over CEO reinstatement and White House role - Ticker News",
-   "fuente": "Ticker News",
-   "fecha": "2026-12-12",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3NKMkZLZE1nLTBTR1ZaRVd2LVp5Zmd6VUptbDNYa2dDNFpDemltMERhRVZRR0s1QTU5dXpUdTFWYm1najRmcTZIN0JuQjc4OWlFeWRyRE9uaDJnZ1JYTU5HQTByc2poSXMxUTNKM0xfenFwcndveHZWMldMX2Q2Tk5oVXZkQlU?oc=5",
+   "texto": "investigación oficial: Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews",
+   "fuente": "InvestmentNews",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnBzbERmTHJGQ3lfSmJZaVd2SU9mSFA0TWNTd2Rhbk1EQjBMVS0zYVd6TmtkRjl1WEZvRDhyU0dNc0g3c2JtRWd4ZkQyUTRZN1paVVdGN0U5cW9PeWFCYkJoTmlUbXd4Rk9RS0FtM0FCbTdZRHRNa1A3LXZqN1NFOUdpRFlseEZZYWhLOU9ta245YjZ0dWJCZ21tbk1QTkxwRk1yM21Sc096cjQ?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-12T03:32-03:00"
-  },
-  {
-   "id": "79d470b0ff4a",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "AAPL",
-   "texto": "investigación oficial: Apple Shares Probe Support as Signals Stay Cautious - TradingPedia",
-   "fuente": "TradingPedia",
-   "fecha": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ21OTTJQYTV3eGk5aEZ5MmVXbkRrclA3TW5SQjdDLS1QT3V6VTlmYS05OTdSRElKUVcwbUhUQkNIN0FhR2E0dlRBY3lvYXZsZjk2Ti1pZlJkRnQ2b0ExdmdPbmlHV1RpMDA3TnItZEhVT2RBRm9BUlo4bjNYaGRQcms1MjJmYW9OeWNPSnRNU01ISmd2dTNz?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-11T09:14-03:00"
-  },
-  {
-   "id": "206dc09aa768",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang - Unite.AI",
-   "fuente": "Unite.AI",
-   "fecha": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSURFOVZZNzA5X2F0MFBvcTNYd2lFaEVCZV9Nd3dKZzQwWFdzamw3WHhZN08wWkREd2h3MzVXZHpvY3ZMZFFvbHlmLUdYNUplMExRUEROU0NPa01lTnllbXJiZU9pLS1IYWhQeUpaci1WZXJOMnpKQVhad3dlcTE3WFl0amlONERfUm5ZN2lB?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-12T03:32-03:00"
+   "vista_desde": "2026-12-10T08:25-03:00"
   },
   {
    "id": "42dd09391df1",
@@ -401,6 +377,34 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
+   "id": "33956efff56c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla avoids recall of 2.2 million vehicles after federal acceleration probe - Austin American-Statesman",
+   "fuente": "Austin American-Statesman",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXlPZVpueTFxc3RicERIQVYyRWZWMGNFM0FFb3FwUjlaOXpBM1Q3Y05HY0xLdGNTUmo5d0Vxeld6WnJUcFBMQlhhek53TllmYmhuNGZNUnVyLWw5N3lsVkF4X25ab2w5d2JpanhqZ29TTjROX2hRN1dZV0wtWmgzMDhWbTV2RVl6eksxandNSzhTeS1FRlhIZzgxcw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "dad7a91c003b",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "AMD",
+   "texto": "fraude / irregularidades contables: AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law - StreetInsider",
+   "fuente": "StreetInsider",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcmpzQ1FvNnFVcDlqajV3MVZmMzZwQ2xTVDV4LXhfWDhlb3diUy1IeGl5LWRYTnFyVnhQR1RXc0FUek9VWGowUlNvVkFZbXRoOFNadEk2dnR0RTByNTdyVXI3ZWxYZzkxWEZQdjZoZjA5ZWtfQU1EZ3JtR1JUMmstZUdJRXpjVVo3NGtMY3o5ay1FY292TWJxWVU2OGF4M3pwNmtqa0Rud1p5NGRzbFBJN0ZRUEVReEZORlk3alhJMGYxNGZVQWtqd1JHRmY4WkViREdPeVhUNnpkMlAxYVYxbXJHQmhrOFZqMWRRYlIyMGJEaEE?oc=5",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
    "id": "9c16b176f0e9",
    "tipo": "noticia",
    "nivel": "alta",
@@ -427,6 +431,34 @@
     "WMT"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "17ab99ce9482",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "rebaja de analistas: Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdCeHc4bjVJR2haUmlwazdTU2Z3dW9Ea2gycnNvMjlVZFZ6VXA4V29ka1Q0RDJQSm5fYkhockl0Z1JzQVg0OHBObHJ0ZGlLZHg0NFRVczVCTWt4UExzd1VldDNUb24zZF9lNE5CUlRHTDN3NGRZZGlNN0hNY0RLeUZUb2dQNUZERGtKamU4Mzhhb29paDBZNmRn?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-12T07:47-03:00"
+  },
+  {
+   "id": "cf132154c52c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "rebaja de analistas: Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdCeHc4bjVJR2haUmlwazdTU2Z3dW9Ea2gycnNvMjlVZFZ6VXA4V29ka1Q0RDJQSm5fYkhockl0Z1JzQVg0OHBObHJ0ZGlLZHg0NFRVczVCTWt4UExzd1VldDNUb24zZF9lNE5CUlRHTDN3NGRZZGlNN0hNY0RLeUZUb2dQNUZERGtKamU4Mzhhb29paDBZNmRn?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-12T07:47-03:00"
   },
   {
    "id": "2015c6225d0c",
@@ -471,32 +503,18 @@
    "vista_desde": "2026-12-12T03:32-03:00"
   },
   {
-   "id": "692a3857a9bd",
+   "id": "1d242c63d437",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Tesla Hit With 'Autopilot Death' Lawsuit Right After SpaceX Merger Collapses; Stock Plunges 10.4% - BigGo Finance",
-   "fuente": "BigGo Finance",
+   "texto": "rebaja de analistas: Why is Uber stock down? A Wells Fargo downgrade over Tesla and Waymo robotaxis, and a seventh straight loss - Nacionale",
+   "fuente": "Nacionale",
    "fecha": "2026-12-12",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YT0hzMmdRMDEtQ0YtaVNNMFZIaXVnOWtUVlY1TXBRRmYyWjZHeElRNTh6dFM5Z2dhcFhrektBRVg0MFh6aS1Gd3BYeWl4NjFBdUxRX2ZRMDVIeVdDSnJzbER5VlhMVDZNck1ZNFk1OGtmSjg2N2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZfT2VUdlEzZWE3YmM1WUZoUmxnU3o5SEY4eTBCWXQ4RDBiYi1kMFJ1MnR1SFk0Q0NXMEc5UTczLVUzVWRxME9RZjRZbF91T1JuUEdYbUtlQzJWNlRJQ3ozYVY3ZU1qNjhKZWZ2dDE0T09QNkg1NXJReE9yOExwaHV3R3VfcjBDUkN1NzNxbnlrd0VaNjZJM0Z6Qi1zME9sclpzZFdmaFBWay1xbDhyRUowdDZqQQ?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-12T03:32-03:00"
-  },
-  {
-   "id": "581e21c74a6c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla faces fatal crash lawsuit as shares fall after merger talks collapse - Chosunbiz",
-   "fuente": "Chosunbiz",
-   "fecha": "2026-12-12",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlSYjk0RExkbTZvVzU2TXRyOGN3SllUUHQ3X3FyNlJpMmdCWG45VXZ4cTJZTTZVUGZPeHhpS19qRDBRUmxGMVZNeUtBNnRSLWNBTm5CLXpXLWF1cjFMLVo4NkJxNXZ2T2J5Snk1TnJVUVp0WEdoSEczWWF5QldrLTJxbFp2aHdn0gGcAUFVX3lxTFAzUm4tcVpwMDVKV2dfUHZuS08wRDV5Szk2blF4TjM0NjRvdE55UGlLMFVsc3U2TmFCWlNzQWI1cTJvNjF2cTVJX0FqME5rMUptVjlKOHFMUzVuVDF5eG1zZjJaWWNnRVNNT1lXcjNvR3lpT0R6czhMU3FjOWR2Z28wdzRES2ZFUm56QXBONkk2bGhSNjJlb0hyTjN4cQ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-12T03:32-03:00"
+   "vista_desde": "2026-12-12T07:47-03:00"
   },
   {
    "id": "fbab59bfe1fe",
@@ -519,7 +537,7 @@
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
-   "texto": "El dólar oficial subió 5.4% en el último mes",
+   "texto": "El dólar oficial subió 5.2% en el último mes",
    "fuente": "BCRA",
    "fecha": "2026-12-12",
    "link": null,
@@ -571,20 +589,6 @@
     "YPFD"
    ],
    "vista_desde": "2026-12-11T11:28-03:00"
-  },
-  {
-   "id": "3133ab60eef3",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Remote Clark County Customer Support Worker Files Federal Disability Discrimination Lawsuit Against Apple in Las Vegas - Nevada Globe",
-   "fuente": "Nevada Globe",
-   "fecha": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUEhEbkc0VDd0Zlc3TVJkRTlYUlpyUERncTdiTUpDRHRXNS1RUlNsX1hkRk1nUVBGZ0p4NFMyXzVqNWZZU2RLclNDVy02YjNuV1hzNURLYjh6UDU4bWlDRldRTjh1MzBvSWZyZUVySU9HUEQ3YjdYWWtXNDdrZE5VbmtOTVE1a2daaGVIVzNRRmJkSkRreFk1d19EWTlnaWgzSnhsNGJVbHl6bnk5TUswUGJBYWREM0JxM1oxN1h3RzNndW1xTWhWS245Y0NYaHEwV3lIamgzQ016WVdaeFFsXy1HTWZjQXpzUWtF?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-12T03:32-03:00"
   },
   {
    "id": "a8a102d6f819",
@@ -657,6 +661,20 @@
    "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
+   "id": "114dc9c3d1a5",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMD",
+   "texto": "rebaja de analistas: Advanced Micro Devices (NASDAQ:AMD) Shares Down 6.9% on Analyst Downgrade - MarketBeat",
+   "fuente": "MarketBeat",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1czT2tsVXRpQU5vYUxwcnZOM2tqNXFUejRyMGdQRU5MS0ZSejJmdVBwX1lvOWFMMlp6WnVrNFd3OWNlYXdndWZ6U2owWXVHR3NwTGluZDFibUVqbXh6MDZXb3d4SDVLUGlXUkVDZzJaaXREMk0xS0VsWDZZY0hnc2hSYy03LURxQjZkczBZa0ZhbWpzZ25Odkdhelk2UTFqWk03eWJGRmVoX3pMRGZNTS1vbFhSa2RBb1pfV254TzYwZktvRHlIcw?oc=5",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-11T03:35-03:00"
+  },
+  {
    "id": "3d563b80c9ae",
    "tipo": "noticia",
    "nivel": "media",
@@ -669,6 +687,34 @@
     "KO"
    ],
    "vista_desde": "2026-12-11T03:35-03:00"
+  },
+  {
+   "id": "d5130bcef52d",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Own an iPhone? Time Is Running Out for You to Claim Up to $95 From Apple’s AI Lawsuit Settlement - money.com",
+   "fuente": "money.com",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IbkxVVW55LThTc2Ztc2VRVDU2ejhFRVoxazZKSE5xSldfVTRJS0c2UHZVV254WGZuY3JibThISy1DbkJNcHpxWEJUVmQ5WWR3cTFQektoNmVDMmhWRWdQYg?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "78bef0e2b420",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit - 9to5Mac",
+   "fuente": "9to5Mac",
+   "fecha": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFBBaXJSRFpuVlRuVVJZeEJ6S2JvVktpajgyZ3Z4c2pMX1pFeGhLSDJaQ0F5R2JvZDlRNVJYdm9RX1dpRm95cUtUTzRPVU85WDlUNko3TlVzLXNxeW53OXZoZUhJTWlVRE5lY3ZISTNtSXg0UVAwMEdJNlIxWXo1bV9WeHRLeU5tYV9ESFowX3g3aEZpNnJmYVBHZmJoS0hvWmZJY1FaMGZYaTVndm5DX25wdEtmN3lRZHc?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
    "id": "eac822fc9d47",
@@ -881,6 +927,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "a4ef26f8b74c",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNd0lxZTVrLTFrWi1veGdVaFZ4d1R4QnVvaG81Y2tld2VPZnRhNDNSSHNrWkxWWjhoZ1NyUUZfa3lQVnJQVGh4YUdwQlRpMDdoMnhfbHZjR0dNU2thbmNoTHBBLU9iUldySDFsR1BGVk1kNzdhMGVNRDN4YUNXUy1MSmlJUWxYMk1WMmJmTkJGbEtYSGM1bEVLZXFEQjlYZElnbzhZeE1FRWYxUzZLQlAyX01aUm84WTlwblhkdnRYMElQbW5KTldOSEtlRXZsS0VTNW5UcXNWbGJUUXJWUUQ1aFV3dVFfYjRWMDVBel81Q3E1a1MyMjVYTVNTTlVpM29BZkstd0Q1OTM1QlQ5aWxiazYzVnRSTnRHelJVWmxBNEJEOXdVcV82bXpLM0VFMEJZelpwN0tLc2ZwUnBfUnpPeTM4SjdDVWRaUUpNSTU0X2NqdjVkcEVyLW1YOXB5SThhTUpoQw?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-12T07:47-03:00"
+  },
+  {
    "id": "bc44d04b6954",
    "tipo": "noticia",
    "nivel": "baja",
@@ -907,20 +967,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-11T09:14-03:00"
-  },
-  {
-   "id": "4bc565a92d56",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - StreetInsider",
-   "fuente": "StreetInsider",
-   "fecha": "2026-12-10",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUlN3cXgzSjZKNXBOcGpKYi1NVV9JX2h3OHBWay1QY1ZJd2lJZWlWLWxISHhfZC1MaHFxR3F0cHVYdXRod09uRTBaeUZ1QXJvOW9nNjYzbV9fd1NSM2lVdF8wRGZUOHZBNmF2QURLZDBJU3JWQlRrNWJGQU1iRk42VjhBTDM1VnpINlNCNHlvVnpjemFQdExDMEVsdlVIU2lBZnJsbHg0YUZYZGZXU1BMRENjSk5YNFc1VHVUcXVMY0FjMFh5YkVzUFhDbDdNSzloSWtpRE1Na1ZDQ3ZYNzR5LXNEbjVGTzdHQk42ZlA2bVpiRktLaUxQY1VNZFZGSzlCczBrdGZTZnpOdE9TejJHc2hfXzNFWVVWM08xbldvMVV1RlBCb09YRk9TMHJvcjdGd1h6aXF6TmJLS3hFOTZscFlHX3g4dmVEeHZVSFRIQUZOTTg3czBSOHBYN09HZVJTRjVrUExnYXhlYkZETC1nbTZvTQ?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-11T03:35-03:00"
   },
   {
    "id": "b08089196188",
@@ -1091,7 +1137,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-12T03:32-03:00",
+ "actualizado": "2026-12-12T07:47-03:00",
  "precios_dia": {
   "hora": "2026-12-12T03:32-03:00",
   "precios": {
