@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 2.2
-- TNA plazo fijo prom. (%): 20.75
+- TNA plazo fijo prom. (%): 20.83
 - Dólar oficial: 1655.0
-- Dólar MEP: 1659.1
-- Dólar CCL: 1756.3
-- Riesgo país (pb): 923.0
+- Dólar MEP: 1665.4
+- Dólar CCL: 1761.2
+- Riesgo país (pb): 940.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 5.25
 
@@ -17,15 +17,15 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 27.14% | X29E7 | 1.49% | 1.9% |
-| S29E7 | 28.05% | X29E7 | 1.49% | 1.96% |
-| S16F7 | 28.67% | X29E7 | 1.49% | 2.0% |
-| S26F7 | 28.72% | X29E7 | 1.49% | 2.0% |
-| T30A7 | 31.15% | TZXA7 | 4.77% | 1.89% |
-| T31Y7 | 32.76% | TZXY7 | 5.34% | 1.95% |
-| T30J7 | 32.93% | TZX27 | 5.07% | 1.98% |
-| S16L7 | 33.88% | TZX27 | 5.07% | 2.04% |
-| TY30P | 31.92% | TXMJ0 | 7.46% | 1.72% |
+| T15E7 | 27.3% | X29E7 | 0.24% | 2.01% |
+| S29E7 | 28.22% | X29E7 | 0.24% | 2.07% |
+| S16F7 | 28.3% | X29E7 | 0.24% | 2.08% |
+| S26F7 | 28.63% | X29E7 | 0.24% | 2.1% |
+| T30A7 | 31.45% | TZXA7 | 2.17% | 2.12% |
+| T31Y7 | 32.52% | TZXY7 | 5.33% | 1.93% |
+| T30J7 | 32.9% | TZX27 | 5.11% | 1.97% |
+| S16L7 | 33.74% | TZX27 | 5.11% | 2.03% |
+| TY30P | 31.94% | TXMJ0 | 7.44% | 1.73% |
 
 ## Soberanos en dólares
 
@@ -45,38 +45,38 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.80% mensual vs 5.25% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.2%.
-- Riesgo país 923 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.81% mensual vs 5.25% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.6%.
+- Riesgo país 940 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 45171 VN | $ 59.951 | $ 48 |
+| tasa_fija | T31Y7 | 45029 VN | $ 59.952 | $ 48 |
 | dollar_linked | D15E7 | 27 VN | $ 43.797 | $ 35 |
-| cer | TZXY7 | 23102 VN | $ 29.975 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 16.171 | $ 0 |
+| cer | TZXY7 | 23076 VN | $ 29.976 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 16.169 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 405.379 sobre $ 400.000 aportados (+1.34%); mismos aportes en MEP: $ 390.025.
+Paper trading: valor $ 405.379 sobre $ 400.000 aportados (+1.34%); mismos aportes en MEP: $ 391.506.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.80% mensual vs 5.25% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.2%.
-- Riesgo país 923 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.81% mensual vs 5.25% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.6%.
+- Riesgo país 940 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 33878 VN | $ 44.963 | $ 36 |
+| tasa_fija | T31Y7 | 33771 VN | $ 44.963 | $ 36 |
 | hard_dollar | AL30 | 35 VN | $ 29.488 | $ 24 |
 | cedears_etf | EEM | 1 acciones | $ 20.210 | $ 16 |
 | cedears_etf | SPY | 1 acciones | $ 20.750 | $ 17 |
@@ -84,16 +84,16 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 401.321 sobre $ 400.000 aportados (+0.33%); mismos aportes en MEP: $ 390.025.
+Paper trading: valor $ 401.321 sobre $ 400.000 aportados (+0.33%); mismos aportes en MEP: $ 391.506.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.96% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.80% mensual vs 5.25% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.2%.
-- Riesgo país 923 pb.
+- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.81% mensual vs 5.25% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.6%.
+- Riesgo país 940 pb.
 
 Propuesta para $ 150.000:
 
@@ -102,14 +102,14 @@ Propuesta para $ 150.000:
 | cedears | CVX | 1 acciones | $ 21.810 | $ 17 |
 | cedears | EEM | 1 acciones | $ 20.210 | $ 16 |
 | cedears | SPY | 1 acciones | $ 20.750 | $ 17 |
-| tasa_fija | T31Y7 | 16939 VN | $ 22.481 | $ 18 |
+| tasa_fija | T31Y7 | 16885 VN | $ 22.481 | $ 18 |
 | acciones_arg | GGAL | 4 acciones | $ 19.740 | $ 16 |
 | acciones_arg | PAMP | 4 acciones | $ 17.820 | $ 14 |
-| liquidez | CAUCION/FCI MM |  | $ 27.090 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 27.091 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 389.489 sobre $ 400.000 aportados (-2.63%); mismos aportes en MEP: $ 390.025.
+Paper trading: valor $ 389.489 sobre $ 400.000 aportados (-2.63%); mismos aportes en MEP: $ 391.506.
 
 ## Especialistas de IEB vs detector
 
@@ -141,17 +141,16 @@ Paper trading: valor $ 389.489 sobre $ 400.000 aportados (-2.63%); mismos aporte
 - [MEDIA] GOOGL · demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire
 - [MEDIA] TSLA · rebaja de analistas: Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade - Yahoo Finance
 - [MEDIA] KO · demandas: Federal Court Denies Dismissal Of EEOC Lawsuit Over Coca-Cola’s Female Employee Retreat - Legal 500
+- [MEDIA] AAPL · demandas: Apple iPhone lawsuit claim deadline: eligibility, settlement and payouts - Beinsure
 - [MEDIA] META · regulación / multas: Why Is Meta Platforms (META) Under UK Antitrust Scrutiny Over AI Assistants? - Simply Wall St
 - [MEDIA] AMD · rebaja de analistas: Advanced Micro Devices (NASDAQ:AMD) Shares Down 6.9% on Analyst Downgrade - MarketBeat
 - [MEDIA] KO · rebaja de analistas: FTSE 100 movers: Coca-Cola HBC surges; Experian hit by downgrade - London South East
-- [MEDIA] AAPL · demandas: Own an iPhone? Time Is Running Out for You to Claim Up to $95 From Apple’s AI Lawsuit Settlement - money.com
 
 ## Oportunidades (sectores, mercados y papeles)
 
 - **sector en crecimiento** · Sector consumo masivo: +23% en 3 meses (mediana), 2/2 papeles en tendencia alcista. Mejores: KO.
 - **sector que acelera** · Sector energía argentina: acelera en el último mes (+5%) frente a -19% en 3 meses. Puede ser el comienzo de una tendencia.
 - **corrección en tendencia** · JPM corrige (RSI 36) pero sigue sobre su media de 200 ruedas y sube +15% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · BMA entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -269,5 +268,5 @@ Paper trading: valor $ 389.489 sobre $ 400.000 aportados (-2.63%); mismos aporte
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 32 con noticias)
-- alertas: ok (8 altas, 33 medias, 15 bajas)
+- alertas: ok (8 altas, 32 medias, 15 bajas)
 - bcra_badlar_serie: ok

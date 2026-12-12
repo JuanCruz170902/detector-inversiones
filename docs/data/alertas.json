@@ -647,6 +647,20 @@
    "vista_desde": "2026-12-12T03:32-03:00"
   },
   {
+   "id": "92f15ba8c564",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple iPhone lawsuit claim deadline: eligibility, settlement and payouts - Beinsure",
+   "fuente": "Beinsure",
+   "fecha": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lV2F4VE9DNWt5T0FQSnRTOERXNGNTWE1WRkJvOEZIX2MzOE1Ta2hxc2RiRF8zdUNKZnFCMTlZSlpXT3E1RG5UU0FFcW93RTN0bFplaUFpYUY1UEs5by1CWEt5WEU5OEhoTXVFQTdrQQ?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-11T03:35-03:00"
+  },
+  {
    "id": "24691e42a1d2",
    "tipo": "noticia",
    "nivel": "media",
@@ -687,34 +701,6 @@
     "KO"
    ],
    "vista_desde": "2026-12-11T03:35-03:00"
-  },
-  {
-   "id": "d5130bcef52d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Own an iPhone? Time Is Running Out for You to Claim Up to $95 From Apple’s AI Lawsuit Settlement - money.com",
-   "fuente": "money.com",
-   "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IbkxVVW55LThTc2Ztc2VRVDU2ejhFRVoxazZKSE5xSldfVTRJS0c2UHZVV254WGZuY3JibThISy1DbkJNcHpxWEJUVmQ5WWR3cTFQektoNmVDMmhWRWdQYg?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-10T01:07-03:00"
-  },
-  {
-   "id": "78bef0e2b420",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit - 9to5Mac",
-   "fuente": "9to5Mac",
-   "fecha": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFBBaXJSRFpuVlRuVVJZeEJ6S2JvVktpajgyZ3Z4c2pMX1pFeGhLSDJaQ0F5R2JvZDlRNVJYdm9RX1dpRm95cUtUTzRPVU85WDlUNko3TlVzLXNxeW53OXZoZUhJTWlVRE5lY3ZISTNtSXg0UVAwMEdJNlIxWXo1bV9WeHRLeU5tYV9ESFowX3g3aEZpNnJmYVBHZmJoS0hvWmZJY1FaMGZYaTVndm5DX25wdEtmN3lRZHc?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
    "id": "eac822fc9d47",
@@ -1137,7 +1123,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-12T07:47-03:00",
+ "actualizado": "2026-12-12T09:27-03:00",
  "precios_dia": {
   "hora": "2026-12-12T03:32-03:00",
   "precios": {
