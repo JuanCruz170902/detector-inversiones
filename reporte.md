@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 2.2
-- TNA plazo fijo prom. (%): 20.83
+- TNA plazo fijo prom. (%): 20.94
 - Dólar oficial: 1655.0
-- Dólar MEP: 1665.4
-- Dólar CCL: 1761.2
-- Riesgo país (pb): 940.0
+- Dólar MEP: 1665.1
+- Dólar CCL: 1761.8
+- Riesgo país (pb): 971.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 5.52
 
@@ -17,109 +17,111 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| T15E7 | 27.3% | X29E7 | 0.24% | 2.01% |
-| S29E7 | 28.22% | X29E7 | 0.24% | 2.07% |
-| S16F7 | 28.3% | X29E7 | 0.24% | 2.08% |
-| S26F7 | 28.63% | X29E7 | 0.24% | 2.1% |
-| T30A7 | 31.45% | TZXA7 | 2.17% | 2.12% |
-| T31Y7 | 32.52% | TZXY7 | 5.33% | 1.93% |
-| T30J7 | 32.9% | TZX27 | 5.11% | 1.97% |
-| S16L7 | 33.74% | TZX27 | 5.11% | 2.03% |
-| TY30P | 31.94% | TXMJ0 | 7.44% | 1.73% |
+| T15E7 | 27.0% | X29E7 | -0.01% | 2.01% |
+| S29E7 | 27.95% | X29E7 | -0.01% | 2.08% |
+| S16F7 | 28.14% | X29E7 | -0.01% | 2.09% |
+| S26F7 | 28.4% | X29E7 | -0.01% | 2.11% |
+| T30A7 | 30.86% | TZXA7 | -0.04% | 2.27% |
+| T31Y7 | 31.59% | TZXY7 | 0.04% | 2.31% |
+| T30J7 | 32.08% | TZX27 | -0.04% | 2.35% |
+| S16L7 | 33.13% | TZX27 | -0.04% | 2.42% |
+| TY30P | 31.8% | TXMJ0 | 0.41% | 2.29% |
 
 ## Soberanos en dólares
 
-- AL30: TIR 17.11% · duration 1.61 · paridad 78.7% · precio USD 50.34
-- GD30: TIR 14.65% · duration 1.63 · paridad 81.4% · precio USD 52.1
-- AL29: TIR 14.6% · duration 1.21 · paridad 85.7% · precio USD 51.41
-- GD29: TIR 13.12% · duration 1.22 · paridad 87.0% · precio USD 52.23
-- AE38: TIR 15.92% · duration 3.92 · paridad 66.5% · precio USD 66.52
-- AL35: TIR 14.79% · duration 4.98 · paridad 63.8% · precio USD 63.83
-- AL41: TIR 14.45% · duration 5.12 · paridad 59.8% · precio USD 59.79
-- GD35: TIR 13.49% · duration 5.03 · paridad 67.6% · precio USD 67.56
-- GD38: TIR 13.49% · duration 4.1 · paridad 72.4% · precio USD 72.42
-- GD41: TIR 13.07% · duration 5.28 · paridad 63.7% · precio USD 63.71
-- GD46: TIR 12.19% · duration 5.61 · paridad 66.1% · precio USD 60.09
+- AL30: TIR 17.08% · duration 1.61 · paridad 78.7% · precio USD 50.36
+- AL29: TIR 14.93% · duration 1.21 · paridad 85.4% · precio USD 51.23
+- GD30: TIR 14.57% · duration 1.63 · paridad 81.5% · precio USD 52.16
+- GD29: TIR 13.35% · duration 1.22 · paridad 86.8% · precio USD 52.1
+- AE38: TIR 15.97% · duration 3.92 · paridad 66.4% · precio USD 66.41
+- AL35: TIR 14.78% · duration 4.98 · paridad 63.9% · precio USD 63.86
+- AL41: TIR 14.38% · duration 5.13 · paridad 60.0% · precio USD 59.98
+- GD38: TIR 13.52% · duration 4.1 · paridad 72.3% · precio USD 72.32
+- GD35: TIR 13.48% · duration 5.03 · paridad 67.6% · precio USD 67.59
+- GD41: TIR 13.01% · duration 5.29 · paridad 63.9% · precio USD 63.87
+- GD46: TIR 12.37% · duration 5.58 · paridad 65.5% · precio USD 59.55
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.67% mensual vs 5.52% del último mes → cobertura barata.
+- Inflación implícita 2.21% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.57% mensual vs 5.52% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.6%.
-- Riesgo país 940 pb.
+- Riesgo país 971 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 45029 VN | $ 59.952 | $ 48 |
-| dollar_linked | D15E7 | 27 VN | $ 43.659 | $ 35 |
-| cer | TZXY7 | 23076 VN | $ 29.976 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 16.307 | $ 0 |
+| tasa_fija | T31Y7 | 44817 VN | $ 59.952 | $ 48 |
+| dollar_linked | D15E7 | 27 VN | $ 43.670 | $ 35 |
+| cer | TZXY7 | 23094 VN | $ 29.976 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 16.296 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.452 sobre $ 400.000 aportados (+1.11%); mismos aportes en MEP: $ 391.506.
+Paper trading: valor $ 404.140 sobre $ 400.000 aportados (+1.04%); mismos aportes en MEP: $ 391.436.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.67% mensual vs 5.52% del último mes → cobertura barata.
+- Inflación implícita 2.21% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.57% mensual vs 5.52% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.6%.
-- Riesgo país 940 pb.
+- Riesgo país 971 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| tasa_fija | T31Y7 | 33771 VN | $ 44.963 | $ 36 |
-| cedears_etf | SPY | 2 acciones | $ 41.020 | $ 33 |
-| hard_dollar | AL30 | 35 VN | $ 29.330 | $ 23 |
-| liquidez | CAUCION/FCI MM |  | $ 34.595 | $ 0 |
+| tasa_fija | T31Y7 | 33612 VN | $ 44.963 | $ 36 |
+| cedears_etf | SPY | 2 acciones | $ 40.880 | $ 33 |
+| hard_dollar | AL30 | 35 VN | $ 29.312 | $ 23 |
+| liquidez | CAUCION/FCI MM |  | $ 34.753 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 398.981 sobre $ 400.000 aportados (-0.25%); mismos aportes en MEP: $ 391.506.
+Paper trading: valor $ 398.218 sobre $ 400.000 aportados (-0.45%); mismos aportes en MEP: $ 391.436.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.04% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.67% mensual vs 5.52% del último mes → cobertura barata.
+- Inflación implícita 2.21% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
+- Dollar linked: devaluación implícita 1.57% mensual vs 5.52% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.6%.
-- Riesgo país 940 pb.
+- Riesgo país 971 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 21.550 | $ 17 |
+| cedears | CVX | 1 acciones | $ 21.240 | $ 17 |
 | cedears | AMZN | 7 acciones | $ 21.788 | $ 17 |
-| cedears | EEM | 1 acciones | $ 19.450 | $ 16 |
-| tasa_fija | T31Y7 | 16885 VN | $ 22.481 | $ 18 |
-| acciones_arg | GGAL | 3 acciones | $ 15.255 | $ 12 |
-| acciones_arg | PAMP | 4 acciones | $ 18.840 | $ 15 |
-| liquidez | CAUCION/FCI MM |  | $ 30.541 | $ 0 |
+| cedears | EEM | 1 acciones | $ 19.480 | $ 16 |
+| tasa_fija | T31Y7 | 16806 VN | $ 22.481 | $ 18 |
+| acciones_arg | GGAL | 3 acciones | $ 15.405 | $ 12 |
+| acciones_arg | PAMP | 4 acciones | $ 18.790 | $ 15 |
+| liquidez | CAUCION/FCI MM |  | $ 30.721 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aportes en MEP: $ 391.506.
+Paper trading: valor $ 386.483 sobre $ 400.000 aportados (-3.38%); mismos aportes en MEP: $ 391.436.
 
 ## Alertas
 
 - [ALTA] NVDA · investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı
-- [ALTA] NVDA · investigación oficial: French competition authority says Nvidia probe making good progress - marketscreener.com
 - [ALTA] WMT · investigación oficial: India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters
 - [ALTA] WMT · investigación oficial: Walmart-Owned Myntra Faces Potential US$535 Million Penalty Over Indian E-Commerce Probe - Global Cosmetics News
 - [ALTA] BABA · investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı
-- [ALTA] BABA · investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance
 - [ALTA] BABA · investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks
+- [ALTA] BABA · investigación oficial: Alibaba (BABA) Executive Ties Under Scrutiny in Nvidia Chip Diversion Probe - GuruFocus
 - [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
+- [ALTA] BABA · investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance
+- [ALTA] MSFT · investigación oficial: Microsoft Azure outage: CTI seeks DGCA probe; outage triggers 269 IndiGo cancellations - The Hindu
+- [ALTA] WMT · investigación oficial: EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe - Reuters
 - [ALTA] NVDA · investigación oficial: Nvidia saga continues as DOJ reportedly opens probe into Alice Huang - Mashable
 - [ALTA] META · investigación oficial: Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services - Yahoo Finance
 - [ALTA] META · investigación oficial: CPI | Meta Faces UK Antitrust Probe Over WhatsApp AI Restrictions - PYMNTS.com
@@ -127,16 +129,14 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 - [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
 - [MEDIA] AAPL · rebaja de analistas: Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) (NASDAQ:AAPL) - Seeking Alpha
 - [MEDIA] AAPL · rebaja de analistas: Apple iPhone 20 Pro (Max): Rumor points to controversial downgrade - Notebookcheck
-- [MEDIA] TSLA · demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto
+- [MEDIA] AMZN · demandas: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says - Reuters
+- [MEDIA] AMZN · demandas: Amazon hit with class action lawsuit over alleged unpaid wages in Colorado - Top Class Actions
 - [MEDIA] TSLA · demandas: Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware - Drive Tesla Canada
+- [MEDIA] TSLA · demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto
 - [MEDIA] TSLA · demandas: Class-action lawsuit application filed in Canada against Tesla over Full Self-Driving — Electrek - UA.NEWS
 - [MEDIA] CVX · aranceles / sanciones: Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron
 - [MEDIA] BABA · rebaja de analistas: Alibaba: Increasing Uncertainty, But Still A 'Buy' (Rating Downgrade) (BABA) - Seeking Alpha
 - [MEDIA] MX · El peso mexicano se debilita: -0.6% en 5 ruedas, +7.1% en un mes (afecta: EWW, MELI, WMT)
-- [MEDIA] AR · El dólar oficial subió 5.5% en el último mes (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
-- [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- [MEDIA] JNJ · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- [MEDIA] AAPL · demandas: Deadline approaching to claim money from Apple's $250 million Siri lawsuit settlement - cbs19.tv
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -150,8 +150,6 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 - **corrección en tendencia** · XOM corrige (RSI 36) pero sigue sobre su media de 200 ruedas y sube +47% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · CVX corrige (RSI 18) pero sigue sobre su media de 200 ruedas y sube +52% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · BRKB corrige (RSI 36) pero sigue sobre su media de 200 ruedas y sube +27% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · V entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · TRAN entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -178,7 +176,7 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- BABA: está -28% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı; alerta alta (noticia): investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance
+- BABA: está -28% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı; alerta alta (noticia): investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks
 - BBAR: está -52% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -11% en el último mes
 - BHP: está -21% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -9% en el último mes
 - BMA: está -37% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): El dólar oficial subió 5.5% en el último mes
@@ -193,7 +191,8 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 - GOOGL: está -21% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Should Alphabet (GOOGL) Investors Worry About A Federal Probe Into School AI? - Simply Wall St; debajo de su media de 200 ruedas (tendencia bajista)
 - MELI: está -21% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): El peso mexicano se debilita: -0.6% en 5 ruedas, +7.1% en un mes
 - META: alerta alta (noticia): investigación oficial: Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services - Yahoo Finance; alerta alta (noticia): investigación oficial: CPI | Meta Faces UK Antitrust Probe Over WhatsApp AI Restrictions - PYMNTS.com; alerta media (evento): Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
-- NVDA: está -43% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı; alerta alta (noticia): investigación oficial: French competition authority says Nvidia probe making good progress - marketscreener.com
+- MSFT: alerta alta (noticia): investigación oficial: Microsoft Azure outage: CTI seeks DGCA probe; outage triggers 269 IndiGo cancellations - The Hindu; está -19% debajo de su máximo de 6 meses; bajó -12% en el último mes
+- NVDA: está -43% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı; alerta alta (noticia): investigación oficial: Nvidia saga continues as DOJ reportedly opens probe into Alice Huang - Mashable
 - PBR: está -37% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -8% en el último mes
 - SUPV: está -48% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -8% en el último mes
 - TGNO4: está -35% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): El dólar oficial subió 5.5% en el último mes
@@ -201,7 +200,7 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 - TRAN: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): El dólar oficial subió 5.5% en el último mes
 - VALE: está -32% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -12% en el último mes
 - VALO: está -21% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): El dólar oficial subió 5.5% en el último mes
-- WMT: alerta alta (noticia): investigación oficial: India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters; alerta alta (noticia): investigación oficial: Walmart-Owned Myntra Faces Potential US$535 Million Penalty Over Indian E-Commerce Probe - Global Cosmetics News; alerta media (pais): El peso mexicano se debilita: -0.6% en 5 ruedas, +7.1% en un mes
+- WMT: alerta alta (noticia): investigación oficial: India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters; alerta alta (noticia): investigación oficial: Walmart-Owned Myntra Faces Potential US$535 Million Penalty Over Indian E-Commerce Probe - Global Cosmetics News; alerta alta (noticia): investigación oficial: EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe - Reuters
 - YPFD: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 
 ## Empresas en las propuestas
@@ -209,18 +208,18 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 | Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
 |---|---|---|---|---|---|
 | AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 20.6 | – |
-| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 14.4 | – |
+| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 14.2 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
-- AMZN: Buy Amazon Stock Now, Or Wait For The Cash? (Yahoo Finance, 2026-12-15)
-- AMZN: $10,000 in Amazon Stock vs. $10,000 in Eli Lilly: Which Could Be Worth More by 2030? (Yahoo Finance, 2026-12-15)
-- AMZN: Nvidia Gives Amazon Nearly a Year to Pay for AI Chips (Yahoo Finance, 2026-12-15)
+- AMZN: Robots & Pencils Appoints AWS Veteran Jared Kramer as SVP of Frontier Delivery (Yahoo Finance, 2026-12-15)
+- AMZN: Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang” (Yahoo Finance, 2026-12-15)
+- AMZN: Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving. (Yahoo Finance, 2026-12-15)
+- CVX: Chevron Advances Iraq Oilfield Talks: What's Next for the Stock? (Yahoo Finance, 2026-12-15)
 - CVX: Where Does Chevron (CVX) Value Sit After Its 2027 Spending Shift? (Yahoo Finance, 2026-12-15)
 - CVX: Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron (Yahoo Finance, 2026-12-15)
-- CVX: Chevron or Dorian LPG: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine (Yahoo Finance, 2026-12-15)
 - PAMP: Pampa se anticipa a las privatizaciones y acuerda comprarle a AES acciones en tres centrales eléctricas - Bloomberg Línea (Bloomberg Línea, 2026-12-15)
 - PAMP: La empresa estadounidense AES reduce su presencia en Argentina y vende acciones de termoeléctricas a Pampa Energía - Perfil (Perfil, 2026-12-14)
-- PAMP: Pampa Energía aumentó su participación en dos termoeléctricas que serán privatizadas a comienzos de 2027 - Infobae (Infobae, 2026-12-14)
+- PAMP: Pampa Energía se anticipa a las privatizaciones y acuerda comprarle a AES acciones en tres centrales termoeléctricas - HOY ROJAS (HOY ROJAS, 2026-12-15)
 
 ## Backtest de la regla de renta variable
 
@@ -269,6 +268,6 @@ Paper trading: valor $ 387.700 sobre $ 400.000 aportados (-3.07%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 29 con noticias); 2 errores
-- alertas: ok (13 altas, 37 medias, 9 bajas)
+- sec_y_noticias: ok (30 balances, 30 con noticias)
+- alertas: ok (15 altas, 37 medias, 9 bajas)
 - bcra_badlar_serie: ok

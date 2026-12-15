@@ -359,7 +359,11 @@
   "050776dab5a0": "2026-12-15T12:09-03:00",
   "220c2866568c": "2026-12-15T12:09-03:00",
   "c20840d336d7": "2026-12-15T12:09-03:00",
-  "20c20552a6c7": "2026-12-15T12:09-03:00"
+  "20c20552a6c7": "2026-12-15T12:09-03:00",
+  "e929a8c44aed": "2026-12-15T13:57-03:00",
+  "27791ad672b5": "2026-12-15T13:57-03:00",
+  "87c68ad275df": "2026-12-15T13:57-03:00",
+  "95685769ed0e": "2026-12-15T13:57-03:00"
  },
  "actuales": [
   {
@@ -371,20 +375,6 @@
    "fuente": "Anadolu Ajansı",
    "fecha": "2026-12-15",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-15T12:09-03:00"
-  },
-  {
-   "id": "e76c965928c6",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: French competition authority says Nvidia probe making good progress - marketscreener.com",
-   "fuente": "marketscreener.com",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdm4wMXlOWXg5SGRpbmlTTGdvSzBCWWdEUlJLTjBKNDdKeGtla1pZUG9XVTVkYm40alhlVzF1QWx1bG9NUXVUdmlGTmQ0bi1MN0c5dVMwQUtRR2dHOXdCZ08tNGpWWGJWc1BqLXdkTFhCQkxLNkczZ1p6UHJsaW1CUDZSLUJJR2Vsa0stc0ZYdFU2WmZ4MnJaQzVKSTlEVS1fMkJxbzM1R1Joa25CeW9TM3loVlNrNUFRQmlibw?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -433,20 +423,6 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "c20840d336d7",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance",
-   "fuente": "BigGo Finance",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CeUszSDkzQjhQd3RidWZBazRrM3MzYW1SU3pjcWNNUTZLR09xUHVRSXBXbmVyeGtnUEZGSXZJM1d5ekJEQmxCT2RTZmFLbEpVRlZmWkI1eng1RDlZSnJvSXI2Qm1OcXVRYlFkSjJlN2pVSjQtN0E?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-15T12:09-03:00"
-  },
-  {
    "id": "6fffa42bfe37",
    "tipo": "noticia",
    "nivel": "alta",
@@ -461,6 +437,20 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
+   "id": "95685769ed0e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba (BABA) Executive Ties Under Scrutiny in Nvidia Chip Diversion Probe - GuruFocus",
+   "fuente": "GuruFocus",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmlfRU5kSEc5Y2JvdlpoTjN6NHFSX0ZCXzg0WGdObF9JVkl5Z28zVVZaSDJmTkdIOVhGWHVybDdpYlR6SE1OUE9IMVlwdndScktuOFN5NjF0aGNHa0ZKUUxlRHJULUdCdE1oNXRMVHFkVl9CVFB1UVpmX01YY1kzX09SR081VzA0QUFZZUtzYlNRNVU5TS16ZlFsdHc2MlJhNXdtc3RvNElscWNlOWdueDBR?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T13:57-03:00"
+  },
+  {
    "id": "20c20552a6c7",
    "tipo": "noticia",
    "nivel": "alta",
@@ -473,6 +463,48 @@
     "BABA"
    ],
    "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "c20840d336d7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance",
+   "fuente": "BigGo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CeUszSDkzQjhQd3RidWZBazRrM3MzYW1SU3pjcWNNUTZLR09xUHVRSXBXbmVyeGtnUEZGSXZJM1d5ekJEQmxCT2RTZmFLbEpVRlZmWkI1eng1RDlZSnJvSXI2Qm1OcXVRYlFkSjJlN2pVSjQtN0E?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "e929a8c44aed",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "MSFT",
+   "texto": "investigación oficial: Microsoft Azure outage: CTI seeks DGCA probe; outage triggers 269 IndiGo cancellations - The Hindu",
+   "fuente": "The Hindu",
+   "fecha": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOTFzN1ZPSDlBZjU2NUhpcS1Kc1E0TWRjaXdsd0lTeHBlb0tVUTY5TE5vNUxpeXhUcVRTUUVYOTNaOVFvVDBlLXlRemY1UUpaVTZZSkdDeEVzUEM2T3ZqVUZYUkpOeEg1RURsSWQwSENxaEJkemdJMGRnQlp4Rzh4bEw4QkdGemtEMFpqUEhlMjU4Q1l3ZFdhdUFtdVJ0WGxqNWlfUEFHOEY3UDJnMnJtaWx2ajh4cEwxV3VPcFZDZ2xNeXJfWVpoRFZrTW54eTRtSWVsLTVKSVk2SjDSAeIBQVVfeXFMTTBrOUxoODFDdS1ETTNjQ1lCTE9GRjd5VDZwMnhRbEpSMVM2ckxRcGJZZzRwWkVVVmlHOVNwOXBwcnlLdkdJNE90VllvSE5kaGFmN0NoTC1xU0pLV0VUWWxPSFc1MTJiNFN6Q1FTclcyZmc4Zmx5SkFVUWNQcHFZYXRWdWRJaDNfOGo4dEhweU5Mc1NLWk12ZENrZ0dYdHpYWjhEY3FsaE9vb29mV1lFR3JKWEJDRElBWXhxd041bWhBTFRveTdCdHVrTDV1Z2dTSHFqTmZ3M3JneDlwblNyNWVHdw?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-15T13:57-03:00"
+  },
+  {
+   "id": "88be42406371",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "investigación oficial: EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe - Reuters",
+   "fuente": "Reuters",
+   "fecha": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVfbHlzanRMUDY3ajBvYkEycmdGRmJzMURFcmdXOUJMcExHSS1SR0F4Sk1rOXpJdUJrYW9OYS1UNjIxaXBWYXF0ZG16ZjBSbm85dk1Hck5WTUFXME1ESkVfRUNiTmRwbVBaTjUyRVBXcTV5UTUwT0pkNlRzbjh4UjdzMHF2dnZrYlhZbWw4eFRIYkNrU3hPZTVKYWNHZUN4eFJ0SVZ0Y0NTSVBJaUU4U3Y3OA?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "b498cb2c35c4",
@@ -573,18 +605,32 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "f495ff317337",
+   "id": "27791ad672b5",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto",
-   "fuente": "Le Guide de l'auto",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says - Reuters",
+   "fuente": "Reuters",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2F0blFmSWdtcVNld0laTnVQTzhSdWJPQlp5RVlSQXhTR1VrOHZJZjhHWFlIOXl3RWhYR1lnMU5TZzBKVDUyZ2YybE93OGRocVpqbDNsZXhULVhmc1Vnd0tYcEdGaGhfSzM0Zi10V1lmSlJoSUl6UklYQXBuVW1VWmR0T3NNVkZJcklSYjcyZWt2M3FITTdDWmZYeGY0SmN1UGxmTHI4QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2xybFhsWmo2SEx0bHNBRUlMX3NkOVRNcHh1OHc2V1JOVG9kdjJEM0c0UmFnVEZSZUFyc1lDMUZlRzNhWllrbE50WkMtZ3p2ZnZBSzI1UmhqWDdMd056d2lVUm1VUFR4X1JpQW9HME5sZVVxb0V0SEdRcFpfU0ZoTVlSblVJSmQ3eXFZYjZkYlhCbDlsRjhxcmhSYVFnNU9KMlo2ZFNSSDBpOWxnU3MzdVBfYWk0T1JYZGY1UWI4QQ?oc=5",
    "afecta": [
-    "TSLA"
+    "AMZN"
    ],
-   "vista_desde": "2026-12-15T12:09-03:00"
+   "vista_desde": "2026-12-15T13:57-03:00"
+  },
+  {
+   "id": "87c68ad275df",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon hit with class action lawsuit over alleged unpaid wages in Colorado - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNmFSdGlsSV9pRVBjcGRCTGVkREJyWXlJVzBxYjVXZ0xLLUxXWUxXSkZFdlhoZl9NZG96dnN6UHZLVmRqbkdKeUpEU2Jma2RDOGxUbW9ZdDkwLUNoR2ZwVjZGcWR5bDYyRi1PeUdqU2h1QWhmanRSN2U1UUNMZG1uMWNXWk9OLTcyUkY0MXV2OWRzYXd3OURzNHAxU2pCMlREUUVzQ2w0UjhGZWxJdzdmOVp3YzNIR2hpY3BOWEt1S0pJcmVYSW9CU19HYTM0NHFVSmc?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-15T13:57-03:00"
   },
   {
    "id": "c2cc7e77e1c0",
@@ -599,6 +645,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
+   "id": "f495ff317337",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto",
+   "fuente": "Le Guide de l'auto",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2F0blFmSWdtcVNld0laTnVQTzhSdWJPQlp5RVlSQXhTR1VrOHZJZjhHWFlIOXl3RWhYR1lnMU5TZzBKVDUyZ2YybE93OGRocVpqbDNsZXhULVhmc1Vnd0tYcEdGaGhfSzM0Zi10V1lmSlJoSUl6UklYQXBuVW1VWmR0T3NNVkZJcklSYjcyZWt2M3FITTdDWmZYeGY0SmN1UGxmTHI4QQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "226b3e70352c",
@@ -863,34 +923,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU9WV3dfd2tJVTBRSC1Wc0p0T3hnZGU0VmJ2X0haYkdmREtfUDBvdlctRnhDc2hWUjdDZkJiWTBaUVprZHJNUWtWSkdnV3FENjY5Zl9ieW1NX0xFMUZPZjlYdGxLY21QQlhueGYtMzUxZ25heEk4S01sRkFkR3UzcTB2RDVYWldTU0d6YWN5VTh3YmlJRG1JQ1NNV1pwLWZNZ25tekNB?oc=5",
    "afecta": [
     "BABA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "2f334224cae8",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Alibaba Group Holding (BABA) Could Be 64% Undervalued On Class Action Lawsuit Concerns - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-13",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtjTnJUZzlBcW9UeDhzME9iRVZSdldVLTBaWEZLSlFQTHhxalAzdTl2M2cxNFY3RW5zdU43M0k0WVA3cXZPaW5tVHo3eFBQRTJteFFrNnZRcmVYckJhdTZOV1kzQXEwSnNYT3hVVDN2dEM0QTZoa1VDaEtqWFNsZndPbU1VeU8zMWdYNmF0Z2VJYm0tWFlQQW5OYUFBZw?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "fcd7b82d51f1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds - Newsweek",
-   "fuente": "Newsweek",
-   "fecha": "2026-12-12",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-   "afecta": [
-    "WMT"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
   },
@@ -1217,7 +1249,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-15T12:09-03:00",
+ "actualizado": "2026-12-15T13:57-03:00",
  "precios_dia": {
   "hora": "2026-12-15T07:47-03:00",
   "precios": {
