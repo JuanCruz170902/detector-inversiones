@@ -347,22 +347,62 @@
   "2f334224cae8": "2026-12-15T07:47-03:00",
   "d065c2dc9ead": "2026-12-15T07:47-03:00",
   "855d9e9f518f": "2026-12-15T07:47-03:00",
-  "4af10aff022a": "2026-12-15T07:47-03:00"
+  "4af10aff022a": "2026-12-15T07:47-03:00",
+  "f5ba633f7c1b": "2026-12-15T12:09-03:00",
+  "cf48b08c6fa1": "2026-12-15T12:09-03:00",
+  "e3b89f35d443": "2026-12-15T12:09-03:00",
+  "e76c965928c6": "2026-12-15T12:09-03:00",
+  "f495ff317337": "2026-12-15T12:09-03:00",
+  "226b3e70352c": "2026-12-15T12:09-03:00",
+  "f498f1afcf0c": "2026-12-15T12:09-03:00",
+  "912c49e17905": "2026-12-15T12:09-03:00",
+  "050776dab5a0": "2026-12-15T12:09-03:00",
+  "220c2866568c": "2026-12-15T12:09-03:00",
+  "c20840d336d7": "2026-12-15T12:09-03:00",
+  "20c20552a6c7": "2026-12-15T12:09-03:00"
  },
  "actuales": [
   {
-   "id": "f79de42a0ad4",
+   "id": "e3b89f35d443",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia Pauses Shipment Of Millions Of AI Chips To China Amid Probe: Report - NDTV",
-   "fuente": "NDTV",
+   "texto": "investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
+   "fuente": "Anadolu Ajansı",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjFxak5adWFtUFdPQXAzTHh5TkZsR3NxdW5fVWE2dld0N3NNVC0xMzFBR3lSZndscUp1Y3NWQWlVbWZTbVhaclVrZmZ1Ql84d09ZcGJOYlpSTXZkbndnUVpmTEhSazdvMk1uUUNiYXFEQ1pkN3ZjTVNjXzA4RHlVNHVWeDVYbGNfcTl3U3VqX05RbW1rZzJ1MUlyMVVuUzZjSVNUekhMQzBtcF8zUU51SW1PNVXSAbwBQVVfeXFMTzhwV3RTQmtGMXQxRmZMOGtsdjRGNGc5dU84bnRBTnBBb0RNaVBFbExNSExsVC1kd09ZZ0hyMzZaNF9qSm5vNk02eGVBM3dyT0UxZWpTZVgybm54TFE4VE5fc2pLSDJ6YXZjS194LS1hdW5JVndubzlSRGF2Z0RaY1pBOG5Ddk52SVFRUWR6d1g5N09zUmRzcVJWcGo4bmIwa3IxSHg5STNGTU55RWdjbFp6WkR6UUtvMFNFeU0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-15T07:47-03:00"
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "e76c965928c6",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: French competition authority says Nvidia probe making good progress - marketscreener.com",
+   "fuente": "marketscreener.com",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdm4wMXlOWXg5SGRpbmlTTGdvSzBCWWdEUlJLTjBKNDdKeGtla1pZUG9XVTVkYm40alhlVzF1QWx1bG9NUXVUdmlGTmQ0bi1MN0c5dVMwQUtRR2dHOXdCZ08tNGpWWGJWc1BqLXdkTFhCQkxLNkczZ1p6UHJsaW1CUDZSLUJJR2Vsa0stc0ZYdFU2WmZ4MnJaQzVKSTlEVS1fMkJxbzM1R1Joa25CeW9TM3loVlNrNUFRQmlibw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "f498f1afcf0c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "investigación oficial: India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters",
+   "fuente": "Reuters",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGp5MTJyZjIta3dKWFB4cHpnNWRFazB5M0xSZU4teEJFYUxQa2VOaDJDdEc4NW5vSndoejAxcGtKODZVbTBnMXQzVDNMb0lhRk5xQ1ZKTGpMcU5GV3FYbjQwOUhsOGlXRnZZMnVObWxPMmRydFdSM2lNSXZpd0VucC0zRWZJaWFHeU0taDFfMUVCWktrSGtiTg?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "a60ba2869e11",
@@ -379,18 +419,32 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
-   "id": "6976e3dc0406",
+   "id": "220c2866568c",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - finance.biggo.com",
-   "fuente": "finance.biggo.com",
+   "texto": "investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
+   "fuente": "Anadolu Ajansı",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "c20840d336d7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance",
+   "fuente": "BigGo Finance",
    "fecha": "2026-12-15",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CeUszSDkzQjhQd3RidWZBazRrM3MzYW1SU3pjcWNNUTZLR09xUHVRSXBXbmVyeGtnUEZGSXZJM1d5ekJEQmxCT2RTZmFLbEpVRlZmWkI1eng1RDlZSnJvSXI2Qm1OcXVRYlFkSjJlN2pVSjQtN0E?oc=5",
    "afecta": [
     "BABA"
    ],
-   "vista_desde": "2026-12-15T07:47-03:00"
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "6fffa42bfe37",
@@ -407,18 +461,18 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
-   "id": "88be42406371",
+   "id": "20c20552a6c7",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "WMT",
-   "texto": "investigación oficial: EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe - Reuters",
-   "fuente": "Reuters",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVfbHlzanRMUDY3ajBvYkEycmdGRmJzMURFcmdXOUJMcExHSS1SR0F4Sk1rOXpJdUJrYW9OYS1UNjIxaXBWYXF0ZG16ZjBSbm85dk1Hck5WTUFXME1ESkVfRUNiTmRwbVBaTjUyRVBXcTV5UTUwT0pkNlRzbjh4UjdzMHF2dnZrYlhZbWw4eFRIYkNrU3hPZTVKYWNHZUN4eFJ0SVZ0Y0NTSVBJaUU4U3Y3OA?oc=5",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ2ozT0xjQk5PU3g1ZTgzZHVSU2E2dHJtNXF2Sm5TMUVWWTRhUXB3WEJyM3I4emtGWGdXQ3R1VWpua3o2SW5qenZpNEhIVHdGSFJ0QWJMbklaT19kbVRGS0c5WElIUGRSTmY2RW5GR1lMbkhjdl9kN2RQMzM3d3gyYmwtbUVNTWhCOWYxMW5hRG52R1J5NzA0b2Fkdl9hS2lPMVNxdktXRjNwSDh0WmJqQi10dDh6LUNWZWh6WnlsOG5EcW9WZFlBczJQaElWOHQyMTNIaE83dlRXV3pUeEU4bGU0NC1PdWNOTm1Ra0dvN2o3aV9fRk1Ub2hIbWdNXzZ3dDc3Ry03cDlHTnc?oc=5",
    "afecta": [
-    "WMT"
+    "BABA"
    ],
-   "vista_desde": "2026-12-15T07:47-03:00"
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "b498cb2c35c4",
@@ -491,18 +545,46 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "7eb240cb75c5",
+   "id": "f5ba633f7c1b",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: Apple Iphone Lawsuit Claim Deadline: $250 million settlement, Dec. 21 claim cutoff - شبكة تواصل الإخبارية",
-   "fuente": "شبكة تواصل الإخبارية",
+   "texto": "rebaja de analistas: Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) (NASDAQ:AAPL) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Pb21MeENyWjdEZjQyOUw0SkR5VnZHTHgwdnBiZFdFa0FxOHRjd0ZzRWRXZC1SSkpXOUlHTlJVSlhleVRQa3pvUy1JMWdfanJYdldR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEF0TklnaWhyYjlSVUFMamMxXzN0RHo2V0NTOTVXRnRSM3ZOUUhFdFdWdXN6ZWZQR3hCYUNONzV2SGk2SzUtNWVTa0RzUE01b0plbVhoTmtFT3Y3WXVDdkRhUXdTeUNTTmhFTXFfWkJ6TlptOG53YURrRFJnR2JmSHJobHFCWG0yOHJ1UnFZNWh6TGxvRVNoZDNZcl81NEpyRlllZGRnUDc3UQ?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-15T07:47-03:00"
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "cf48b08c6fa1",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "rebaja de analistas: Apple iPhone 20 Pro (Max): Rumor points to controversial downgrade - Notebookcheck",
+   "fuente": "Notebookcheck",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGJhdzlueHJLRUdyV2h5Z0Q2MjVmalI5WHllTFJ2YUNUNTkyUFctaVUyMnNrZG5IU3RvRkNLS0xfb1ZjQmE2MHJqSzZvTzJMQ1RrdWFqb2Q0WVBKUVdrT1RZSHVQUWRLMGNZRFlCa0ZzSnVnWE1feDUtY1BlZmdkdW1ubzZSMVVKeGNHVV9qd2M0Q3NNSnVha3ZrZVVBVUJ1MnVOaGRscW5kckVS?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "f495ff317337",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto",
+   "fuente": "Le Guide de l'auto",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2F0blFmSWdtcVNld0laTnVQTzhSdWJPQlp5RVlSQXhTR1VrOHZJZjhHWFlIOXl3RWhYR1lnMU5TZzBKVDUyZ2YybE93OGRocVpqbDNsZXhULVhmc1Vnd0tYcEdGaGhfSzM0Zi10V1lmSlJoSUl6UklYQXBuVW1VWmR0T3NNVkZJcklSYjcyZWt2M3FITTdDWmZYeGY0SmN1UGxmTHI4QQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "c2cc7e77e1c0",
@@ -519,11 +601,53 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
+   "id": "226b3e70352c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Class-action lawsuit application filed in Canada against Tesla over Full Self-Driving — Electrek - UA.NEWS",
+   "fuente": "UA.NEWS",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzljczhrQmlJRWVrTjFNZ19YLWtRd21VbWV0eEZCV29yS0JJcHRiMWJNeERFdTJVWkRYWlNOUmFLRnkwcnhpNkRSZllfenRiS3BJUkxxdWVaY0ZXbnpNaDJYQmhMd0loeDF6eXEzRVVINW5XSlVxZHVGS25NTTJuV0tZUDNUTmpNSkpRbmxJNVl6VjN5ZUJ0bnlTX2RFNjhyLTI0cFJZanZSTFdfRGFuajcyX3hyUDg3NUhVWA?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "912c49e17905",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "CVX",
+   "texto": "aranceles / sanciones: Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://www.tikr.com/blog/trump-wants-to-send-us-oil-to-china-beijings-20-crude-tariff-is-the-catch-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261215-c5xpj62j&.tsrc=rss",
+   "afecta": [
+    "CVX"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "050776dab5a0",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "rebaja de analistas: Alibaba: Increasing Uncertainty, But Still A 'Buy' (Rating Downgrade) (BABA) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS16SmJGcy1HQW5WSDl1TmpndnE0U00zSVZYSHpoV1dYaUVOemQ0S0E5YlAxTnFSamE0UFJwN2NELXdHTXdoU1RpQmFaZVZWVFAxVUN1dlVaNXJfTVJBM2N3TGppa0FnSzJEVkd5eXVUaEswdms3ck9yeWt0X29maGNDUTNBSjdRMXhKTlhLT1Z2dmlNaVZneXZONWdKZHdrUWFIYnJrRQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
    "id": "fbab59bfe1fe",
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "MX",
-   "texto": "El peso mexicano se debilita: +0.6% en 5 ruedas, +7.4% en un mes",
+   "texto": "El peso mexicano se debilita: -0.6% en 5 ruedas, +7.1% en un mes",
    "fuente": "BCE (Frankfurter)",
    "fecha": "2026-12-15",
    "link": null,
@@ -539,7 +663,7 @@
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
-   "texto": "El dólar oficial subió 5.2% en el último mes",
+   "texto": "El dólar oficial subió 5.5% en el último mes",
    "fuente": "BCRA",
    "fecha": "2026-12-15",
    "link": null,
@@ -573,41 +697,6 @@
     "YPFD"
    ],
    "vista_desde": "2026-12-07T12:31-03:00"
-  },
-  {
-   "id": "855d9e9f518f",
-   "tipo": "sector",
-   "nivel": "media",
-   "sujeto": "materiales",
-   "texto": "El sector materiales cae hoy -4.3% mediana (4 papeles; el peor VALE -5.0%)",
-   "fuente": "BYMA (data912)",
-   "fecha": "2026-12-15",
-   "link": null,
-   "afecta": [
-    "BHP",
-    "FCX",
-    "VALE",
-    "XLB"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "4af10aff022a",
-   "tipo": "sector",
-   "nivel": "media",
-   "sujeto": "mineria",
-   "texto": "El sector minería cae hoy -4.3% mediana (4 papeles; el peor VALE -5.0%)",
-   "fuente": "BYMA (data912)",
-   "fecha": "2026-12-15",
-   "link": null,
-   "afecta": [
-    "ABX",
-    "BHP",
-    "FCX",
-    "NEM",
-    "VALE"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "5fa456693e61",
@@ -646,20 +735,6 @@
    "fuente": "cbs19.tv",
    "fecha": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWJmY191TlNzRU1hZVJaR2ZKVVZrVHlpbWNiYmJwbVdfcHBxUEhpeEJvT2FvS1RlSE1POWt0Q1JfRHZzRkVndkU1NFc0VzhhTTZuSHVsdUlzY0xOSjNLZnVteU9EclJQU2dPbTgwbXFvZGhJV2Y2RW1lNWdIOFFUR0NIcWxvS0RRTVZZRWNYZ19iRFg1VndydW5Ka2xPbU9SRlRBV1RPcjJkWERzb0E?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "204c4b08c64b",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Can I still get money from Apple class action? How, when to claim - USA Today",
-   "fuente": "USA Today",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWRiNTBDcktJRnhCVDZlSVlaVV9uTGYybzVIX3FYR0UtTWNlRFhrVlBJZDZIOUhlclhUUkhQbUlHM3JIeTdpVTU1RktHSEg3VlZxWEpmNzlWeFRJcEpkYXBjMVZyaUdxS0tQZHJQYzd2Vm1SWlpyd1dFU1ZnWU0yaDd6UllkaFhzZm5Dal9IRHBtdU9kSkFaaUtrZ3JOS0ZmbkZjSzk1aGNLeGtvaE9nTDNTRjBsWTFBbW1LOEp5UHlMTzFwcGF6cw?oc=5",
    "afecta": [
     "AAPL"
    ],
@@ -758,20 +833,6 @@
    "fuente": "PR Newswire",
    "fecha": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNVGdLb0Y0Qzd3YUprZUJPU18wMWZrd0xoWUNrNERTLVVNQ1RkUVFLeWtib3ZLOGdybklscUplbmF5bjhyTTZWYnFFeUEtV0cwZTZyTG5XNUotYW9xUmVVZHhQa05qcVU0Wlg3cktRbFdZaTVWc2dMYm1jRDYxeU9jWHpsRlBDYW5lVElGd3lkNWJCaW16UVdzX1hROHZ3cS1WNDYxR3BhQUdqT3dwZEQ5SlpXSHBCbk53UjhuaThVcjQtWW0wckxoc2tFWEhhRFhDOG1tTEdRN0p4ZzlLX0NGVHZYazhlaFhCb2tqeEhxSjk1bFNIWkNFVjJTOFdvS1lHanZISlRpTTJzTjQ1cEd4NnVsaGx1dTBZNHhBWHhYdkJTbmRxZUFxd0RoTTRwOEFJY0liSlFBWQ?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "d065c2dc9ead",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: A securities lawsuit alleges Alibaba understated Megaspeed risks; CEO Eddie Wu is named as a defendant. - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0RZNk1kVnEyREJTN1hkRTZOQ1h5WW8tOGIzbUJ5eHQ2U3dlOUdxY2lzUThkM1M1ajh6bkxOSHVPOC14a3BrcGRINVJxak8xVWVIZlREX01JUGZfX25xaFN6S0RpTlNIejFyMkpuUGFsNExTTWIyN1cwclNjM3k2cHVwcXVOOTQ?oc=5",
    "afecta": [
     "BABA"
    ],
@@ -1030,20 +1091,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "41ecf82fb40f",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "NVDA",
-   "texto": "caída fuerte de precio: ‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzB0WFc2aFVnQXQ0QzBucmtiUHVFMzBGY1ZfbG04TGR1OGs4WTBCTUtKaVdhTmJCeEtoVUg4aDJUTFpyVnVva3pUckdubkZKVDA1RHZrUTkyV1JMUUpNUk16eWRwSzRjMEhOQWdEQ184SkFRLXlVeVNSY0xEcThoVGItVmJxaVJuVGQxWTg0a29xS1gzREZn?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -1170,7 +1217,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-15T07:47-03:00",
+ "actualizado": "2026-12-15T12:09-03:00",
  "precios_dia": {
   "hora": "2026-12-15T07:47-03:00",
   "precios": {
