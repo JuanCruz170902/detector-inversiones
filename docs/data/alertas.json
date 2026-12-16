@@ -374,9 +374,27 @@
   "1d354d8bdcbe": "2026-12-16T03:32-03:00",
   "1eaa459d360d": "2026-12-16T03:32-03:00",
   "66695bef4b8b": "2026-12-16T03:32-03:00",
-  "d6f46eb4acc8": "2026-12-16T03:32-03:00"
+  "d6f46eb4acc8": "2026-12-16T03:32-03:00",
+  "6fd9e19ea34e": "2026-12-16T06:23-03:00",
+  "765462c8bf4a": "2026-12-16T06:23-03:00",
+  "bc210f86a4cf": "2026-12-16T06:23-03:00",
+  "2cc5210180b0": "2026-12-16T06:23-03:00"
  },
  "actuales": [
+  {
+   "id": "2cc5210180b0",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN",
+   "fuente": "Mena FN",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmtOVXZiZzZHRVJITG5PaFVmQjBOTnk1aXE4YlhHUVVsVXo0RGZjSjBvdnktc3FNLWdTelBhQ3llUlV4TlFweEhQSGg2NHlfZUlyNGVvZFVibmVOOVF0VFh0Ykk5VHhjMUhCQ2V2SWNMUG1zS3loR2JsWGdoRXd4RTREN3ZQQlN1SW9OUmRSb0VhZ25xaVpV?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-16T06:23-03:00"
+  },
   {
    "id": "1bd769f19dc9",
    "tipo": "noticia",
@@ -420,6 +438,90 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
+   "id": "220c2866568c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
+   "fuente": "Anadolu Ajansı",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "c20840d336d7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance",
+   "fuente": "BigGo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CeUszSDkzQjhQd3RidWZBazRrM3MzYW1SU3pjcWNNUTZLR09xUHVRSXBXbmVyeGtnUEZGSXZJM1d5ekJEQmxCT2RTZmFLbEpVRlZmWkI1eng1RDlZSnJvSXI2Qm1OcXVRYlFkSjJlN2pVSjQtN0E?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "6fffa42bfe37",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks",
+   "fuente": "TipRanks",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3FYMDVoLXZXZHVMVFB5MnJIeUFURGxJRllrdU53eVpTYlFsMGdSaUxQdmlyX0h6eDZVSU9Ma1Q1UlBaOVMtQjByeWtrRGdzWUozRGI2UDdKbF9OQkdOX1NyQkNGLTJjMVlkWXAtTE9BZk9WSXRjWkU4c1owMlRnZmhzZw?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
+   "id": "20c20552a6c7",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ2ozT0xjQk5PU3g1ZTgzZHVSU2E2dHJtNXF2Sm5TMUVWWTRhUXB3WEJyM3I4emtGWGdXQ3R1VWpua3o2SW5qenZpNEhIVHdGSFJ0QWJMbklaT19kbVRGS0c5WElIUGRSTmY2RW5GR1lMbkhjdl9kN2RQMzM3d3gyYmwtbUVNTWhCOWYxMW5hRG52R1J5NzA0b2Fkdl9hS2lPMVNxdktXRjNwSDh0WmJqQi10dDh6LUNWZWh6WnlsOG5EcW9WZFlBczJQaElWOHQyMTNIaE83dlRXV3pUeEU4bGU0NC1PdWNOTm1Ra0dvN2o3aV9fRk1Ub2hIbWdNXzZ3dDc3Ry03cDlHTnc?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "88be42406371",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "investigación oficial: EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe - Reuters",
+   "fuente": "Reuters",
+   "fecha": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVfbHlzanRMUDY3ajBvYkEycmdGRmJzMURFcmdXOUJMcExHSS1SR0F4Sk1rOXpJdUJrYW9OYS1UNjIxaXBWYXF0ZG16ZjBSbm85dk1Hck5WTUFXME1ESkVfRUNiTmRwbVBaTjUyRVBXcTV5UTUwT0pkNlRzbjh4UjdzMHF2dnZrYlhZbWw4eFRIYkNrU3hPZTVKYWNHZUN4eFJ0SVZ0Y0NTSVBJaUU4U3Y3OA?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
+   "id": "6ba88f1cf347",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "META",
+   "texto": "investigación oficial: Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services - Yahoo Finance",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3NGOXBhOGh3UWNLWEN1bjZLUFJVY0JsTXRLYjBTSEp3UGFfZ0RtT045alEtLTYxUFdlMFNmU1A4WHp1V3haVkZFY3ktUlhVeGkxaGphTFE2NVUxMjg4anFob2l0YzdMdHFrVnJDalQtZU5lVHlmMksxZlJUM0FzNzFLRWZWTHlaLU1paHdnTnlNcmhOeWlV?oc=5",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
    "id": "42dd09391df1",
    "tipo": "evento",
    "nivel": "alta",
@@ -432,20 +534,6 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
-  },
-  {
-   "id": "1d354d8bdcbe",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear - Livemint",
-   "fuente": "Livemint",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSWF3UFFDNENRSEwydW13TXFNSm84LXIxS3lLV0NpNFgtX2FQa0QzRmcwMXBDRXNNemRwUWszaElzX3pRcHU3SEJfOXBGNjlKYlMtZlVUTTlKZ094NnoyS29ZVm41dlRQOWZQZTFXMElReW91eGZNVnNyRHlBbzItN3FNTlpyZnhHZ1Z5N0NKenhmeXAwOHkxdFBQM3FJWmtpNzNxUGtzRXBKZEJ5dnBFRFVZTGlXNW9xX2JjQlJYT3JTR0V3QjM3WW9aR08yRjFqNzFnMERqMFYwd1diWWRCazdmSVpRQmx1Qlp5Wk4wdDJBWDAzS245dEc0RkJhZDYzd181Vlc3aEZVTTdJZi1EcVQ1aGozQQ?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-12-16T03:32-03:00"
   },
   {
    "id": "3514ac8b0397",
@@ -482,7 +570,7 @@
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
-   "texto": "El dólar oficial subió 5.5% en el último mes",
+   "texto": "El dólar oficial subió 5.2% en el último mes",
    "fuente": "BCRA",
    "fecha": "2026-12-16",
    "link": null,
@@ -536,18 +624,18 @@
    "vista_desde": "2026-12-16T03:32-03:00"
   },
   {
-   "id": "cf48b08c6fa1",
+   "id": "7eb240cb75c5",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "rebaja de analistas: Apple iPhone 20 Pro (Max): Rumor points to controversial downgrade - Notebookcheck",
-   "fuente": "Notebookcheck",
+   "texto": "demandas: Apple Iphone Lawsuit Claim Deadline: $250 million settlement, Dec. 21 claim cutoff - شبكة تواصل الإخبارية",
+   "fuente": "شبكة تواصل الإخبارية",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGJhdzlueHJLRUdyV2h5Z0Q2MjVmalI5WHllTFJ2YUNUNTkyUFctaVUyMnNrZG5IU3RvRkNLS0xfb1ZjQmE2MHJqSzZvTzJMQ1RrdWFqb2Q0WVBKUVdrT1RZSHVQUWRLMGNZRFlCa0ZzSnVnWE1feDUtY1BlZmdkdW1ubzZSMVVKeGNHVV9qd2M0Q3NNSnVha3ZrZVVBVUJ1MnVOaGRscW5kckVS?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Pb21MeENyWjdEZjQyOUw0SkR5VnZHTHgwdnBiZFdFa0FxOHRjd0ZzRWRXZC1SSkpXOUlHTlJVSlhleVRQa3pvUy1JMWdfanJYdldR?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-15T12:09-03:00"
+   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "561156ca1100",
@@ -592,18 +680,18 @@
    "vista_desde": "2026-12-16T03:32-03:00"
   },
   {
-   "id": "9942ba82855e",
+   "id": "6fd9e19ea34e",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says - KTIV",
-   "fuente": "KTIV",
+   "texto": "demandas: Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says - WCAX",
+   "fuente": "WCAX",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVWtKc0ZsQl9kYWZFSXVLbkRGRVhjajkwdGRoSUZvTy1OU3UyZDFlempVRk5LUXl1TUYtWjJZUXlxQWtkaG5IbjJ2WWNLT3NfdEdOajlRVEZsdkF2THdqZllHeFFiUlliZXZ2QUw0MTJFTU9GVmtTZ05qb3lJQklHZ0lkVDFuYlptZ2dWQjdMWWRBQnlGZlp2a2RYNlEtNmEzZzhVWERlczFwdDkxNEdOU3otbkxuVjJpQUdteFpTQ2tuNTDSAdcBQVVfeXFMTkhuR0dScjgwZms3WGgxRDQyVVpaWnN2Z0xOOTV6TFdCWkRnT25QMDRNMkYtZEVIOU04TWJmOVROZXlrWUVYbkdIY09TdmZkVTBoU0taNFhTVmx2UkVUSG1mazBLdXdyZ1l5bFFvU0NRd3gtb0M0UW93RTFyZ3kzV0R4UWRpcFFaNmxyR1JIUGFsNVdzTEJkaUt0ZFM2bXUtR1BfZXZob2VTLTNTYXNMS3I3eVd3ZmtxSU5lWlNzZjluRGJacHRJNlY3aTVaa0pvbmFvQTU5X3M?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWtFY25pUWRQM3MtQmZkNDZ4amVuQkhpNGFad1Vhd3ZnV2pxNlFDb2lMUnZmeV9jLWJOM3UzMlJLeDJNc29wLTlCaDNSUjZ4OGQwRmxxalpINFU2bVYyeHBUT2VJM1ZMZWFtcUhraFlHTG44X1RXSm16bmlrLUpKelJ1Wlhhd1V2Y3czOFcxcUZGeDJrVElXbGtJMGtLUVhDM0IwcE9iRXRwTVBfbG04emhDX2J5R2hqVmREbTRfWEdLdGPSAdcBQVVfeXFMTU5ITkQyYlJBdlNTUWtsUEdyejd1b3piUkVLZGhPOGkwbkV3cEUwMllKU3p5ektaRS1wTlNueDA1LW9XZXhEUjNUTFBvd3l4NkJIZ29IcHI5by1QaVh1dXFabUx5M3F2TXZ0V0liT1ViVTBqUEhDR181MXBSQlFhMmRyUmtZREVlREdpWGpaQUl1RHBfWXpXbDBvdHI3eUpWMjNzaGEzYkhZUXQ3eVJqUVZQZ3lYcVZTQ0ZmdHlGLVF1aEJVZmM3QUVEdkZ5TmtyNVY0eEUwWHc?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-16T03:32-03:00"
+   "vista_desde": "2026-12-16T06:23-03:00"
   },
   {
    "id": "f495ff317337",
@@ -676,6 +764,20 @@
    "vista_desde": "2026-12-16T03:32-03:00"
   },
   {
+   "id": "912c49e17905",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "CVX",
+   "texto": "aranceles / sanciones: Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://www.tikr.com/blog/trump-wants-to-send-us-oil-to-china-beijings-20-crude-tariff-is-the-catch-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261215-c5xpj62j&.tsrc=rss",
+   "afecta": [
+    "CVX"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
    "id": "66695bef4b8b",
    "tipo": "noticia",
    "nivel": "media",
@@ -688,6 +790,20 @@
     "CVX"
    ],
    "vista_desde": "2026-12-16T03:32-03:00"
+  },
+  {
+   "id": "050776dab5a0",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "rebaja de analistas: Alibaba: Increasing Uncertainty, But Still A 'Buy' (Rating Downgrade) (BABA) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS16SmJGcy1HQW5WSDl1TmpndnE0U00zSVZYSHpoV1dYaUVOemQ0S0E5YlAxTnFSamE0UFJwN2NELXdHTXdoU1RpQmFaZVZWVFAxVUN1dlVaNXJfTVJBM2N3TGppa0FnSzJEVkd5eXVUaEswdms3ck9yeWt0X29maGNDUTNBSjdRMXhKTlhLT1Z2dmlNaVZneXZONWdKZHdrUWFIYnJrRQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "5fa456693e61",
@@ -826,6 +942,20 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzlrNlV2OHBKeXZQTmVoTzJsTTRGUnJEZ2NScWcxb3p1TDR1TlpLbU01TENIa1g4TEJXUFI4ZUMwNHFNY1JYcDJqbjNGNzU4blpkMUlfWXJBU18taWVBVE9Yb2tOY3VVQ1BvUm9lR2JJcXo0M2VjWHB5eEJycEkxbXpCTTBfTFJuZERGV3RHZ2EtVllFeW9DRzRaVGtodVJZQnZwSTE5ZWlUTGNWc2dR?oc=5",
    "afecta": [
     "WMT"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
+   "id": "8e36047bca70",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNVGdLb0Y0Qzd3YUprZUJPU18wMWZrd0xoWUNrNERTLVVNQ1RkUVFLeWtib3ZLOGdybklscUplbmF5bjhyTTZWYnFFeUEtV0cwZTZyTG5XNUotYW9xUmVVZHhQa05qcVU0Wlg3cktRbFdZaTVWc2dMYm1jRDYxeU9jWHpsRlBDYW5lVElGd3lkNWJCaW16UVdzX1hROHZ3cS1WNDYxR3BhQUdqT3dwZEQ5SlpXSHBCbk53UjhuaThVcjQtWW0wckxoc2tFWEhhRFhDOG1tTEdRN0p4ZzlLX0NGVHZYazhlaFhCb2tqeEhxSjk1bFNIWkNFVjJTOFdvS1lHanZISlRpTTJzTjQ1cEd4NnVsaGx1dTBZNHhBWHhYdkJTbmRxZUFxd0RoTTRwOEFJY0liSlFBWQ?oc=5",
+   "afecta": [
+    "BABA"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
   },
@@ -1040,6 +1170,34 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "765462c8bf4a",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "caída fuerte de precio: Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/?.tsrc=rss",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-16T06:23-03:00"
+  },
+  {
+   "id": "bc210f86a4cf",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "caída fuerte de precio: AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-15",
+   "link": "https://247wallst.com/investing/2026/12/15/amd-is-up-97-this-year-but-has-tumbled-21-in-the-past-month-can-amd-stock-climb-to-500-before-the-end-of-2027/?.tsrc=rss",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-16T06:23-03:00"
+  },
+  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -1166,7 +1324,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-16T03:32-03:00",
+ "actualizado": "2026-12-16T06:23-03:00",
  "precios_dia": {
   "hora": "2026-12-16T03:32-03:00",
   "precios": {
