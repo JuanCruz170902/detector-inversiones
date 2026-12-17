@@ -397,9 +397,78 @@
   "5f8dd48759c2": "2026-12-17T00:27-03:00",
   "1e661bb94991": "2026-12-17T00:27-03:00",
   "fba3d355cd7a": "2026-12-17T00:27-03:00",
-  "f20cb1e29e56": "2026-12-17T00:27-03:00"
+  "f20cb1e29e56": "2026-12-17T00:27-03:00",
+  "2260a159d46a": "2026-12-17T15:24-03:00",
+  "ef63933ccacf": "2026-12-17T15:24-03:00",
+  "63d29ec8b805": "2026-12-17T15:24-03:00",
+  "30f15fd21c94": "2026-12-17T15:24-03:00",
+  "ab5026e4c32c": "2026-12-17T15:24-03:00",
+  "e53f0f3a8191": "2026-12-17T15:24-03:00",
+  "b6f51823df0b": "2026-12-17T15:24-03:00",
+  "34ce0d0853c3": "2026-12-17T15:24-03:00",
+  "81afc1b0b76b": "2026-12-17T15:24-03:00",
+  "37ce931fe4ce": "2026-12-17T15:24-03:00",
+  "0b6b16c5e97b": "2026-12-17T15:24-03:00",
+  "95e1dd89e149": "2026-12-17T15:24-03:00",
+  "9f4a0d71d94c": "2026-12-17T15:24-03:00"
  },
  "actuales": [
+  {
+   "id": "e53f0f3a8191",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Lutnick suggests Alice Huang will be indicted in Nvidia investigation - NewsNation",
+   "fuente": "NewsNation",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGNZZjdiSUM5RE40azVfbXkyXzBWS0NURUJHUUViekx0Z0FKYXZaVU5Va3JaTlg0UUlCTG1GZko0d211dHA4cVMzSUw2b2x0dG9aQkpXNE1weUFkWU5DUWJ3LTlTX2l2MWNLa2NfWGJDa2NPUEt2cHR2WVJ3c1pJTHpTVXptenhXYktYZHBwaFh3N1VNdThEUlZ3?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "b6f51823df0b",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Jamie Raskin launches Nvidia probe - Punchbowl News",
+   "fuente": "Punchbowl News",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EWkRCd0Vnb1RNMzBaem5BMzZkM0lJU2pPX05GSC1zMFVFLTBOUTlZM2FUT2lwNjFCYjYzRV9aRjZ5YkxwTklxalNGc1hrNkFQaF9CR0ZBMkhPcUpnUHhYeWNoNDI1SFBmQUdZQ2lKT2tTaGl0ajA3MzhYMA?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "34ce0d0853c3",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted - AP News",
+   "fuente": "AP News",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "81afc1b0b76b",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla Robotaxi School Zone Probe: 73% Concerned - shattered.io",
+   "fuente": "shattered.io",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkFuUVhkOHdhbFRudWlNaXVkckQxaE9YYlBiRzNfVkNsY0l2QWhiNDlEQ1N0OExJeEU3R1RKX3VvRWF4RWFtZW1rbmdvRTVLVmQ3Y1FFanptVURyem1YYm1qTm8ycUE5MWwtNHh0NldzQTg1Y1U0UWlLOGRqRzZzQVdxM2NmbFRZX1l6MEtISjE0bGlMeFZ3?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
   {
    "id": "832c70783d73",
    "tipo": "noticia",
@@ -427,20 +496,6 @@
     "XOM"
    ],
    "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
-   "id": "2cc5210180b0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN",
-   "fuente": "Mena FN",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmtOVXZiZzZHRVJITG5PaFVmQjBOTnk1aXE4YlhHUVVsVXo0RGZjSjBvdnktc3FNLWdTelBhQ3llUlV4TlFweEhQSGg2NHlfZUlyNGVvZFVibmVOOVF0VFh0Ykk5VHhjMUhCQ2V2SWNMUG1zS3loR2JsWGdoRXd4RTREN3ZQQlN1SW9OUmRSb0VhZ25xaVpV?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-16T06:23-03:00"
   },
   {
    "id": "f498f1afcf0c",
@@ -471,20 +526,6 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "6fffa42bfe37",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks",
-   "fuente": "TipRanks",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3FYMDVoLXZXZHVMVFB5MnJIeUFURGxJRllrdU53eVpTYlFsMGdSaUxQdmlyX0h6eDZVSU9Ma1Q1UlBaOVMtQjByeWtrRGdzWUozRGI2UDdKbF9OQkdOX1NyQkNGLTJjMVlkWXAtTE9BZk9WSXRjWkU4c1owMlRnZmhzZw?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
    "id": "c20840d336d7",
    "tipo": "noticia",
    "nivel": "alta",
@@ -497,6 +538,34 @@
     "BABA"
    ],
    "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "95685769ed0e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba (BABA) Executive Ties Under Scrutiny in Nvidia Chip Diversion Probe - GuruFocus",
+   "fuente": "GuruFocus",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmlfRU5kSEc5Y2JvdlpoTjN6NHFSX0ZCXzg0WGdObF9JVkl5Z28zVVZaSDJmTkdIOVhGWHVybDdpYlR6SE1OUE9IMVlwdndScktuOFN5NjF0aGNHa0ZKUUxlRHJULUdCdE1oNXRMVHFkVl9CVFB1UVpmX01YY1kzX09SR081VzA0QUFZZUtzYlNRNVU5TS16ZlFsdHc2MlJhNXdtc3RvNElscWNlOWdueDBR?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T13:57-03:00"
+  },
+  {
+   "id": "6fffa42bfe37",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks",
+   "fuente": "TipRanks",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3FYMDVoLXZXZHVMVFB5MnJIeUFURGxJRllrdU53eVpTYlFsMGdSaUxQdmlyX0h6eDZVSU9Ma1Q1UlBaOVMtQjByeWtrRGdzWUozRGI2UDdKbF9OQkdOX1NyQkNGLTJjMVlkWXAtTE9BZk9WSXRjWkU4c1owMlRnZmhzZw?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "42dd09391df1",
@@ -513,34 +582,88 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "6d8fc1f406a6",
+   "id": "2260a159d46a",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "aranceles / sanciones: Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-   "fuente": "Yahoo Finance",
+   "texto": "demandas: PSA: it’s your last chance to submit a claim in Apple’s $250 million iPhone AI lawsuit - TechRadar",
+   "fuente": "TechRadar",
    "fecha": "2026-12-17",
-   "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnh1QkpOX0FjR05tS19LZDR2Zi1KQi14eGtqU0YtMlZ2SG9nbW5KR0xjQ0V2My1pemotM0N4em56ZlhwNjZWcXlDV1JOaER3Y0d0bnZta2VmTE1QRmVQZlg5UWZfRUVackk0ZmdhU3V5eVBYWUY0UWNMRWRaQ1V3WndSaHAzMWQ5ODhNeFVHQ01Kbm1ldzFLSTRjNVdjUlljX25VU0RKZHZtTVpjbFNBUFNUZ1J5QTkzYTBGdldnNXFwaTA?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-17T00:27-03:00"
+   "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
-   "id": "fbab59bfe1fe",
-   "tipo": "pais",
+   "id": "ef63933ccacf",
+   "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "MX",
-   "texto": "El peso mexicano se debilita: +0.3% en 5 ruedas, +6.9% en un mes",
-   "fuente": "BCE (Frankfurter)",
+   "sujeto": "MSFT",
+   "texto": "demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa",
+   "fuente": "InsideNoVa",
    "fecha": "2026-12-17",
-   "link": null,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDRfdms2ZjhuVWlOQ0pGZ3VaVjdmY29WR2Zad0NrY2VQeEdiN0lzSjV5QU5MV2pLRnlEdDJqNkNaMExOR2VDT1h0cXdySUJNUkoyVzNJZy1fMVo0VmhFSGtGdmxsajZKTExYTGZCN3BtcUdRNDZTRVNEckRfS2dHOUREY19CeTAwbHd2di1heG5vc2NmLV9QWU5rV29RY285dkE?oc=5",
    "afecta": [
-    "EWW",
-    "MELI",
-    "WMT"
+    "MSFT"
    ],
-   "vista_desde": "2026-12-07T12:31-03:00"
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "63d29ec8b805",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - The Journal Gazette",
+   "fuente": "The Journal Gazette",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNbUtYSThJM19nbkpFZWlFYThjd2ludVltZTVrc1NPX0hNQ01EbVp6QzJRU2JuZGhGaGhZSzlWY2JCbnlyMDlfSzlielNxbDZRZFJ5NGM4bHdLZGxrZzVPLWo4cGd6TWh5MXVySEVXSDhCaTVhUnlvS1dNZXcyUWRCc3lRUFpjcEdGOFN2UU5hZW1ITTBBSDNYVmVMLWVTUHNLMEtPenZhcmFoUWpGWHRQa1hvTWktemljczRsOHVoUlA5enk5M05LTFJ0TktEdjNvTzV3TG1aXzBjaS1meWpFa1BsWHFwblNoNGNXY3JqMHVvOHRHUnJxMHIzRWl4bkxMWHU5elBOWVRrWlhYbzRuZTdKQXBRRnIxQmllam83c1JIc3NFZDYwcQ?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "30f15fd21c94",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: RelaxCube Steam Sauna Fire Lawsuit Alleges Defective Product Sold by Amazon Caused Extensive Property Damage - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlhabjh2NVFfOGNTaFI2UUpyN3NGZTRDNWhmdHdMUjBCZGc1V3habUZWWHRUS0luY3NaLVU0eDhub2tDQWI3VkRlM2w1OFJuMXRSbTdtemI2S2tkcWl0VS1RcUNZcDdTMzRPRzFqY1p4Tl9COWdaZFVDbUNYb0dnaGVLcVk1T29scW03U2wwTFVCY2p5ekY2eWt4blVkVDBrVUxTZTluX2R0Y29RUzN5TWI3TDc3RWF5eUxBdHpqMnFrcXp1cWFJTGNXQnVyUQ?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "ab5026e4c32c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "posible salida del CEO / CFO (verificar; si es oficial aparece en el 8-K): Amazon Pay's India CEO resigns - marketscreener.com",
+   "fuente": "marketscreener.com",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlpGNFpORmt5QU01d0VKbjVwVEluNldxeXBxRE56RjJnQ25aS0t1RUM5NklIUmJfOHZIMW1zLUpMZENua1JZQUlKM0hYWmZ1WHVEMWNaa1JGZmtpT0hVODZWTm1QQWhnUVNUNms3MzJ5MFNuWDNrOXQzdFowMWJ1WE5wbHlQbjJoRzRJ?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "95e1dd89e149",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: A lawsuit alleges Alibaba misled investors abou... - Pluang",
+   "fuente": "Pluang",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjBCdjNPZGhpOWFJbVotcDd6VzVGa3huSVBTdnhadEp0bUk3WVVjakVWRTZfX1JyY3BBOFZmT3RLU3RiUXBUVVh1cUpMYTh6WVA1c0JqRDNPU1liWkY3QXR0cnhIYWIzck40bnByOEN0ZjJMSWdkNER1M3E4aFhndEQtMmozM0NXWXRESzUxTQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
    "id": "5f8dd48759c2",
@@ -597,20 +720,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
-   "id": "71fc98fb9b3b",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "retiro de productos: Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-16",
-   "link": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html?.tsrc=rss",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-12-16T22:40-03:00"
   },
   {
    "id": "f5d31028ccb7",
@@ -697,20 +806,6 @@
    "vista_desde": "2026-12-16T06:23-03:00"
   },
   {
-   "id": "c2cc7e77e1c0",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware - Drive Tesla Canada",
-   "fuente": "Drive Tesla Canada",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMU93MkZoSTRWTHBqekJQVlIxRnBja2dsQjFoa0hOMXRsQ05ZbnYtZlZ4ZTN5V1ZrQ2xLc3poM20yeVpjWTlKVXN6Rm83SlphOHdRaHlQT2k3MjBPUEluSTYyTmkyR0J1ME9vQUg0SG1ZLUs3VWN4di0xZUxXRHBjOWJZMmRkX3pReXUyYQ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
    "id": "f495ff317337",
    "tipo": "noticia",
    "nivel": "media",
@@ -725,18 +820,18 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "f28f05b1074c",
+   "id": "c2cc7e77e1c0",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link",
-   "fuente": "Howl.Link",
+   "texto": "demandas: Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware - Drive Tesla Canada",
+   "fuente": "Drive Tesla Canada",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yMVNTTU1QR0lmVHZ1WHJNY2FmWmhqMnA5R0N3MFpwNmNJSEpmalZmYnJBNVR6bTBXN1dv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMU93MkZoSTRWTHBqekJQVlIxRnBja2dsQjFoa0hOMXRsQ05ZbnYtZlZ4ZTN5V1ZrQ2xLc3poM20yeVpjWTlKVXN6Rm83SlphOHdRaHlQT2k3MjBPUEluSTYyTmkyR0J1ME9vQUg0SG1ZLUs3VWN4di0xZUxXRHBjOWJZMmRkX3pReXUyYQ?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-16T22:40-03:00"
+   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "85d6ad920da9",
@@ -861,20 +956,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMGJnM3RxY3VoVHhwMk90Wjd3REpjX3BpVnVZZlNILW9fVXd4cU5KSGRxZkZqSnQ5Z20xUzNmdF8zZHpabmt1aTBPVFNCdks1RGMxaHZqd0F4dnV0Z3JVN2ZxSF9IMXFVWEpIdmJSVzJucWtjVTVWTnFSY3gwcEZWeXVEbTFKdERfYWkwZjA5VXRXRndXVC10bkxHeHVHeEtFdV9QVk9qUVBhd2FxSldSOUxjOFhTRUxrdWYzcldTZnpHd3NhTDl3N2F4M0c?oc=5",
    "afecta": [
     "AMD"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "a6e90964681c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "JPM",
-   "texto": "demandas: President Trump drops Jamie Dimon from lawsuit against JPMorgan - report (JPM) - Seeking Alpha",
-   "fuente": "Seeking Alpha",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVhZZUV1ek41aElHOHNaRzI2MkM0ZmRhQTgtMkVtRER3OTJPb1g4WTdERWxjTVVsNEpNMmlIREpESWQ0WHM4blJGN05DN0pjYTFWSGEwc2UwNGktMnlXUXRLczViekd1am82X0pjdVZlUVZIN09BYjYwZnNJUlVNX3Y3WHZHZTNYVDhMYnNER0YxRnpVcWU0MHp2Wkd6S1dFbFY3NWxLc2gxWlZfNWNv?oc=5",
-   "afecta": [
-    "JPM"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
   },
@@ -1089,18 +1170,68 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "0b6b16c5e97b",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOHpyR3Y4V3BoRHJMUkUwSzY5eW5LdDBqSDFXUGJvUnZTYnpHbWN3OFNuT0d0dGlxQURfaTF0Z1hlVnJSVDNIZ0VvTWphVjVCTDladGJKVFVfSGVFaWNLOVVtNGdfb2ZjcGZwdmpJcUZfaE5tR3BzclFHaXJjVG5XR1lDOHpTVFg2T0RRSTR2WUdLSEZsQkVOaENITkE3VDc4VWl1UmNQaFB0T0RwX182SWV1NDloQmprSmYxVmhCTXVsLTY4V1NGbzlMd09jUVMwcl94dENFUTBHUmxCUkJKZndHRWk1VUhhVm9XM3V1ZTlpR0kyVTNIdUVGdnZPcFFSLUZQSnBSOFJ3MjNNc1F2cV9abkQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
    "id": "fba3d355cd7a",
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - StreetInsider",
-   "fuente": "StreetInsider",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - GlobeNewswire",
+   "fuente": "GlobeNewswire",
    "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNTkstd0prWFBnVE4tR2FuLURFRnRYTHFfdngwd3F4NlFYR2VqUUFST1plbE5uUHRFOFlYekoxZkV6WEFHVEhpUkpod0pqWS1CT1NJaTdiXy15QXdic3B0TVJBdVZ2QUdGM1N5Z1ZBQmV1Z0pKaFdDX2EtVFVZM0drRE1HMnlBZmxpX3hnRnJldUhEWlQyQzk2Y0g3M1JKMGE2ZWVXYlJPajE0UmhucDd2bmlSQWJ0ZHlGQ0cyV2Y2MWx5NDJIYUFBZTdfSmVIdFJwNkFqa2FOQ0tjTmt1SUtPdzNJcnM3Q0lWam9rdlVzV3FnSktWZk5RY1NYWDVHY3kwTHBScW1VVzlVNzhLdnZTSkNNZ0o0M3JTb0c0TkI2UVBVQ1hFRVhnYWo1MVBQOW4wNVEzdFV3cTdmMWlHeVVBX2xOdE5hLXFIRFNuYWxMQ3Z2UHUwdmZkamFTTndHeHd2QXhoWWlGcTV1TWRKOC0zc3NMUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNZU92Q19mY0hYY0lTNGJwMnBZSHZpRU55b184VDNpVnJQVzhEaTBZaGg1RGdXWklZRGZXUFk2OHdoUU1xM0Y1RnFzOWY4V3VveG1hRVRncTdjdXA1ZV9Ca0hQWWk4YWRyQ0puUmlxV2lfeWZmWktEUkY2Y1VaU3l5VTRiNUpBQUpzVW9mYVFsTHo2UWtnUTBKb19TMG9lLS1MZ2xQc3dVN05WRVk1RnBHQ0hQQ1YyNzlSUXVLRmtiRjBxUW9YMllCbVJINUtFVGV1SFlHaUt0N3U5U1dZWmppWVNnNWJxbmY5Y19lLXBJbmttX0NPOWJCcFJyU2t5Z05UbHVseUpHNGxxU3IxYTBVMmRpNDU0d1BsSjVoN0lrUWoyR25ZaUZjUFEtTjFqUGozSFYzNmpBRWtEWmthY2VFZkNhLWUtSUNkdU9oclVnR1VtYTBHbE1MNFE0cHk1QTBSWWVhNmRBNW5GVkp3TmxuR2Jn?oc=5",
    "afecta": [
     "BABA"
    ],
    "vista_desde": "2026-12-17T00:27-03:00"
+  },
+  {
+   "id": "9f4a0d71d94c",
+   "tipo": "sector",
+   "nivel": "baja",
+   "sujeto": "tecnologia",
+   "texto": "El sector tecnología sube fuerte hoy: +4.1% mediana (9 papeles)",
+   "fuente": "BYMA (data912)",
+   "fecha": "2026-12-17",
+   "link": null,
+   "afecta": [
+    "AAPL",
+    "AMD",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSLA",
+    "XLK"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
+   "id": "37ce931fe4ce",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "TSLA",
+   "texto": "caída fuerte de precio: B.C. nurse killed in Vancouver Tesla crash was passenger, not pedestrian: IIO - Global News",
+   "fuente": "Global News",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQng2cHJuSlBlbzdmZHA4YXNUSHhLNTg5NTNzN3B4M0g0UnhlUXV6UUxIR3hVem1fUmdyWXNIUHQtVHVsMEprTVd4blpFREhkNUd0SFVxZ0VBYUdnY29ZM3B3Q1owQmVYRWt3emVyeGFRbHA0bDZZZzFEelFQaXZobTZIN3k2ZU9pc241bS11ZkgwM2JZRXJtd01FTS1qenpt?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
    "id": "f20cb1e29e56",
@@ -1115,34 +1246,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-17T00:27-03:00"
-  },
-  {
-   "id": "d9d85cc2370f",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQOGRZd3pFLU9yM0VNU3U2aHdJbG9XR015YkJ3RWQtY3pnVG05X2JqdWExU1FIMUgyQkV0UjVWMi1OUEx6UVZxaDI0Rk02ald4eXR0V0laWVA5LUNYUmp3Q3NqRGZsMG1vU3ZoVU45U19GZHAwT2JjOXhnWVBWdzNmMjFfWHkzQkFLa2daVWtlMW5kLUxQUnFST2syOEFCRG1nbEVXTEJiUHlnekFGallpSWJNU29CN2YxcWt4OXBqVWUxQVFhZENFYWs1NEtfMmREbkRZd1E2d2k0R1lNR2gtMzh0Rmt3SXlfZEMxWTFHclFFLV9TX3p0TEozYjFGSUxLeFNsLU5iaEp4bHhqZlV4VnhzUzVUV0JXVHo0SmdhazAxV2xtTkhaLTQwSVR1QTN4SEhHLXdTY2htY1NV?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
-   "id": "11b0e0fb834f",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): SueWallSt Reminds ALIBABA GROUP HOLDING LIMITED Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - BABA - FinancialContent",
-   "fuente": "FinancialContent",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPRzBXYTBxalFsblM2UnhENF9HTjY1V1NuV040d1FzMmxGbXVZTjhoYlpGamdpek9vcmNEMWZZMDBITnE5NWU2bTJlNC1UbElqU2dTRVE2ZV9jTTZtbUIyUGJrQVVXSEluUU0ybDU2THFHZ25kb041Um53OWZkQnFXSkFsLWI1NVFTWDhZc0FQb3pNemh2RkRsNEctYUVmZWg3OWFSMFhrMFRtZTVGd0VyYlItYmJDOG91bEE1UERlQmR6T1kyRU5ZWDJpRGxoZlBMeXNJNTdJd0NfMFlHdWRPWFdZOEVVUk1iRE5sQVhTc2hsWFU5ZUR3MjVEdVJwd3pjQUVKQ0k2WkptcnNDT3F1dnBKWTJucDEyZFJXWUZNbmx3ZHgzQTlQMUlRcjg5UTNFYVRUdS0tNVA2QkdDZ2c?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-16T18:41-03:00"
   },
   {
    "id": "74ce31695b62",
@@ -1271,696 +1374,700 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-17T00:27-03:00",
+ "actualizado": "2026-12-17T15:24-03:00",
  "precios_dia": {
-  "hora": "2026-12-16T18:41-03:00",
+  "hora": "2026-12-17T15:24-03:00",
   "precios": {
    "AAPL": {
-    "precio": 28520.0,
-    "var_dia": -0.83
-   },
-   "AMD": {
-    "precio": 79600.0,
-    "var_dia": 7.74
-   },
-   "AMZN": {
-    "precio": 3030.0,
-    "var_dia": -0.57
-   },
-   "BABA": {
-    "precio": 16100.0,
-    "var_dia": -0.37
-   },
-   "BHP": {
-    "precio": 61925.0,
-    "var_dia": -0.68
-   },
-   "BRKB": {
-    "precio": 44080.0,
+    "precio": 28720.0,
     "var_dia": 0.41
    },
+   "AMD": {
+    "precio": 87250.0,
+    "var_dia": 9.09
+   },
+   "AMZN": {
+    "precio": 3127.5,
+    "var_dia": 3.21
+   },
+   "BABA": {
+    "precio": 16240.0,
+    "var_dia": 0.93
+   },
+   "BHP": {
+    "precio": 63725.0,
+    "var_dia": 2.61
+   },
+   "BRKB": {
+    "precio": 44720.0,
+    "var_dia": 1.26
+   },
    "CVX": {
-    "precio": 20990.0,
-    "var_dia": 0.23
+    "precio": 21440.0,
+    "var_dia": 2.19
    },
    "DIA": {
-    "precio": 41900.0,
-    "var_dia": 0.19
+    "precio": 42720.0,
+    "var_dia": 1.95
    },
    "EEM": {
-    "precio": 19510.0,
-    "var_dia": 1.19
+    "precio": 20050.0,
+    "var_dia": 2.66
    },
    "EWJ": {
-    "precio": 10650.0,
-    "var_dia": 0.18
+    "precio": 10960.0,
+    "var_dia": 2.91
    },
    "EWZ": {
-    "precio": 25140.0,
-    "var_dia": -0.23
+    "precio": 25720.0,
+    "var_dia": 2.22
    },
    "FCX": {
-    "precio": 28060.0,
-    "var_dia": -0.49
+    "precio": 29320.0,
+    "var_dia": 4.49
    },
    "FXI": {
-    "precio": 10540.0,
-    "var_dia": -0.28
+    "precio": 10630.0,
+    "var_dia": 0.85
    },
    "GLD": {
-    "precio": 11720.0,
-    "var_dia": -1.42
+    "precio": 11870.0,
+    "var_dia": 1.62
    },
    "GOOGL": {
-    "precio": 8030.0,
-    "var_dia": 0.81
+    "precio": 8390.0,
+    "var_dia": 4.41
    },
    "INDA": {
-    "precio": 9240.0,
-    "var_dia": -1.28
+    "precio": 9270.0,
+    "var_dia": 0.59
    },
    "IWM": {
-    "precio": 45180.0,
-    "var_dia": 0.08
+    "precio": 46080.0,
+    "var_dia": 1.9
    },
    "JNJ": {
-    "precio": 29480.0,
-    "var_dia": -1.47
-   },
-   "JPM": {
-    "precio": 34100.0,
-    "var_dia": 0.11
-   },
-   "KO": {
-    "precio": 32500.0,
-    "var_dia": -0.67
-   },
-   "MELI": {
-    "precio": 20620.0,
-    "var_dia": 1.07
-   },
-   "META": {
-    "precio": 49380.0,
-    "var_dia": 2.15
-   },
-   "MSFT": {
-    "precio": 24600.0,
-    "var_dia": -0.52
-   },
-   "NEM": {
-    "precio": 60225.0,
-    "var_dia": -0.12
-   },
-   "NVDA": {
-    "precio": 8995.0,
-    "var_dia": 2.5
-   },
-   "PBR": {
-    "precio": 26480.0,
-    "var_dia": -0.3
-   },
-   "QQQ": {
-    "precio": 55925.0,
-    "var_dia": 1.35
-   },
-   "SPY": {
-    "precio": 20320.0,
-    "var_dia": 0.54
-   },
-   "TSLA": {
-    "precio": 42440.0,
-    "var_dia": -0.93
-   },
-   "V": {
-    "precio": 40680.0,
-    "var_dia": 0.19
-   },
-   "VALE": {
-    "precio": 8245.0,
-    "var_dia": -1.55
-   },
-   "WMT": {
-    "precio": 11570.0,
-    "var_dia": -1.27
-   },
-   "XLB": {
-    "precio": 4670.0,
-    "var_dia": 0.37
-   },
-   "XLE": {
-    "precio": 49920.0,
-    "var_dia": -0.08
-   },
-   "XLF": {
-    "precio": 46420.0,
-    "var_dia": 0.0
-   },
-   "XLI": {
-    "precio": 9970.0,
+    "precio": 29340.0,
     "var_dia": 0.2
    },
+   "JPM": {
+    "precio": 35020.0,
+    "var_dia": 2.93
+   },
+   "KO": {
+    "precio": 32300.0,
+    "var_dia": -0.61
+   },
+   "MELI": {
+    "precio": 21020.0,
+    "var_dia": 1.89
+   },
+   "META": {
+    "precio": 51375.0,
+    "var_dia": 3.95
+   },
+   "MSFT": {
+    "precio": 25660.0,
+    "var_dia": 4.13
+   },
+   "NEM": {
+    "precio": 60700.0,
+    "var_dia": 0.78
+   },
+   "NVDA": {
+    "precio": 10020.0,
+    "var_dia": 11.02
+   },
+   "PBR": {
+    "precio": 27580.0,
+    "var_dia": 3.99
+   },
+   "QQQ": {
+    "precio": 58050.0,
+    "var_dia": 3.66
+   },
+   "SPY": {
+    "precio": 20880.0,
+    "var_dia": 2.7
+   },
+   "TSLA": {
+    "precio": 43860.0,
+    "var_dia": 3.24
+   },
+   "V": {
+    "precio": 40980.0,
+    "var_dia": 0.73
+   },
+   "VALE": {
+    "precio": 8435.0,
+    "var_dia": 2.11
+   },
+   "WMT": {
+    "precio": 11540.0,
+    "var_dia": -0.17
+   },
+   "XLB": {
+    "precio": 4700.0,
+    "var_dia": 0.85
+   },
+   "XLE": {
+    "precio": 51125.0,
+    "var_dia": 2.33
+   },
+   "XLF": {
+    "precio": 47300.0,
+    "var_dia": 1.76
+   },
+   "XLI": {
+    "precio": 10200.0,
+    "var_dia": 2.15
+   },
    "XLK": {
-    "precio": 5950.0,
-    "var_dia": 2.32
+    "precio": 6245.0,
+    "var_dia": 4.6
    },
    "XLP": {
-    "precio": 9545.0,
-    "var_dia": -0.72
+    "precio": 9550.0,
+    "var_dia": -0.15
    },
    "XLU": {
-    "precio": 4902.5,
-    "var_dia": 0.25
+    "precio": 4937.5,
+    "var_dia": 0.86
    },
    "XLV": {
-    "precio": 10630.0,
-    "var_dia": -0.56
+    "precio": 10690.0,
+    "var_dia": 0.46
    },
    "XLY": {
-    "precio": 4587.5,
-    "var_dia": -0.75
+    "precio": 4690.0,
+    "var_dia": 2.23
    },
    "XOM": {
-    "precio": 25620.0,
-    "var_dia": -0.54
+    "precio": 26120.0,
+    "var_dia": 1.95
    },
    "ALUA": {
-    "precio": 963.5,
-    "var_dia": 3.76
+    "precio": 950.0,
+    "var_dia": -1.09
    },
    "BBAR": {
-    "precio": 5465.0,
-    "var_dia": -0.45
+    "precio": 5715.0,
+    "var_dia": 4.38
    },
    "BMA": {
-    "precio": 10130.0,
-    "var_dia": 1.4
+    "precio": 10470.0,
+    "var_dia": 3.35
    },
    "BYMA": {
-    "precio": 223.0,
-    "var_dia": -3.77
+    "precio": 227.0,
+    "var_dia": 1.9
    },
    "CEPU": {
-    "precio": 1990.0,
-    "var_dia": -2.4
+    "precio": 2042.0,
+    "var_dia": 2.56
    },
    "COME": {
-    "precio": 36.9,
-    "var_dia": -2.79
+    "precio": 37.09,
+    "var_dia": 0.46
    },
    "CRES": {
-    "precio": 1451.0,
-    "var_dia": -1.49
+    "precio": 1477.0,
+    "var_dia": 2.07
    },
    "EDN": {
-    "precio": 1225.0,
-    "var_dia": -4.22
+    "precio": 1265.0,
+    "var_dia": 3.94
    },
    "GGAL": {
-    "precio": 5185.0,
-    "var_dia": -1.33
+    "precio": 5565.0,
+    "var_dia": 7.32
    },
    "LOMA": {
-    "precio": 3220.0,
-    "var_dia": -3.08
+    "precio": 3335.0,
+    "var_dia": 3.57
    },
    "MIRG": {
     "precio": 1700.0,
-    "var_dia": -1.73
+    "var_dia": 0.0
    },
    "PAMP": {
-    "precio": 4620.0,
-    "var_dia": -1.54
+    "precio": 4842.5,
+    "var_dia": 5.04
    },
    "SUPV": {
-    "precio": 1836.0,
-    "var_dia": -2.44
+    "precio": 1955.0,
+    "var_dia": 6.36
    },
    "TGNO4": {
-    "precio": 2835.0,
-    "var_dia": -2.07
+    "precio": 2887.5,
+    "var_dia": 2.48
    },
    "TGSU2": {
-    "precio": 7650.0,
-    "var_dia": -1.73
+    "precio": 8100.0,
+    "var_dia": 5.88
    },
    "TRAN": {
-    "precio": 2797.5,
-    "var_dia": -5.16
+    "precio": 2790.0,
+    "var_dia": -0.26
    },
    "TXAR": {
-    "precio": 679.0,
-    "var_dia": -0.64
+    "precio": 686.0,
+    "var_dia": 1.47
    },
    "VALO": {
     "precio": 526.0,
-    "var_dia": 0.19
-   },
-   "YPFD": {
-    "precio": 5920.0,
-    "var_dia": -1.33
-   },
-   "BAS27": {
-    "precio": 97.52,
-    "var_dia": -1.99
-   },
-   "BGS27": {
-    "precio": 107.0,
     "var_dia": 0.0
    },
-   "BUE27": {
-    "precio": 102.75,
-    "var_dia": 2.06
+   "YPFD": {
+    "precio": 6335.0,
+    "var_dia": 7.19
+   },
+   "BAS27": {
+    "precio": 97.01,
+    "var_dia": -0.52
+   },
+   "BGS27": {
+    "precio": 106.0,
+    "var_dia": -0.93
+   },
+   "BLE27": {
+    "precio": 100.65,
+    "var_dia": 8.02
    },
    "D10Y7": {
     "precio": 161000.0,
     "var_dia": 0.0
    },
    "D12M7": {
-    "precio": 160000.0,
-    "var_dia": -0.13
+    "precio": 160270.0,
+    "var_dia": 0.16
    },
    "D15E7": {
-    "precio": 160900.0,
-    "var_dia": -0.46
+    "precio": 161100.0,
+    "var_dia": 0.12
    },
    "D29E7": {
-    "precio": 160750.0,
-    "var_dia": -0.4
+    "precio": 160800.0,
+    "var_dia": 0.03
    },
    "D30N7": {
-    "precio": 152500.0,
-    "var_dia": 0.0
+    "precio": 152400.0,
+    "var_dia": -0.06
    },
    "D31M7": {
-    "precio": 159250.0,
-    "var_dia": -0.57
+    "precio": 159700.0,
+    "var_dia": 0.28
    },
    "GUY28": {
     "precio": 100.8,
     "var_dia": 0.1
    },
    "M10Y7": {
-    "precio": 101.62,
-    "var_dia": 0.22
+    "precio": 101.8,
+    "var_dia": 0.17
    },
    "M30A7": {
-    "precio": 102.4,
-    "var_dia": 0.2
+    "precio": 102.55,
+    "var_dia": 0.14
    },
    "S16A7": {
-    "precio": 100.64,
-    "var_dia": 0.19
+    "precio": 100.83,
+    "var_dia": 0.18
    },
    "S16F7": {
-    "precio": 101.399,
-    "var_dia": 0.12
+    "precio": 101.44,
+    "var_dia": 0.04
    },
    "S16L7": {
     "precio": 102.85,
-    "var_dia": 0.64
+    "var_dia": 0.0
    },
    "S26F7": {
-    "precio": 103.36,
-    "var_dia": 0.24
+    "precio": 103.37,
+    "var_dia": 0.01
    },
    "S29E7": {
-    "precio": 108.49,
-    "var_dia": 0.11
+    "precio": 108.57,
+    "var_dia": 0.07
    },
    "S31G7": {
-    "precio": 101.55,
-    "var_dia": 0.79
+    "precio": 101.99,
+    "var_dia": 0.43
    },
    "X29E7": {
-    "precio": 107.55,
-    "var_dia": 0.05
+    "precio": 107.666,
+    "var_dia": 0.1
    },
    "AE38": {
-    "precio": 113600.0,
-    "var_dia": 1.43
+    "precio": 116350.0,
+    "var_dia": 2.42
    },
    "AL29": {
-    "precio": 86610.0,
-    "var_dia": 1.3
+    "precio": 86950.0,
+    "var_dia": 0.39
    },
    "AL30": {
-    "precio": 85130.0,
-    "var_dia": 0.42
+    "precio": 86250.0,
+    "var_dia": 1.31
    },
    "AL35": {
-    "precio": 108990.0,
-    "var_dia": 1.39
+    "precio": 111870.0,
+    "var_dia": 2.64
    },
    "AL41": {
-    "precio": 102400.0,
-    "var_dia": 0.61
+    "precio": 105570.0,
+    "var_dia": 3.09
    },
    "AN29": {
-    "precio": 128200.0,
-    "var_dia": 2.19
+    "precio": 127810.0,
+    "var_dia": -0.3
    },
    "AO27": {
-    "precio": 170380.0,
-    "var_dia": -0.8
+    "precio": 170900.0,
+    "var_dia": 0.3
    },
    "AO28": {
-    "precio": 139240.0,
-    "var_dia": 1.48
+    "precio": 140200.0,
+    "var_dia": 0.68
    },
    "AO29": {
-    "precio": 128700.0,
-    "var_dia": 1.75
+    "precio": 128100.0,
+    "var_dia": -0.46
    },
    "BAF27": {
-    "precio": 75.7,
-    "var_dia": 0.85
+    "precio": 75.74,
+    "var_dia": 0.05
    },
    "BAM27": {
     "precio": 53.0,
     "var_dia": 0.0
    },
    "BAO27": {
-    "precio": 93.0,
-    "var_dia": 1.09
+    "precio": 93.5,
+    "var_dia": 0.53
    },
    "BC37E": {
     "precio": 96700.0,
     "var_dia": 2.99
    },
    "BDC28": {
-    "precio": 99.99,
-    "var_dia": 0.15
+    "precio": 100.3,
+    "var_dia": 0.31
    },
    "BDC33": {
-    "precio": 172030.0,
-    "var_dia": -1.42
+    "precio": 174750.0,
+    "var_dia": 1.58
    },
    "BDC36": {
-    "precio": 163120.0,
-    "var_dia": -1.74
+    "precio": 164990.0,
+    "var_dia": 1.14
    },
    "BPOA7": {
-    "precio": 172540.0,
-    "var_dia": -0.72
+    "precio": 172620.0,
+    "var_dia": 0.04
    },
    "BPOA8": {
-    "precio": 142050.0,
-    "var_dia": 1.12
+    "precio": 144000.0,
+    "var_dia": 1.37
    },
    "BPOB7": {
-    "precio": 172620.0,
-    "var_dia": -0.63
+    "precio": 172800.0,
+    "var_dia": 0.1
    },
    "BPOB8": {
-    "precio": 139120.0,
-    "var_dia": 0.12
+    "precio": 141080.0,
+    "var_dia": 1.4
    },
    "BPOC7": {
-    "precio": 172700.0,
-    "var_dia": -0.55
+    "precio": 172670.0,
+    "var_dia": -0.01
    },
    "BPOD7": {
-    "precio": 172600.0,
-    "var_dia": -0.89
+    "precio": 172710.0,
+    "var_dia": 0.06
    },
    "CARP": {
-    "precio": 53990.0,
-    "var_dia": 0.39
+    "precio": 52930.0,
+    "var_dia": -1.96
    },
    "CO2D7": {
     "precio": 104.0,
     "var_dia": -1.61
    },
    "CO32": {
-    "precio": 168040.0,
-    "var_dia": -1.73
+    "precio": 169000.0,
+    "var_dia": 0.57
    },
    "CO35": {
-    "precio": 150860.0,
-    "var_dia": -0.55
+    "precio": 149510.0,
+    "var_dia": -0.89
    },
    "CO3D7": {
     "precio": 122.0,
     "var_dia": 0.0
+   },
+   "COD7": {
+    "precio": 187.3,
+    "var_dia": 4.2
    },
    "COY27": {
     "precio": 179.25,
     "var_dia": 6.61
    },
    "CUAP": {
-    "precio": 39390.0,
-    "var_dia": 1.77
+    "precio": 40035.0,
+    "var_dia": 1.63
    },
    "DICP": {
-    "precio": 49500.0,
-    "var_dia": 0.92
+    "precio": 49445.0,
+    "var_dia": -0.11
    },
    "DIP0": {
-    "precio": 49000.0,
-    "var_dia": 0.8
+    "precio": 49365.0,
+    "var_dia": 0.74
    },
    "ERF25": {
-    "precio": 64810.0,
-    "var_dia": -2.25
+    "precio": 64890.0,
+    "var_dia": 0.12
    },
    "ERM33": {
     "precio": 155000.0,
     "var_dia": 0.0
    },
    "GD29": {
-    "precio": 88100.0,
-    "var_dia": 0.63
+    "precio": 88500.0,
+    "var_dia": 0.45
    },
    "GD30": {
-    "precio": 88120.0,
-    "var_dia": 0.36
+    "precio": 89500.0,
+    "var_dia": 1.56
    },
    "GD35": {
-    "precio": 115300.0,
-    "var_dia": 0.9
+    "precio": 117670.0,
+    "var_dia": 2.05
    },
    "GD38": {
-    "precio": 123460.0,
-    "var_dia": 0.78
+    "precio": 126000.0,
+    "var_dia": 2.05
    },
    "GD41": {
-    "precio": 108830.0,
-    "var_dia": 0.68
+    "precio": 111940.0,
+    "var_dia": 2.85
    },
    "GD46": {
-    "precio": 102000.0,
-    "var_dia": 1.02
+    "precio": 103610.0,
+    "var_dia": 1.57
    },
    "LK01Q": {
-    "precio": 155410.0,
-    "var_dia": -2.87
+    "precio": 154740.0,
+    "var_dia": -0.43
    },
    "NDG34": {
-    "precio": 162000.0,
-    "var_dia": -0.55
+    "precio": 160350.0,
+    "var_dia": -1.01
    },
    "NDT25": {
-    "precio": 91770.0,
-    "var_dia": -0.68
+    "precio": 92800.0,
+    "var_dia": 1.12
    },
    "PAP0": {
-    "precio": 32500.0,
-    "var_dia": -0.7
+    "precio": 32110.0,
+    "var_dia": -1.2
    },
    "PARP": {
-    "precio": 32435.0,
-    "var_dia": 0.42
+    "precio": 32600.0,
+    "var_dia": 0.5
    },
    "PAY0": {
     "precio": 114000.0,
     "var_dia": 0.0
    },
    "PBA27": {
-    "precio": 104.5,
-    "var_dia": 0.24
+    "precio": 104.95,
+    "var_dia": 0.43
    },
    "PBA28": {
-    "precio": 114.0,
-    "var_dia": 0.0
+    "precio": 114.45,
+    "var_dia": 0.39
    },
    "PBM27": {
     "precio": 108.5,
-    "var_dia": 3.14
+    "var_dia": 3.13
    },
    "PMA28": {
     "precio": 116.0,
     "var_dia": -2.52
    },
    "PMM29": {
-    "precio": 65000.0,
-    "var_dia": -1.66
+    "precio": 63830.0,
+    "var_dia": -1.8
    },
    "PR17": {
-    "precio": 596.8,
-    "var_dia": 1.34
+    "precio": 594.2,
+    "var_dia": -0.43
    },
    "PUA36": {
     "precio": 176000.0,
     "var_dia": 0.0
    },
    "SFD34": {
-    "precio": 151300.0,
-    "var_dia": -1.15
+    "precio": 150250.0,
+    "var_dia": -0.69
    },
    "SFN27": {
     "precio": 82.4,
     "var_dia": 3.0
    },
    "SJO35": {
-    "precio": 158300.0,
-    "var_dia": -1.0
+    "precio": 157510.0,
+    "var_dia": -0.49
    },
    "T15E7": {
-    "precio": 158.099,
-    "var_dia": 0.11
+    "precio": 158.209,
+    "var_dia": 0.06
    },
    "T30A7": {
-    "precio": 142.82,
-    "var_dia": 0.29
+    "precio": 143.087,
+    "var_dia": 0.18
    },
    "T30J7": {
-    "precio": 134.95,
-    "var_dia": 0.41
+    "precio": 135.385,
+    "var_dia": 0.32
    },
    "T31Y7": {
-    "precio": 134.502,
-    "var_dia": 0.47
+    "precio": 134.601,
+    "var_dia": 0.07
    },
    "TMF27": {
-    "precio": 130.99,
-    "var_dia": 0.11
+    "precio": 131.13,
+    "var_dia": 0.1
    },
    "TMF28": {
-    "precio": 116.7,
-    "var_dia": 0.34
+    "precio": 116.9,
+    "var_dia": 0.17
    },
    "TMG27": {
-    "precio": 124.5,
-    "var_dia": 0.16
+    "precio": 124.75,
+    "var_dia": 0.2
    },
    "TMG28": {
-    "precio": 110.9,
-    "var_dia": 0.68
+    "precio": 111.0,
+    "var_dia": 0.09
    },
    "TML27": {
-    "precio": 115.4,
-    "var_dia": 0.0
+    "precio": 115.55,
+    "var_dia": 0.12
    },
    "TMVE8": {
-    "precio": 151920.0,
-    "var_dia": -0.04
+    "precio": 151690.0,
+    "var_dia": -0.15
    },
    "TVPA": {
-    "precio": 2400.0,
-    "var_dia": 9.09
+    "precio": 2300.0,
+    "var_dia": -4.16
    },
    "TVPE": {
     "precio": 19000.0,
-    "var_dia": 5.56
+    "var_dia": 5.55
    },
    "TVPP": {
-    "precio": 5.75,
-    "var_dia": -6.96
+    "precio": 6.245,
+    "var_dia": 8.6
    },
    "TVPY": {
-    "precio": 7550.0,
-    "var_dia": 2.03
+    "precio": 7500.0,
+    "var_dia": -0.66
    },
    "TX28": {
-    "precio": 1429.0,
-    "var_dia": 0.35
+    "precio": 1428.5,
+    "var_dia": -0.03
    },
    "TX31": {
-    "precio": 1449.0,
-    "var_dia": 0.17
+    "precio": 1446.5,
+    "var_dia": -0.17
    },
    "TXMD8": {
-    "precio": 97.19,
-    "var_dia": 0.73
+    "precio": 97.22,
+    "var_dia": 0.03
    },
    "TXMD9": {
-    "precio": 91.5,
-    "var_dia": 0.73
+    "precio": 91.45,
+    "var_dia": -0.05
    },
    "TXMJ0": {
-    "precio": 87.85,
-    "var_dia": 0.72
+    "precio": 88.39,
+    "var_dia": 0.61
    },
    "TXMJ8": {
     "precio": 105.25,
-    "var_dia": 0.72
-   },
-   "TXMJ9": {
-    "precio": 96.4,
-    "var_dia": 0.52
-   },
-   "TY30P": {
-    "precio": 101.6,
-    "var_dia": 0.44
-   },
-   "TZV27": {
-    "precio": 158440.0,
-    "var_dia": -0.11
-   },
-   "TZV28": {
-    "precio": 132890.0,
-    "var_dia": 0.07
-   },
-   "TZVD8": {
-    "precio": 123000.0,
-    "var_dia": 0.16
-   },
-   "TZX27": {
-    "precio": 427.0,
     "var_dia": 0.0
    },
+   "TXMJ9": {
+    "precio": 96.41,
+    "var_dia": 0.01
+   },
+   "TY30P": {
+    "precio": 101.8,
+    "var_dia": 0.19
+   },
+   "TZV27": {
+    "precio": 158900.0,
+    "var_dia": 0.29
+   },
+   "TZV28": {
+    "precio": 132800.0,
+    "var_dia": -0.06
+   },
+   "TZVD8": {
+    "precio": 122490.0,
+    "var_dia": -0.41
+   },
+   "TZX27": {
+    "precio": 427.8,
+    "var_dia": 0.18
+   },
    "TZX28": {
-    "precio": 367.25,
-    "var_dia": 0.8
+    "precio": 367.7,
+    "var_dia": 0.12
    },
    "TZXA7": {
     "precio": 132.4,
     "var_dia": 0.0
    },
    "TZXD7": {
-    "precio": 293.65,
-    "var_dia": 0.77
+    "precio": 293.95,
+    "var_dia": 0.1
    },
    "TZXD8": {
-    "precio": 90.45,
-    "var_dia": 0.5
+    "precio": 89.8,
+    "var_dia": -0.71
    },
    "TZXM7": {
     "precio": 240.25,
-    "var_dia": -0.02
+    "var_dia": 0.0
    },
    "TZXM8": {
-    "precio": 105.35,
-    "var_dia": 0.81
+    "precio": 105.45,
+    "var_dia": 0.09
    },
    "TZXM9": {
-    "precio": 96.25,
-    "var_dia": 0.26
+    "precio": 96.01,
+    "var_dia": -0.24
    },
    "TZXO7": {
-    "precio": 103.95,
-    "var_dia": 0.39
+    "precio": 104.25,
+    "var_dia": 0.28
    },
    "TZXS7": {
-    "precio": 114.7,
-    "var_dia": 0.17
+    "precio": 115.25,
+    "var_dia": 0.47
    },
    "TZXS8": {
-    "precio": 99.15,
-    "var_dia": 0.46
+    "precio": 99.14,
+    "var_dia": -0.01
    },
    "TZXY7": {
-    "precio": 129.95,
+    "precio": 130.15,
     "var_dia": 0.15
    }
   }
