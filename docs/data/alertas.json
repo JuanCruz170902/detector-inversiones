@@ -392,7 +392,12 @@
   "11b0e0fb834f": "2026-12-16T18:41-03:00",
   "f28f05b1074c": "2026-12-16T22:40-03:00",
   "71fc98fb9b3b": "2026-12-16T22:40-03:00",
-  "0c59a8859f9f": "2026-12-16T22:40-03:00"
+  "0c59a8859f9f": "2026-12-16T22:40-03:00",
+  "6d8fc1f406a6": "2026-12-17T00:27-03:00",
+  "5f8dd48759c2": "2026-12-17T00:27-03:00",
+  "1e661bb94991": "2026-12-17T00:27-03:00",
+  "fba3d355cd7a": "2026-12-17T00:27-03:00",
+  "f20cb1e29e56": "2026-12-17T00:27-03:00"
  },
  "actuales": [
   {
@@ -422,6 +427,20 @@
     "XOM"
    ],
    "vista_desde": "2026-12-16T18:41-03:00"
+  },
+  {
+   "id": "2cc5210180b0",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN",
+   "fuente": "Mena FN",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmtOVXZiZzZHRVJITG5PaFVmQjBOTnk1aXE4YlhHUVVsVXo0RGZjSjBvdnktc3FNLWdTelBhQ3llUlV4TlFweEhQSGg2NHlfZUlyNGVvZFVibmVOOVF0VFh0Ykk5VHhjMUhCQ2V2SWNMUG1zS3loR2JsWGdoRXd4RTREN3ZQQlN1SW9OUmRSb0VhZ25xaVpV?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-16T06:23-03:00"
   },
   {
    "id": "f498f1afcf0c",
@@ -480,20 +499,6 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "20c20552a6c7",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ2ozT0xjQk5PU3g1ZTgzZHVSU2E2dHJtNXF2Sm5TMUVWWTRhUXB3WEJyM3I4emtGWGdXQ3R1VWpua3o2SW5qenZpNEhIVHdGSFJ0QWJMbklaT19kbVRGS0c5WElIUGRSTmY2RW5GR1lMbkhjdl9kN2RQMzM3d3gyYmwtbUVNTWhCOWYxMW5hRG52R1J5NzA0b2Fkdl9hS2lPMVNxdktXRjNwSDh0WmJqQi10dDh6LUNWZWh6WnlsOG5EcW9WZFlBczJQaElWOHQyMTNIaE83dlRXV3pUeEU4bGU0NC1PdWNOTm1Ra0dvN2o3aV9fRk1Ub2hIbWdNXzZ3dDc3Ry03cDlHTnc?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-15T12:09-03:00"
-  },
-  {
    "id": "42dd09391df1",
    "tipo": "evento",
    "nivel": "alta",
@@ -508,18 +513,18 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
-   "id": "3514ac8b0397",
-   "tipo": "mercado",
+   "id": "6d8fc1f406a6",
+   "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "GLOBAL",
-   "texto": "VIX en 25.4: volatilidad alta (más de 25)",
-   "fuente": "CBOE",
+   "sujeto": "AAPL",
+   "texto": "aranceles / sanciones: Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+   "fuente": "Yahoo Finance",
    "fecha": "2026-12-17",
-   "link": null,
+   "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
    "afecta": [
-    "renta variable"
+    "AAPL"
    ],
-   "vista_desde": "2026-12-11T03:35-03:00"
+   "vista_desde": "2026-12-17T00:27-03:00"
   },
   {
    "id": "fbab59bfe1fe",
@@ -536,6 +541,34 @@
     "WMT"
    ],
    "vista_desde": "2026-12-07T12:31-03:00"
+  },
+  {
+   "id": "5f8dd48759c2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint - AppleInsider",
+   "fuente": "AppleInsider",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1JWVmphckFmcnR6Vk81WVcxYmxpOFNNeG4tbXMyVE94RENiQzZQVHdxQk9ZRzNxV1RfZ21uMmZ6elhQTW82SDkwdjBpOFJMWEp2YVZpTE1UdjhLNHA5TDctZDhqRk1BeG0waHRQUHJHemdPblFfQUU0dUxGQVA5b09SMV9LU1hJZG5YNk5NSmpOVmRfM0VzSmw2eTNfeUhXU1M5enM0Q0FjR2thVHRDMmxOWUZwaHVJb2dxMERMX0d2ZC16bWM1bE5R?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-17T00:27-03:00"
+  },
+  {
+   "id": "1e661bb94991",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Apple AirTag Lawyers Appointed to MDL Leadership Roles in Unauthorized Tracking Lawsuits - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0pkZzd6ZlVqV1lKZXN5U0cyNE9BbmtuSzJsaVlPWFNwNGVVYlRRYnVEZ2xYcjVaMmt0NzNjSDd6cXBqOGdyS3g3anpnMFZWT1lkY2RkRG5uMnVtaXc4Rkc2bGdNN3JhR1lWVGRMeWdlbmNaZVI4UWpncUxFRXVoalI3dVo5U3VudWpnSmNhQXRzRkFpSWhYdHE1UkozeHFNVlo2SlZ5ajlkdHRUWWZ6YU9UQVVmRXlrZW1QbV9MT3VGOGxoV05mM0RR?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-17T00:27-03:00"
   },
   {
    "id": "0b8ecc44065a",
@@ -678,20 +711,6 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
-   "id": "f28f05b1074c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link",
-   "fuente": "Howl.Link",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yMVNTTU1QR0lmVHZ1WHJNY2FmWmhqMnA5R0N3MFpwNmNJSEpmalZmYnJBNVR6bTBXN1dv?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-16T22:40-03:00"
-  },
-  {
    "id": "f495ff317337",
    "tipo": "noticia",
    "nivel": "media",
@@ -704,6 +723,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-15T12:09-03:00"
+  },
+  {
+   "id": "f28f05b1074c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link",
+   "fuente": "Howl.Link",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yMVNTTU1QR0lmVHZ1WHJNY2FmWmhqMnA5R0N3MFpwNmNJSEpmalZmYnJBNVR6bTBXN1dv?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-16T22:40-03:00"
   },
   {
    "id": "85d6ad920da9",
@@ -790,6 +823,20 @@
    "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
+   "id": "bd0882d62d97",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Deadline approaching to claim money from Apple's $250 million Siri lawsuit settlement - cbs19.tv",
+   "fuente": "cbs19.tv",
+   "fecha": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWJmY191TlNzRU1hZVJaR2ZKVVZrVHlpbWNiYmJwbVdfcHBxUEhpeEJvT2FvS1RlSE1POWt0Q1JfRHZzRkVndkU1NFc0VzhhTTZuSHVsdUlzY0xOSjNLZnVteU9EclJQU2dPbTgwbXFvZGhJV2Y2RW1lNWdIOFFUR0NIcWxvS0RRTVZZRWNYZ19iRFg1VndydW5Ka2xPbU9SRlRBV1RPcjJkWERzb0E?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
    "id": "4c6baa899f08",
    "tipo": "noticia",
    "nivel": "media",
@@ -842,20 +889,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzlrNlV2OHBKeXZQTmVoTzJsTTRGUnJEZ2NScWcxb3p1TDR1TlpLbU01TENIa1g4TEJXUFI4ZUMwNHFNY1JYcDJqbjNGNzU4blpkMUlfWXJBU18taWVBVE9Yb2tOY3VVQ1BvUm9lR2JJcXo0M2VjWHB5eEJycEkxbXpCTTBfTFJuZERGV3RHZ2EtVllFeW9DRzRaVGtodVJZQnZwSTE5ZWlUTGNWc2dR?oc=5",
    "afecta": [
     "WMT"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "8e36047bca70",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNVGdLb0Y0Qzd3YUprZUJPU18wMWZrd0xoWUNrNERTLVVNQ1RkUVFLeWtib3ZLOGdybklscUplbmF5bjhyTTZWYnFFeUEtV0cwZTZyTG5XNUotYW9xUmVVZHhQa05qcVU0Wlg3cktRbFdZaTVWc2dMYm1jRDYxeU9jWHpsRlBDYW5lVElGd3lkNWJCaW16UVdzX1hROHZ3cS1WNDYxR3BhQUdqT3dwZEQ5SlpXSHBCbk53UjhuaThVcjQtWW0wckxoc2tFWEhhRFhDOG1tTEdRN0p4ZzlLX0NGVHZYazhlaFhCb2tqeEhxSjk1bFNIWkNFVjJTOFdvS1lHanZISlRpTTJzTjQ1cEd4NnVsaGx1dTBZNHhBWHhYdkJTbmRxZUFxd0RoTTRwOEFJY0liSlFBWQ?oc=5",
-   "afecta": [
-    "BABA"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
   },
@@ -1056,6 +1089,34 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "fba3d355cd7a",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - StreetInsider",
+   "fuente": "StreetInsider",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNTkstd0prWFBnVE4tR2FuLURFRnRYTHFfdngwd3F4NlFYR2VqUUFST1plbE5uUHRFOFlYekoxZkV6WEFHVEhpUkpod0pqWS1CT1NJaTdiXy15QXdic3B0TVJBdVZ2QUdGM1N5Z1ZBQmV1Z0pKaFdDX2EtVFVZM0drRE1HMnlBZmxpX3hnRnJldUhEWlQyQzk2Y0g3M1JKMGE2ZWVXYlJPajE0UmhucDd2bmlSQWJ0ZHlGQ0cyV2Y2MWx5NDJIYUFBZTdfSmVIdFJwNkFqa2FOQ0tjTmt1SUtPdzNJcnM3Q0lWam9rdlVzV3FnSktWZk5RY1NYWDVHY3kwTHBScW1VVzlVNzhLdnZTSkNNZ0o0M3JTb0c0TkI2UVBVQ1hFRVhnYWo1MVBQOW4wNVEzdFV3cTdmMWlHeVVBX2xOdE5hLXFIRFNuYWxMQ3Z2UHUwdmZkamFTTndHeHd2QXhoWWlGcTV1TWRKOC0zc3NMUQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-17T00:27-03:00"
+  },
+  {
+   "id": "f20cb1e29e56",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in ALIBABA GROUP HOLDING LIMITED Lawsuit - BABA - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdmt2cEtPaXNCbElVdXM2ZWR0OEd2R1FtMW5yZVo2YmZLZGs3T004SDNOV3ppeXE1bGlXNTY3Mk5vZ3RMcDNPZFBQcnR5WFlFQWpTaGdjZnhxNm4xX0dXS24wMDhiLVhXZ1hWcTBINlRwS2RtYXFET3I2b1NjSmxtTExxTHFVY0xES29hbHlvbzAwS1JsUkJGSy1GQzRkZDhDbVgxc2czd2J0WV9uMUJYSDA4Q2tKaUFueUZnYkRVNVg1WW56alFuRHdaVE5nYlcwX1lIN1pzeDVpMDJydWtSd2trbWJIUGN4VDBmUGJ2d3hvQWNNVFZHSTU4d212bkxlZzZmTnA0ZUFJNnBqcDRjQW5JaE1iOTQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-17T00:27-03:00"
+  },
+  {
    "id": "d9d85cc2370f",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1210,7 +1271,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-16T22:40-03:00",
+ "actualizado": "2026-12-17T00:27-03:00",
  "precios_dia": {
   "hora": "2026-12-16T18:41-03:00",
   "precios": {

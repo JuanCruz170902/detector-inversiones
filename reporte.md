@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 20.95
-- Dólar oficial: 1650.0
-- Dólar MEP: 1672.6
-- Dólar CCL: 1759.9
-- Riesgo país (pb): 947.0
+- TNA plazo fijo prom. (%): 20.91
+- Dólar oficial: 1645.0
+- Dólar MEP: 1653.6
+- Dólar CCL: 1746.3
+- Riesgo país (pb): 877.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 4.58
 
@@ -17,14 +17,13 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.89% | X29E7 | -0.14% | 2.08% |
-| S16F7 | 27.98% | X29E7 | -0.14% | 2.09% |
-| S26F7 | 27.53% | X29E7 | -0.14% | 2.06% |
-| T30A7 | 30.8% | TZXA7 | -0.08% | 2.27% |
-| T31Y7 | 30.89% | TZXY7 | 0.0% | 2.27% |
-| T30J7 | 31.41% | TZX27 | 0.25% | 2.28% |
-| S16L7 | 32.19% | TZX27 | 0.25% | 2.33% |
-| TY30P | 31.62% | TXMJ0 | 0.28% | 2.29% |
+| S29E7 | 27.94% | X29E7 | 28.38% | -0.03% |
+| S16F7 | 27.98% | X29E7 | 28.38% | -0.03% |
+| S26F7 | 27.53% | X29E7 | 28.38% | -0.06% |
+| T30A7 | 30.18% | TZXA7 | 5.7% | 1.75% |
+| T31Y7 | 30.24% | TZXY7 | 6.19% | 1.72% |
+| T30J7 | 31.23% | TZX27 | 5.58% | 1.83% |
+| S16L7 | 31.41% | TZX27 | 5.58% | 1.84% |
 
 ## Soberanos en dólares
 
@@ -44,52 +43,53 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 2.20% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.70% mensual vs 4.58% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.4%.
-- Riesgo país 947 pb.
+- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.69% mensual vs 4.58% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 877 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
+| cer | X29E7 | 55743 VN | $ 59.952 | $ 48 |
 | dollar_linked | D29E7 | 27 VN | $ 43.402 | $ 35 |
-| cer | TZXM7 | 12474 VN | $ 29.975 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 76.564 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 46.563 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.031 sobre $ 400.000 aportados (+1.01%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 404.031 sobre $ 400.000 aportados (+1.01%); mismos aportes en MEP: $ 388.732.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 2.20% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.70% mensual vs 4.58% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.4%.
-- Riesgo país 947 pb.
+- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.69% mensual vs 4.58% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 877 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
+| cer | X29E7 | 41807 VN | $ 44.963 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 40.640 | $ 33 |
 | hard_dollar | AL30 | 35 VN | $ 29.796 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 79.508 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 34.509 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 399.554 sobre $ 400.000 aportados (-0.11%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 399.554 sobre $ 400.000 aportados (-0.11%); mismos aportes en MEP: $ 388.732.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 2.20% mensual vs esperada 1.77%: el mercado descuenta MÁS inflación de la esperada → conviene tasa fija.
-- Dollar linked: devaluación implícita 1.70% mensual vs 4.58% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.4%.
-- Riesgo país 947 pb.
+- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.69% mensual vs 4.58% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 877 pb.
 
 Propuesta para $ 150.000:
 
@@ -105,20 +105,22 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aportes en MEP: $ 388.732.
 
 ## Alertas
 
 - [ALTA] NVDA · investigación oficial: New York Attorney General Letitia James opened probe into Nvidia - CNN
 - [ALTA] XOM · investigación oficial: Egypt, ExxonMobil probe accelerating plans to transport Cypriot gas - Egyptian Gazette
+- [ALTA] BABA · investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN
 - [ALTA] WMT · investigación oficial: India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters
 - [ALTA] BABA · investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı
 - [ALTA] BABA · investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks
 - [ALTA] BABA · investigación oficial: Alibaba Executive-Linked Firm Obtained Restricted Nvidia Chips, Probe Finds - BigGo Finance
-- [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
 - [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
-- [MEDIA] GLOBAL · VIX en 25.4: volatilidad alta (más de 25) (afecta: renta variable)
+- [MEDIA] AAPL · aranceles / sanciones: Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia
 - [MEDIA] MX · El peso mexicano se debilita: +0.3% en 5 ruedas, +6.9% en un mes (afecta: EWW, MELI, WMT)
+- [MEDIA] AAPL · demandas: Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint - AppleInsider
+- [MEDIA] AAPL · demandas: Apple AirTag Lawyers Appointed to MDL Leadership Roles in Unauthorized Tracking Lawsuits - AboutLawsuits.com
 - [MEDIA] MSFT · demandas: Lawsuit against Microsoft in the "kickbacks" case from Valve dismissed in court - WN Hub
 - [MEDIA] GOOGL · demandas: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC
 - [MEDIA] WMT · retiro de productos: Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread
@@ -129,11 +131,9 @@ Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aporte
 - [MEDIA] AMZN · demandas: Amazon hit with class action lawsuit over alleged unpaid wages in Colorado - Top Class Actions
 - [MEDIA] TSLA · demandas: Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says - WCAX
 - [MEDIA] TSLA · demandas: Tesla faces proposed Canadian class action lawsuit over Full Self-Driving hardware - Drive Tesla Canada
-- [MEDIA] TSLA · demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link
 - [MEDIA] TSLA · demandas: Tesla Once Again Hit With Class Action Lawsuit in Canada - Le Guide de l'auto
+- [MEDIA] TSLA · demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link
 - [MEDIA] AMD · rebaja de analistas: AMD Stock: Why You Should Consider Put Options (Rating Downgrade) (NASDAQ:AMD) - Seeking Alpha
-- [MEDIA] WMT · demandas: Walmart’s $2.9 billion tariff refund subject of customer lawsuit - The Arkansas Democrat-Gazette
-- [MEDIA] XOM · rebaja de analistas: ExxonMobil (NYSE:XOM) Stock Falls 3.1% After Analyst Downgrade - MarketBeat
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -175,7 +175,7 @@ Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- BABA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı; alerta alta (noticia): investigación oficial: Alibaba Faces New Scrutiny in Nvidia Chip Probe - TipRanks
+- BABA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN; alerta alta (noticia): investigación oficial: Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı
 - BBAR: está -50% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BHP: está -22% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - BMA: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -208,15 +208,15 @@ Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aporte
 | CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 14.1 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
-- AMZN: This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now (Yahoo Finance, 2026-12-16)
-- AMZN: NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source (Yahoo Finance, 2026-12-16)
-- AMZN: Amazon showdown in NYC: online retailer sticks to exit threat (Yahoo Finance, 2026-12-16)
+- AMZN: Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP (Yahoo Finance, 2026-12-17)
+- AMZN: MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does (Yahoo Finance, 2026-12-17)
+- AMZN: Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech (Yahoo Finance, 2026-12-17)
 - BMA: IRSA, Banco Macro, Loma Negra y Transener recompran acciones con Merval 40% abajo de su pico en dólares - Bloomberg Línea (Bloomberg Línea, 2026-12-15)
 - BMA: Siete empresas del Merval salieron a recomprar sus acciones - Diario Mendoza (Diario Mendoza, 2026-12-15)
 - BMA: Empresas argentinas recompran acciones para frenar las caídas - Impacto Castex (Impacto Castex, 2026-12-15)
+- CVX: Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin (Yahoo Finance, 2026-12-17)
 - CVX: Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield (Yahoo Finance, 2026-12-16)
 - CVX: Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron (Yahoo Finance, 2026-12-16)
-- CVX: 20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell (Yahoo Finance, 2026-12-16)
 - PAMP: Pampa se anticipa a las privatizaciones y acuerda comprarle a AES acciones en tres centrales eléctricas - Bloomberg Línea (Bloomberg Línea, 2026-12-15)
 - PAMP: La empresa estadounidense AES reduce su presencia en Argentina y vende acciones de termoeléctricas a Pampa Energía - Perfil (Perfil, 2026-12-14)
 - PAMP: Pampa Energía aumentó su participación en dos termoeléctricas que serán privatizadas a comienzos de 2027 - Infobae (Infobae, 2026-12-14)
@@ -269,5 +269,5 @@ Paper trading: valor $ 379.215 sobre $ 400.000 aportados (-5.20%); mismos aporte
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 26 con noticias)
-- alertas: ok (8 altas, 39 medias, 11 bajas)
+- alertas: ok (8 altas, 41 medias, 13 bajas)
 - bcra_badlar_serie: ok
