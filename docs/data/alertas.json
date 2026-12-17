@@ -389,7 +389,10 @@
   "e918b98968aa": "2026-12-16T18:41-03:00",
   "31d4e3ddfcf0": "2026-12-16T18:41-03:00",
   "d9d85cc2370f": "2026-12-16T18:41-03:00",
-  "11b0e0fb834f": "2026-12-16T18:41-03:00"
+  "11b0e0fb834f": "2026-12-16T18:41-03:00",
+  "f28f05b1074c": "2026-12-16T22:40-03:00",
+  "71fc98fb9b3b": "2026-12-16T22:40-03:00",
+  "0c59a8859f9f": "2026-12-16T22:40-03:00"
  },
  "actuales": [
   {
@@ -401,20 +404,6 @@
    "fuente": "CNN",
    "fecha": "2026-12-16",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
-   "id": "73477e628ec2",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: New York attorney general opens probe into Nvidia scandal - The Hill",
-   "fuente": "The Hill",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHlEbERZcWFyWWM3NzBoZllHYm1OaURhSkZvZnl5THlzSVNncHljdmI0Z0VaVXZ4UTBpeVh1QXpnVlhtcXFLOGp2cHp1emhQUEl4UlVDMkp2VnBMRko4QUw1elE3TXBoSUhybEk5M0NwLXJQRTVIZzdDMHFFYWo3d184QUQ0RGF4LTNpVTZPSEIyT25QSWhn0gGcAUFVX3lxTE5uUS1xV0VKaGlETE55TWw0clNITG9pQXd4VXJobmNXZGx6NXZGeE1vNEZqNDZZZjQxQ1k1S2xBNUVuQUo0N056eVlTOEdEWnN5dWVHRG9zbmxXeVdWbXlyQ04wZzBQTU5nVGo3ZXo5RnVmNm9LaW5rRHQ5TEJ5aWYxbUpHaDdoVlIwdG1qVmQ5eWh3cDZVZW11NE1YRQ?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -433,20 +422,6 @@
     "XOM"
    ],
    "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
-   "id": "2cc5210180b0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN",
-   "fuente": "Mena FN",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmtOVXZiZzZHRVJITG5PaFVmQjBOTnk1aXE4YlhHUVVsVXo0RGZjSjBvdnktc3FNLWdTelBhQ3llUlV4TlFweEhQSGg2NHlfZUlyNGVvZFVibmVOOVF0VFh0Ykk5VHhjMUhCQ2V2SWNMUG1zS3loR2JsWGdoRXd4RTREN3ZQQlN1SW9OUmRSb0VhZ25xaVpV?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-16T06:23-03:00"
   },
   {
    "id": "f498f1afcf0c",
@@ -505,18 +480,18 @@
    "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
-   "id": "95685769ed0e",
+   "id": "20c20552a6c7",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "BABA",
-   "texto": "investigación oficial: Alibaba (BABA) Executive Ties Under Scrutiny in Nvidia Chip Diversion Probe - GuruFocus",
-   "fuente": "GuruFocus",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
    "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmlfRU5kSEc5Y2JvdlpoTjN6NHFSX0ZCXzg0WGdObF9JVkl5Z28zVVZaSDJmTkdIOVhGWHVybDdpYlR6SE1OUE9IMVlwdndScktuOFN5NjF0aGNHa0ZKUUxlRHJULUdCdE1oNXRMVHFkVl9CVFB1UVpmX01YY1kzX09SR081VzA0QUFZZUtzYlNRNVU5TS16ZlFsdHc2MlJhNXdtc3RvNElscWNlOWdueDBR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ2ozT0xjQk5PU3g1ZTgzZHVSU2E2dHJtNXF2Sm5TMUVWWTRhUXB3WEJyM3I4emtGWGdXQ3R1VWpua3o2SW5qenZpNEhIVHdGSFJ0QWJMbklaT19kbVRGS0c5WElIUGRSTmY2RW5GR1lMbkhjdl9kN2RQMzM3d3gyYmwtbUVNTWhCOWYxMW5hRG52R1J5NzA0b2Fkdl9hS2lPMVNxdktXRjNwSDh0WmJqQi10dDh6LUNWZWh6WnlsOG5EcW9WZFlBczJQaElWOHQyMTNIaE83dlRXV3pUeEU4bGU0NC1PdWNOTm1Ra0dvN2o3aV9fRk1Ub2hIbWdNXzZ3dDc3Ry03cDlHTnc?oc=5",
    "afecta": [
     "BABA"
    ],
-   "vista_desde": "2026-12-15T13:57-03:00"
+   "vista_desde": "2026-12-15T12:09-03:00"
   },
   {
    "id": "42dd09391df1",
@@ -531,6 +506,36 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-10T01:07-03:00"
+  },
+  {
+   "id": "3514ac8b0397",
+   "tipo": "mercado",
+   "nivel": "media",
+   "sujeto": "GLOBAL",
+   "texto": "VIX en 25.4: volatilidad alta (más de 25)",
+   "fuente": "CBOE",
+   "fecha": "2026-12-17",
+   "link": null,
+   "afecta": [
+    "renta variable"
+   ],
+   "vista_desde": "2026-12-11T03:35-03:00"
+  },
+  {
+   "id": "fbab59bfe1fe",
+   "tipo": "pais",
+   "nivel": "media",
+   "sujeto": "MX",
+   "texto": "El peso mexicano se debilita: +0.3% en 5 ruedas, +6.9% en un mes",
+   "fuente": "BCE (Frankfurter)",
+   "fecha": "2026-12-17",
+   "link": null,
+   "afecta": [
+    "EWW",
+    "MELI",
+    "WMT"
+   ],
+   "vista_desde": "2026-12-07T12:31-03:00"
   },
   {
    "id": "0b8ecc44065a",
@@ -561,6 +566,20 @@
    "vista_desde": "2026-12-16T18:41-03:00"
   },
   {
+   "id": "71fc98fb9b3b",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "retiro de productos: Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-16",
+   "link": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html?.tsrc=rss",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-16T22:40-03:00"
+  },
+  {
    "id": "f5d31028ccb7",
    "tipo": "noticia",
    "nivel": "media",
@@ -589,74 +608,18 @@
    "vista_desde": "2026-12-16T18:41-03:00"
   },
   {
-   "id": "3514ac8b0397",
-   "tipo": "mercado",
+   "id": "0c59a8859f9f",
+   "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "GLOBAL",
-   "texto": "VIX en 25.4: volatilidad alta (más de 25)",
-   "fuente": "CBOE",
+   "sujeto": "BRKB",
+   "texto": "rebaja de analistas: Berkshire Hathaway At $500 Would Be A Christmas Gift (Rating Downgrade) (NYSE:BRK.A) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
    "fecha": "2026-12-16",
-   "link": null,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGZYRXdHaE9jR1ByeDQwaUlQVE1aLWc0M1hiZUxQMjl1S1h6dzhDVUxYdU5RT0JCYkt0eHdULUhCNVlkVmJfckRMbXFvM0dXQVEzN0hYV3hTWldMdU1lMlZETm9hbGhpcHpjSFdvUnBSWEFtTU9aOFc0Ym9pZ0wxRFpEZkEyZXRuanczOXlzdlFPWUtXcFNTX1lFUHlMSFBlM05lQldEOVlQV3JDOFE?oc=5",
    "afecta": [
-    "renta variable"
+    "BRKB"
    ],
-   "vista_desde": "2026-12-11T03:35-03:00"
-  },
-  {
-   "id": "fbab59bfe1fe",
-   "tipo": "pais",
-   "nivel": "media",
-   "sujeto": "MX",
-   "texto": "El peso mexicano se debilita: +0.3% en 5 ruedas, +6.9% en un mes",
-   "fuente": "BCE (Frankfurter)",
-   "fecha": "2026-12-16",
-   "link": null,
-   "afecta": [
-    "EWW",
-    "MELI",
-    "WMT"
-   ],
-   "vista_desde": "2026-12-07T12:31-03:00"
-  },
-  {
-   "id": "911c7c225c30",
-   "tipo": "pais",
-   "nivel": "media",
-   "sujeto": "AR",
-   "texto": "El dólar oficial subió 5.2% en el último mes",
-   "fuente": "BCRA",
-   "fecha": "2026-12-16",
-   "link": null,
-   "afecta": [
-    "AE38",
-    "AL29",
-    "AL30",
-    "AL35",
-    "AL41",
-    "ALUA",
-    "BBAR",
-    "BMA",
-    "BYMA",
-    "CEPU",
-    "COME",
-    "CRES",
-    "EDN",
-    "GD30",
-    "GD46",
-    "GGAL",
-    "LOMA",
-    "MELI",
-    "MIRG",
-    "PAMP",
-    "SUPV",
-    "TGNO4",
-    "TGSU2",
-    "TRAN",
-    "TXAR",
-    "VALO",
-    "YPFD"
-   ],
-   "vista_desde": "2026-12-07T12:31-03:00"
+   "vista_desde": "2026-12-16T22:40-03:00"
   },
   {
    "id": "561156ca1100",
@@ -713,6 +676,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
+  },
+  {
+   "id": "f28f05b1074c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says - Howl.Link",
+   "fuente": "Howl.Link",
+   "fecha": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yMVNTTU1QR0lmVHZ1WHJNY2FmWmhqMnA5R0N3MFpwNmNJSEpmalZmYnJBNVR6bTBXN1dv?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-16T22:40-03:00"
   },
   {
    "id": "f495ff317337",
@@ -809,34 +786,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
    "afecta": [
     "JNJ"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "bd0882d62d97",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Deadline approaching to claim money from Apple's $250 million Siri lawsuit settlement - cbs19.tv",
-   "fuente": "cbs19.tv",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWJmY191TlNzRU1hZVJaR2ZKVVZrVHlpbWNiYmJwbVdfcHBxUEhpeEJvT2FvS1RlSE1POWt0Q1JfRHZzRkVndkU1NFc0VzhhTTZuSHVsdUlzY0xOSjNLZnVteU9EclJQU2dPbTgwbXFvZGhJV2Y2RW1lNWdIOFFUR0NIcWxvS0RRTVZZRWNYZ19iRFg1VndydW5Ka2xPbU9SRlRBV1RPcjJkWERzb0E?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "745a27225247",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts - Tubefilter",
-   "fuente": "Tubefilter",
-   "fecha": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWs5OVpjRGwxQ181RGJTRl9JMkpNOEhsVVdtNXR2OHQydlBiaVl3c0NGX09jOV9EbTUyTHlHNndIMURxNTd1djBKdlJ0bWpzSE5FN1I4aHFPQU85Q0plb0R4UW1BeDlkYkFVb21fUDBqeVBjRkQ4UHp4YWZya3NSS2NB?oc=5",
-   "afecta": [
-    "AAPL"
    ],
    "vista_desde": "2026-12-15T07:47-03:00"
   },
@@ -1261,7 +1210,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-16T18:41-03:00",
+ "actualizado": "2026-12-16T22:40-03:00",
  "precios_dia": {
   "hora": "2026-12-16T18:41-03:00",
   "precios": {
