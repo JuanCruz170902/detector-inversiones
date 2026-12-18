@@ -20,7 +20,7 @@
      "bucket": "tasa_fija"
     }
    },
-   "liquidez": 51550.84771100047,
+   "liquidez": 51580.568992674445,
    "aportes": [
     {
      "mes": "2026-11",
@@ -184,6 +184,13 @@
      "aportado": 400000,
      "rend": 0.0107,
      "bench_mep": 388732.08
+    },
+    {
+     "fecha": "2026-12-18",
+     "valor": 404303.39,
+     "aportado": 400000,
+     "rend": 0.0108,
+     "bench_mep": 394585.63
     }
    ],
    "ultimo_precio": {
@@ -228,7 +235,7 @@
      "bucket": "cedears_etf"
     }
    },
-   "liquidez": 68945.36700033484,
+   "liquidez": 68985.11697077607,
    "aportes": [
     {
      "mes": "2026-11",
@@ -392,6 +399,13 @@
      "aportado": 400000,
      "rend": 0.0078,
      "bench_mep": 388732.08
+    },
+    {
+     "fecha": "2026-12-18",
+     "valor": 403168.43,
+     "aportado": 400000,
+     "rend": 0.0079,
+     "bench_mep": 394585.63
     }
    ],
    "ultimo_precio": {
@@ -448,7 +462,7 @@
      "bucket": "acciones_arg"
     }
    },
-   "liquidez": 49350.263344294974,
+   "liquidez": 49378.715894401685,
    "aportes": [
     {
      "mes": "2026-11",
@@ -612,6 +626,13 @@
      "aportado": 400000,
      "rend": -0.0309,
      "bench_mep": 388732.08
+    },
+    {
+     "fecha": "2026-12-18",
+     "valor": 387668.6,
+     "aportado": 400000,
+     "rend": -0.0308,
+     "bench_mep": 394585.63
     }
    ],
    "ultimo_precio": {

@@ -422,9 +422,27 @@
   "750d41c3dc60": "2026-12-17T20:57-03:00",
   "9e9dca11e7b2": "2026-12-17T20:57-03:00",
   "1e266d5cdd1e": "2026-12-17T20:57-03:00",
-  "16166994bb2d": "2026-12-17T20:57-03:00"
+  "16166994bb2d": "2026-12-17T20:57-03:00",
+  "b657b75b5cad": "2026-12-17T23:37-03:00",
+  "6900afdb2c9d": "2026-12-17T23:37-03:00",
+  "93f8126f907a": "2026-12-17T23:37-03:00",
+  "17fb0b6eff0d": "2026-12-17T23:37-03:00"
  },
  "actuales": [
+  {
+   "id": "93f8126f907a",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "WMT",
+   "texto": "investigación oficial: Santa Fe police probe pedestrian fatality in Walmart parking lot - Santa Fe New Mexican",
+   "fuente": "Santa Fe New Mexican",
+   "fecha": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRXRCa05JRFRVQjhXS2tORnBESWg1cmhfbi1CcVdTcVpsMVRFaDNfX2NuZlRVclJXeVh3aGExcG1sbkdIdFpMX2tQbFF0QjRROFZhVERCTDcyMUhGY09Kc0RpY1NZQXJrTk9mVDU0aV9aVnJ6Ym9fNlpwWUpDbktZVnQ3TUYtbFNXQ3ZaMDIyU096Qi0zcVZrZ2hCdVdiWklmaEd5aW5rS2Q4c0RjeDA2T0tTdVJZeWlNemlEdXlCRnM3WV96VUxMaVZtYy1YSFVNMUd3SWh3d3ZxN3duZF96bWVLcUh4b18xYVZYSEtxWjNDNEVZZkJR?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-17T23:37-03:00"
+  },
   {
    "id": "8acbbbcbb58f",
    "tipo": "noticia",
@@ -440,6 +458,20 @@
    "vista_desde": "2026-12-17T19:48-03:00"
   },
   {
+   "id": "6900afdb2c9d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe - Bloomberg",
+   "fuente": "Bloomberg",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-17T23:37-03:00"
+  },
+  {
    "id": "eddbecf914e2",
    "tipo": "noticia",
    "nivel": "alta",
@@ -448,20 +480,6 @@
    "fuente": "The Christian Science Monitor",
    "fecha": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHpQbDROSVpNUkhybTZyS1NNN2NUNlA3YlF6d0hISXFSY1FsNjhnVU5JVVFoMjVWdWVwVExuOG5nMkdSeGxhU0tSUUZ6a25heW1KMDRnYTFzU1F3V05WREt0X2hYdFYydVgwOGg4bGFSbEd2TXhCRmQ0RERzNmRMdjE3Zy1HRkdCR0xuQVY5b3JRSlY3NEF3?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-17T20:57-03:00"
-  },
-  {
-   "id": "750d41c3dc60",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia Fallout Prompts Key House Democrat Probe of FBI, DOJ - Bloomberg.com",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2VTRThWemlTNVNSSmFqaldnR2lYSnRxTmNFemZLNm5kUVN5T1VoMXNXMk9faTZGYVBaMy1vcURIZWFIRXF4NHBPTHhCa1VqUEtBcjE0czdDUlFQdmY5bmxmcG1ZOFd2b0daUmlfWFU3YUx6NVlFX0ZrM0FZa0I5eDRCU2lqUzRKaE1UTWZpcWJYZVhDWGFQM1ZnbmRIaDJPcTA2ZmZ2U3hGMHNPa2dZTWVB?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -636,18 +654,18 @@
    "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
-   "id": "63d29ec8b805",
+   "id": "b657b75b5cad",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "GOOGL",
-   "texto": "demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - The Journal Gazette",
-   "fuente": "The Journal Gazette",
+   "texto": "demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire",
+   "fuente": "PR Newswire",
    "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNbUtYSThJM19nbkpFZWlFYThjd2ludVltZTVrc1NPX0hNQ01EbVp6QzJRU2JuZGhGaGhZSzlWY2JCbnlyMDlfSzlielNxbDZRZFJ5NGM4bHdLZGxrZzVPLWo4cGd6TWh5MXVySEVXSDhCaTVhUnlvS1dNZXcyUWRCc3lRUFpjcEdGOFN2UU5hZW1ITTBBSDNYVmVMLWVTUHNLMEtPenZhcmFoUWpGWHRQa1hvTWktemljczRsOHVoUlA5enk5M05LTFJ0TktEdjNvTzV3TG1aXzBjaS1meWpFa1BsWHFwblNoNGNXY3JqMHVvOHRHUnJxMHIzRWl4bkxMWHU5elBOWVRrWlhYbzRuZTdKQXBRRnIxQmllam83c1JIc3NFZDYwcQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONnhvQUJzSktnQVpzY09jMExNYkphLWhiamx0UkFneXkzUFNYeDFCVDBzd2lhNjBjUFJvazhkSkVaemYyY0xMdm5md3BCdklsSHI5cXdIc2JuT01NMFJQRjVIeDhlNm5ISmZtY1hzOFhDZnpuY2FDdWxKSlJKc0FELXFNUkR5aTdhR3RqNERTQjAyTjhHOVNReXljVGM5aWFLX1hJd1UzODZVQm1XTXQ1WGh5TzB2dDRISFNCcW5aVjl4Y3lON0s2TVltTkxlQ3F2WDRvcnlQWmdpXzR3eXc?oc=5",
    "afecta": [
     "GOOGL"
    ],
-   "vista_desde": "2026-12-17T15:24-03:00"
+   "vista_desde": "2026-12-17T23:37-03:00"
   },
   {
    "id": "30f15fd21c94",
@@ -706,34 +724,6 @@
    "vista_desde": "2026-12-17T00:27-03:00"
   },
   {
-   "id": "1e661bb94991",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple AirTag Lawyers Appointed to MDL Leadership Roles in Unauthorized Tracking Lawsuits - AboutLawsuits.com",
-   "fuente": "AboutLawsuits.com",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0pkZzd6ZlVqV1lKZXN5U0cyNE9BbmtuSzJsaVlPWFNwNGVVYlRRYnVEZ2xYcjVaMmt0NzNjSDd6cXBqOGdyS3g3anpnMFZWT1lkY2RkRG5uMnVtaXc4Rkc2bGdNN3JhR1lWVGRMeWdlbmNaZVI4UWpncUxFRXVoalI3dVo5U3VudWpnSmNhQXRzRkFpSWhYdHE1UkozeHFNVlo2SlZ5ajlkdHRUWWZ6YU9UQVVmRXlrZW1QbV9MT3VGOGxoV05mM0RR?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-17T00:27-03:00"
-  },
-  {
-   "id": "0b8ecc44065a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: Lawsuit against Microsoft in the \"kickbacks\" case from Valve dismissed in court - WN Hub",
-   "fuente": "WN Hub",
-   "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaDFXSmpXa2QxbG5nU3FaaWx0R3I1WHpSNjdibENlLVdYY252MFB3RkhZWUVld1Fib0Z2WmxkblhTUVBqUVI1bmpZRnlfQkk?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-16T18:41-03:00"
-  },
-  {
    "id": "4d73ca065ad3",
    "tipo": "noticia",
    "nivel": "media",
@@ -748,18 +738,18 @@
    "vista_desde": "2026-12-16T18:41-03:00"
   },
   {
-   "id": "f5d31028ccb7",
+   "id": "17fb0b6eff0d",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "WMT",
-   "texto": "demandas: Walmart sued over tariffs: Will customers get refunds? - AL.com",
-   "fuente": "AL.com",
+   "texto": "demandas: Walmart sued over tariffs: Will customers get refunds? - Lehighvalleylive.com",
+   "fuente": "Lehighvalleylive.com",
    "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3ZZUV9iRkZMY0pGc29MNXh1RnVqVUVPRGtReEVnWWE0ckNXRFEzVVlpX1pWTWltMHUzWEJFSXRqR1lZUFJ3VmNxTE9WT3hFcmZ6Y1RXXzlmX0FQS0dWV2I3MDZZTDFBbDZsU1pvLWRMeDBuZWV0SzZ6T3VpQ0RwMGpNNlQ2Smlpcllhd0hVZWlvNWPSAacBQVVfeXFMTjBvclE4b2dvZzZGMHJDempkSnFveHVBUVdBTFdQUFBBTDdNVDdvTlhJclZ0S0FKLXQxejNyOXN0NUVkTldMR3o1ZmVpTHE0SjhDYVZoN2dYX2pzWmoyaVAwTzdKQzRvOXlWN0xYc0VkUUExcXVmZ0J0QlRxRXFpMWp0U28tMURaM2RzX182MENzY1diN3I5WlBfNjVzZ2RQUTFERDdVdnM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3RjcXdWMUhjanM0SklHdlZYdGQ2WnJMRUJZdFlpSVBoQXp5bVpjMTd2NVFmelctMEpoQ1RMZktUZkFZUTM0OWhkcVJtRWlvdjUwUTJtU25LbHZxLUxBd1pHNFY1dHJsbHQ4b20yZjBTb3N0eXVVYlNiT25LNjZRNXJnUERWbENjM19YUTM5eXc0T3VtSHh0X0VOWXg0MlFjYnM5emFB?oc=5",
    "afecta": [
     "WMT"
    ],
-   "vista_desde": "2026-12-16T18:41-03:00"
+   "vista_desde": "2026-12-17T23:37-03:00"
   },
   {
    "id": "e918b98968aa",
@@ -1042,20 +1032,6 @@
    "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
-   "id": "592858037023",
-   "tipo": "evento",
-   "nivel": "media",
-   "sujeto": "JPM",
-   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-12-07",
-   "link": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
-   "afecta": [
-    "JPM"
-   ],
-   "vista_desde": "2026-12-07T23:57-03:00"
-  },
-  {
    "id": "39b51afa2ae1",
    "tipo": "contable",
    "nivel": "media",
@@ -1168,6 +1144,26 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "16dc2b113d60",
+   "tipo": "sector",
+   "nivel": "baja",
+   "sujeto": "energia_ar",
+   "texto": "El sector energía argentina sube fuerte hoy: +4.4% mediana (7 papeles)",
+   "fuente": "BYMA (data912)",
+   "fecha": "2026-12-18",
+   "link": null,
+   "afecta": [
+    "CEPU",
+    "EDN",
+    "PAMP",
+    "TGNO4",
+    "TGSU2",
+    "TRAN",
+    "YPFD"
+   ],
+   "vista_desde": "2026-12-17T19:48-03:00"
+  },
+  {
    "id": "1e266d5cdd1e",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1220,26 +1216,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxON1hGTkNHOGd0d01QcVZVSTJNdmJySFJOM0FGOG5VcWwtVXRRanlKa1VDZ1E4R1pybzFobFpWMmVXQVFHUktaVHI3Z2tqcHVPWk5abnpIckNMVE9ubzVqREdrR29GUXppLUJhYjF0bC1QOVJHSXJEdmQ1T2NFWEJMV0tnVVZOTEMySWg4dW4xRzhfdVJZMUFTX1dvbzVqd1ROenV5X0hWQ3N2OTY0Y09QanNQcm9uSDNaeThYX2JURTItdUIyZzg5aHFpZWZKQ1ZJNzVrSEZvTzl2R2xxNXF6dFFUZ0tKbTFCbjJqTnNVNGNBNk96Slo2Nm5qdDZVRGFPQmQ5aEhOOVZmVWI2Q3VIMjVBSXl2enFQRFpJb05EMzk0ZzlsTUxEOWRJbDFGZE1HaGd2bVQ5c1JUaU1seTRtVWxQSDZMekkyQ1hlT1ZR?oc=5",
    "afecta": [
     "BABA"
-   ],
-   "vista_desde": "2026-12-17T19:48-03:00"
-  },
-  {
-   "id": "16dc2b113d60",
-   "tipo": "sector",
-   "nivel": "baja",
-   "sujeto": "energia_ar",
-   "texto": "El sector energía argentina sube fuerte hoy: +4.4% mediana (7 papeles)",
-   "fuente": "BYMA (data912)",
-   "fecha": "2026-12-17",
-   "link": null,
-   "afecta": [
-    "CEPU",
-    "EDN",
-    "PAMP",
-    "TGNO4",
-    "TGSU2",
-    "TRAN",
-    "YPFD"
    ],
    "vista_desde": "2026-12-17T19:48-03:00"
   },
@@ -1370,7 +1346,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-17T20:57-03:00",
+ "actualizado": "2026-12-17T23:37-03:00",
  "precios_dia": {
   "hora": "2026-12-17T19:48-03:00",
   "precios": {
