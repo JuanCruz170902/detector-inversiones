@@ -442,9 +442,24 @@
   "244530a853b9": "2026-12-18T15:05-03:00",
   "6b905097c16c": "2026-12-18T18:54-03:00",
   "5093cb4a11cb": "2026-12-18T18:54-03:00",
-  "4f3b91cec8bc": "2026-12-18T18:54-03:00"
+  "4f3b91cec8bc": "2026-12-18T18:54-03:00",
+  "08c5779bcbff": "2026-12-18T20:57-03:00"
  },
  "actuales": [
+  {
+   "id": "08c5779bcbff",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia Probe Tangled in Conflicts as Lawmakers and Trump Hold Shares - La Voce di New York",
+   "fuente": "La Voce di New York",
+   "fecha": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEs2anVzcS1XcTZIcHllNHhCUGx1QlhJbDhWZkwzSm45LU8xTVVGc2xOWnYzbVhzenlfc1QzdDJEM3JxMEFfUk5yVU96eEJXSlpxTGhrTGdjR3VKanNWczJHdkNobGpSZnZuYjhfWVNHeWMycW42enc4RXNSTXNvMTNYVEU4U3NfOUZ4MGYxVlBOcXNYZ3R4dUpjUWVLTl96Z2JxNlJhekt5TGxoa2JHQlpJNnBRbk0?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-18T20:57-03:00"
+  },
   {
    "id": "6b905097c16c",
    "tipo": "noticia",
@@ -642,6 +657,20 @@
    "vista_desde": "2026-12-18T14:34-03:00"
   },
   {
+   "id": "2260a159d46a",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: PSA: it’s your last chance to submit a claim in Apple’s $250 million iPhone AI lawsuit - TechRadar",
+   "fuente": "TechRadar",
+   "fecha": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnh1QkpOX0FjR05tS19LZDR2Zi1KQi14eGtqU0YtMlZ2SG9nbW5KR0xjQ0V2My1pemotM0N4em56ZlhwNjZWcXlDV1JOaER3Y0d0bnZta2VmTE1QRmVQZlg5UWZfRUVackk0ZmdhU3V5eVBYWUY0UWNMRWRaQ1V3WndSaHAzMWQ5ODhNeFVHQ01Kbm1ldzFLSTRjNVdjUlljX25VU0RKZHZtTVpjbFNBUFNUZ1J5QTkzYTBGdldnNXFwaTA?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
+  },
+  {
    "id": "ef63933ccacf",
    "tipo": "noticia",
    "nivel": "media",
@@ -752,62 +781,6 @@
     "BRKB"
    ],
    "vista_desde": "2026-12-16T22:40-03:00"
-  },
-  {
-   "id": "f3abe5451754",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "JNJ",
-   "texto": "demandas: Johnson & Johnson Talcum Powder Lawsuit | Updated 2026 - Sokolove Law",
-   "fuente": "Sokolove Law",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWTBielI3VTU2NXFPbUJQZjZxdU9ZWnhscWNFWkJ3blYwVl9YaVVpdkZTVEdIWDZTcHZ1QUxWbE81bW5SU24yNThpQmZoSFFBMy1KSzRpdEpOa2I0dnE1dHNMZ2tMS3dfRWJweG5pWUdVb09rWTc0U0c4UE1OUkpGSS16MHZVb2c?oc=5",
-   "afecta": [
-    "JNJ"
-   ],
-   "vista_desde": "2026-12-17T19:48-03:00"
-  },
-  {
-   "id": "5adc4c29a1a1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Walmart’s $2.9 billion tariff refund subject of customer lawsuit - The Arkansas Democrat-Gazette",
-   "fuente": "The Arkansas Democrat-Gazette",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2FyakdCOHhmSmJ6bjBKOURVbDl0VzdjN0RBQVJTUktibkhhdkFPcW9ERXFkUU52RGw1bWJVbU9LYVhJeHU3aXBBeEJGSDZnYi1TZFBVTkpFSURKaDNoUlJUZE5qRWM4ZUttQ1pvVTlBdmdmR01hOU5PSThFSHAweU1HZ3Q3QUtHV2NEY0RKUDNrc0oxeGFMYg?oc=5",
-   "afecta": [
-    "WMT"
-   ],
-   "vista_desde": "2026-12-16T03:32-03:00"
-  },
-  {
-   "id": "1eaa459d360d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "XOM",
-   "texto": "rebaja de analistas: ExxonMobil (NYSE:XOM) Stock Falls 3.1% After Analyst Downgrade - MarketBeat",
-   "fuente": "MarketBeat",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUhfU0F1WlFCT2h0U2lzcXYyak9LWGU0Ny1fc0J5eHZMekxSYWgxM0pXaGxMSEJtTEpzcFN0eV9NTW55NDJJZVNWQlVOaUJMdGFfYnJhbmFVWm9fZUZJanA5R1E4bnRsLU1XY0ZsMDdoNmJMcDdyTS1Wcnd3LW0tS01fX0lCM2RWaF9CanBCNVlFemJhUTNIWDk0eXRiNFFKWGU1dEEtaWtWOTZ4US1KMktSNkppb2dHVUE?oc=5",
-   "afecta": [
-    "XOM"
-   ],
-   "vista_desde": "2026-12-16T03:32-03:00"
-  },
-  {
-   "id": "66695bef4b8b",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "CVX",
-   "texto": "rebaja de analistas: Chevron (NYSE:CVX) Stock Falls 2.8% After Analyst Downgrade - MarketBeat",
-   "fuente": "MarketBeat",
-   "fecha": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzFTMHRoaUVQeWZ3M3dabS1BMU5uOEM5cEFkcHViUFo1anNpWkdORWJzNno2MW5qSXpBWmotOHhZamlzMGZ2ekJtb2ZnQUg2aFFJZjRSNHNqTUhMSElHdm9FREJXRld3eHVwMm5CSlBSZExKTTd3ckNxVm1sVXlMQm9VWEdkUzZBdWI1ZnVJRlUyb0tnVjBHQ2UxTzBFRXgtdDZwR3pnT0RtcWhKREhva19RTWVFdw?oc=5",
-   "afecta": [
-    "CVX"
-   ],
-   "vista_desde": "2026-12-16T03:32-03:00"
   },
   {
    "id": "5fa456693e61",
@@ -1020,6 +993,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "5f6ba0fe8bf7",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "TSLA",
+   "texto": "caída fuerte de precio: Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-18",
+   "link": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-18T14:34-03:00"
+  },
+  {
    "id": "5093cb4a11cb",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1032,20 +1019,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-18T18:54-03:00"
-  },
-  {
-   "id": "175220f148a4",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "TSLA",
-   "texto": "caída fuerte de precio: Round Rock police investigating crash involving Tesla Cybercab - KVUE",
-   "fuente": "KVUE",
-   "fecha": "2026-12-18",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTg2SkcwY1Q1WlBWODkwbTJMYnQ2SXhNUnVjMVlqY25VZnIxOFdBYS1ubjVFT1JoVGlySk1fWWtqNWdlbGFpZnA4aWVQeWF5VzdPaG9vVnNyOVBtSjU3VGYzMnRKVjJFMVRxNnNPV1JDMDFLWVQ5V21YMnlrTEFGNkl5NVFYbkd5dWM0U04xc2dqSmczYTFESEFqTzJEYko2RGZkcmNFZ3VDMV81QmQyczMza2F1R2F6UHdWT1dfRThYbDE3SzQ4QkFIdDBBVDg4TGttNEV3?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-18T14:34-03:00"
   },
   {
    "id": "1e266d5cdd1e",
@@ -1102,6 +1075,20 @@
     "BABA"
    ],
    "vista_desde": "2026-12-17T00:27-03:00"
+  },
+  {
+   "id": "37ce931fe4ce",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "TSLA",
+   "texto": "caída fuerte de precio: B.C. nurse killed in Vancouver Tesla crash was passenger, not pedestrian: IIO - Global News",
+   "fuente": "Global News",
+   "fecha": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQng2cHJuSlBlbzdmZHA4YXNUSHhLNTg5NTNzN3B4M0g0UnhlUXV6UUxIR3hVem1fUmdyWXNIUHQtVHVsMEprTVd4blpFREhkNUd0SFVxZ0VBYUdnY29ZM3B3Q1owQmVYRWt3emVyeGFRbHA0bDZZZzFEelFQaXZobTZIN3k2ZU9pc241bS11ZkgwM2JZRXJtd01FTS1qenpt?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
    "id": "f20cb1e29e56",
@@ -1258,7 +1245,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-18T18:54-03:00",
+ "actualizado": "2026-12-18T20:57-03:00",
  "precios_dia": {
   "hora": "2026-12-18T18:54-03:00",
   "precios": {
