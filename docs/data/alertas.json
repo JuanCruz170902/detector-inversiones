@@ -438,7 +438,8 @@
   "5f6ba0fe8bf7": "2026-12-18T14:34-03:00",
   "175220f148a4": "2026-12-18T14:34-03:00",
   "b4778415a0e6": "2026-12-18T14:34-03:00",
-  "22d037073407": "2026-12-18T14:34-03:00"
+  "22d037073407": "2026-12-18T14:34-03:00",
+  "244530a853b9": "2026-12-18T15:05-03:00"
  },
  "actuales": [
   {
@@ -610,6 +611,20 @@
    "vista_desde": "2026-12-18T14:34-03:00"
   },
   {
+   "id": "244530a853b9",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims - Autoblog",
+   "fuente": "Autoblog",
+   "fecha": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTlyR1E0ODhqUS1oTDd0OFZYdUJybzd2dTB1NWt1Z1Q3NHhBQ0ZjOWRxN1lrd3RPS3pna3EwT3Vvd0tIT3MzWTZfNFVKMExpQVM1UDBGbGNYeWdNcXZDdXFXOHJYNjRGaVk1SFBxZ0R2OE5KbTM3dDJiX2xpNVF1QnhWMk5KZDBCdzROM0RMWmJablhLYUFDdTI3QQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-18T15:05-03:00"
+  },
+  {
    "id": "b4778415a0e6",
    "tipo": "noticia",
    "nivel": "media",
@@ -620,20 +635,6 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHJLSVlKZkY0ZkZIV3J1dnZDX2p5SVM3RWlkemJJREItT0I2QktqUjdQM3g3aXV1T0JpenQweUdlQ0hiVzZkYkhZT0pBWGIzMlBYd2JHUy0tMTktaUtiU0FqMUF0Y1FDdk1XYnVvMnkxQWRhY3pKalBNNFU1d3h0ZGRPeVJZdjZTTHo3T050enV0SmhTd3ZBbjRpS05RWlo1bHZyMDhKeXVZUFJQVTZubXdfMWY4XzM2MzF5WmlYM0Z0Q0NhcFdQT3NBV3V1UTUwMkg4X2tERFVQQ0ZYSXI2Qw?oc=5",
    "afecta": [
     "KO"
-   ],
-   "vista_desde": "2026-12-18T14:34-03:00"
-  },
-  {
-   "id": "22d037073407",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "aranceles / sanciones: Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-18",
-   "link": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/?.tsrc=rss",
-   "afecta": [
-    "WMT"
    ],
    "vista_desde": "2026-12-18T14:34-03:00"
   },
@@ -678,20 +679,6 @@
     "MSFT"
    ],
    "vista_desde": "2026-12-17T15:24-03:00"
-  },
-  {
-   "id": "f06db5f6d0d1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: Microsoft data centers in New Jersey and France face lawsuits - Data Center Dynamics",
-   "fuente": "Data Center Dynamics",
-   "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFhMjk0YnUyN1dCMHk2VnBRdzdYS1hIU0lUTkRFQVFKVGYxQ29ZQUYyZnpZRGg1aks3OVVLVW56NXItTkdrMzBnNzhJNTFFNmNUVUVmTml3SG5QQzJONTVEdXpwT1cyVDlsSjgwNzNUdTVzLTVKeVQ5QnlOazl3ZzRnXy1rb0RQeXNhcmU4NkpsRU1hSW1GWThLSWwwQzZWWm12X19iWFM?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-18T14:34-03:00"
   },
   {
    "id": "b657b75b5cad",
@@ -757,7 +744,7 @@
    "texto": "demandas: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
    "fuente": "CNBC",
    "fecha": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1Mw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
    "afecta": [
     "GOOGL"
    ],
@@ -1100,34 +1087,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "99253c9ee501",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "TSLA",
-   "texto": "caída fuerte de precio: Another Threat to Its Future, Tesla Robotaxi Crash",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-18",
-   "link": "https://247wallst.com/investing/2026/12/18/another-threat-to-its-future-tesla-robotaxi-crash/?.tsrc=rss",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-18T14:34-03:00"
-  },
-  {
-   "id": "5f6ba0fe8bf7",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "TSLA",
-   "texto": "caída fuerte de precio: Tesla Cybercab Crash Is a Trillion-Dollar Issue",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-18",
-   "link": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-18T14:34-03:00"
-  },
-  {
    "id": "175220f148a4",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1352,700 +1311,692 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-18T14:34-03:00",
+ "actualizado": "2026-12-18T15:05-03:00",
  "precios_dia": {
-  "hora": "2026-12-17T19:48-03:00",
+  "hora": "2026-12-18T15:05-03:00",
   "precios": {
    "AAPL": {
-    "precio": 28640.0,
-    "var_dia": 0.13
+    "precio": 29500.0,
+    "var_dia": 2.93
    },
    "AMD": {
-    "precio": 88700.0,
-    "var_dia": 10.9
+    "precio": 89450.0,
+    "var_dia": 2.28
    },
    "AMZN": {
-    "precio": 3135.0,
-    "var_dia": 3.46
+    "precio": 3222.5,
+    "var_dia": 2.95
    },
    "BABA": {
-    "precio": 16170.0,
-    "var_dia": 0.49
+    "precio": 16330.0,
+    "var_dia": 0.86
    },
    "BHP": {
-    "precio": 64175.0,
-    "var_dia": 3.34
+    "precio": 65025.0,
+    "var_dia": 1.2
    },
    "BRKB": {
-    "precio": 44760.0,
-    "var_dia": 1.35
+    "precio": 45660.0,
+    "var_dia": 1.78
    },
    "CVX": {
-    "precio": 21370.0,
-    "var_dia": 1.85
+    "precio": 21840.0,
+    "var_dia": 2.05
    },
    "DIA": {
-    "precio": 42620.0,
-    "var_dia": 1.71
+    "precio": 43440.0,
+    "var_dia": 2.01
    },
    "EEM": {
-    "precio": 20080.0,
-    "var_dia": 2.81
+    "precio": 20040.0,
+    "var_dia": -0.09
    },
    "EWJ": {
-    "precio": 10970.0,
-    "var_dia": 3.0
+    "precio": 11130.0,
+    "var_dia": 1.45
    },
    "EWZ": {
-    "precio": 25840.0,
-    "var_dia": 2.7
+    "precio": 26040.0,
+    "var_dia": 0.85
    },
    "FCX": {
-    "precio": 29400.0,
-    "var_dia": 4.77
+    "precio": 29600.0,
+    "var_dia": 0.68
    },
    "FXI": {
-    "precio": 10600.0,
-    "var_dia": 0.56
-   },
-   "GLD": {
-    "precio": 11800.0,
-    "var_dia": 1.02
-   },
-   "GOOGL": {
-    "precio": 8415.0,
-    "var_dia": 4.72
-   },
-   "INDA": {
-    "precio": 9270.0,
-    "var_dia": 0.59
-   },
-   "IWM": {
-    "precio": 46100.0,
-    "var_dia": 1.94
-   },
-   "JNJ": {
-    "precio": 29280.0,
-    "var_dia": 0.0
-   },
-   "JPM": {
-    "precio": 34900.0,
-    "var_dia": 2.58
-   },
-   "KO": {
-    "precio": 32340.0,
-    "var_dia": -0.49
-   },
-   "MELI": {
-    "precio": 20950.0,
-    "var_dia": 1.55
-   },
-   "META": {
-    "precio": 51125.0,
-    "var_dia": 3.45
-   },
-   "MSFT": {
-    "precio": 25520.0,
-    "var_dia": 3.57
-   },
-   "NEM": {
-    "precio": 60675.0,
-    "var_dia": 0.74
-   },
-   "NVDA": {
-    "precio": 10030.0,
-    "var_dia": 11.13
-   },
-   "PBR": {
-    "precio": 27760.0,
-    "var_dia": 4.67
-   },
-   "QQQ": {
-    "precio": 58250.0,
-    "var_dia": 4.01
-   },
-   "SPY": {
-    "precio": 20910.0,
-    "var_dia": 2.85
-   },
-   "TSLA": {
-    "precio": 43700.0,
-    "var_dia": 2.87
-   },
-   "V": {
-    "precio": 40920.0,
-    "var_dia": 0.58
-   },
-   "VALE": {
-    "precio": 8455.0,
-    "var_dia": 2.36
-   },
-   "WMT": {
-    "precio": 11610.0,
-    "var_dia": 0.43
-   },
-   "XLB": {
-    "precio": 4667.5,
-    "var_dia": 0.16
-   },
-   "XLE": {
-    "precio": 51125.0,
-    "var_dia": 2.33
-   },
-   "XLF": {
-    "precio": 47180.0,
-    "var_dia": 1.5
-   },
-   "XLI": {
-    "precio": 10150.0,
-    "var_dia": 1.65
-   },
-   "XLK": {
-    "precio": 6245.0,
-    "var_dia": 4.6
-   },
-   "XLP": {
-    "precio": 9515.0,
-    "var_dia": -0.52
-   },
-   "XLU": {
-    "precio": 4960.0,
+    "precio": 10740.0,
     "var_dia": 1.32
    },
+   "GLD": {
+    "precio": 11740.0,
+    "var_dia": -0.84
+   },
+   "GOOGL": {
+    "precio": 8555.0,
+    "var_dia": 1.6
+   },
+   "INDA": {
+    "precio": 9295.0,
+    "var_dia": 0.26
+   },
+   "IWM": {
+    "precio": 46740.0,
+    "var_dia": 1.21
+   },
+   "JNJ": {
+    "precio": 29700.0,
+    "var_dia": 0.88
+   },
+   "JPM": {
+    "precio": 35720.0,
+    "var_dia": 2.11
+   },
+   "KO": {
+    "precio": 32700.0,
+    "var_dia": 0.86
+   },
+   "MELI": {
+    "precio": 21240.0,
+    "var_dia": 1.23
+   },
+   "META": {
+    "precio": 52175.0,
+    "var_dia": 2.1
+   },
+   "MSFT": {
+    "precio": 26200.0,
+    "var_dia": 2.42
+   },
+   "NEM": {
+    "precio": 61925.0,
+    "var_dia": 1.93
+   },
+   "NVDA": {
+    "precio": 10160.0,
+    "var_dia": 1.29
+   },
+   "PBR": {
+    "precio": 28160.0,
+    "var_dia": 1.73
+   },
+   "QQQ": {
+    "precio": 59125.0,
+    "var_dia": 1.76
+   },
+   "SPY": {
+    "precio": 21210.0,
+    "var_dia": 1.8
+   },
+   "TSLA": {
+    "precio": 45560.0,
+    "var_dia": 4.25
+   },
+   "V": {
+    "precio": 41780.0,
+    "var_dia": 1.95
+   },
+   "VALE": {
+    "precio": 8440.0,
+    "var_dia": 0.0
+   },
+   "WMT": {
+    "precio": 11840.0,
+    "var_dia": 1.98
+   },
+   "XLB": {
+    "precio": 4757.5,
+    "var_dia": 1.92
+   },
+   "XLE": {
+    "precio": 52400.0,
+    "var_dia": 2.49
+   },
+   "XLF": {
+    "precio": 48100.0,
+    "var_dia": 1.94
+   },
+   "XLI": {
+    "precio": 10420.0,
+    "var_dia": 2.55
+   },
+   "XLK": {
+    "precio": 6370.0,
+    "var_dia": 1.83
+   },
+   "XLP": {
+    "precio": 9740.0,
+    "var_dia": 1.88
+   },
+   "XLU": {
+    "precio": 5015.0,
+    "var_dia": 1.26
+   },
    "XLV": {
-    "precio": 10690.0,
-    "var_dia": 0.46
+    "precio": 10780.0,
+    "var_dia": 0.84
    },
    "XLY": {
-    "precio": 4650.0,
-    "var_dia": 1.36
+    "precio": 4772.5,
+    "var_dia": 1.86
    },
    "XOM": {
-    "precio": 26080.0,
-    "var_dia": 1.79
+    "precio": 26820.0,
+    "var_dia": 2.75
    },
    "ALUA": {
-    "precio": 936.0,
-    "var_dia": -2.55
+    "precio": 929.5,
+    "var_dia": -0.53
    },
    "BBAR": {
-    "precio": 5645.0,
-    "var_dia": 3.1
+    "precio": 5845.0,
+    "var_dia": 4.18
    },
    "BMA": {
-    "precio": 10230.0,
-    "var_dia": 0.98
+    "precio": 10690.0,
+    "var_dia": 4.39
    },
    "BYMA": {
-    "precio": 229.75,
-    "var_dia": 3.14
+    "precio": 234.0,
+    "var_dia": 1.84
    },
    "CEPU": {
-    "precio": 2028.0,
-    "var_dia": 1.85
+    "precio": 2072.0,
+    "var_dia": 2.57
    },
    "COME": {
-    "precio": 36.95,
-    "var_dia": 0.08
+    "precio": 37.5,
+    "var_dia": 1.51
    },
    "CRES": {
-    "precio": 1472.0,
-    "var_dia": 1.72
+    "precio": 1503.0,
+    "var_dia": 1.82
    },
    "EDN": {
-    "precio": 1237.0,
-    "var_dia": 1.64
+    "precio": 1304.0,
+    "var_dia": 5.93
    },
    "GGAL": {
-    "precio": 5385.0,
-    "var_dia": 3.85
+    "precio": 5590.0,
+    "var_dia": 3.8
    },
    "LOMA": {
-    "precio": 3322.5,
-    "var_dia": 3.18
+    "precio": 3405.0,
+    "var_dia": 2.79
    },
    "MIRG": {
-    "precio": 1720.0,
-    "var_dia": 1.17
+    "precio": 1695.0,
+    "var_dia": -0.87
    },
    "PAMP": {
-    "precio": 4815.0,
-    "var_dia": 4.44
+    "precio": 4945.0,
+    "var_dia": 2.75
    },
    "SUPV": {
-    "precio": 1923.0,
-    "var_dia": 4.62
+    "precio": 1950.0,
+    "var_dia": 1.45
    },
    "TGNO4": {
-    "precio": 2930.0,
-    "var_dia": 3.99
+    "precio": 2977.5,
+    "var_dia": 2.84
    },
    "TGSU2": {
-    "precio": 8065.0,
-    "var_dia": 5.42
+    "precio": 8180.0,
+    "var_dia": 1.8
    },
    "TRAN": {
-    "precio": 3120.0,
-    "var_dia": 11.52
+    "precio": 3257.5,
+    "var_dia": 4.57
    },
    "TXAR": {
-    "precio": 687.5,
-    "var_dia": 1.7
+    "precio": 700.0,
+    "var_dia": 1.81
    },
    "VALO": {
-    "precio": 545.0,
-    "var_dia": 3.61
+    "precio": 538.0,
+    "var_dia": -1.73
    },
    "YPFD": {
-    "precio": 6315.0,
-    "var_dia": 6.85
+    "precio": 6340.0,
+    "var_dia": 0.47
    },
    "BAS27": {
     "precio": 98.0,
-    "var_dia": 0.49
+    "var_dia": 0.0
    },
    "BGS27": {
-    "precio": 106.0,
-    "var_dia": -0.93
+    "precio": 107.45,
+    "var_dia": 1.36
    },
    "BLE27": {
     "precio": 100.65,
     "var_dia": 8.02
    },
    "D10Y7": {
-    "precio": 161000.0,
-    "var_dia": 0.0
+    "precio": 162300.0,
+    "var_dia": 0.8
    },
    "D12M7": {
     "precio": 160300.0,
-    "var_dia": 0.19
+    "var_dia": 0.0
    },
    "D15E7": {
-    "precio": 161040.0,
-    "var_dia": 0.09
+    "precio": 161650.0,
+    "var_dia": 0.37
    },
    "D29E7": {
-    "precio": 160760.0,
-    "var_dia": 0.01
+    "precio": 161350.0,
+    "var_dia": 0.36
    },
    "D30N7": {
-    "precio": 152800.0,
-    "var_dia": 0.2
+    "precio": 151700.0,
+    "var_dia": -0.71
    },
    "D31M7": {
-    "precio": 159430.0,
-    "var_dia": 0.11
+    "precio": 160000.0,
+    "var_dia": 0.35
    },
    "GUY28": {
     "precio": 100.8,
     "var_dia": 0.1
    },
    "M10Y7": {
-    "precio": 101.795,
-    "var_dia": 0.17
+    "precio": 102.049,
+    "var_dia": 0.24
    },
    "M30A7": {
-    "precio": 102.5,
-    "var_dia": 0.1
-   },
-   "S16A7": {
-    "precio": 100.83,
+    "precio": 102.7,
     "var_dia": 0.19
    },
+   "S16A7": {
+    "precio": 101.15,
+    "var_dia": 0.31
+   },
    "S16F7": {
-    "precio": 101.428,
-    "var_dia": 0.03
+    "precio": 101.704,
+    "var_dia": 0.27
    },
    "S16L7": {
-    "precio": 103.0,
-    "var_dia": 0.15
+    "precio": 103.2,
+    "var_dia": 0.19
    },
    "S26F7": {
-    "precio": 103.37,
-    "var_dia": 0.01
+    "precio": 103.57,
+    "var_dia": 0.19
    },
    "S29E7": {
-    "precio": 108.575,
-    "var_dia": 0.08
+    "precio": 108.815,
+    "var_dia": 0.22
    },
    "S31G7": {
-    "precio": 101.995,
-    "var_dia": 0.44
+    "precio": 102.295,
+    "var_dia": 0.29
    },
    "X29E7": {
-    "precio": 107.669,
-    "var_dia": 0.11
+    "precio": 107.899,
+    "var_dia": 0.21
    },
    "AE38": {
-    "precio": 116340.0,
-    "var_dia": 2.41
+    "precio": 118670.0,
+    "var_dia": 2.0
    },
    "AL29": {
-    "precio": 87720.0,
-    "var_dia": 1.28
+    "precio": 88320.0,
+    "var_dia": 0.68
    },
    "AL30": {
-    "precio": 87200.0,
-    "var_dia": 2.43
+    "precio": 87630.0,
+    "var_dia": 0.49
    },
    "AL35": {
-    "precio": 112400.0,
-    "var_dia": 3.13
+    "precio": 113750.0,
+    "var_dia": 1.2
    },
    "AL41": {
-    "precio": 106060.0,
-    "var_dia": 3.57
+    "precio": 107580.0,
+    "var_dia": 1.43
    },
    "AN29": {
-    "precio": 127900.0,
-    "var_dia": -0.23
+    "precio": 128100.0,
+    "var_dia": 0.15
    },
    "AO27": {
-    "precio": 171100.0,
-    "var_dia": 0.42
+    "precio": 171350.0,
+    "var_dia": 0.14
    },
    "AO28": {
-    "precio": 140500.0,
-    "var_dia": 0.9
+    "precio": 140590.0,
+    "var_dia": 0.06
    },
    "AO29": {
-    "precio": 128590.0,
-    "var_dia": -0.09
+    "precio": 128410.0,
+    "var_dia": -0.13
    },
    "BAF27": {
-    "precio": 75.75,
-    "var_dia": 0.07
+    "precio": 75.1,
+    "var_dia": -0.85
    },
    "BAM27": {
     "precio": 53.0,
     "var_dia": 0.0
    },
    "BAO27": {
-    "precio": 93.0,
-    "var_dia": 0.0
+    "precio": 93.59,
+    "var_dia": 0.63
    },
    "BC37E": {
     "precio": 96700.0,
     "var_dia": 2.99
    },
    "BDC28": {
-    "precio": 100.0,
-    "var_dia": 0.01
+    "precio": 99.95,
+    "var_dia": -0.04
    },
    "BDC33": {
-    "precio": 172700.0,
-    "var_dia": 0.39
+    "precio": 174390.0,
+    "var_dia": 0.97
    },
    "BDC36": {
-    "precio": 164990.0,
-    "var_dia": 1.15
+    "precio": 165500.0,
+    "var_dia": 0.3
    },
    "BPOA7": {
-    "precio": 172960.0,
-    "var_dia": 0.24
-   },
-   "BPOA8": {
-    "precio": 144510.0,
-    "var_dia": 1.73
-   },
-   "BPOB7": {
-    "precio": 172950.0,
-    "var_dia": 0.19
-   },
-   "BPOB8": {
-    "precio": 141250.0,
-    "var_dia": 1.53
-   },
-   "BPOC7": {
-    "precio": 172720.0,
+    "precio": 172970.0,
     "var_dia": 0.01
    },
+   "BPOA8": {
+    "precio": 146520.0,
+    "var_dia": 1.39
+   },
+   "BPOB7": {
+    "precio": 173400.0,
+    "var_dia": 0.26
+   },
+   "BPOB8": {
+    "precio": 142300.0,
+    "var_dia": 0.74
+   },
+   "BPOC7": {
+    "precio": 173200.0,
+    "var_dia": 0.27
+   },
    "BPOD7": {
-    "precio": 172880.0,
-    "var_dia": 0.16
+    "precio": 173330.0,
+    "var_dia": 0.26
    },
    "CARP": {
-    "precio": 53800.0,
-    "var_dia": -0.35
+    "precio": 54000.0,
+    "var_dia": 0.37
    },
    "CO2D7": {
-    "precio": 104.0,
-    "var_dia": -1.61
+    "precio": 104.5,
+    "var_dia": 0.48
    },
    "CO32": {
     "precio": 169000.0,
     "var_dia": 0.57
    },
    "CO35": {
-    "precio": 150500.0,
-    "var_dia": -0.24
+    "precio": 153300.0,
+    "var_dia": 1.86
    },
    "CO3D7": {
     "precio": 122.0,
     "var_dia": 0.0
-   },
-   "COD7": {
-    "precio": 187.3,
-    "var_dia": 4.2
    },
    "COY27": {
     "precio": 179.25,
     "var_dia": 6.61
    },
    "CUAP": {
-    "precio": 40440.0,
-    "var_dia": 2.67
+    "precio": 40700.0,
+    "var_dia": 0.64
    },
    "DICP": {
-    "precio": 49450.0,
-    "var_dia": -0.1
+    "precio": 49770.0,
+    "var_dia": 0.64
    },
    "DIP0": {
-    "precio": 49365.0,
-    "var_dia": 0.74
+    "precio": 49585.0,
+    "var_dia": 0.44
    },
    "ERF25": {
-    "precio": 64690.0,
-    "var_dia": -0.19
+    "precio": 62700.0,
+    "var_dia": -3.07
    },
    "ERM33": {
     "precio": 155000.0,
     "var_dia": 0.0
    },
    "GD29": {
-    "precio": 88720.0,
-    "var_dia": 0.7
+    "precio": 89700.0,
+    "var_dia": 1.1
    },
    "GD30": {
-    "precio": 89810.0,
-    "var_dia": 1.92
+    "precio": 90820.0,
+    "var_dia": 1.12
    },
    "GD35": {
-    "precio": 118520.0,
-    "var_dia": 2.79
+    "precio": 119250.0,
+    "var_dia": 0.61
    },
    "GD38": {
-    "precio": 126010.0,
-    "var_dia": 2.07
+    "precio": 127850.0,
+    "var_dia": 1.46
    },
    "GD41": {
-    "precio": 112430.0,
-    "var_dia": 3.31
+    "precio": 112890.0,
+    "var_dia": 0.4
    },
    "GD46": {
-    "precio": 104000.0,
-    "var_dia": 1.96
+    "precio": 105770.0,
+    "var_dia": 1.7
    },
    "LK01Q": {
-    "precio": 154680.0,
-    "var_dia": -0.47
+    "precio": 155000.0,
+    "var_dia": 0.2
    },
    "NDG34": {
-    "precio": 161000.0,
-    "var_dia": -0.62
+    "precio": 162480.0,
+    "var_dia": 0.91
    },
    "NDT25": {
-    "precio": 92760.0,
-    "var_dia": 1.08
+    "precio": 93320.0,
+    "var_dia": 0.6
    },
    "PAP0": {
     "precio": 32155.0,
-    "var_dia": -1.06
+    "var_dia": 0.0
    },
    "PARP": {
-    "precio": 32490.0,
-    "var_dia": 0.17
-   },
-   "PAY0": {
-    "precio": 114000.0,
-    "var_dia": 0.0
+    "precio": 32390.0,
+    "var_dia": -0.3
    },
    "PBA27": {
-    "precio": 104.9,
-    "var_dia": 0.38
+    "precio": 105.35,
+    "var_dia": 0.42
    },
    "PBA28": {
-    "precio": 114.0,
-    "var_dia": 0.0
+    "precio": 114.05,
+    "var_dia": 0.04
    },
    "PBM27": {
     "precio": 108.5,
     "var_dia": 3.13
    },
    "PMA28": {
-    "precio": 116.0,
-    "var_dia": -2.52
+    "precio": 117.0,
+    "var_dia": 0.86
    },
    "PMM29": {
-    "precio": 63830.0,
-    "var_dia": -1.8
+    "precio": 64050.0,
+    "var_dia": 0.34
    },
    "PR17": {
-    "precio": 598.5,
-    "var_dia": 0.28
+    "precio": 598.0,
+    "var_dia": -0.08
    },
    "PUA36": {
     "precio": 176000.0,
     "var_dia": 0.0
    },
    "SFD34": {
-    "precio": 151000.0,
-    "var_dia": -0.2
+    "precio": 152480.0,
+    "var_dia": 0.98
    },
    "SFN27": {
     "precio": 82.4,
     "var_dia": 3.0
    },
    "SJO35": {
-    "precio": 159500.0,
-    "var_dia": 0.76
+    "precio": 161000.0,
+    "var_dia": 0.94
    },
    "T15E7": {
-    "precio": 158.2,
-    "var_dia": 0.06
+    "precio": 158.482,
+    "var_dia": 0.17
    },
    "T30A7": {
-    "precio": 143.06,
-    "var_dia": 0.17
+    "precio": 143.47,
+    "var_dia": 0.28
    },
    "T30J7": {
-    "precio": 135.27,
-    "var_dia": 0.24
+    "precio": 135.65,
+    "var_dia": 0.28
    },
    "T31Y7": {
-    "precio": 134.7,
-    "var_dia": 0.15
+    "precio": 135.121,
+    "var_dia": 0.31
    },
    "TMF27": {
-    "precio": 131.08,
-    "var_dia": 0.07
+    "precio": 131.378,
+    "var_dia": 0.22
    },
    "TMF28": {
-    "precio": 116.9,
-    "var_dia": 0.17
+    "precio": 119.0,
+    "var_dia": 1.79
    },
    "TMG27": {
-    "precio": 124.8,
-    "var_dia": 0.24
+    "precio": 125.2,
+    "var_dia": 0.32
    },
    "TMG28": {
-    "precio": 111.05,
-    "var_dia": 0.14
+    "precio": 111.4,
+    "var_dia": 0.31
    },
    "TML27": {
-    "precio": 115.55,
-    "var_dia": 0.13
+    "precio": 115.75,
+    "var_dia": 0.17
    },
    "TMVE8": {
-    "precio": 151700.0,
-    "var_dia": -0.14
+    "precio": 151600.0,
+    "var_dia": -0.06
    },
    "TVPA": {
-    "precio": 2300.0,
-    "var_dia": -4.17
+    "precio": 2520.0,
+    "var_dia": 9.56
    },
    "TVPE": {
     "precio": 19000.0,
     "var_dia": 0.0
    },
    "TVPP": {
-    "precio": 6.0,
-    "var_dia": 4.35
+    "precio": 6.27,
+    "var_dia": 4.49
    },
    "TVPY": {
-    "precio": 7500.0,
-    "var_dia": -0.66
+    "precio": 7550.0,
+    "var_dia": 0.66
    },
    "TX28": {
-    "precio": 1430.0,
-    "var_dia": 0.07
+    "precio": 1432.5,
+    "var_dia": 0.17
    },
    "TX31": {
-    "precio": 1445.0,
-    "var_dia": -0.28
+    "precio": 1444.0,
+    "var_dia": -0.06
    },
    "TXMD8": {
-    "precio": 97.39,
-    "var_dia": 0.21
+    "precio": 97.5,
+    "var_dia": 0.11
    },
    "TXMD9": {
-    "precio": 91.25,
-    "var_dia": -0.27
+    "precio": 91.95,
+    "var_dia": 0.76
    },
    "TXMJ0": {
-    "precio": 88.11,
-    "var_dia": 0.3
+    "precio": 88.47,
+    "var_dia": 0.4
    },
    "TXMJ8": {
-    "precio": 105.2,
-    "var_dia": -0.05
+    "precio": 105.75,
+    "var_dia": 0.52
    },
    "TXMJ9": {
-    "precio": 96.5,
-    "var_dia": 0.1
+    "precio": 96.84,
+    "var_dia": 0.35
    },
    "TY30P": {
-    "precio": 101.8,
-    "var_dia": 0.2
+    "precio": 102.0,
+    "var_dia": 0.19
    },
    "TZV27": {
-    "precio": 159590.0,
-    "var_dia": 0.73
+    "precio": 158370.0,
+    "var_dia": -0.76
    },
    "TZV28": {
-    "precio": 132500.0,
-    "var_dia": -0.29
+    "precio": 133070.0,
+    "var_dia": 0.43
    },
    "TZVD8": {
-    "precio": 122860.0,
-    "var_dia": -0.11
+    "precio": 123900.0,
+    "var_dia": 0.84
    },
    "TZX27": {
-    "precio": 426.8,
-    "var_dia": -0.05
+    "precio": 427.2,
+    "var_dia": 0.09
    },
    "TZX28": {
-    "precio": 367.5,
-    "var_dia": 0.07
-   },
-   "TZXA7": {
-    "precio": 132.4,
-    "var_dia": 0.0
-   },
-   "TZXD7": {
-    "precio": 294.65,
-    "var_dia": 0.34
-   },
-   "TZXD8": {
-    "precio": 90.5,
-    "var_dia": 0.06
-   },
-   "TZXM7": {
-    "precio": 240.25,
-    "var_dia": 0.0
-   },
-   "TZXM8": {
-    "precio": 105.3,
-    "var_dia": -0.05
-   },
-   "TZXM9": {
-    "precio": 96.26,
-    "var_dia": 0.01
-   },
-   "TZXO7": {
-    "precio": 104.2,
-    "var_dia": 0.24
-   },
-   "TZXS7": {
-    "precio": 115.2,
+    "precio": 369.15,
     "var_dia": 0.44
    },
+   "TZXA7": {
+    "precio": 132.6,
+    "var_dia": 0.15
+   },
+   "TZXD7": {
+    "precio": 295.75,
+    "var_dia": 0.37
+   },
+   "TZXD8": {
+    "precio": 91.89,
+    "var_dia": 1.53
+   },
+   "TZXM7": {
+    "precio": 240.75,
+    "var_dia": 0.2
+   },
+   "TZXM8": {
+    "precio": 105.9,
+    "var_dia": 0.56
+   },
+   "TZXM9": {
+    "precio": 97.0,
+    "var_dia": 0.76
+   },
+   "TZXO7": {
+    "precio": 104.45,
+    "var_dia": 0.23
+   },
+   "TZXS7": {
+    "precio": 115.4,
+    "var_dia": 0.17
+   },
    "TZXS8": {
-    "precio": 99.45,
-    "var_dia": 0.3
+    "precio": 99.85,
+    "var_dia": 0.4
    },
    "TZXY7": {
-    "precio": 130.15,
+    "precio": 130.35,
     "var_dia": 0.15
    }
   }
