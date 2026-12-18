@@ -1,7 +1,146 @@
 {
- "actualizado": "2026-12-07T12:28-03:00",
+ "actualizado": "2026-12-18T14:28-03:00",
  "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
  "informes": [
+  {
+   "fecha": "2026-12-18",
+   "tipo": "Informes",
+   "titulo": "Argentina Weekly",
+   "autor": "Research Grupo IEB",
+   "resumen": "Bajo el título 'Un oasis de buenas noticias', repasa una semana de datos favorables: buena inflación, respaldo ratificado del Tesoro de EE. UU., desembolso del FMI por USD 900 MM, compras de dólares del BCRA y avances en el Congreso (suspensión de las PASO, Presupuesto 2027 y Super RIGI en el Senado). Con mejor clima global, el riesgo país bajó a 816 bps y el Merval en CCL subió 3,6% el jueves.",
+   "pdf": "AW181226_compressed.pdf",
+   "vistas": [
+    {
+     "activo": "Bonos soberanos",
+     "sesgo": "alcista",
+     "texto": "Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps"
+    },
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "alcista",
+     "texto": "Jornada muy positiva con suba de 3,6% en CCL apoyada en noticias locales y mejor clima externo"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "Informes",
+   "titulo": "Estrategia Internacional",
+   "autor": "Germán Fermo",
+   "resumen": "Con el título 'Un mercado brutalmente castigado que podría encontrar algo de alivio hacia fin de año', plantea que tras la fuerte corrección podría haber un respiro en las últimas semanas del año. Marca petróleo en 78, tasa a 2 años en 4,66%, a 30 años en 5,27%, oro en 3.646 y VIX en 24,5.",
+   "pdf": "Reporte de Estrategia 16-12-26_compressed.pdf",
+   "vistas": [
+    {
+     "activo": "S&P 500",
+     "sesgo": "rebote",
+     "texto": "Mercado muy castigado que podría encontrar alivio hacia fin de año; VIX en 24,5"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "rebote",
+     "texto": "Posible alivio de fin de año tras la fuerte corrección"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Informes",
+   "titulo": "Alternativas para tu aguinaldo",
+   "autor": "IEB Research",
+   "resumen": "Informe educativo con distintas alternativas de inversión para el aguinaldo de diciembre. El panel no detalla instrumentos puntuales; el contenido está en el PDF adjunto.",
+   "pdf": "Aguinaldo IEB Research_vfinal.pdf",
+   "vistas": []
+  },
+  {
+   "fecha": "2026-12-14",
+   "tipo": "Informes",
+   "titulo": "Análisis Técnico Mercado Argentino y Globales",
+   "autor": "Rubén J. Ullúa (analista técnico)",
+   "resumen": "Sin cambios en el Merval en dólares (CCL) por la semana corta. El Merval en pesos frenó en 77.027 puntos y sigue recuperándose. El S&P 500 tuvo un fuerte recorte en la última semana, mientras el Nasdaq 100 mantiene el rebote desde 24.910.",
+   "pdf": "Reporte Análisis Técnico IEB+ - 141226.pdf",
+   "vistas": [
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "neutral",
+     "texto": "Sin modificaciones en el análisis por la semana corta"
+    },
+    {
+     "activo": "Merval pesos",
+     "sesgo": "rebote",
+     "texto": "Frenó en 77.027 y recuperación en curso"
+    },
+    {
+     "activo": "S&P 500",
+     "sesgo": "cautela",
+     "texto": "Fuerte recorte del índice en la última semana"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "rebote",
+     "texto": "Frenó en 24.910 (máximo 31.360) y sigue la recuperación"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Informes",
+   "titulo": "Argentina Weekly",
+   "autor": "Research Grupo IEB",
+   "resumen": "Bajo el título 'Potencial recompra', señala que entre un contexto internacional complejo y la mirada puesta en las elecciones del año próximo la deuda soberana sigue castigada. El riesgo país no bajó con fuerza y quedó lejos de los cerca de 450 bps de septiembre, lo que el informe plantea como oportunidad de recompra.",
+   "pdf": "AW111226_compressed.pdf",
+   "vistas": [
+    {
+     "activo": "Bonos soberanos",
+     "sesgo": "alcista",
+     "texto": "Deuda castigada y lejos de los niveles de septiembre; ven potencial de recompra"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Informes",
+   "titulo": "Estrategia Internacional",
+   "autor": "Germán Fermo",
+   "resumen": "Con el título 'Caos intradiario como escenario base y un Wall Street que sobreactúa todo evento posible', describe un mercado muy volátil que reacciona en exceso a cada noticia. Marca petróleo en 83,15, tasa a 2 años en 4,80%, a 30 años en 5,34%, oro en 3.806 y VIX en 21,9.",
+   "pdf": "Reporte de Estrategia Internacional 09-12-26_compressed.pdf",
+   "vistas": [
+    {
+     "activo": "S&P 500",
+     "sesgo": "cautela",
+     "texto": "Caos intradiario como escenario base; el mercado sobreactúa cada evento"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Informes",
+   "titulo": "Análisis Técnico Mercado Argentino y Globales",
+   "autor": "Rubén J. Ullúa (analista técnico)",
+   "resumen": "El Merval en dólares (CCL) sigue recuperándose desde 1.232,3 y en pesos desde 77.027, sin cambios relevantes. El S&P 500 frenó la baja en 6.882 (máximo 7.844) y muestra una fuerte recuperación; el Nasdaq 100 rebota desde 24.910.",
+   "pdf": "Reporte Análisis Técnico IEB+ - 091226.pdf",
+   "vistas": [
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "rebote",
+     "texto": "Frenó en 1.232,3 USD y recuperación en curso"
+    },
+    {
+     "activo": "Merval pesos",
+     "sesgo": "rebote",
+     "texto": "Frenó en 77.027 y se recupera"
+    },
+    {
+     "activo": "S&P 500",
+     "sesgo": "rebote",
+     "texto": "Frenó en 6.882 (máximo 7.844) con fuerte recuperación"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "rebote",
+     "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-04",
    "tipo": "Informes",
