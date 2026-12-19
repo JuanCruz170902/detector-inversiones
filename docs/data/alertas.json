@@ -443,9 +443,42 @@
   "6b905097c16c": "2026-12-18T18:54-03:00",
   "5093cb4a11cb": "2026-12-18T18:54-03:00",
   "4f3b91cec8bc": "2026-12-18T18:54-03:00",
-  "08c5779bcbff": "2026-12-18T20:57-03:00"
+  "08c5779bcbff": "2026-12-18T20:57-03:00",
+  "e0242aa92592": "2026-12-18T23:29-03:00",
+  "6e94c1b484cd": "2026-12-18T23:29-03:00",
+  "17e4bad5d5fc": "2026-12-18T23:29-03:00",
+  "c29294f3c2f9": "2026-12-18T23:29-03:00",
+  "ef38f048a16c": "2026-12-18T23:29-03:00"
  },
  "actuales": [
+  {
+   "id": "17e4bad5d5fc",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record",
+   "fuente": "The Journal Record",
+   "fecha": "2026-12-19",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmJHZTBPSmxKdmkxbTdWbWcwV1hZUUpBZnZ6bjkxVmR6emE1dmh6elRINVY1LUhrX3NlWmQ2WmtKWkdyZWtuQVJEcVlvWHpCVUV3WHg2cVhCYmRjRVY2bEYwcFo4Z1o2aDNXZnBzUUMxV2ZaX1BibzhNM0k0OEY3enVPTE9waVZxdHFiZ0QtRFV1ajV0bVctb253?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-18T23:29-03:00"
+  },
+  {
+   "id": "c29294f3c2f9",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe - shattered.io",
+   "fuente": "shattered.io",
+   "fecha": "2026-12-19",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGFhNmE1MVFlUWYxZEwzZGxMMnl2bEFuQnhGTEtERmJOOUR4NHVFekxqU0xUQ0Z5d016WFhGbEN3UXBpQ3pYZkFHcFRDUnhEeFZEbGU3c0VFUTZGZVZISDlyUzVxeEN5NzdXaHg5Nl9sSm9aQ3lsT2pQMFJPbTM0UVVQZFBIaWNKNUJRTm5FenVXQVJFbkJvMkJQQ3hmb3Q4aHFWekdIcEo?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-18T23:29-03:00"
+  },
   {
    "id": "08c5779bcbff",
    "tipo": "noticia",
@@ -461,18 +494,18 @@
    "vista_desde": "2026-12-18T20:57-03:00"
   },
   {
-   "id": "6b905097c16c",
+   "id": "ef38f048a16c",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business",
-   "fuente": "Virginia Business",
+   "texto": "investigación oficial: US Commerce Department official refuses questioning in Nvidia probe - The Jerusalem Post",
+   "fuente": "The Jerusalem Post",
    "fecha": "2026-12-18",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoNTRHSWJOaWl6WVFKZUpaY21GUFo4T1NHSllVOWRhNTJaYnl3OUhISUYxZF9yaU00cGktSlVER1VhV3JIMmdlcFVzME9fWnVKSWwyOFAwV1lTNmh4V293?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-18T18:54-03:00"
+   "vista_desde": "2026-12-18T23:29-03:00"
   },
   {
    "id": "93f8126f907a",
@@ -587,6 +620,20 @@
    "vista_desde": "2026-12-10T01:07-03:00"
   },
   {
+   "id": "6e94c1b484cd",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "demandas: Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-19",
+   "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-18T23:29-03:00"
+  },
+  {
    "id": "e06387c5c452",
    "tipo": "noticia",
    "nivel": "media",
@@ -599,6 +646,20 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-18T14:34-03:00"
+  },
+  {
+   "id": "e0242aa92592",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa",
+   "fuente": "InsideNoVa",
+   "fecha": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDRfdms2ZjhuVWlOQ0pGZ3VaVjdmY29WR2Zad0NrY2VQeEdiN0lzSjV5QU5MV2pLRnlEdDJqNkNaMExOR2VDT1h0cXdySUJNUkoyVzNJZy1fMVo0VmhFSGtGdmxsajZKTExYTGZCN3BtcUdRNDZTRVNEckRfS2dHOUREY19CeTAwbHd2di1heG5vc2NmLV9QWU5rV29RY285dkE?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-18T23:29-03:00"
   },
   {
    "id": "bf2e44ad19dc",
@@ -655,34 +716,6 @@
     "KO"
    ],
    "vista_desde": "2026-12-18T14:34-03:00"
-  },
-  {
-   "id": "2260a159d46a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: PSA: it’s your last chance to submit a claim in Apple’s $250 million iPhone AI lawsuit - TechRadar",
-   "fuente": "TechRadar",
-   "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnh1QkpOX0FjR05tS19LZDR2Zi1KQi14eGtqU0YtMlZ2SG9nbW5KR0xjQ0V2My1pemotM0N4em56ZlhwNjZWcXlDV1JOaER3Y0d0bnZta2VmTE1QRmVQZlg5UWZfRUVackk0ZmdhU3V5eVBYWUY0UWNMRWRaQ1V3WndSaHAzMWQ5ODhNeFVHQ01Kbm1ldzFLSTRjNVdjUlljX25VU0RKZHZtTVpjbFNBUFNUZ1J5QTkzYTBGdldnNXFwaTA?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-17T15:24-03:00"
-  },
-  {
-   "id": "ef63933ccacf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa",
-   "fuente": "InsideNoVa",
-   "fecha": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDRfdms2ZjhuVWlOQ0pGZ3VaVjdmY29WR2Zad0NrY2VQeEdiN0lzSjV5QU5MV2pLRnlEdDJqNkNaMExOR2VDT1h0cXdySUJNUkoyVzNJZy1fMVo0VmhFSGtGdmxsajZKTExYTGZCN3BtcUdRNDZTRVNEckRfS2dHOUREY19CeTAwbHd2di1heG5vc2NmLV9QWU5rV29RY285dkE?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-17T15:24-03:00"
   },
   {
    "id": "b657b75b5cad",
@@ -851,34 +884,6 @@
     "NVDA"
    ],
    "vista_desde": "2026-11-30T11:19-03:00"
-  },
-  {
-   "id": "404aec2742d4",
-   "tipo": "evento",
-   "nivel": "media",
-   "sujeto": "META",
-   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
-   "afecta": [
-    "META"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
-  },
-  {
-   "id": "5f1fcbec2a1d",
-   "tipo": "evento",
-   "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
-   "afecta": [
-    "AMD"
-   ],
-   "vista_desde": "2026-12-08T21:04-03:00"
   },
   {
    "id": "39b51afa2ae1",
@@ -1245,7 +1250,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-18T20:57-03:00",
+ "actualizado": "2026-12-18T23:29-03:00",
  "precios_dia": {
   "hora": "2026-12-18T18:54-03:00",
   "precios": {

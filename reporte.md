@@ -1,96 +1,94 @@
-# Detector de oportunidades — 2026-12-18
+# Detector de oportunidades — 2026-12-19
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 20.93
-- Dólar oficial: 1645.0
-- Dólar MEP: 1678.5
-- Dólar CCL: 1746.7
-- Riesgo país (pb): 816.0
+- TNA plazo fijo prom. (%): 20.95
+- Dólar oficial: 1650.0
+- Dólar MEP: 1661.3
+- Dólar CCL: 1748.2
+- Riesgo país (pb): 805.0
 - Inflación esperada mensual (%): 1.77
-- Devaluación A3500 último mes (%): 4.4
+- Devaluación A3500 último mes (%): 4.15
 
 ## Curva en pesos: inflación implícita
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.82% | X29E7 | 27.91% | -0.01% |
-| S16F7 | 28.29% | X29E7 | 27.91% | 0.02% |
-| S26F7 | 27.91% | X29E7 | 27.91% | 0.0% |
-| T30A7 | 29.84% | TZXA7 | 5.95% | 1.71% |
-| T31Y7 | 30.02% | TZXY7 | 6.04% | 1.71% |
-| T30J7 | 30.83% | TZX27 | 5.85% | 1.78% |
-| S16L7 | 31.25% | TZX27 | 5.85% | 1.81% |
-| TY30P | 31.45% | TXMJ0 | 7.31% | 1.71% |
+| S29E7 | 27.53% | X29E7 | 27.78% | -0.02% |
+| S16F7 | 21.59% | X29E7 | 27.78% | -0.41% |
+| S26F7 | 27.98% | X29E7 | 27.78% | 0.01% |
+| T30A7 | 29.7% | TZXA7 | 6.54% | 1.65% |
+| T31Y7 | 29.35% | TZXY7 | 5.96% | 1.68% |
+| T30J7 | 30.68% | TZXY7 | 5.96% | 1.76% |
 
 ## Soberanos en dólares
 
-- AL30: TIR 14.46% · duration 1.63 · paridad 81.7% · precio USD 52.3
-- GD30: TIR 12.12% · duration 1.65 · paridad 84.5% · precio USD 54.1
-- AL29: TIR 11.01% · duration 1.23 · paridad 89.2% · precio USD 53.5
-- GD29: TIR 9.24% · duration 1.24 · paridad 91.0% · precio USD 54.57
-- AE38: TIR 13.99% · duration 4.06 · paridad 71.2% · precio USD 71.2
-- AL35: TIR 13.14% · duration 5.04 · paridad 68.7% · precio USD 68.69
-- AL41: TIR 12.85% · duration 5.3 · paridad 64.4% · precio USD 64.41
+- AL30: TIR 14.49% · duration 1.62 · paridad 81.7% · precio USD 52.3
+- GD30: TIR 12.14% · duration 1.65 · paridad 84.5% · precio USD 54.1
+- AL29: TIR 11.03% · duration 1.22 · paridad 89.2% · precio USD 53.5
+- GD29: TIR 9.26% · duration 1.24 · paridad 91.0% · precio USD 54.57
+- AE38: TIR 14.0% · duration 4.05 · paridad 71.2% · precio USD 71.2
+- AL35: TIR 13.15% · duration 5.04 · paridad 68.7% · precio USD 68.69
+- AL41: TIR 12.86% · duration 5.3 · paridad 64.4% · precio USD 64.41
 - GD35: TIR 12.19% · duration 5.08 · paridad 71.7% · precio USD 71.7
-- GD41: TIR 11.8% · duration 5.43 · paridad 67.7% · precio USD 67.72
-- GD38: TIR 11.78% · duration 4.23 · paridad 77.2% · precio USD 77.2
-- GD46: TIR 11.19% · duration 5.81 · paridad 69.6% · precio USD 63.28
+- GD41: TIR 11.81% · duration 5.42 · paridad 67.7% · precio USD 67.72
+- GD38: TIR 11.79% · duration 4.23 · paridad 77.2% · precio USD 77.2
+- GD46: TIR 11.2% · duration 5.81 · paridad 69.6% · precio USD 63.28
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.79% mensual vs 4.40% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.0%.
-- Riesgo país 816 pb.
+- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.7%.
+- Riesgo país 805 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 55681 VN | $ 59.952 | $ 48 |
+| cer | X29E7 | 55562 VN | $ 59.951 | $ 48 |
 | dollar_linked | D29E7 | 27 VN | $ 43.562 | $ 35 |
 | liquidez | CAUCION/FCI MM |  | $ 46.404 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.817 sobre $ 400.000 aportados (+1.20%); mismos aportes en MEP: $ 394.586.
+Paper trading: valor $ 404.847 sobre $ 400.000 aportados (+1.21%); mismos aportes en MEP: $ 390.542.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.79% mensual vs 4.40% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.0%.
-- Riesgo país 816 pb.
+- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.7%.
+- Riesgo país 805 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 41760 VN | $ 44.963 | $ 36 |
+| cer | X29E7 | 41671 VN | $ 44.963 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 42.460 | $ 34 |
 | hard_dollar | AL30 | 34 VN | $ 29.570 | $ 24 |
 | liquidez | CAUCION/FCI MM |  | $ 32.914 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.392 sobre $ 400.000 aportados (+1.10%); mismos aportes en MEP: $ 394.586.
+Paper trading: valor $ 404.431 sobre $ 400.000 aportados (+1.11%); mismos aportes en MEP: $ 390.542.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.00% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.79% mensual vs 4.40% del último mes → cobertura barata.
-- Brecha MEP/oficial 2.0%.
-- Riesgo país 816 pb.
+- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.7%.
+- Riesgo país 805 pb.
 
 Propuesta para $ 150.000:
 
@@ -106,7 +104,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 393.734 sobre $ 400.000 aportados (-1.57%); mismos aportes en MEP: $ 394.586.
+Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aportes en MEP: $ 390.542.
 
 ## Especialistas de IEB vs detector
 
@@ -116,12 +114,14 @@ Paper trading: valor $ 393.734 sobre $ 400.000 aportados (-1.57%); mismos aporte
 | Merval USD (CCL) | alcista: Jornada muy positiva con suba de 3,6% en CCL apoyada en noticias locales y mejor clima externo (2026-12-18) | en la propuesta del perfil riesgoso (BMA, GGAL, PAMP) | sí |
 | Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-14) | en la propuesta del perfil riesgoso (BMA, GGAL, PAMP) | sí |
 | Nasdaq 100 | rebote: Posible alivio de fin de año tras la fuerte corrección (2026-12-16) | apto pero no propuesto; momentum 12m +26% | sí |
-| Bonos soberanos | alcista: Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps (2026-12-18) | en la propuesta moderada (AL30, TIR 14.46%) | sí |
+| Bonos soberanos | alcista: Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps (2026-12-18) | en la propuesta moderada (AL30, TIR 14.49%) | sí |
 
 ## Alertas
 
+- [ALTA] NVDA · investigación oficial: DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record
+- [ALTA] NVDA · investigación oficial: DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe - shattered.io
 - [ALTA] NVDA · investigación oficial: Nvidia Probe Tangled in Conflicts as Lawmakers and Trump Hold Shares - La Voce di New York
-- [ALTA] NVDA · investigación oficial: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business
+- [ALTA] NVDA · investigación oficial: US Commerce Department official refuses questioning in Nvidia probe - The Jerusalem Post
 - [ALTA] WMT · investigación oficial: Santa Fe police probe pedestrian fatality in Walmart parking lot - Santa Fe New Mexican
 - [ALTA] YPFD · investigación oficial: Preocupación por el ataque contra YPF: qué se sabe de la investigación judicial - Contexto Tucumán
 - [ALTA] NVDA · investigación oficial: Senators promise Nvidia probe will continue after Lutnick shifts blame - The Christian Science Monitor
@@ -130,21 +130,19 @@ Paper trading: valor $ 393.734 sobre $ 400.000 aportados (-1.57%); mismos aporte
 - [ALTA] XOM · investigación oficial: Egypt, ExxonMobil probe accelerating plans to transport Cypriot gas - Egyptian Gazette
 - [ALTA] BABA · investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN
 - [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
+- [MEDIA] GOOGL · demandas: Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development
 - [MEDIA] AAPL · rebaja de analistas: Apple: A Safe Haven At An Unsafe Valuation (Rating Downgrade) - Seeking Alpha
+- [MEDIA] MSFT · demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa
 - [MEDIA] MSFT · demandas: Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety - Yahoo Finance
 - [MEDIA] AMZN · rebaja de analistas: Amazon: Mamdani's New York Could Set A Costly Precedent (Rating Downgrade) (NASDAQ:AMZN) - Seeking Alpha
 - [MEDIA] TSLA · demandas: Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims - Autoblog
 - [MEDIA] KO · demandas: Class action lawsuit claims Coca-Cola violated TCPA by texting after opt-out requests - Top Class Actions
-- [MEDIA] AAPL · demandas: PSA: it’s your last chance to submit a claim in Apple’s $250 million iPhone AI lawsuit - TechRadar
-- [MEDIA] MSFT · demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa
 - [MEDIA] GOOGL · demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire
 - [MEDIA] AMZN · demandas: RelaxCube Steam Sauna Fire Lawsuit Alleges Defective Product Sold by Amazon Caused Extensive Property Damage - AboutLawsuits.com
 - [MEDIA] AAPL · demandas: Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint - AppleInsider
 - [MEDIA] GOOGL · demandas: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC
 - [MEDIA] WMT · demandas: Walmart sued over tariffs: Will customers get refunds? - Lehighvalleylive.com
 - [MEDIA] WMT · demandas: Texan at center of Walmart class action after $3B payout - MySA
-- [MEDIA] BRKB · rebaja de analistas: Berkshire Hathaway At $500 Would Be A Christmas Gift (Rating Downgrade) (NYSE:BRK.A) - Seeking Alpha
-- [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -195,7 +193,7 @@ Paper trading: valor $ 393.734 sobre $ 400.000 aportados (-1.57%); mismos aporte
 - FCX: está -30% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - GGAL: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - MELI: está -20% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Nvidia Probe Tangled in Conflicts as Lawmakers and Trump Hold Shares - La Voce di New York; alerta alta (noticia): investigación oficial: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business
+- NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record; alerta alta (noticia): investigación oficial: DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe - shattered.io
 - PBR: está -35% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -43% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - TGNO4: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -273,6 +271,6 @@ Paper trading: valor $ 393.734 sobre $ 400.000 aportados (-1.57%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (10 altas, 29 medias, 18 bajas)
+- sec_y_noticias: ok (30 balances, 28 con noticias)
+- alertas: ok (12 altas, 27 medias, 18 bajas)
 - bcra_badlar_serie: ok
