@@ -1,7 +1,37 @@
 {
- "actualizado": "2026-12-18T14:28-03:00",
+ "actualizado": "2026-12-21T11:48-03:00",
  "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
  "informes": [
+  {
+   "fecha": "2026-12-21",
+   "tipo": "Informes",
+   "titulo": "Análisis Técnico Mercado Argentino y Globales",
+   "autor": "Rubén J. Ullúa (analista técnico)",
+   "resumen": "El Merval en dólares (CCL) se recupera desde un piso de 1.347,7 y ya llegó a la zona de 1.530,7; en pesos sigue el rebote desde 77.027 puntos. El S&P 500 subió con fuerza en la semana y podría extenderse hasta 7.300-7.600, pero el analista espera que desde ahí retome la baja hacia 7.000-6.880 o niveles inferiores. El Nasdaq 100 también avanzó fuerte y quedó frente a una resistencia importante en 28.000-29.000.",
+   "pdf": "Reporte Análisis Técnico IEB+ - 211226.pdf",
+   "vistas": [
+    {
+     "activo": "Merval USD (CCL)",
+     "sesgo": "rebote",
+     "texto": "Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD"
+    },
+    {
+     "activo": "Merval pesos",
+     "sesgo": "rebote",
+     "texto": "Frenó en 77.027 y recuperación en curso"
+    },
+    {
+     "activo": "S&P 500",
+     "sesgo": "cautela",
+     "texto": "Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos"
+    },
+    {
+     "activo": "Nasdaq 100",
+     "sesgo": "cautela",
+     "texto": "Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-18",
    "tipo": "Informes",
