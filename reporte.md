@@ -1,4 +1,4 @@
-# Detector de oportunidades — 2026-12-19
+# Detector de oportunidades — 2026-12-21
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
@@ -11,7 +11,7 @@
 - Dólar CCL: 1748.2
 - Riesgo país (pb): 805.0
 - Inflación esperada mensual (%): 1.77
-- Devaluación A3500 último mes (%): 4.15
+- Devaluación A3500 último mes (%): 3.2
 
 ## Curva en pesos: inflación implícita
 
@@ -26,24 +26,24 @@
 
 ## Soberanos en dólares
 
-- AL30: TIR 14.49% · duration 1.62 · paridad 81.7% · precio USD 52.3
-- GD30: TIR 12.14% · duration 1.65 · paridad 84.5% · precio USD 54.1
-- AL29: TIR 11.03% · duration 1.22 · paridad 89.2% · precio USD 53.5
-- GD29: TIR 9.26% · duration 1.24 · paridad 91.0% · precio USD 54.57
-- AE38: TIR 14.0% · duration 4.05 · paridad 71.2% · precio USD 71.2
-- AL35: TIR 13.15% · duration 5.04 · paridad 68.7% · precio USD 68.69
-- AL41: TIR 12.86% · duration 5.3 · paridad 64.4% · precio USD 64.41
-- GD35: TIR 12.19% · duration 5.08 · paridad 71.7% · precio USD 71.7
-- GD41: TIR 11.81% · duration 5.42 · paridad 67.7% · precio USD 67.72
-- GD38: TIR 11.79% · duration 4.23 · paridad 77.2% · precio USD 77.2
-- GD46: TIR 11.2% · duration 5.81 · paridad 69.6% · precio USD 63.28
+- AL30: TIR 14.11% · duration 1.62 · paridad 82.2% · precio USD 52.62
+- AL29: TIR 11.77% · duration 1.21 · paridad 88.5% · precio USD 53.1
+- GD30: TIR 11.54% · duration 1.65 · paridad 85.3% · precio USD 54.62
+- GD29: TIR 10.01% · duration 1.22 · paridad 90.2% · precio USD 54.14
+- AE38: TIR 13.83% · duration 4.06 · paridad 71.7% · precio USD 71.68
+- AL35: TIR 13.12% · duration 5.03 · paridad 68.8% · precio USD 68.81
+- AL41: TIR 12.64% · duration 5.32 · paridad 65.1% · precio USD 65.12
+- GD35: TIR 12.03% · duration 5.08 · paridad 72.3% · precio USD 72.29
+- GD38: TIR 11.71% · duration 4.23 · paridad 77.5% · precio USD 77.5
+- GD41: TIR 11.71% · duration 5.43 · paridad 68.1% · precio USD 68.1
+- GD46: TIR 11.03% · duration 5.84 · paridad 70.3% · precio USD 63.9
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.85% mensual vs 3.20% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.7%.
 - Riesgo país 805 pb.
 
@@ -52,19 +52,19 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | cer | X29E7 | 55562 VN | $ 59.951 | $ 48 |
-| dollar_linked | D29E7 | 27 VN | $ 43.562 | $ 35 |
-| liquidez | CAUCION/FCI MM |  | $ 46.404 | $ 0 |
+| dollar_linked | D29E7 | 27 VN | $ 43.600 | $ 35 |
+| liquidez | CAUCION/FCI MM |  | $ 46.366 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.847 sobre $ 400.000 aportados (+1.21%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 405.936 sobre $ 400.000 aportados (+1.48%); mismos aportes en MEP: $ 390.542.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.85% mensual vs 3.20% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.7%.
 - Riesgo país 805 pb.
 
@@ -73,20 +73,20 @@ Propuesta para $ 150.000:
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
 | cer | X29E7 | 41671 VN | $ 44.963 | $ 36 |
-| cedears_etf | SPY | 2 acciones | $ 42.460 | $ 34 |
-| hard_dollar | AL30 | 34 VN | $ 29.570 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 32.914 | $ 0 |
+| cedears_etf | SPY | 2 acciones | $ 42.840 | $ 34 |
+| hard_dollar | AL30 | 34 VN | $ 29.767 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 32.336 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 404.431 sobre $ 400.000 aportados (+1.11%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 405.950 sobre $ 400.000 aportados (+1.49%); mismos aportes en MEP: $ 390.542.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.77% mensual vs 4.15% del último mes → cobertura barata.
+- Dollar linked: devaluación implícita 1.85% mensual vs 3.20% del último mes → cobertura barata.
 - Brecha MEP/oficial 0.7%.
 - Riesgo país 805 pb.
 
@@ -94,60 +94,60 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cedears | CVX | 1 acciones | $ 21.880 | $ 18 |
-| cedears | AMZN | 7 acciones | $ 22.418 | $ 18 |
-| cedears | SPY | 1 acciones | $ 21.230 | $ 17 |
-| acciones_arg | GGAL | 3 acciones | $ 16.785 | $ 13 |
-| acciones_arg | PAMP | 4 acciones | $ 19.650 | $ 16 |
-| acciones_arg | BMA | 1 acciones | $ 10.560 | $ 8 |
-| liquidez | CAUCION/FCI MM |  | $ 37.387 | $ 0 |
+| cedears | CVX | 1 acciones | $ 22.130 | $ 18 |
+| cedears | AMZN | 6 acciones | $ 19.620 | $ 16 |
+| cedears | SPY | 1 acciones | $ 21.420 | $ 17 |
+| acciones_arg | GGAL | 3 acciones | $ 17.175 | $ 14 |
+| acciones_arg | PAMP | 3 acciones | $ 15.030 | $ 12 |
+| acciones_arg | VALO | 36 acciones | $ 19.512 | $ 16 |
+| liquidez | CAUCION/FCI MM |  | $ 35.021 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 397.472 sobre $ 400.000 aportados (-0.63%); mismos aportes en MEP: $ 390.542.
 
 ## Especialistas de IEB vs detector
 
 | Activo | IEB | Detector | ¿Coinciden? |
 |---|---|---|---|
-| S&P 500 | rebote: Mercado muy castigado que podría encontrar alivio hacia fin de año; VIX en 24,5 (2026-12-16) | en la propuesta (SPY); momentum 12m +23% | sí |
-| Merval USD (CCL) | alcista: Jornada muy positiva con suba de 3,6% en CCL apoyada en noticias locales y mejor clima externo (2026-12-18) | en la propuesta del perfil riesgoso (BMA, GGAL, PAMP) | sí |
-| Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-14) | en la propuesta del perfil riesgoso (BMA, GGAL, PAMP) | sí |
-| Nasdaq 100 | rebote: Posible alivio de fin de año tras la fuerte corrección (2026-12-16) | apto pero no propuesto; momentum 12m +26% | sí |
-| Bonos soberanos | alcista: Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps (2026-12-18) | en la propuesta moderada (AL30, TIR 14.49%) | sí |
+| Bonos soberanos | alcista: Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps (2026-12-18) | en la propuesta moderada (AL30, TIR 14.11%) | sí |
+| Merval USD (CCL) | rebote: Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, VALO) | sí |
+| Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, VALO) | sí |
+| S&P 500 | cautela: Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos (2026-12-21) | en la propuesta (SPY); momentum 12m +23% | **no** |
+| Nasdaq 100 | cautela: Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000 (2026-12-21) | apto pero no propuesto; momentum 12m +26% | **no** |
 
 ## Alertas
 
-- [ALTA] NVDA · investigación oficial: DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record
-- [ALTA] NVDA · investigación oficial: DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe - shattered.io
-- [ALTA] NVDA · investigación oficial: Nvidia Probe Tangled in Conflicts as Lawmakers and Trump Hold Shares - La Voce di New York
-- [ALTA] NVDA · investigación oficial: US Commerce Department official refuses questioning in Nvidia probe - The Jerusalem Post
-- [ALTA] WMT · investigación oficial: Santa Fe police probe pedestrian fatality in Walmart parking lot - Santa Fe New Mexican
-- [ALTA] YPFD · investigación oficial: Preocupación por el ataque contra YPF: qué se sabe de la investigación judicial - Contexto Tucumán
-- [ALTA] NVDA · investigación oficial: Senators promise Nvidia probe will continue after Lutnick shifts blame - The Christian Science Monitor
-- [ALTA] TSLA · investigación oficial: Tesla Robotaxi School Zone Probe: 73% Concerned - shattered.io
-- [ALTA] NVDA · investigación oficial: New York Attorney General Letitia James opened probe into Nvidia - CNN
-- [ALTA] XOM · investigación oficial: Egypt, ExxonMobil probe accelerating plans to transport Cypriot gas - Egyptian Gazette
-- [ALTA] BABA · investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN
-- [ALTA] NVDA · Salida o reemplazo del CEO según el 8-K: «Chief Executive Officer Compensation Jen-Hsun Huang, the Company&#8217;s President and Chief Executive Officer, resigned on November 11, 2026 due to his violati…» (8-K ítem 5.02)
-- [MEDIA] GOOGL · demandas: Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development
-- [MEDIA] AAPL · rebaja de analistas: Apple: A Safe Haven At An Unsafe Valuation (Rating Downgrade) - Seeking Alpha
-- [MEDIA] MSFT · demandas: InsideNoVa joins copyright lawsuit against OpenAI, Microsoft - InsideNoVa
-- [MEDIA] MSFT · demandas: Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety - Yahoo Finance
+- [ALTA] GOOGL · investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView
+- [ALTA] NVDA · investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News
+- [ALTA] NVDA · investigación oficial: The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation - Business Insider
+- [ALTA] NVDA · investigación oficial: Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal - France 24
+- [ALTA] YPFD · investigación oficial: Robo a la YPF de Tres Puentes: declararon los imputados y negaron su participación - La Unión Digital
+- [ALTA] META · investigación oficial: How UK WhatsApp AI Probe Will Impact Meta (META) Investors - Simply Wall St
+- [ALTA] META · investigación oficial: What Does Meta (META) Face From A New UK WhatsApp AI Probe? - Yahoo Finance
+- [MEDIA] AAPL · demandas: Apple lawsuit: How to claim part of $250m iPhone 16 settlement - The Independent
+- [MEDIA] MSFT · demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - Game World Observer
+- [MEDIA] NVDA · aranceles / sanciones: US Senate passes chip export controls amid Nvidia scandal - Al Jazeera
+- [MEDIA] TSLA · demandas: Tesla Door Lawsuit: 2 Dead in Georgia Crash - shattered.io
+- [MEDIA] TSLA · demandas: Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges - People.com
+- [MEDIA] TSLA · demandas: Tesla's 'Defective' Doors Trapped Father, 14-Year-Old Son In Burning Car, Lawsuit Claims - NDTV
+- [MEDIA] AAPL · demandas: Apple iPhone lawsuit claim deadline is Monday. How to file in Florida - The Florida Times-Union
+- [MEDIA] MSFT · demandas: CPI | Slack Challenges Microsoft’s Defense in UK Antitrust Lawsuit - PYMNTS.com
+- [MEDIA] WMT · demandas: Escorted Out of Walmart Over One Missing $15 Item, She Claims Loss Prevention Got It Wrong — Could This End in a Lawsuit? - www.mcgoo.com.au
+- [MEDIA] BABA · demandas: Alibaba (BABA) Faces Four State Lawsuit Over Advanced AI Models - Yahoo Finance
+- [MEDIA] BABA · demandas: Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline - PR Newswire
+- [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] AMZN · rebaja de analistas: Amazon: Mamdani's New York Could Set A Costly Precedent (Rating Downgrade) (NASDAQ:AMZN) - Seeking Alpha
+- [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] AMZN · demandas: Amazon must face class action over non-FDA approved supplements - Top Class Actions
 - [MEDIA] TSLA · demandas: Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims - Autoblog
 - [MEDIA] KO · demandas: Class action lawsuit claims Coca-Cola violated TCPA by texting after opt-out requests - Top Class Actions
-- [MEDIA] GOOGL · demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire
-- [MEDIA] AMZN · demandas: RelaxCube Steam Sauna Fire Lawsuit Alleges Defective Product Sold by Amazon Caused Extensive Property Damage - AboutLawsuits.com
-- [MEDIA] AAPL · demandas: Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint - AppleInsider
-- [MEDIA] GOOGL · demandas: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC
-- [MEDIA] WMT · demandas: Walmart sued over tariffs: Will customers get refunds? - Lehighvalleylive.com
-- [MEDIA] WMT · demandas: Texan at center of Walmart class action after $3B payout - MySA
+- [MEDIA] WMT · demandas: Wage theft alleged in Walmart class action over off-the-clock work - Top Class Actions
 
 ## Oportunidades (sectores, mercados y papeles)
 
-- **sector en crecimiento** · Sector consumo masivo: +19% en 3 meses (mediana), 2/2 papeles en tendencia alcista. Mejores: KO.
-- **sector en crecimiento** · Sector tecnología: +12% en 3 meses (mediana), 6/8 papeles en tendencia alcista. Mejores: META, AMZN.
+- **sector en crecimiento** · Sector consumo masivo: +19% en 3 meses (mediana), 2/2 papeles en tendencia alcista. Mejores: WMT, KO.
+- **sector en crecimiento** · Sector tecnología: +12% en 3 meses (mediana), 6/8 papeles en tendencia alcista. Mejores: TSLA, AMZN.
 - **sector que acelera** · Sector energía argentina: acelera en el último mes (+17%) frente a -11% en 3 meses. Puede ser el comienzo de una tendencia.
 - **mercado en crecimiento** · EE.UU. (S&P 500): +6% en 3 meses y en tendencia alcista (medido en pesos, vía SPY).
 - **mercado en crecimiento** · EE.UU. tecnología (Nasdaq 100): +5% en 3 meses y en tendencia alcista (medido en pesos, vía QQQ).
@@ -156,6 +156,7 @@ Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aporte
 - **corrección en tendencia** · KO corrige (RSI 28) pero sigue sobre su media de 200 ruedas y sube +53% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JNJ corrige (RSI 27) pero sigue sobre su media de 200 ruedas y sube +45% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JPM corrige (RSI 29) pero sigue sobre su media de 200 ruedas y sube +11% en 12 meses: posible punto de entrada.
+- **corrección en tendencia** · WMT corrige (RSI 30) pero sigue sobre su media de 200 ruedas y sube +22% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · CVX corrige (RSI 30) pero sigue sobre su media de 200 ruedas y sube +52% en 12 meses: posible punto de entrada.
 
 ### Sectores (mediana, en pesos)
@@ -183,7 +184,7 @@ Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- BABA: está -30% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Alibaba Executive's Firm Draws Attention in Nvidia Export Probe - Mena FN; debajo de su media de 200 ruedas (tendencia bajista)
+- BABA: está -30% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (noticia): demandas: Alibaba (BABA) Faces Four State Lawsuit Over Advanced AI Models - Yahoo Finance
 - BBAR: está -48% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BYMA: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -192,37 +193,34 @@ Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aporte
 - EWZ: está -26% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - FCX: está -30% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - GGAL: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
+- GOOGL: alerta alta (noticia): investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView; debajo de su media de 200 ruedas (tendencia bajista); está -17% debajo de su máximo de 6 meses
 - MELI: está -20% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record; alerta alta (noticia): investigación oficial: DOJ Wanted 1 Interview: Kessler in Nvidia Chip Probe - shattered.io
+- META: alerta alta (noticia): investigación oficial: How UK WhatsApp AI Probe Will Impact Meta (META) Investors - Simply Wall St; alerta alta (noticia): investigación oficial: What Does Meta (META) Face From A New UK WhatsApp AI Probe? - Yahoo Finance; alerta media (contable): Piotroski F 3/7: fundamentos en deterioro
+- NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News; alerta alta (noticia): investigación oficial: The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation - Business Insider
 - PBR: está -35% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -43% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - TGNO4: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- TSLA: alerta alta (noticia): investigación oficial: Tesla Robotaxi School Zone Probe: 73% Concerned - shattered.io; alerta media (noticia): demandas: Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims - Autoblog; alerta media (contable): emitió acciones: +19% en circulación
 - VALE: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- WMT: alerta alta (noticia): investigación oficial: Santa Fe police probe pedestrian fatality in Walmart parking lot - Santa Fe New Mexican; alerta media (noticia): demandas: Walmart sued over tariffs: Will customers get refunds? - Lehighvalleylive.com; alerta media (noticia): demandas: Texan at center of Walmart class action after $3B payout - MySA
-- XOM: alerta alta (noticia): investigación oficial: Egypt, ExxonMobil probe accelerating plans to transport Cypriot gas - Egyptian Gazette; está -13% debajo de su máximo de 6 meses; el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
-- YPFD: está -31% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Preocupación por el ataque contra YPF: qué se sabe de la investigación judicial - Contexto Tucumán; debajo de su media de 200 ruedas (tendencia bajista)
+- YPFD: está -31% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Robo a la YPF de Tres Puentes: declararon los imputados y negaron su participación - La Unión Digital; debajo de su media de 200 ruedas (tendencia bajista)
 
 ## Empresas en las propuestas
 
 | Empresa | Datos hasta | Margen neto | ROE | P/E | Alertas |
 |---|---|---|---|---|---|
-| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 21.4 | – |
-| BMA (Macro Bank Inc.) | 2024-12-31 20-F | – | 8% | – | último dato en la SEC: 2024-12-31 |
-| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 14.7 | – |
+| AMZN (Amazon Com Inc) | 2026-09-30 10-Q | 16.9% | 22% | 21.7 | – |
+| CVX (Chevron Corp) | 2026-09-30 10-Q | 11.6% | 14% | 14.9 | – |
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
-- AMZN: Own Amazon? Its Anthropic Profit Isn't Cash (Yahoo Finance, 2026-12-18)
-- AMZN: AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027 (Yahoo Finance, 2026-12-18)
-- AMZN: Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027 (Yahoo Finance, 2026-12-18)
-- BMA: IRSA, Banco Macro, Loma Negra y Transener recompran acciones con Merval 40% abajo de su pico en dólares - Bloomberg Línea (Bloomberg Línea, 2026-12-15)
-- BMA: Siete empresas del Merval salieron a recomprar sus acciones - Diario Mendoza (Diario Mendoza, 2026-12-15)
-- CVX: Middle East and Africa Robotics Lubricants Market Forecast to Grow from $368.0 Million (2024) to $673.6 Million by 2031, Profiling TotalEnergies, Shell, Chevron & 9 Other Key Players (Yahoo Finance, 2026-12-18)
-- CVX: The Unstoppable $50,000 Dividend Income Portfolio You Can Hold Forever (Yahoo Finance, 2026-12-18)
-- CVX: Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) (Yahoo Finance, 2026-12-18)
+| VALO () | –  | – | – | – | – |
+- AMZN: Amazon Eyes 960 MW Nuclear Power Project With Vistra (Yahoo Finance, 2026-12-21)
+- AMZN: Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study (Yahoo Finance, 2026-12-21)
+- AMZN: Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN (Yahoo Finance, 2026-12-21)
+- CVX: Better Dividend Stock for Retirees: Altria vs. Chevron (Yahoo Finance, 2026-12-20)
+- CVX: Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways (Yahoo Finance, 2026-12-20)
+- CVX: Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields (Yahoo Finance, 2026-12-20)
 - PAMP: La apuesta de Mindlin por Pampa Energía: más acciones y un nuevo negocio que podría representar un tercio del EBIDTA - Bloomberg Línea (Bloomberg Línea, 2026-12-18)
 - PAMP: Pampa Energía sube un 49% tras señal de infravaloración de InvestingPro Por Investing.com - Investing.com España (Investing.com España, 2026-12-18)
-- PAMP: Cómo invertir en Vaca Muerta en 2027 con acciones de YPF, Vista y Pampa Energía - Vaca Muerta News (Vaca Muerta News, 2026-12-16)
+- VALO: Asesoramos a VALO en la emisión de ONs por US$29.963.651 - Bruchou & Funes de Rioja (Bruchou & Funes de Rioja, 2026-12-18)
 
 ## Backtest de la regla de renta variable
 
@@ -271,6 +269,6 @@ Paper trading: valor $ 393.762 sobre $ 400.000 aportados (-1.56%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 28 con noticias)
-- alertas: ok (12 altas, 27 medias, 18 bajas)
+- sec_y_noticias: ok (30 balances, 29 con noticias); 1 errores
+- alertas: ok (7 altas, 33 medias, 11 bajas)
 - bcra_badlar_serie: ok
