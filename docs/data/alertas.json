@@ -485,7 +485,9 @@
   "932404358ec7": "2026-12-21T18:39-03:00",
   "d07c45be123d": "2026-12-21T23:28-03:00",
   "00a05fdde77d": "2026-12-21T23:28-03:00",
-  "9c70fcb42b96": "2026-12-21T23:28-03:00"
+  "9c70fcb42b96": "2026-12-21T23:28-03:00",
+  "d8a73e7dcebf": "2026-12-22T01:05-03:00",
+  "f72ae34a059b": "2026-12-22T01:05-03:00"
  },
  "actuales": [
   {
@@ -545,34 +547,6 @@
    "vista_desde": "2026-12-21T18:39-03:00"
   },
   {
-   "id": "433f4df8b28d",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News",
-   "fuente": "NBC News",
-   "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFwMFdoRS1rR2xSX280bkk5Unp2THE0NmRnRGJmR2ktbkhPOERoeHFWZjJQbmNBWU5jU1JaYmF1NFZNQUlMeHlVLUoxNkdrZm9KQnUySzBUYWZab1Nsdjd1NmEzQ1FDSjhaLW4ta0E4OXFiaFZQVjNxN0NkeUNfZGt5R3NIVzEwTzB4TUE0M0t2YWN3QU91LUNJLTdtNEhiNllsR1M0M1A4NlJ3eEE3dU1FbEphSHE4a3YxR0o0M0Z5bTg?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-21T11:52-03:00"
-  },
-  {
-   "id": "00a05fdde77d",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: New York AG Letitia James Launches Probe into Nvidia Leadership over CEO Ties to Singapore Firm - Big 102.1",
-   "fuente": "Big 102.1",
-   "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY3FZdlBMdk5FMnE0R0c0Nk1QS1ZkNUs0SXdObDNmYjNKcTZ1MWkxaEZHcURWZ05GYlZndnR2d292Mko0YTlGTXZld05nNlBHOHpEakZkYU50bmJtcGZ3ZVZMXzQybEppMlFkZ3dicllMV0hBU3VVaURuTVBxLXN0WnRfU2dNMDFqb29zTU5ScE5ZbkZDa1BYQ1NGZkthcGdMdWdjMHhranpnVVRxQ0FnaGZOU1JKbU9Xc29MZWcyOXNRaGpYem9BY2NlSQ?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-21T23:28-03:00"
-  },
-  {
    "id": "3e39b35522f2",
    "tipo": "noticia",
    "nivel": "alta",
@@ -625,20 +599,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR21INnYxMUZnTlB1c2lEUVhfaUN5MXQ5eGMtSzdHNXZBMlJyaGVhbEJUZzhrN25HNnI2MXJ1WF9TYjJXcWVpZnNjZzZWbHUzeFBSN3VKOHlzbTVlanhiY1pjUVNwc0ZpOFZjMEFndUQwSjlORXJERjdQWXpVaDZrcldDemJtNWpEdlppMlV1Z1UtVG5PckE?oc=5",
    "afecta": [
     "AAPL"
-   ],
-   "vista_desde": "2026-12-21T11:52-03:00"
-  },
-  {
-   "id": "24bed132e2fb",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - Game World Observer",
-   "fuente": "Game World Observer",
-   "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczZzYWp2WjY1bF9DamhET0NjaW5ka3lURlZRS3k3bW1nV01JZUQ3YzJIX2xLZVdZaE83Ull0dVdtM1BIemNfS2FmbDI3WG9mVWpjdVpZRlB5M0prNDU4SkFHMFFSNVlPcEJoVEd4Y1ZuU2lIZFl4a182RVc0RDRBS3JBSm9GaGZydWFwRDd5cVlVOGY4azl0NkktQjVpQ1JfdkZDSlhPbw?oc=5",
-   "afecta": [
-    "MSFT"
    ],
    "vista_desde": "2026-12-21T11:52-03:00"
   },
@@ -713,18 +673,18 @@
    "vista_desde": "2026-12-21T18:39-03:00"
   },
   {
-   "id": "3fb8d57b1165",
+   "id": "f72ae34a059b",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Tesla Door Lawsuit: 2 Dead in Georgia Crash - shattered.io",
+   "texto": "demandas: Tesla Doors Lawsuit: 2 Dead in Georgia, 0 Claims Proven - shattered.io",
    "fuente": "shattered.io",
    "fecha": "2026-12-21",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFhyck01dm9iQ2lpYTNxZnI5MDZ2NjYxbjhkUERBZzBLWDdqOGxSdG93SWZpeW5xM295aHI2YXpCRTA3VFNkUUdqajhxOXJ3XzJWSFRDWFJsSmRpM0Jzb0J5NVRaRmpWUHdoT2tyM1N3V3IwRUM2azBObXBJMWJQaHIxV01wcm16Vk5aekxUazBwZUtiWFE?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-21T11:52-03:00"
+   "vista_desde": "2026-12-22T01:05-03:00"
   },
   {
    "id": "2300b957ee10",
@@ -783,6 +743,20 @@
    "vista_desde": "2026-12-21T11:52-03:00"
   },
   {
+   "id": "d8a73e7dcebf",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "MSFT",
+   "texto": "demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - WN Hub",
+   "fuente": "WN Hub",
+   "fecha": "2026-12-20",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55MzBPeUI1c1N0X2h4YmlYbDR1WmlnU1JZeVIzUmdYTk1BRnJhekJNRkU5aU9NaEE1bnhvR1JsSHFPdU9oUUhmc2ZYeXhYejQ?oc=5",
+   "afecta": [
+    "MSFT"
+   ],
+   "vista_desde": "2026-12-22T01:05-03:00"
+  },
+  {
    "id": "dde6b94325de",
    "tipo": "noticia",
    "nivel": "media",
@@ -793,34 +767,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT25GSmpocEZ4ZUlGTFItc0REdVJRaU5LZ29GR2JLckd3WDlHWmFNb2ZkWUt4N1o0MWFvN1huVnc3b2o3dHZ1cXFGN205SWQwNUhFZXFSdnRmZ0Y2SXhIQlBBRzlGVmZBYlR5M0p3RHp1bnFVdDBJd2NMUGxLNkdtWmRBNWhTdFJsUjdYMGFlNUM5dw?oc=5",
    "afecta": [
     "WMT"
-   ],
-   "vista_desde": "2026-12-21T11:52-03:00"
-  },
-  {
-   "id": "66814800dba5",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Alibaba (BABA) Faces Four State Lawsuit Over Advanced AI Models - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-19",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkhrYmFuZUxpdUIwQXBPaktQN20xdFJCN2tUNEJnZ2VmVUI3bndQMzcxOTg5NGhDbTlnaFVteHlmUXlJNzBJM1AyVFYxcjE4dGJlOWlJb1F0NlFvOHhjSWdyQ3Z5TTRTZkxab3IxY0FiaXMyZ2w1aEtIMVVUY1loaXVqcFk2WnRvTVd6TjdRMUVsZ1dvZ0lOdw?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-21T11:52-03:00"
-  },
-  {
-   "id": "716e93632e1f",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-19",
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOQTA2YmN6aHhDU1VCV2NfQ0wyck5hcWlEeGFCdkdsVnJNdVdidnlEa3Bxb2k3WkhGNkpnQmUxLWJ0S2RCVDRTMUtBb09zQnhRMEhheUpESkxRMngwS0dlX1NtUXZCcFQ3VnE2WUVNZmpnUC1FTTREQ1FpYTk1cnJMM0lkOGw2X3g4cmtYclJRS0h5QTZRWTdQWGdGcXZZU2JrQVVtcHl1Y1g1Yk03Q05KUHE0Q295NVBsbGVJcUhYcElkcXl3ZDlWQVJ4NmlocGMyaTdYbFNzSFVMUXRLZDFsWGo5U2ZscVlKdGVIU09BRE1aSDdHNzBVMkY4X1RUMV96MlB4ZEIyeGFyQk5GVFRvMS1vd3JhZnZFV25PbFppNHdUOGhMdktZcjZlSF94UzVHa1FRVm5vbE9oUlVrXzBVTlhVdjBvbk1VLUtXS1IxQ2VQX3k2?oc=5",
-   "afecta": [
-    "BABA"
    ],
    "vista_desde": "2026-12-21T11:52-03:00"
   },
@@ -1147,7 +1093,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-21T23:28-03:00",
+ "actualizado": "2026-12-22T01:05-03:00",
  "precios_dia": {
   "hora": "2026-12-21T18:39-03:00",
   "precios": {

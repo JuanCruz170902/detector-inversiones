@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 20.95
-- Dólar oficial: 1650.0
-- Dólar MEP: 1661.3
-- Dólar CCL: 1748.2
-- Riesgo país (pb): 805.0
+- TNA plazo fijo prom. (%): 21.02
+- Dólar oficial: 1655.0
+- Dólar MEP: 1672.6
+- Dólar CCL: 1762.4
+- Riesgo país (pb): 785.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 2.51
 
@@ -17,12 +17,12 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.53% | X29E7 | 27.78% | -0.02% |
-| S16F7 | 21.59% | X29E7 | 27.78% | -0.41% |
-| S26F7 | 27.98% | X29E7 | 27.78% | 0.01% |
-| T30A7 | 29.7% | TZXA7 | 6.54% | 1.65% |
-| T31Y7 | 29.35% | TZXY7 | 5.96% | 1.68% |
-| T30J7 | 30.68% | TZXY7 | 5.96% | 1.76% |
+| S29E7 | 27.97% | X29E7 | 28.03% | 0.0% |
+| S16F7 | 27.68% | X29E7 | 28.03% | -0.02% |
+| S26F7 | 27.84% | X29E7 | 28.03% | -0.01% |
+| T30A7 | 29.34% | TZXA7 | 5.9% | 1.68% |
+| T31Y7 | 29.45% | TZXY7 | 5.8% | 1.7% |
+| T30J7 | 30.68% | TZXY7 | 5.8% | 1.78% |
 
 ## Soberanos en dólares
 
@@ -42,54 +42,54 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 1.61% mensual vs 2.51% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.7%.
-- Riesgo país 805 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 785 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 55562 VN | $ 59.951 | $ 48 |
+| cer | X29E7 | 55536 VN | $ 59.951 | $ 48 |
 | dollar_linked | D29E7 | 27 VN | $ 43.610 | $ 35 |
-| liquidez | CAUCION/FCI MM |  | $ 46.355 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 46.356 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 405.628 sobre $ 400.000 aportados (+1.41%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 405.628 sobre $ 400.000 aportados (+1.41%); mismos aportes en MEP: $ 393.199.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 1.61% mensual vs 2.51% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.7%.
-- Riesgo país 805 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 785 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 41671 VN | $ 44.963 | $ 36 |
+| cer | X29E7 | 41652 VN | $ 44.963 | $ 36 |
 | hard_dollar | AL30 | 33 VN | $ 29.192 | $ 23 |
 | cedears_etf | SPY | 1 acciones | $ 21.480 | $ 17 |
 | cedears_etf | EEM | 1 acciones | $ 20.190 | $ 16 |
-| liquidez | CAUCION/FCI MM |  | $ 34.083 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 34.082 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 406.816 sobre $ 400.000 aportados (+1.70%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 406.816 sobre $ 400.000 aportados (+1.70%); mismos aportes en MEP: $ 393.199.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 0.78% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 1.61% mensual vs 2.51% del último mes → cobertura barata.
-- Brecha MEP/oficial 0.7%.
-- Riesgo país 805 pb.
+- Brecha MEP/oficial 1.1%.
+- Riesgo país 785 pb.
 
 Propuesta para $ 150.000:
 
@@ -105,7 +105,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 399.285 sobre $ 400.000 aportados (-0.18%); mismos aportes en MEP: $ 390.542.
+Paper trading: valor $ 399.285 sobre $ 400.000 aportados (-0.18%); mismos aportes en MEP: $ 393.199.
 
 ## Especialistas de IEB vs detector
 
@@ -123,27 +123,27 @@ Paper trading: valor $ 399.285 sobre $ 400.000 aportados (-0.18%); mismos aporte
 - [ALTA] NVDA · investigación oficial: House passes bill to curb AI chip smuggling amid Nvidia probe - NBC News
 - [ALTA] NVDA · investigación oficial: Singapore Expands Megaspeed Probe in Nvidia Chip Smuggling Case - Law Commentary
 - [ALTA] NVDA · investigación oficial: House approves bill to crack down on chip smuggling amid Nvidia probe - CNN
-- [ALTA] NVDA · investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News
-- [ALTA] NVDA · investigación oficial: New York AG Letitia James Launches Probe into Nvidia Leadership over CEO Ties to Singapore Firm - Big 102.1
 - [ALTA] YPFD · investigación oficial: Robo a la YPF de Tres Puentes: declararon los imputados y negaron su participación - La Unión Digital
 - [ALTA] META · investigación oficial: How UK WhatsApp AI Probe Will Impact Meta (META) Investors - Simply Wall St
 - [ALTA] META · investigación oficial: What Does Meta (META) Face From A New UK WhatsApp AI Probe? - Yahoo Finance
 - [MEDIA] AAPL · demandas: Apple lawsuit: How to claim part of $250m iPhone 16 settlement - The Independent
-- [MEDIA] MSFT · demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - Game World Observer
 - [MEDIA] TSLA · demandas: Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says - NBC News
 - [MEDIA] TSLA · demandas: Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi - Electrek
 - [MEDIA] TSLA · demandas: Tesla doors trapped father, son in deadly fire, lawsuit says - AL.com
 - [MEDIA] TSLA · demandas: Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges - People.com
 - [MEDIA] TSLA · demandas: Tesla faces wrongful death lawsuit after father and son were trapped in car fire: “Why couldn’t they get out?” - The Mary Sue
-- [MEDIA] TSLA · demandas: Tesla Door Lawsuit: 2 Dead in Georgia Crash - shattered.io
+- [MEDIA] TSLA · demandas: Tesla Doors Lawsuit: 2 Dead in Georgia, 0 Claims Proven - shattered.io
 - [MEDIA] TSLA · demandas: Tesla's 'Defective' Doors Trapped Father, 14-Year-Old Son In Burning Car, Lawsuit Claims - NDTV
 - [MEDIA] WMT · demandas: Walmart Mainstays Humidifier Lawsuit Claims Defective Heating Components Caused House Fire - AboutLawsuits.com
 - [MEDIA] BABA · rebaja de analistas: Alibaba's Moat Rating Downgrade Reflects Market Share Erosion - Morningstar
 - [MEDIA] MSFT · demandas: CPI | Slack Challenges Microsoft’s Defense in UK Antitrust Lawsuit - PYMNTS.com
+- [MEDIA] MSFT · demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - WN Hub
 - [MEDIA] WMT · demandas: Escorted Out of Walmart Over One Missing $15 Item, She Claims Loss Prevention Got It Wrong — Could This End in a Lawsuit? - www.mcgoo.com.au
-- [MEDIA] BABA · demandas: Alibaba (BABA) Faces Four State Lawsuit Over Advanced AI Models - Yahoo Finance
-- [MEDIA] BABA · demandas: Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline - PR Newswire
 - [MEDIA] KO · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
+- [MEDIA] JNJ · Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)
+- [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -271,6 +271,6 @@ Paper trading: valor $ 399.285 sobre $ 400.000 aportados (-0.18%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (9 altas, 28 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 26 con noticias)
+- alertas: ok (7 altas, 26 medias, 10 bajas)
 - bcra_badlar_serie: ok
