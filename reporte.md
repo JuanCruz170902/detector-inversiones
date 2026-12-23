@@ -7,9 +7,9 @@
 - Inflación último mes (%): 1.5
 - TNA plazo fijo prom. (%): 21.02
 - Dólar oficial: 1655.0
-- Dólar MEP: 1672.6
-- Dólar CCL: 1762.4
-- Riesgo país (pb): 785.0
+- Dólar MEP: 1673.7
+- Dólar CCL: 1757.6
+- Riesgo país (pb): 793.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 2.4
 
@@ -17,12 +17,12 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.97% | X29E7 | 28.03% | 0.0% |
-| S16F7 | 27.68% | X29E7 | 28.03% | -0.02% |
-| S26F7 | 27.84% | X29E7 | 28.03% | -0.01% |
-| T30A7 | 29.34% | TZXA7 | 5.9% | 1.68% |
-| T31Y7 | 29.45% | TZXY7 | 5.8% | 1.7% |
-| T30J7 | 30.68% | TZXY7 | 5.8% | 1.78% |
+| S29E7 | 27.62% | X29E7 | 28.3% | -0.04% |
+| S16F7 | 28.2% | X29E7 | 28.3% | -0.01% |
+| S26F7 | 28.26% | X29E7 | 28.3% | 0.0% |
+| T30A7 | 30.03% | TZXA7 | 6.59% | 1.67% |
+| T31Y7 | 29.61% | TZXY7 | 6.54% | 1.65% |
+| T30J7 | 30.68% | TZXY7 | 6.54% | 1.72% |
 
 ## Soberanos en dólares
 
@@ -42,53 +42,53 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.62% mensual vs 2.40% del último mes → cobertura barata.
+- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.64% mensual vs 2.40% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 785 pb.
+- Riesgo país 793 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 55536 VN | $ 59.951 | $ 48 |
+| cer | X29E7 | 55511 VN | $ 59.952 | $ 48 |
 | dollar_linked | D29E7 | 27 VN | $ 43.618 | $ 35 |
-| liquidez | CAUCION/FCI MM |  | $ 46.348 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 46.347 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 405.777 sobre $ 400.000 aportados (+1.44%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 405.777 sobre $ 400.000 aportados (+1.44%); mismos aportes en MEP: $ 393.457.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.62% mensual vs 2.40% del último mes → cobertura barata.
+- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.64% mensual vs 2.40% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 785 pb.
+- Riesgo país 793 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 41652 VN | $ 44.963 | $ 36 |
+| cer | X29E7 | 41633 VN | $ 44.964 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 42.600 | $ 34 |
 | hard_dollar | AL30 | 33 VN | $ 29.162 | $ 23 |
 | liquidez | CAUCION/FCI MM |  | $ 33.181 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 406.736 sobre $ 400.000 aportados (+1.68%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 406.736 sobre $ 400.000 aportados (+1.68%); mismos aportes en MEP: $ 393.457.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 0.85% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.62% mensual vs 2.40% del último mes → cobertura barata.
+- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.64% mensual vs 2.40% del último mes → cobertura barata.
 - Brecha MEP/oficial 1.1%.
-- Riesgo país 785 pb.
+- Riesgo país 793 pb.
 
 Propuesta para $ 150.000:
 
@@ -104,7 +104,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aportes en MEP: $ 393.199.
+Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aportes en MEP: $ 393.457.
 
 ## Especialistas de IEB vs detector
 
@@ -118,31 +118,31 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 
 ## Alertas
 
-- [ALTA] MSFT · investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView
 - [ALTA] GOOGL · investigación oficial: Key facts: Google faces Italy probe; Alphabet named in AI suit; Cloud revenue up 103% - TradingView
 - [ALTA] META · investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance
 - [ALTA] GOOGL · investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView
 - [ALTA] NVDA · investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News
 - [ALTA] YPFD · investigación oficial: Robo a la YPF de Tres Puentes: declararon los imputados y negaron su participación - La Unión Digital
 - [ALTA] META · investigación oficial: How UK WhatsApp AI Probe Will Impact Meta (META) Investors - Simply Wall St
-- [MEDIA] TSLA · demandas: Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
-- [MEDIA] AAPL · demandas: New Apple Lawsuit Combats Counterfeit Products At Home And Abroad - Legal 500
-- [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] AMZN · demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360
 - [MEDIA] NVDA · rebaja de analistas: S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters
+- [MEDIA] TSLA · demandas: Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
+- [MEDIA] TSLA · demandas: Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash - CBS News
+- [MEDIA] BABA · demandas: A lawsuit alleges Alibaba failed to disclose ti... - Pluang
+- [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] NVDA · rebaja de analistas: Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ
 - [MEDIA] NVDA · rebaja de analistas: Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis - Investing.com
 - [MEDIA] META · demandas: Meta Platforms (META) Faces California Scam Ad Lawsuit That a Judge Let Proceed - Simply Wall St
 - [MEDIA] TSLA · demandas: Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit - WCBU Peoria
-- [MEDIA] TSLA · demandas: Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash - NBC 5 Chicago
-- [MEDIA] TSLA · demandas: Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash - WQAD
-- [MEDIA] TSLA · demandas: Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says - Global News
 - [MEDIA] TSLA · demandas: Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago
+- [MEDIA] TSLA · demandas: Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash - NBC 5 Chicago
+- [MEDIA] TSLA · demandas: Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says - Global News
+- [MEDIA] TSLA · demandas: Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash - WQAD
 - [MEDIA] JNJ · demandas: Texas Appeals Court Upholds Dismissal of Johnson & Johnson and Kenvue Inc. From Tylenol Autism Lawsuit - Law Commentary
+- [MEDIA] JNJ · demandas: Johnson & Johnson Stock: Texas Lawsuit Now Only Affects Kenvue - AktienCheck.de
 - [MEDIA] BABA · demandas: A lawsuit alleges Alibaba understated export-co... - Pluang
 - [MEDIA] AAPL · demandas: Samsung Seeks Global Agency To Boost Mobile Reputation Amid Apple Lawsuit - Provoke Media
-- [MEDIA] AAPL · demandas: Apple lawsuit: How to claim part of $250m iPhone 16 settlement - The Independent
-- [MEDIA] TSLA · demandas: Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says - NBC News
-- [MEDIA] WMT · demandas: Walmart Mainstays Humidifier Lawsuit Claims Defective Heating Components Caused House Fire - AboutLawsuits.com
-- [MEDIA] BABA · rebaja de analistas: Alibaba's Moat Rating Downgrade Reflects Market Share Erosion - Morningstar
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -157,7 +157,6 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 - **corrección en tendencia** · JNJ corrige (RSI 36) pero sigue sobre su media de 200 ruedas y sube +46% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JPM corrige (RSI 34) pero sigue sobre su media de 200 ruedas y sube +18% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · WMT corrige (RSI 40) pero sigue sobre su media de 200 ruedas y sube +24% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · V entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -184,7 +183,7 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- BABA: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (noticia): demandas: A lawsuit alleges Alibaba understated export-co... - Pluang
+- BABA: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (noticia): demandas: A lawsuit alleges Alibaba failed to disclose ti... - Pluang
 - BBAR: está -44% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -30% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BYMA: está -25% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -195,7 +194,6 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 - GGAL: está -32% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - GOOGL: alerta alta (noticia): investigación oficial: Key facts: Google faces Italy probe; Alphabet named in AI suit; Cloud revenue up 103% - TradingView; alerta alta (noticia): investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView; debajo de su media de 200 ruedas (tendencia bajista)
 - META: alerta alta (noticia): investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance; alerta alta (noticia): investigación oficial: How UK WhatsApp AI Probe Will Impact Meta (META) Investors - Simply Wall St; alerta media (noticia): demandas: Meta Platforms (META) Faces California Scam Ad Lawsuit That a Judge Let Proceed - Simply Wall St
-- MSFT: alerta alta (noticia): investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView; está -14% debajo de su máximo de 6 meses; alerta media (noticia): demandas: CPI | Slack Challenges Microsoft’s Defense in UK Antitrust Lawsuit - PYMNTS.com
 - NVDA: está -39% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News; debajo de su media de 200 ruedas (tendencia bajista)
 - PBR: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -38% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -213,12 +211,11 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
 | TRAN () | –  | – | – | – | – |
 | WMT (Walmart Inc.) | 2026-10-31 10-Q | 2.8% | 21% | 46.9 | – |
+- AMZN: 5 Stocks I'm Most Excited to Own in 2027 (Yahoo Finance, 2026-12-23)
 - AMZN: X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley (Yahoo Finance, 2026-12-22)
 - AMZN: AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer (Yahoo Finance, 2026-12-22)
-- AMZN: Amazon.com (AMZN), Why Is It Getting Fresh Attention Today? (Yahoo Finance, 2026-12-22)
-- PAMP: Precio de acciones, noticias, cotización e historial de Pampa Energia SA (9PAA.DU) - Yahoo (Yahoo, 2026-12-21)
-- TRAN: Las acciones de Tri Viet Education (CAR) se desplomaron hasta el límite mínimo durante 5 sesiones consecutivas, y los principales accionistas vendieron todas sus participaciones justo antes del fuerte descenso. - Vietnam.vn (Vietnam.vn, 2026-12-22)
 - TRAN: Presidente del Parlamento insta a Lam Dong a alcanzar un crecimiento económico del 11% en 2027 - Vietnam+ (VietnamPlus) (Vietnam+ (VietnamPlus), 2026-12-20)
+- TRAN: Las acciones de Tri Viet Education (CAR) se desplomaron hasta el límite mínimo durante 5 sesiones consecutivas, y los principales accionistas vendieron todas sus participaciones justo antes del fuerte descenso. - Vietnam.vn (Vietnam.vn, 2026-12-22)
 - TRAN: El Ministerio de Industria y Comercio anuncia los resultados de las inspecciones mineras en Dak Lak. - Vietnam.vn (Vietnam.vn, 2026-12-22)
 - WMT: AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows (Yahoo Finance, 2026-12-22)
 - WMT: Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here’s How Much (Yahoo Finance, 2026-12-22)
@@ -271,6 +268,6 @@ Paper trading: valor $ 397.378 sobre $ 400.000 aportados (-0.66%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 29 con noticias)
-- alertas: ok (7 altas, 33 medias, 12 bajas)
+- sec_y_noticias: ok (30 balances, 26 con noticias); 3 errores
+- alertas: ok (6 altas, 36 medias, 12 bajas)
 - bcra_badlar_serie: ok

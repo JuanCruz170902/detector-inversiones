@@ -512,23 +512,14 @@
   "f190c716dd41": "2026-12-22T21:27-03:00",
   "8e92ccfa4c8d": "2026-12-22T21:27-03:00",
   "09ff67be09b6": "2026-12-22T21:27-03:00",
-  "74b12d4b2920": "2026-12-22T21:49-03:00"
+  "74b12d4b2920": "2026-12-22T21:49-03:00",
+  "7e0c6185f636": "2026-12-23T00:32-03:00",
+  "9290325773fa": "2026-12-23T00:32-03:00",
+  "e028137759f2": "2026-12-23T00:32-03:00",
+  "b7afc051b562": "2026-12-23T00:32-03:00",
+  "521ac6a21378": "2026-12-23T00:32-03:00"
  },
  "actuales": [
-  {
-   "id": "5937bc630511",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "MSFT",
-   "texto": "investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView",
-   "fuente": "TradingView",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQUtna1hhMzVfOFlIY0o1eXQ1YzhOSHBXczhic2pjVnZxUmtmeURRbEpWbUUzcmp1dW5RWmMyUlF1VUZhbFdkNklUQmFnOTVwSzZYNHNySko1eW1LTWRnUFAyUER5OGpLR0Z3M09NY3FNWHdUUnRBc3BkQWtwcEN3YUsyZ3hOdlZDaXp2eXR5VWtWZXFLeGpQUTNyX20wMUF4QVFOclF6SjRvajVwRWxMSURBdFRMOFRRUldFRGE3emlOUkY4RmczY3BHZUVaeTBDanE2bFBWVQ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-22T11:04-03:00"
-  },
   {
    "id": "ce70189963bf",
    "tipo": "noticia",
@@ -614,6 +605,34 @@
    "vista_desde": "2026-12-21T11:52-03:00"
   },
   {
+   "id": "7e0c6185f636",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360",
+   "fuente": "Law360",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUNlYnJzZ2t1Zk55SEIxSFRtOGU2c21Va2R5UXJScmNfelo2WGJoUnJFT1REVmFzX2dBcm5nb0xZdURkQTFlSExUUmdNd2xNQlh3ZHJpdndsS1hxdVgtQ3FWeHNFWko5SExTQ09rMGtqdzZFcEhOOUhUTDJFWGdhSUt5WTFPV05kNVRWQXdYUmJTWXdPdXZod3Y2a9IBVkFVX3lxTE9xT3dnT2Z0TnN0NlRhU21mWmx2UDlYbVhjSWp2dXFVZVpYNUd0dHcyNXJJSnRiVEhCRlhyX0EyWnM1Y2hBb1VEeTNaRWJpbXBQLTZYa19R?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
+  },
+  {
+   "id": "9290325773fa",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "rebaja de analistas: S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "fuente": "Reuters",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
+  },
+  {
    "id": "74b12d4b2920",
    "tipo": "noticia",
    "nivel": "media",
@@ -628,18 +647,46 @@
    "vista_desde": "2026-12-22T21:49-03:00"
   },
   {
-   "id": "8231552522ab",
+   "id": "e028137759f2",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash - CBS News",
+   "fuente": "CBS News",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1BoZUsyX3JDSC1MdUpYU1IySnlaMlhWSnJlOF9SejdhalJIc3VuLWxkYTlBdFdNNF9ueExQdGlGdVk2M1ZaZDdSRkt5cFVFSGV6SWY4QjNqY0hMZERTSFNtRFh5Wi1zcDJ2YmpGdkJleXlKSXh0b3NFUVdCZDduOWQ3M052TlIxeTdieVA0cXY5dHhydDFPU2dDQy1Dd1BYX1hUdXIxeldQQlpERHRBaXMxbw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
+  },
+  {
+   "id": "521ac6a21378",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: A lawsuit alleges Alibaba failed to disclose ti... - Pluang",
+   "fuente": "Pluang",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVc3N2xFRVVJZnp4NmRxMmVoUC1aX3otYW1qTUJTbGFtRjk3SlpVT1IxNDFOZjJIOVVfdVo1WFRHTEktUXRYYjZHTFZSRFhRdndPZ3ljTmY0akJGbjBFcUpiOEhoaVdaQjFXR1Z6eVZFb283c0RmZWpJSHFGS0RhNUVmbF9iYTZr?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
+  },
+  {
+   "id": "6aa5fdfde1ae",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AAPL",
-   "texto": "demandas: New Apple Lawsuit Combats Counterfeit Products At Home And Abroad - Legal 500",
-   "fuente": "Legal 500",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
    "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnF6dk9UNml3QkxqbFdqOG9ybFdneEdUQS1CRDc2NDN4OUQ5NTRiVDBVN2U1c3pHTFJDcmJfQnRfWWk0a0xlNEhXRXhMY3Q4ZzFpNmlnM1ZaZEg1TzloOE5UeTNyQVZZODUxQ1VOZ0JlZWg0VVZsTDY0dVpuVDNoRzhWVHRYUFNBWERsTm5RQThpYjRKYjZEMjY4bUdYeHJxY3I3R0FGX3lTdlhmbVVKZkNFOFJKNGI3UDRLV2N2SVA3c1l2cUxycHc5aGppZDdFVGVYdUpn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
    "afecta": [
     "AAPL"
    ],
-   "vista_desde": "2026-12-22T21:27-03:00"
+   "vista_desde": "2026-12-22T11:04-03:00"
   },
   {
    "id": "4c357c9104a9",
@@ -656,14 +703,14 @@
    "vista_desde": "2026-12-22T11:04-03:00"
   },
   {
-   "id": "3698c9bf099d",
+   "id": "e68054e2ae43",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "NVDA",
-   "texto": "rebaja de analistas: S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-   "fuente": "Reuters",
+   "texto": "rebaja de analistas: Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ",
+   "fuente": "WSJ",
    "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -712,6 +759,20 @@
    "vista_desde": "2026-12-22T21:27-03:00"
   },
   {
+   "id": "f190c716dd41",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
+   "fuente": "FOX 32 Chicago",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHFlZWwtRnNRR0c3WGdLS3dlbGVhNXo5eVBvTDF0SWcwaGpDTzlMOUhuUkpVcWxIN3poTkFhSjJ4RkItVGtZZmxLWFFwSE1mSXEwWTgxcXNjWnl4TGNpN2M4X2VKMkhBWVFiUXlPX0FnVzdCbWFsRTZ3OHBJWlVwU2Zha25paEIyMEVJdnk0M25PRFhjT1ZfR01Qb9IBoAFBVV95cUxNb3BrU2g0OEVlUk5iTHI0a09YRU5qTXM1N0IwMHZkV0s0YmtJX1F1MFMxbndURU9WMUN4TTd0cmlfSTI5c0lrLUZUNmRzODNObEtyVHdMNkFVQXhtN2YyeldLWVBYODgtbzRHT1ZlTFhfa0NtWFZqOEl4NkxJd1pmOXYxTjUtTUhiNGZ5dm5oN2otQVo3VmFHV09qZjRxNEVu?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
    "id": "37e33b350d23",
    "tipo": "noticia",
    "nivel": "media",
@@ -720,6 +781,20 @@
    "fuente": "NBC 5 Chicago",
    "fecha": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGN0dJU0ZkdjQ2cGg2eHdPMkY2Rkt1RGg1N2ZwbEpzVkxPM3ppWmNuWWw1OHlpdjJBUE4ycHkyQTI0U0hNeEJCdXZyMEV0ajVTNEVUcFpTSTJkMlhNTWxYY3pMWFpmV2F1SVU0ek0wZw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
+   "id": "c2204005be63",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says - Global News",
+   "fuente": "Global News",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVprOG81YXQtQ19XSE9LcTd0QzJUSy1EejZqTlBzNFdwNHJiZGUyZ0Q4THA3bjgxdWI0NkpESWUxcGpvMHpaWjNXT29aSFBRQmxYbVdLc1FWUGkzX0I5bUQxWlNDN1pnaWN3T0JndjRYTGxvMjBjTkVpWmJzNm1vSXdzQkYtR3NMcGVFeWNR?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -740,34 +815,6 @@
    "vista_desde": "2026-12-22T11:04-03:00"
   },
   {
-   "id": "c2204005be63",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says - Global News",
-   "fuente": "Global News",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVprOG81YXQtQ19XSE9LcTd0QzJUSy1EejZqTlBzNFdwNHJiZGUyZ0Q4THA3bjgxdWI0NkpESWUxcGpvMHpaWjNXT29aSFBRQmxYbVdLc1FWUGkzX0I5bUQxWlNDN1pnaWN3T0JndjRYTGxvMjBjTkVpWmJzNm1vSXdzQkYtR3NMcGVFeWNR?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
-   "id": "f190c716dd41",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
-   "fuente": "FOX 32 Chicago",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHFlZWwtRnNRR0c3WGdLS3dlbGVhNXo5eVBvTDF0SWcwaGpDTzlMOUhuUkpVcWxIN3poTkFhSjJ4RkItVGtZZmxLWFFwSE1mSXEwWTgxcXNjWnl4TGNpN2M4X2VKMkhBWVFiUXlPX0FnVzdCbWFsRTZ3OHBJWlVwU2Zha25paEIyMEVJdnk0M25PRFhjT1ZfR01Qb9IBoAFBVV95cUxNb3BrU2g0OEVlUk5iTHI0a09YRU5qTXM1N0IwMHZkV0s0YmtJX1F1MFMxbndURU9WMUN4TTd0cmlfSTI5c0lrLUZUNmRzODNObEtyVHdMNkFVQXhtN2YyeldLWVBYODgtbzRHT1ZlTFhfa0NtWFZqOEl4NkxJd1pmOXYxTjUtTUhiNGZ5dm5oN2otQVo3VmFHV09qZjRxNEVu?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
    "id": "8e92ccfa4c8d",
    "tipo": "noticia",
    "nivel": "media",
@@ -780,6 +827,20 @@
     "JNJ"
    ],
    "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
+   "id": "b7afc051b562",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "JNJ",
+   "texto": "demandas: Johnson & Johnson Stock: Texas Lawsuit Now Only Affects Kenvue - AktienCheck.de",
+   "fuente": "AktienCheck.de",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1VWN2JxQ3pVOGNydmpxc0pvakF0Q2czeGtZWWlNOHBXVUhQbkg1RklMNmYwRjNzVldoeGNoN2RneW9ySjZ6eGlPTDZQSk91RDhtOFF1Y0d6WnhMcnJBX0x1WXh1bDh0TzhoVXh4YUZ1b3QxY3lDS0RnQmN1YmN1MDFLV0I3dnQxejFsb2JOcEhNY2dRdnBj?oc=5",
+   "afecta": [
+    "JNJ"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
   },
   {
    "id": "99595200f8c5",
@@ -864,34 +925,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-21T18:39-03:00"
-  },
-  {
-   "id": "b2da870013da",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: CPI | Slack Challenges Microsoft’s Defense in UK Antitrust Lawsuit - PYMNTS.com",
-   "fuente": "PYMNTS.com",
-   "fecha": "2026-12-20",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVBMN1FpU0dJQjYySWgxS09GT3hFWkRZQVM1ZFBocVVIUEVZQXA2Rm8tRjNkREtOQlBsOXRRU0haZGVULVJQZVhJMElTS3JiNWQxc2JiQWsxVnV4YXZlaDBzTDlGMDRSYTE0Ym9sVXdlbV9SMnd3aUVrdWRDVkZnTzAtVGJQdmhHSjZWYVVlNDcwR2xPMzdhTg?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-21T11:52-03:00"
-  },
-  {
-   "id": "d8a73e7dcebf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "MSFT",
-   "texto": "demandas: Sony avoided a lawsuit over tariffs in the US — Microsoft as well - WN Hub",
-   "fuente": "WN Hub",
-   "fecha": "2026-12-20",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55MzBPeUI1c1N0X2h4YmlYbDR1WmlnU1JZeVIzUmdYTk1BRnJhekJNRkU5aU9NaEE1bnhvR1JsSHFPdU9oUUhmc2ZYeXhYejQ?oc=5",
-   "afecta": [
-    "MSFT"
-   ],
-   "vista_desde": "2026-12-22T01:05-03:00"
   },
   {
    "id": "5fa456693e61",
@@ -1244,7 +1277,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-22T21:49-03:00",
+ "actualizado": "2026-12-23T00:32-03:00",
  "precios_dia": {
   "hora": "2026-12-22T21:27-03:00",
   "precios": {
