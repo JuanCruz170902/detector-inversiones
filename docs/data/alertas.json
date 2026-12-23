@@ -511,7 +511,8 @@
   "c2204005be63": "2026-12-22T21:27-03:00",
   "f190c716dd41": "2026-12-22T21:27-03:00",
   "8e92ccfa4c8d": "2026-12-22T21:27-03:00",
-  "09ff67be09b6": "2026-12-22T21:27-03:00"
+  "09ff67be09b6": "2026-12-22T21:27-03:00",
+  "74b12d4b2920": "2026-12-22T21:49-03:00"
  },
  "actuales": [
   {
@@ -613,6 +614,20 @@
    "vista_desde": "2026-12-21T11:52-03:00"
   },
   {
+   "id": "74b12d4b2920",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-23",
+   "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T21:49-03:00"
+  },
+  {
    "id": "8231552522ab",
    "tipo": "noticia",
    "nivel": "media",
@@ -625,20 +640,6 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
-   "id": "6aa5fdfde1ae",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
-   "fuente": "Top Class Actions",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-22T11:04-03:00"
   },
   {
    "id": "4c357c9104a9",
@@ -663,20 +664,6 @@
    "fuente": "Reuters",
    "fecha": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
-   "id": "e68054e2ae43",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "rebaja de analistas: Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ",
-   "fuente": "WSJ",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
    "afecta": [
     "NVDA"
    ],
@@ -1257,7 +1244,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-22T21:27-03:00",
+ "actualizado": "2026-12-22T21:49-03:00",
  "precios_dia": {
   "hora": "2026-12-22T21:27-03:00",
   "precios": {
