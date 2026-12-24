@@ -738,6 +738,20 @@
    "vista_desde": "2026-12-23T16:35-03:00"
   },
   {
+   "id": "6cc8cf32960c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
+   "fuente": "The Hill",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3c?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-23T21:16-03:00"
+  },
+  {
    "id": "5edb92c9277b",
    "tipo": "noticia",
    "nivel": "media",
@@ -764,20 +778,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
-   "id": "6cc8cf32960c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
-   "fuente": "The Hill",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3c?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-23T21:16-03:00"
   },
   {
    "id": "afcdca022ab3",
@@ -892,6 +892,48 @@
    "vista_desde": "2026-12-22T21:27-03:00"
   },
   {
+   "id": "37e33b350d23",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash - NBC 5 Chicago",
+   "fuente": "NBC 5 Chicago",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGN0dJU0ZkdjQ2cGg2eHdPMkY2Rkt1RGg1N2ZwbEpzVkxPM3ppWmNuWWw1OHlpdjJBUE4ycHkyQTI0U0hNeEJCdXZyMEV0ajVTNEVUcFpTSTJkMlhNTWxYY3pMWFpmV2F1SVU0ek0wZw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
+   "id": "8e92ccfa4c8d",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "JNJ",
+   "texto": "demandas: Texas Appeals Court Upholds Dismissal of Johnson & Johnson and Kenvue Inc. From Tylenol Autism Lawsuit - Law Commentary",
+   "fuente": "Law Commentary",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTVMUkRFVGg2T1VLTUNJYXlGeVZLLVJacGdBQkgtRkhBTEI1QWdFeU9DVTEtQXY5VThfZGg4SkRDT2hkb1EyamRfajdjNVlqU0p1Z2s2MW5ETjg2QXNCNWplb3E3QTlsQ204RzNoMU1PZ3pRMWt2SzFxc3JrdUlhTjJSZVNkWHpEcGl5TENrbkwtRTdKU0NjaTctdGZNUQ?oc=5",
+   "afecta": [
+    "JNJ"
+   ],
+   "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
+   "id": "b7afc051b562",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "JNJ",
+   "texto": "demandas: Johnson & Johnson Stock: Texas Lawsuit Now Only Affects Kenvue - AktienCheck.de",
+   "fuente": "AktienCheck.de",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1VWN2JxQ3pVOGNydmpxc0pvakF0Q2czeGtZWWlNOHBXVUhQbkg1RklMNmYwRjNzVldoeGNoN2RneW9ySjZ6eGlPTDZQSk91RDhtOFF1Y0d6WnhMcnJBX0x1WXh1bDh0TzhoVXh4YUZ1b3QxY3lDS0RnQmN1YmN1MDFLV0I3dnQxejFsb2JOcEhNY2dRdnBj?oc=5",
+   "afecta": [
+    "JNJ"
+   ],
+   "vista_desde": "2026-12-23T00:32-03:00"
+  },
+  {
    "id": "99595200f8c5",
    "tipo": "noticia",
    "nivel": "media",
@@ -946,20 +988,6 @@
     "AMZN"
    ],
    "vista_desde": "2026-12-23T21:16-03:00"
-  },
-  {
-   "id": "9b952ab4510d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says - NBC News",
-   "fuente": "NBC News",
-   "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-21T18:39-03:00"
   },
   {
    "id": "12d7f0b7b817",
@@ -1340,7 +1368,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-23T21:16-03:00",
+ "actualizado": "2026-12-23T21:52-03:00",
  "precios_dia": {
   "hora": "2026-12-23T21:16-03:00",
   "precios": {
