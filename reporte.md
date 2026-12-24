@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 21.02
+- TNA plazo fijo prom. (%): 21.04
 - Dólar oficial: 1655.0
-- Dólar MEP: 1673.7
-- Dólar CCL: 1757.6
-- Riesgo país (pb): 793.0
+- Dólar MEP: 1663.1
+- Dólar CCL: 1751.3
+- Riesgo país (pb): 792.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 2.42
 
@@ -17,12 +17,14 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.62% | X29E7 | 28.3% | -0.04% |
-| S16F7 | 28.2% | X29E7 | 28.3% | -0.01% |
-| S26F7 | 28.26% | X29E7 | 28.3% | 0.0% |
-| T30A7 | 30.03% | TZXA7 | 6.59% | 1.67% |
-| T31Y7 | 29.61% | TZXY7 | 6.54% | 1.65% |
-| T30J7 | 30.68% | TZXY7 | 6.54% | 1.72% |
+| S29E7 | 27.44% | X29E7 | 28.42% | -0.06% |
+| S16F7 | 28.5% | X29E7 | 28.42% | 0.01% |
+| S26F7 | 28.29% | X29E7 | 28.42% | -0.01% |
+| S16A7 | 29.55% | TZXM7 | 5.69% | 1.71% |
+| T30A7 | 29.75% | TZXM7 | 5.69% | 1.72% |
+| T31Y7 | 29.62% | TZXY7 | 5.98% | 1.69% |
+| T30J7 | 30.48% | TZXY7 | 5.98% | 1.75% |
+| S31G7 | 32.86% | TZXS7 | 7.49% | 1.78% |
 
 ## Soberanos en dólares
 
@@ -42,53 +44,53 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.71% mensual vs 2.42% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 793 pb.
+- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.70% mensual vs 2.42% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 792 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 55511 VN | $ 59.952 | $ 48 |
+| cer | X29E7 | 55326 VN | $ 59.951 | $ 48 |
 | dollar_linked | D29E7 | 27 VN | $ 43.767 | $ 35 |
-| liquidez | CAUCION/FCI MM |  | $ 46.198 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 46.199 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.310 sobre $ 400.000 aportados (+1.83%); mismos aportes en MEP: $ 393.457.
+Paper trading: valor $ 407.310 sobre $ 400.000 aportados (+1.83%); mismos aportes en MEP: $ 390.965.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.71% mensual vs 2.42% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 793 pb.
+- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.70% mensual vs 2.42% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 792 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 41633 VN | $ 44.964 | $ 36 |
+| cer | X29E7 | 41495 VN | $ 44.964 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 43.000 | $ 34 |
 | hard_dollar | AL30 | 33 VN | $ 29.139 | $ 23 |
-| liquidez | CAUCION/FCI MM |  | $ 32.804 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 32.803 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.910 sobre $ 400.000 aportados (+1.98%); mismos aportes en MEP: $ 393.457.
+Paper trading: valor $ 407.910 sobre $ 400.000 aportados (+1.98%); mismos aportes en MEP: $ 390.965.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 0.83% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.71% mensual vs 2.42% del último mes → cobertura barata.
-- Brecha MEP/oficial 1.1%.
-- Riesgo país 793 pb.
+- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.70% mensual vs 2.42% del último mes → cobertura barata.
+- Brecha MEP/oficial 0.5%.
+- Riesgo país 792 pb.
 
 Propuesta para $ 150.000:
 
@@ -104,7 +106,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aportes en MEP: $ 393.457.
+Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aportes en MEP: $ 390.965.
 
 ## Especialistas de IEB vs detector
 
@@ -125,13 +127,13 @@ Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aporte
 - [ALTA] META · investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance
 - [ALTA] GOOGL · investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView
 - [ALTA] NVDA · investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News
+- [MEDIA] TSLA · demandas: Peoria doctor’s family adds Tesla to wrongful death lawsuit - CIProud.com
 - [MEDIA] AAPL · demandas: How Apple's lawsuit quietly delayed Alabama's age assurance law - AppleInsider
 - [MEDIA] AAPL · demandas: Apple insists Epic is asking for files irrelevant to the companies' lawsuit - AppleInsider
 - [MEDIA] AMZN · demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360
 - [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] NVDA · rebaja de analistas: S&P Warns Nvidia Could Face Another Painful Downgrade - Yahoo Finance
 - [MEDIA] NVDA · rebaja de analistas: View / Nvidia’s downgrade threatens its role as the AI industry’s backstop - Semafor
-- [MEDIA] NVDA · rebaja de analistas: OpenAI exposed to Nvidia downgrade: Here's what to know - CNBC
 - [MEDIA] TSLA · demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill
 - [MEDIA] TSLA · demandas: Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters
 - [MEDIA] TSLA · demandas: Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business
@@ -156,7 +158,6 @@ Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aporte
 - **corrección en tendencia** · XLF corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +20% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JNJ corrige (RSI 39) pero sigue sobre su media de 200 ruedas y sube +46% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JPM corrige (RSI 36) pero sigue sobre su media de 200 ruedas y sube +17% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · KO entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -193,7 +194,7 @@ Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aporte
 - FCX: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - GGAL: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - GOOGL: alerta alta (noticia): investigación oficial: Weekly Recap: Alphabet agrees to $1 billion FTC settlement and faces Italian AI probe - TradingView; alerta alta (noticia): investigación oficial: Key facts: Google faces Italy probe; Alphabet named in AI suit; Cloud revenue up 103% - TradingView; alerta alta (noticia): investigación oficial: Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView
-- META: alerta alta (noticia): investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance; alerta media (noticia): demandas: Meta Platforms (META) Faces California Scam Ad Lawsuit That a Judge Let Proceed - Simply Wall St; alerta media (contable): Piotroski F 3/7: fundamentos en deterioro
+- META: alerta alta (noticia): investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance; alerta media (noticia): demandas: Meta Platforms (META) Faces California Scam Ad Lawsuit That a Judge Let Proceed - Simply Wall St; alerta media (noticia): demandas: Meta Platforms Sued After Muse AI Agent Accessed Signal App (1) - Bloomberg Law News
 - MSFT: alerta alta (noticia): investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView; está -13% debajo de su máximo de 6 meses
 - NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos; alerta alta (noticia): investigación oficial: Singapore launches new probe into Megaspeed, company at center of Nvidia scandal - NBC News
 - PBR: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
@@ -212,12 +213,12 @@ Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aporte
 | TRAN () | –  | – | – | – | – |
 | WMT (Walmart Inc.) | 2026-10-31 10-Q | 2.8% | 21% | 47.0 | – |
 - AMZN: Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says (Yahoo Finance, 2026-12-23)
-- AMZN: Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036 (Yahoo Finance, 2026-12-23)
-- AMZN: Is Now a Good Time to Buy Amazon Stock? (Yahoo Finance, 2026-12-23)
+- AMZN: Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid (Yahoo Finance, 2026-12-24)
+- AMZN: Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) (Yahoo Finance, 2026-12-24)
 - PAMP: Precio de acciones, noticias, cotización e historial de Pampa Energia SA (9PAA.DU) - Yahoo (Yahoo, 2026-12-21)
+- TRAN: Sobre el tablero · Tran Quy Ngoc – rating FIDE, torneos y resultados - World Chess (World Chess, 2026-12-23)
 - TRAN: Sobre el tablero · Nguyen Tran Hoang Long – rating FIDE, torneos y resultados - World Chess (World Chess, 2026-12-23)
 - TRAN: Presidente del Parlamento insta a Lam Dong a alcanzar un crecimiento económico del 11% en 2027 - Vietnam+ (VietnamPlus) (Vietnam+ (VietnamPlus), 2026-12-20)
-- TRAN: El presidente de la Asamblea Nacional, Tran Thanh Man, declaró: "Nadie debe quedarse atrás en la era digital". - Vietnam.vn (Vietnam.vn, 2026-12-23)
 - WMT: She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 (Yahoo Finance, 2026-12-23)
 - WMT: Is Walmart (WMT) Stock a Buy Before 2027? (Yahoo Finance, 2026-12-23)
 - WMT: Should One Number Scare You About Walmart Stock? (Yahoo Finance, 2026-12-23)
@@ -270,5 +271,5 @@ Paper trading: valor $ 399.493 sobre $ 400.000 aportados (-0.13%); mismos aporte
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 31 con noticias)
-- alertas: ok (7 altas, 41 medias, 11 bajas)
+- alertas: ok (7 altas, 40 medias, 12 bajas)
 - bcra_badlar_serie: ok

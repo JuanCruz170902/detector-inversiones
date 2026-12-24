@@ -538,7 +538,10 @@
   "762c56671632": "2026-12-23T21:16-03:00",
   "8a10576a5433": "2026-12-23T21:16-03:00",
   "6cc8cf32960c": "2026-12-23T21:16-03:00",
-  "12d7f0b7b817": "2026-12-23T21:16-03:00"
+  "12d7f0b7b817": "2026-12-23T21:16-03:00",
+  "3f72cfde5fbc": "2026-12-24T00:37-03:00",
+  "24b0421d52c7": "2026-12-24T00:37-03:00",
+  "a9305c26666e": "2026-12-24T00:37-03:00"
  },
  "actuales": [
   {
@@ -640,6 +643,20 @@
    "vista_desde": "2026-12-21T11:52-03:00"
   },
   {
+   "id": "a9305c26666e",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Peoria doctor’s family adds Tesla to wrongful death lawsuit - CIProud.com",
+   "fuente": "CIProud.com",
+   "fecha": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZDT1J5cFZJVVBScXA4TmVqak1CeTBLSG9ldXJWR3dUR1FmU3IxMVc0Z1g4bGVVTklFSXlhVkVIQ3NlZWc0eDRUZUEyeHVETkJ3UFE2N2RGMklnY0xkWjlDQ3RBUXM0dkpiQjJYUUtqR2wtRFFSMlgzM0R4ekhja1NpSXREazhF0gGOAUFVX3lxTFBTaURaVHh1ZTR6MkJhM1VUT21HWTI0RkcySnZTa2loT3doNzhkdUtVcWFqb1Y1VzlTN0Q2TmhQZDNTcTM0VWdmQkJINGRsV2tQRzY0bXhhR2tMNVF6VlF3VW9xS0w2Q2Q0Z3dwQmxIVktjUTYtV0hiSkdiUlM3eWdPb1NXZW1mOHQ2NGtBYXc?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-24T00:37-03:00"
+  },
+  {
    "id": "24e05ec0ce9e",
    "tipo": "noticia",
    "nivel": "media",
@@ -724,20 +741,6 @@
    "vista_desde": "2026-12-23T16:35-03:00"
   },
   {
-   "id": "55ff8a60c1cf",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "rebaja de analistas: OpenAI exposed to Nvidia downgrade: Here's what to know - CNBC",
-   "fuente": "CNBC",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFpWY3dybEllclM5ajY2M2dHWFlNRlNfV09tUEllOWZyMWs1LWltWlJBUzlGdFF0U1dlaGtIWkRvNXBsZWRpVGpJSlY5Mkx0djItUm93eUplazBEYmt4RnlCZ08zeVo4MnNKbTQ4OFpLUjZlM0pJREh1Nm91ZVJOaU8zWEhwYU94S1RXVGpDTXFkRURQN2RDMEhCel8?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
    "id": "6cc8cf32960c",
    "tipo": "noticia",
    "nivel": "media",
@@ -745,7 +748,7 @@
    "texto": "demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
    "fuente": "The Hill",
    "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -948,20 +951,6 @@
    "vista_desde": "2026-12-22T16:54-03:00"
   },
   {
-   "id": "f8f371ba2ed1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Samsung Seeks Global Agency To Boost Mobile Reputation Amid Apple Lawsuit - Provoke Media",
-   "fuente": "Provoke Media",
-   "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdJYW9Ucmp5RDVOX0IteHc5OU9LZWRJYmVxVjZDWEtGQkNHcmttTWlqanJrMHVGdU1XbzZ4Sm5BNTlDWERBdF9Kdm80Y08xR0h4N1Jfbmc4TnRobktBMFhnb1RKelpVOVU2Q29XaV9YQmgwTzVXQkd3emlxWU5PYmpRcm9uc0VNVnZTQVpwMGZhWHRmdDRiNUt1Wmp4VTBKUTgtcG84b1doV0JtYUZVYw?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-21T18:39-03:00"
-  },
-  {
    "id": "495c48a4cfa8",
    "tipo": "noticia",
    "nivel": "media",
@@ -990,18 +979,18 @@
    "vista_desde": "2026-12-23T21:16-03:00"
   },
   {
-   "id": "12d7f0b7b817",
+   "id": "24b0421d52c7",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "KO",
-   "texto": "demandas: Class action lawsuit claims Coca-Cola violated TCPA by texting after opt-out requests - Top Class Actions",
-   "fuente": "Top Class Actions",
+   "sujeto": "META",
+   "texto": "demandas: Meta Platforms Sued After Muse AI Agent Accessed Signal App (1) - Bloomberg Law News",
+   "fuente": "Bloomberg Law News",
    "fecha": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHJLSVlKZkY0ZkZIV3J1dnZDX2p5SVM3RWlkemJJREItT0I2QktqUjdQM3g3aXV1T0JpenQweUdlQ0hiVzZkYkhZT0pBWGIzMlBYd2JHUy0tMTktaUtiU0FqMUF0Y1FDdk1XYnVvMnkxQWRhY3pKalBNNFU1d3h0ZGRPeVJZdjZTTHo3T050enV0SmhTd3ZBbjRpS05RWlo1bHZyMDhKeXVZUFJQVTZubXdfMWY4XzM2MzF5WmlYM0Z0Q0NhcFdQT3NBV3V1UTUwMkg4X2tERFVQQ0ZYSXI2Qw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5",
    "afecta": [
-    "KO"
+    "META"
    ],
-   "vista_desde": "2026-12-23T21:16-03:00"
+   "vista_desde": "2026-12-24T00:37-03:00"
   },
   {
    "id": "e43f6cdfd2dc",
@@ -1214,6 +1203,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "3f72cfde5fbc",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "NVDA",
+   "texto": "caída fuerte de precio: Nvidia stumbled in China; now Intel wants its spot",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-24",
+   "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-24T00:37-03:00"
+  },
+  {
    "id": "09ff67be09b6",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1368,7 +1371,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-23T21:52-03:00",
+ "actualizado": "2026-12-24T00:37-03:00",
  "precios_dia": {
   "hora": "2026-12-23T21:16-03:00",
   "precios": {
