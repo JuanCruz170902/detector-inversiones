@@ -695,34 +695,6 @@
    "vista_desde": "2026-12-24T16:30-03:00"
   },
   {
-   "id": "e8a86497e10d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "rebaja de analistas: Now, right after the downgrade, is not the time to buy Nvidia - TheStreet",
-   "fuente": "TheStreet",
-   "fecha": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95SEtqakNpV3JRcDA4bFlCUFVPUWR4a016LThuaGtzdlNWQW82MHlXTEQ3NGtNaExSb2s5dU81UlNYT0lJSnp5OTJ5eE9WRlJZVDZSekd3WFJLanRmTXA0ZWNCS2RNRF9nc0hUZFd6UlNPcHowR2FDZXpXZw?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-24T16:30-03:00"
-  },
-  {
-   "id": "3789a4a4c8c1",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Imam Tesla Autopilot Lawsuit: 11 Seconds, $243M Verdict - shattered.io",
-   "fuente": "shattered.io",
-   "fecha": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ01wRU9EODFiMFJ4d3hNNkx6ejNrSTJzWjVwUWotWWUtcms0dms0cW11UmVUb254a3FUOHZid3NHTnhwNmNRMEtwQmc1bURicFZqSG5oYXdFQUVCejk5amF4SWVncGdrRmdEV3c3aGVRMER6b28xcmhScldOQWpheWttbFpXZmNWZWFnZkJHOUk2MjZHMEdYdGZPdjNQNU0?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-24T16:30-03:00"
-  },
-  {
    "id": "24e05ec0ce9e",
    "tipo": "noticia",
    "nivel": "media",
@@ -765,20 +737,6 @@
    "vista_desde": "2026-12-24T16:30-03:00"
   },
   {
-   "id": "819a06002712",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
-   "fuente": "Top Class Actions",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
    "id": "7e0c6185f636",
    "tipo": "noticia",
    "nivel": "media",
@@ -793,6 +751,20 @@
    "vista_desde": "2026-12-23T00:32-03:00"
   },
   {
+   "id": "819a06002712",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-23T16:35-03:00"
+  },
+  {
    "id": "afcdca022ab3",
    "tipo": "noticia",
    "nivel": "media",
@@ -805,20 +777,6 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
-   "id": "6cc8cf32960c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
-   "fuente": "The Hill",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-23T21:16-03:00"
   },
   {
    "id": "506312ddba59",
@@ -847,6 +805,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-23T16:35-03:00"
+  },
+  {
+   "id": "6cc8cf32960c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill",
+   "fuente": "The Hill",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-23T21:16-03:00"
   },
   {
    "id": "516f1cd8c8cb",
@@ -889,20 +861,6 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
-   "id": "7790d24164e6",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Apple Siri AI lawsuit: No Christmas or New Year bonanza then when will eligible iPhone users get cash paym - The Economic Times",
-   "fuente": "The Economic Times",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUWNiN054UWhMSFRpZ1RPY1pFZmZKemFUdHhNT2VZcVRxREloMjl5aDh5QVZpNHdIMGdlNUx6VUFLQXk4MVFEd2hNUVBvcTVyMDZ4WVFxUm9NR2ZkeHE0YS1ORGtzRWJkQzZLM0ZwWXhmMkpLcXhZUllFRHR4Q0pWZnh6eFRrb1ZjOGRGUmptdkdvbTJlMExNOGtkcVJuNXJobTJ5WEF0SVM0U2xnV3RnbW1pM1REVHJ1T21jMEFkRUQ1TzN0eWEtRTRzNkc0b2lwbnN2LWNMSnZ2bGJCQ0NqMHVOTjFGZ2JEVjNDZVJoZXlFU1FkM0RNaW84QmxVQ3pQM3fSAYcCQVVfeXFMTnlGeGVpSExDQVMtQWJsaDJqVlRIc2xKMVlzVVlfSVo3elJjQXAyUEtuZy1lZXFpb1VteGtmTVVjUWVWeHN6NkVxM3R4Z1V6NExmandNRVg1b2p5dWU2N0FGNkhTVTBEWnVGVUZZWm4xc2FmOGx6VE1zNml6eU1uU280MzhDVkJfR0wtaTdlMjJ0LVRuUkJQMDkzMlB6ZzR5eTVwSWQwNkRCTF9ZeEhxR0hSU0RoaUZVbU51RFZWX0FnMGl1UWVEcThhUjg1dGpLakJORlBlb0hnTWJmOENoRUFxekRETDRha012djR6QzBRMzJIRHB0MFFQbzgwWTRfUnNOSWlrU1U?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-24T16:30-03:00"
   },
   {
    "id": "3698c9bf099d",
@@ -975,6 +933,20 @@
    "vista_desde": "2026-12-22T21:27-03:00"
   },
   {
+   "id": "d2f70655654f",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash - WQAD",
+   "fuente": "WQAD",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T11:04-03:00"
+  },
+  {
    "id": "8e92ccfa4c8d",
    "tipo": "noticia",
    "nivel": "media",
@@ -1015,34 +987,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-22T16:54-03:00"
-  },
-  {
-   "id": "5fa456693e61",
-   "tipo": "evento",
-   "nivel": "media",
-   "sujeto": "KO",
-   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
-   "afecta": [
-    "KO"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
-  },
-  {
-   "id": "036bc9f1a66e",
-   "tipo": "evento",
-   "nivel": "media",
-   "sujeto": "JNJ",
-   "texto": "Renuncia o salida de un director o ejecutivo (8-K ítem 5.02)",
-   "fuente": "SEC EDGAR",
-   "fecha": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
-   "afecta": [
-    "JNJ"
-   ],
-   "vista_desde": "2026-12-15T07:47-03:00"
   },
   {
    "id": "78f83f876315",
@@ -1199,20 +1143,6 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
-   "id": "5539933c2c14",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "TSLA",
-   "texto": "caída fuerte de precio: Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks - Bloomberg.com",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-22T16:54-03:00"
-  },
-  {
    "id": "09ff67be09b6",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1353,9 +1283,9 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-24T16:30-03:00",
+ "actualizado": "2026-12-24T21:10-03:00",
  "precios_dia": {
-  "hora": "2026-12-24T16:30-03:00",
+  "hora": "2026-12-24T21:10-03:00",
   "precios": {
    "AAPL": {
     "precio": 30320.0,
