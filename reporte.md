@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 21.04
+- TNA plazo fijo prom. (%): 20.99
 - Dólar oficial: 1655.0
-- Dólar MEP: 1663.1
+- Dólar MEP: 1928.8
 - Dólar CCL: 1751.3
-- Riesgo país (pb): 792.0
+- Riesgo país (pb): 791.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 2.38
 
@@ -17,14 +17,13 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.44% | X29E7 | 28.42% | -0.06% |
-| S16F7 | 28.5% | X29E7 | 28.42% | 0.01% |
-| S26F7 | 28.29% | X29E7 | 28.42% | -0.01% |
-| S16A7 | 29.55% | TZXM7 | 5.69% | 1.71% |
-| T30A7 | 29.75% | TZXM7 | 5.69% | 1.72% |
-| T31Y7 | 29.62% | TZXY7 | 5.98% | 1.69% |
-| T30J7 | 30.48% | TZXY7 | 5.98% | 1.75% |
-| S31G7 | 32.86% | TZXS7 | 7.49% | 1.78% |
+| S16F7 | 26.67% | TZXM7 | 5.52% | 1.53% |
+| S26F7 | 27.84% | TZXM7 | 5.52% | 1.61% |
+| S16A7 | 28.87% | TZXM7 | 5.52% | 1.68% |
+| T30A7 | 30.01% | TZXM7 | 5.52% | 1.75% |
+| T31Y7 | 29.62% | TZXY7 | 5.31% | 1.75% |
+| T30J7 | 28.89% | TZX27 | 4.19% | 1.79% |
+| S16L7 | 30.49% | TZX27 | 4.19% | 1.89% |
 
 ## Soberanos en dólares
 
@@ -44,54 +43,54 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 2.28% mensual vs 2.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 792 pb.
+- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 2.27% mensual vs 2.38% del último mes → cobertura barata.
+- Brecha MEP/oficial 16.5% (alta: sumar cobertura).
+- Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 55326 VN | $ 59.951 | $ 48 |
-| dollar_linked | D29E7 | 18 VN | $ 29.952 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 60.025 | $ 0 |
+| cer | TZXM7 | 21672 VN | $ 52.457 | $ 42 |
+| dollar_linked | D29E7 | 27 VN | $ 44.928 | $ 36 |
+| liquidez | CAUCION/FCI MM |  | $ 52.537 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 409.073 sobre $ 400.000 aportados (+2.27%); mismos aportes en MEP: $ 390.965.
+Paper trading: valor $ 409.073 sobre $ 400.000 aportados (+2.27%); mismos aportes en MEP: $ 453.427.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 2.28% mensual vs 2.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 792 pb.
+- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 2.27% mensual vs 2.38% del último mes → cobertura barata.
+- Brecha MEP/oficial 16.5% (alta: sumar cobertura).
+- Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | X29E7 | 41495 VN | $ 44.964 | $ 36 |
+| cer | TZXM7 | 12384 VN | $ 29.975 | $ 24 |
 | hard_dollar | AL30 | 33 VN | $ 29.222 | $ 23 |
 | cedears_etf | SPY | 1 acciones | $ 21.680 | $ 17 |
 | cedears_etf | EEM | 1 acciones | $ 20.090 | $ 16 |
-| liquidez | CAUCION/FCI MM |  | $ 33.952 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 48.952 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 410.105 sobre $ 400.000 aportados (+2.53%); mismos aportes en MEP: $ 390.965.
+Paper trading: valor $ 410.105 sobre $ 400.000 aportados (+2.53%); mismos aportes en MEP: $ 453.427.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 0.97% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 2.28% mensual vs 2.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.5%.
-- Riesgo país 792 pb.
+- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 2.27% mensual vs 2.38% del último mes → cobertura barata.
+- Brecha MEP/oficial 16.5% (alta: sumar cobertura).
+- Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
 
@@ -107,7 +106,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aportes en MEP: $ 390.965.
+Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aportes en MEP: $ 453.427.
 
 ## Especialistas de IEB vs detector
 
@@ -116,14 +115,13 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 | S&P 500 | cautela: Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos (2026-12-21) | en la propuesta (SPY); momentum 12m +25% | **no** |
 | Nasdaq 100 | cautela: Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000 (2026-12-21) | apto pero no propuesto; momentum 12m +27% | **no** |
 | Bonos soberanos | alcista: Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps (2026-12-18) | en la propuesta moderada (AL30, TIR 13.45%) | sí |
-| Merval USD (CCL) | rebote: Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
-| Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
+| Merval USD (CCL) | rebote: Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD (2026-12-21) | alertas de país: Brecha cambiaria 17% | **no** |
+| Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-21) | alertas de país: Brecha cambiaria 17% | **no** |
 
 ## Alertas
 
 - [ALTA] NVDA · investigación oficial: Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA
 - [ALTA] NVDA · investigación oficial: Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News
-- [ALTA] NVDA · investigación oficial: Singapore To Charge Megaspeed In Nvidia Chip-Smuggling Probe - Nasdaq
 - [ALTA] CVX · investigación oficial: KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential - Rigzone
 - [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit ... - www.pmg-ky3.com
 - [ALTA] BABA · fraude / irregularidades contables: Alibaba faces a securities fraud class-action l... - Pluang
@@ -131,6 +129,7 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 - [ALTA] MSFT · investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView
 - [ALTA] GOOGL · investigación oficial: Key facts: Google faces Italy probe; Alphabet named in AI suit; Cloud revenue up 103% - TradingView
 - [ALTA] META · investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance
+- [MEDIA] AR · Brecha cambiaria 17% (afecta: AE38, AL29, AL30, AL35, AL41, ALUA, BBAR, BMA, BYMA, CEPU, COME, CRES, EDN, GD30, GD46, GGAL, LOMA, MELI, MIRG, PAMP, SUPV, TGNO4, TGSU2, TRAN, TXAR, VALO, YPFD)
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet's June 2026 offering... - Pluang
 - [MEDIA] AAPL · demandas: How Apple's lawsuit quietly delayed Alabama's age assurance law - AppleInsider
 - [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
@@ -138,8 +137,8 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 - [MEDIA] AMZN · demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360
 - [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] TSLA · demandas: Tesla lawsuit: Family of Dr. Syed Imam files wrongful death lawsuit over 2025 Tesla Model 3 crash on Route 67 near Monmouth, IL - ABC7 Chicago
-- [MEDIA] TSLA · demandas: Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business
 - [MEDIA] TSLA · demandas: Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters
+- [MEDIA] TSLA · demandas: Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business
 - [MEDIA] TSLA · demandas: Tesla faces lawsuit over fatal crash involving driver-assistance technology - The Hill
 - [MEDIA] WMT · demandas: Walmart Faces Instant Pot Pressure Cooker Lawsuit Over Second-Degree Burn Injuries - AboutLawsuits.com
 - [MEDIA] BABA · demandas: A lawsuit alleges Alibaba failed to disclose ti... - Pluang
@@ -157,7 +156,6 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 - **sector que acelera** · Sector materiales: acelera en el último mes (+5%) frente a -22% en 3 meses. Puede ser el comienzo de una tendencia.
 - **mercado en crecimiento** · EE.UU. (S&P 500): +5% en 3 meses y en tendencia alcista (medido en pesos, vía SPY).
 - **corrección en tendencia** · EEM corrige (RSI 40) pero sigue sobre su media de 200 ruedas y sube +21% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · PBR entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -185,22 +183,22 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 ### Papeles a revisar (semáforo rojo)
 
 - BABA: está -28% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit ... - www.pmg-ky3.com; alerta alta (noticia): fraude / irregularidades contables: Alibaba faces a securities fraud class-action l... - Pluang
-- BBAR: está -46% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- BMA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- BYMA: está -23% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- CRES: está -26% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
+- BBAR: está -46% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
+- BMA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
+- BYMA: está -23% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
+- CRES: está -26% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
 - CVX: alerta alta (noticia): investigación oficial: KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential - Rigzone; alerta media (contable): créditos por ventas crecen 26 pp más que las ventas
-- EDN: está -38% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
+- EDN: está -38% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
 - EWZ: está -24% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - FCX: está -30% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
-- GGAL: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
+- GGAL: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
 - GOOGL: alerta alta (noticia): investigación oficial: Weekly Recap: Alphabet agrees to $1 billion FTC settlement and faces Italian AI probe - TradingView; alerta alta (noticia): investigación oficial: Key facts: Google faces Italy probe; Alphabet named in AI suit; Cloud revenue up 103% - TradingView; debajo de su media de 200 ruedas (tendencia bajista)
 - META: alerta alta (noticia): investigación oficial: Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants - Yahoo Finance; alerta media (noticia): demandas: Meta Platforms (META) Faces California Scam Ad Lawsuit That a Judge Let Proceed - Simply Wall St; alerta media (contable): Piotroski F 3/7: fundamentos en deterioro
 - MSFT: alerta alta (noticia): investigación oficial: Key facts: Microsoft faces Italy probe; Q1 revenue up 19%; Citi cuts target to $650 - TradingView; está -12% debajo de su máximo de 6 meses; bajó -8% en el último mes
 - NVDA: está -36% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA; alerta alta (noticia): investigación oficial: Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News
 - PBR: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
-- SUPV: está -39% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- TGNO4: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
+- SUPV: está -39% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
+- TGNO4: está -29% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (pais): Brecha cambiaria 17%
 - VALE: está -32% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - YPFD: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 
@@ -219,7 +217,7 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 - PAMP: Precio de acciones, noticias, cotización e historial de Pampa Energia SA (9PAA.DU) - Yahoo (Yahoo, 2026-12-21)
 - TRAN: Sobre el tablero · Tran Quy Ngoc – rating FIDE, torneos y resultados - World Chess (World Chess, 2026-12-23)
 - TRAN: Sobre el tablero · Nguyen Tran Hoang Long – rating FIDE, torneos y resultados - World Chess (World Chess, 2026-12-23)
-- TRAN: Propuesta para reconocer a la Escuela Política de Tran Phu como institución que cumple con los estándares de Nivel 1. - Vietnam.vn (Vietnam.vn, 2026-12-24)
+- TRAN: El presidente de la Asamblea Nacional, Tran Thanh Man, declaró: "Nadie debe quedarse atrás en la era digital". - Vietnam.vn (Vietnam.vn, 2026-12-23)
 - WMT: Amazon, Walmart, Netflix forced to drop endless AI customer calls (Yahoo Finance, 2026-12-25)
 - WMT: Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027? (Yahoo Finance, 2026-12-24)
 - WMT: She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 (Yahoo Finance, 2026-12-23)
@@ -272,5 +270,5 @@ Paper trading: valor $ 402.566 sobre $ 400.000 aportados (+0.64%); mismos aporte
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
 - sec_y_noticias: ok (30 balances, 34 con noticias)
-- alertas: ok (10 altas, 33 medias, 10 bajas)
+- alertas: ok (9 altas, 34 medias, 11 bajas)
 - bcra_badlar_serie: ok
