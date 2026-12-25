@@ -551,9 +551,24 @@
   "3789a4a4c8c1": "2026-12-24T16:30-03:00",
   "531fd37b8e4e": "2026-12-24T16:30-03:00",
   "adc58d4b9569": "2026-12-24T16:30-03:00",
-  "8f6afd6393f4": "2026-12-24T16:30-03:00"
+  "8f6afd6393f4": "2026-12-24T16:30-03:00",
+  "696f997ccef9": "2026-12-24T21:49-03:00"
  },
  "actuales": [
+  {
+   "id": "696f997ccef9",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA",
+   "fuente": "KVOA",
+   "fecha": "2026-12-25",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRIbGFSUFhqTVpINDdBUG80eU00T2hUU3NhTXpGWHJlSmVtamtZdFlPWWF0bF9Xd0dNUXVsT2ZjbEdQeFNPRlF5YktZQnFiRlkwVk9CZE9QVHpXRWNrUTJienJkQS1haWwyU0pBMkxnSWFCM0RQcVlnOG1jbVpCNnZ1T2xkaVFDN1FaTEw5MF9xdTI5X0F3cGV6eGhxcXBSMlVXcF9IeHVpVHpKOTVNUXNaQzlicXQ3ek5LYW94Wk1BUmZzM2FJWTllRlpQVlE?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-24T21:49-03:00"
+  },
   {
    "id": "f8b068bec61c",
    "tipo": "noticia",
@@ -905,20 +920,6 @@
    "vista_desde": "2026-12-22T11:04-03:00"
   },
   {
-   "id": "f190c716dd41",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
-   "fuente": "FOX 32 Chicago",
-   "fecha": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHFlZWwtRnNRR0c3WGdLS3dlbGVhNXo5eVBvTDF0SWcwaGpDTzlMOUhuUkpVcWxIN3poTkFhSjJ4RkItVGtZZmxLWFFwSE1mSXEwWTgxcXNjWnl4TGNpN2M4X2VKMkhBWVFiUXlPX0FnVzdCbWFsRTZ3OHBJWlVwU2Zha25paEIyMEVJdnk0M25PRFhjT1ZfR01Qb9IBoAFBVV95cUxNb3BrU2g0OEVlUk5iTHI0a09YRU5qTXM1N0IwMHZkV0s0YmtJX1F1MFMxbndURU9WMUN4TTd0cmlfSTI5c0lrLUZUNmRzODNObEtyVHdMNkFVQXhtN2YyeldLWVBYODgtbzRHT1ZlTFhfa0NtWFZqOEl4NkxJd1pmOXYxTjUtTUhiNGZ5dm5oN2otQVo3VmFHV09qZjRxNEVu?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-22T21:27-03:00"
-  },
-  {
    "id": "5e988f456c20",
    "tipo": "noticia",
    "nivel": "media",
@@ -927,6 +928,20 @@
    "fuente": "WCBU Peoria",
    "fecha": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0V1d2NVSGVtbGJVUnJaWVpyeVNBRDdIUTQ2dUNVcVFRQVQxX1MwdGdjWHNjb1k1Y3JQdnRTZGcydHAtYUxacE81VWVCS1gzWjdwcGxSWEw3cnpDaGlJY2RweFM0bFZCVHF5Yk1Ic0FRNm5ZWWhUaWdBcEoyZEktZ0RSdnp5dS1nZGhvYksyOE5GcTQ5cUtiZzh2VzZBWVVxNGpfRTRDQVlTemFJWHc?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-22T21:27-03:00"
+  },
+  {
+   "id": "f190c716dd41",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash - FOX 32 Chicago",
+   "fuente": "FOX 32 Chicago",
+   "fecha": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHFlZWwtRnNRR0c3WGdLS3dlbGVhNXo5eVBvTDF0SWcwaGpDTzlMOUhuUkpVcWxIN3poTkFhSjJ4RkItVGtZZmxLWFFwSE1mSXEwWTgxcXNjWnl4TGNpN2M4X2VKMkhBWVFiUXlPX0FnVzdCbWFsRTZ3OHBJWlVwU2Zha25paEIyMEVJdnk0M25PRFhjT1ZfR01Qb9IBoAFBVV95cUxNb3BrU2g0OEVlUk5iTHI0a09YRU5qTXM1N0IwMHZkV0s0YmtJX1F1MFMxbndURU9WMUN4TTd0cmlfSTI5c0lrLUZUNmRzODNObEtyVHdMNkFVQXhtN2YyeldLWVBYODgtbzRHT1ZlTFhfa0NtWFZqOEl4NkxJd1pmOXYxTjUtTUhiNGZ5dm5oN2otQVo3VmFHV09qZjRxNEVu?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -1283,7 +1298,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-24T21:10-03:00",
+ "actualizado": "2026-12-24T21:49-03:00",
  "precios_dia": {
   "hora": "2026-12-24T21:10-03:00",
   "precios": {
