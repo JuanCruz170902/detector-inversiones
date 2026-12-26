@@ -561,7 +561,9 @@
   "706b314815e9": "2026-12-25T16:18-03:00",
   "355e08979d10": "2026-12-25T20:56-03:00",
   "4bf7e97c69dd": "2026-12-25T20:56-03:00",
-  "1a6db1b36a90": "2026-12-25T20:56-03:00"
+  "1a6db1b36a90": "2026-12-25T20:56-03:00",
+  "461036822d33": "2026-12-25T21:37-03:00",
+  "7831a38c0822": "2026-12-25T21:37-03:00"
  },
  "actuales": [
   {
@@ -663,27 +665,13 @@
    "vista_desde": "2026-12-23T16:35-03:00"
   },
   {
-   "id": "1a6db1b36a90",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla faces lawsuit over fatal Autopilot crash - KTLA",
-   "fuente": "KTLA",
-   "fecha": "2026-12-25",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-25T20:56-03:00"
-  },
-  {
    "id": "f86ae1a3abf4",
    "tipo": "pais",
    "nivel": "media",
    "sujeto": "AR",
    "texto": "Brecha cambiaria 17%",
    "fuente": "ArgentinaDatos",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "link": null,
    "afecta": [
     "AE38",
@@ -715,6 +703,20 @@
     "YPFD"
    ],
    "vista_desde": "2026-12-25T00:20-03:00"
+  },
+  {
+   "id": "1a6db1b36a90",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla faces lawsuit over fatal Autopilot crash - KTLA",
+   "fuente": "KTLA",
+   "fecha": "2026-12-25",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-25T20:56-03:00"
   },
   {
    "id": "f10f01c8cd6f",
@@ -885,20 +887,6 @@
    "vista_desde": "2026-12-23T16:35-03:00"
   },
   {
-   "id": "506312ddba59",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business",
-   "fuente": "Fox Business",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGZCX1BtbDhBS05QREVwR3pjV3RnUzF5b3Y5eG1kMXMyUlhzemdzRmJpTU9BWGVhQzVPTjcwZVhEYTFjMklva1RVTEhSOUFYbHdlalR2YXZzY1h3aWV3elFVYTBaZ1JMUFZsSElhNzdlV3BqclJyS1luMDV0R3hRcVFvWGlzYk5DQ2dQNzBoc3B0WGVXYm9vZHhITmktUk43SHQ0MlhydzZLeld3Zk5mM3RZeGtiSkVzdXptcHJLeFRfZ9IBxwFBVV95cUxQbFhuWFVUeXJ6R2dkVmluQkNsVHROSUlBSXRuUGpkZ0pRbFM2b0RaS0hiSVBINVJLUGxiM1MxV1NHR3Jyd0lRVVByWnlUYW1xbXJfc1Ixa0RyQUdhTW9uTXdKZkNSUDBXR2lybjg4MUlsTnNQVHZWOVNVY1ZfVktJY1JMbWNKeEU4VU9PNFFVd3NKOEI5Y18xMERFWm9qVGVTTDlVSHVSUi1BSGNFYW9kQkVRVndHUm1RaHdvTy1xaE1Jbzh0Vlg0?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
    "id": "5edb92c9277b",
    "tipo": "noticia",
    "nivel": "media",
@@ -907,6 +895,20 @@
    "fuente": "Reuters",
    "fecha": "2026-12-23",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-23T16:35-03:00"
+  },
+  {
+   "id": "506312ddba59",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash - Fox Business",
+   "fuente": "Fox Business",
+   "fecha": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGZCX1BtbDhBS05QREVwR3pjV3RnUzF5b3Y5eG1kMXMyUlhzemdzRmJpTU9BWGVhQzVPTjcwZVhEYTFjMklva1RVTEhSOUFYbHdlalR2YXZzY1h3aWV3elFVYTBaZ1JMUFZsSElhNzdlV3BqclJyS1luMDV0R3hRcVFvWGlzYk5DQ2dQNzBoc3B0WGVXYm9vZHhITmktUk43SHQ0MlhydzZLeld3Zk5mM3RZeGtiSkVzdXptcHJLeFRfZ9IBxwFBVV95cUxQbFhuWFVUeXJ6R2dkVmluQkNsVHROSUlBSXRuUGpkZ0pRbFM2b0RaS0hiSVBINVJLUGxiM1MxV1NHR3Jyd0lRVVByWnlUYW1xbXJfc1Ixa0RyQUdhTW9uTXdKZkNSUDBXR2lybjg4MUlsTnNQVHZWOVNVY1ZfVktJY1JMbWNKeEU4VU9PNFFVd3NKOEI5Y18xMERFWm9qVGVTTDlVSHVSUi1BSGNFYW9kQkVRVndHUm1RaHdvTy1xaE1Jbzh0Vlg0?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -927,18 +929,18 @@
    "vista_desde": "2026-12-23T16:35-03:00"
   },
   {
-   "id": "74b12d4b2920",
+   "id": "7831a38c0822",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "TSLA",
-   "texto": "demandas: Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges - Yahoo Finance",
-   "fuente": "Yahoo Finance",
+   "texto": "demandas: Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot - CBT News",
+   "fuente": "CBT News",
    "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGk5cjlrWkljbUgyVlk1czhVcmR3MEVlM01ZZDBVMXFQNGJhVEx3dmNZZTBUNHRBRmxnSzRhbUdEZ3p4M2pXOFAycVgzY05XSURqV3drbWRBWndKTHc2eDNWNUltNG9JN1lPOHpQWE14djlWRmk5NkJ4eHZXbmZqMS0wQUN3MFI1REQ2c2oyNTNFYzhpUW1KVHI4WHRrLW9NaGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRG01WW1JU2gxOGpQOUhZMEVvNXJJNWtjWXNIaWhBWkprdDh1Q200ajJ3WkJSYzhXRHZzRGNVUTA5NU96NXFPMm1kZzBSaUtZM3JzMmYwMU0wWGZiUkFkVDNDa0JCZTlMbEg2QmF1aGs?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-22T21:49-03:00"
+   "vista_desde": "2026-12-25T21:37-03:00"
   },
   {
    "id": "516f1cd8c8cb",
@@ -1123,6 +1125,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "461036822d33",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "TSLA",
+   "texto": "caída fuerte de precio: Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-25",
+   "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473&.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-25T21:37-03:00"
+  },
+  {
    "id": "74ce31695b62",
    "tipo": "contable",
    "nivel": "baja",
@@ -1249,7 +1265,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-25T20:56-03:00",
+ "actualizado": "2026-12-25T21:37-03:00",
  "precios_dia": {
   "hora": "2026-12-25T20:56-03:00",
   "precios": {
