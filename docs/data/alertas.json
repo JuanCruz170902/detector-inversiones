@@ -761,6 +761,20 @@
    "vista_desde": "2026-12-25T16:18-03:00"
   },
   {
+   "id": "a9305c26666e",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "demandas: Peoria doctor’s family adds Tesla to wrongful death lawsuit - CIProud.com",
+   "fuente": "CIProud.com",
+   "fecha": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZDT1J5cFZJVVBScXA4TmVqak1CeTBLSG9ldXJWR3dUR1FmU3IxMVc0Z1g4bGVVTklFSXlhVkVIQ3NlZWc0eDRUZUEyeHVETkJ3UFE2N2RGMklnY0xkWjlDQ3RBUXM0dkpiQjJYUUtqR2wtRFFSMlgzM0R4ekhja1NpSXREazhF0gGOAUFVX3lxTFBTaURaVHh1ZTR6MkJhM1VUT21HWTI0RkcySnZTa2loT3doNzhkdUtVcWFqb1Y1VzlTN0Q2TmhQZDNTcTM0VWdmQkJINGRsV2tQRzY0bXhhR2tMNVF6VlF3VW9xS0w2Q2Q0Z3dwQmxIVktjUTYtV0hiSkdiUlM3eWdPb1NXZW1mOHQ2NGtBYXc?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-24T00:37-03:00"
+  },
+  {
    "id": "24e05ec0ce9e",
    "tipo": "noticia",
    "nivel": "media",
@@ -787,20 +801,6 @@
     "AAPL"
    ],
    "vista_desde": "2026-12-24T16:30-03:00"
-  },
-  {
-   "id": "7e0c6185f636",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360",
-   "fuente": "Law360",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUNlYnJzZ2t1Zk55SEIxSFRtOGU2c21Va2R5UXJScmNfelo2WGJoUnJFT1REVmFzX2dBcm5nb0xZdURkQTFlSExUUmdNd2xNQlh3ZHJpdndsS1hxdVgtQ3FWeHNFWko5SExTQ09rMGtqdzZFcEhOOUhUTDJFWGdhSUt5WTFPV05kNVRWQXdYUmJTWXdPdXZod3Y2a9IBVkFVX3lxTE9xT3dnT2Z0TnN0NlRhU21mWmx2UDlYbVhjSWp2dXFVZVpYNUd0dHcyNXJJSnRiVEhCRlhyX0EyWnM1Y2hBb1VEeTNaRWJpbXBQLTZYa19R?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-23T00:32-03:00"
   },
   {
    "id": "18a730a14420",
@@ -955,20 +955,6 @@
     "WMT"
    ],
    "vista_desde": "2026-12-23T16:35-03:00"
-  },
-  {
-   "id": "521ac6a21378",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: A lawsuit alleges Alibaba failed to disclose ti... - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVc3N2xFRVVJZnp4NmRxMmVoUC1aX3otYW1qTUJTbGFtRjk3SlpVT1IxNDFOZjJIOVVfdVo1WFRHTEktUXRYYjZHTFZSRFhRdndPZ3ljTmY0akJGbjBFcUpiOEhoaVdaQjFXR1Z6eVZFb283c0RmZWpJSHFGS0RhNUVmbF9iYTZr?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-23T00:32-03:00"
   },
   {
    "id": "78f83f876315",
@@ -1265,7 +1251,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-25T21:37-03:00",
+ "actualizado": "2026-12-26T00:16-03:00",
  "precios_dia": {
   "hora": "2026-12-25T20:56-03:00",
   "precios": {

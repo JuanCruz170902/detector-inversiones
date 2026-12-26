@@ -17,13 +17,16 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S16F7 | 26.67% | TZXM7 | 5.52% | 1.53% |
-| S26F7 | 27.84% | TZXM7 | 5.52% | 1.61% |
-| S16A7 | 28.87% | TZXM7 | 5.52% | 1.68% |
-| T30A7 | 30.01% | TZXM7 | 5.52% | 1.75% |
+| S29E7 | 27.52% | X29E7 | 21.61% | 0.4% |
+| S16F7 | 26.67% | X29E7 | 21.61% | 0.34% |
+| S26F7 | 27.84% | X29E7 | 21.61% | 0.42% |
+| S16A7 | 28.87% | TZXA7 | 2.57% | 1.92% |
+| T30A7 | 30.01% | TZXA7 | 2.57% | 2.0% |
 | T31Y7 | 29.62% | TZXY7 | 5.31% | 1.75% |
 | T30J7 | 28.89% | TZX27 | 4.19% | 1.79% |
 | S16L7 | 30.49% | TZX27 | 4.19% | 1.89% |
+| S31G7 | 32.79% | TZXS7 | 7.13% | 1.81% |
+| TY30P | 31.45% | TXMJ0 | 6.81% | 1.74% |
 
 ## Soberanos en dólares
 
@@ -43,7 +46,7 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 2.28% mensual vs 1.37% del último mes → cobertura cara.
 - Brecha MEP/oficial 16.5% (alta: sumar cobertura).
 - Riesgo país 791 pb.
@@ -52,8 +55,8 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | TZXM7 | 21672 VN | $ 52.457 | $ 42 |
-| liquidez | CAUCION/FCI MM |  | $ 97.501 | $ 0 |
+| cer | PARP | 184 VN | $ 59.754 | $ 48 |
+| liquidez | CAUCION/FCI MM |  | $ 90.198 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
@@ -63,7 +66,7 @@ Paper trading: valor $ 409.103 sobre $ 400.000 aportados (+2.28%); mismos aporte
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 2.28% mensual vs 1.37% del último mes → cobertura cara.
 - Brecha MEP/oficial 16.5% (alta: sumar cobertura).
 - Riesgo país 791 pb.
@@ -72,8 +75,8 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | TZXM7 | 12384 VN | $ 29.975 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 120.001 | $ 0 |
+| cer | PARP | 138 VN | $ 44.816 | $ 36 |
+| liquidez | CAUCION/FCI MM |  | $ 105.149 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
@@ -83,7 +86,7 @@ Paper trading: valor $ 410.145 sobre $ 400.000 aportados (+2.54%); mismos aporte
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.71% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
 - Dollar linked: devaluación implícita 2.28% mensual vs 1.37% del último mes → cobertura cara.
 - Brecha MEP/oficial 16.5% (alta: sumar cobertura).
 - Riesgo país 791 pb.
@@ -122,9 +125,9 @@ Paper trading: valor $ 402.595 sobre $ 400.000 aportados (+0.65%); mismos aporte
 - [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet's June 2026 offering... - Pluang
 - [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] TSLA · demandas: Peoria doctor’s family adds Tesla to wrongful death lawsuit - CIProud.com
 - [MEDIA] AAPL · demandas: How Apple's lawsuit quietly delayed Alabama's age assurance law - AppleInsider
 - [MEDIA] AAPL · demandas: Apple insists Epic is asking for documents irrelevant to the companies' lawsuit - AppleInsider
-- [MEDIA] AMZN · demandas: 9th Circ. Won't Revive Amazon Shareholders' Fraud Lawsuit - Law360
 - [MEDIA] NVDA · rebaja de analistas: View / Nvidia’s downgrade threatens its role as the AI industry’s backstop - Semafor
 - [MEDIA] NVDA · rebaja de analistas: S&P Warns Nvidia Could Face Another Painful Downgrade - Yahoo Finance
 - [MEDIA] NVDA · rebaja de analistas: How Nvidia's downgrade in credit could hurt OpenAI's bottom line - CNBC
@@ -238,6 +241,6 @@ Paper trading: valor $ 402.595 sobre $ 400.000 aportados (+0.65%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 33 con noticias)
-- alertas: ok (7 altas, 31 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 31 con noticias); 2 errores
+- alertas: ok (7 altas, 30 medias, 10 bajas)
 - bcra_badlar_serie: ok
