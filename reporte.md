@@ -5,10 +5,10 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 21.13
+- TNA plazo fijo prom. (%): 21.19
 - Dólar oficial: 1655.0
-- Dólar MEP: 1664.79
-- Dólar CCL: 1751.3
+- Dólar MEP: 1652.0
+- Dólar CCL: 1743.5
 - Riesgo país (pb): 791.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 1.43
@@ -17,16 +17,12 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S29E7 | 27.52% | X29E7 | 21.61% | 0.4% |
-| S16F7 | 26.67% | X29E7 | 21.61% | 0.34% |
-| S26F7 | 27.84% | X29E7 | 21.61% | 0.42% |
-| S16A7 | 28.87% | TZXA7 | 2.57% | 1.92% |
-| T30A7 | 30.01% | TZXA7 | 2.57% | 2.0% |
-| T31Y7 | 29.62% | TZXY7 | 5.31% | 1.75% |
-| T30J7 | 28.89% | TZX27 | 4.19% | 1.79% |
-| S16L7 | 30.49% | TZX27 | 4.19% | 1.89% |
-| S31G7 | 32.79% | TZXS7 | 7.13% | 1.81% |
-| TY30P | 31.45% | TXMJ0 | 6.81% | 1.74% |
+| S16F7 | 28.87% | TZXM7 | 6.76% | 1.58% |
+| S26F7 | 28.56% | TZXM7 | 6.76% | 1.56% |
+| S16A7 | 29.56% | TZXA7 | 6.19% | 1.67% |
+| T30A7 | 29.76% | TZXA7 | 6.19% | 1.68% |
+| T31Y7 | 29.27% | TZXA7 | 6.19% | 1.65% |
+| S31G7 | 32.61% | TZXS7 | 7.75% | 1.75% |
 
 ## Soberanos en dólares
 
@@ -46,52 +42,52 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.59% mensual vs 1.43% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.6%.
+- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.64% mensual vs 1.43% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.2%.
 - Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | PARP | 184 VN | $ 59.754 | $ 48 |
+| cer | TZXM7 | 21717 VN | $ 52.457 | $ 42 |
 | dollar_linked | D29E7 | 18 VN | $ 29.160 | $ 23 |
-| liquidez | CAUCION/FCI MM |  | $ 61.015 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 68.317 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.275 sobre $ 400.000 aportados (+1.82%); mismos aportes en MEP: $ 391.363.
+Paper trading: valor $ 407.275 sobre $ 400.000 aportados (+1.82%); mismos aportes en MEP: $ 388.356.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.59% mensual vs 1.43% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.6%.
+- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.64% mensual vs 1.43% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.2%.
 - Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | PARP | 138 VN | $ 44.816 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 42.880 | $ 34 |
+| cer | TZXM7 | 12409 VN | $ 29.974 | $ 24 |
 | hard_dollar | AL30 | 34 VN | $ 29.886 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 32.324 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 47.178 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.042 sobre $ 400.000 aportados (+1.76%); mismos aportes en MEP: $ 391.363.
+Paper trading: valor $ 407.042 sobre $ 400.000 aportados (+1.76%); mismos aportes en MEP: $ 388.356.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.31% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
-- Dollar linked: devaluación implícita 1.59% mensual vs 1.43% del último mes → cobertura neutral.
-- Brecha MEP/oficial 0.6%.
+- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
+- Dollar linked: devaluación implícita 1.64% mensual vs 1.43% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.2%.
 - Riesgo país 791 pb.
 
 Propuesta para $ 150.000:
@@ -108,7 +104,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aportes en MEP: $ 391.363.
+Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aportes en MEP: $ 388.356.
 
 ## Especialistas de IEB vs detector
 
@@ -126,10 +122,14 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - [ALTA] NVDA · investigación oficial: Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion - Bloomberg.com
 - [ALTA] NVDA · investigación oficial: Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress - Yahoo Finance
 - [ALTA] NVDA · investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom
+- [ALTA] TSLA · investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto
 - [ALTA] WMT · investigación oficial: Police continue probe after Greensboro Walmart evacuation; threat deemed not credible - WXLV
 - [ALTA] WMT · investigación oficial: Walmart (WMT) Is Under FTC Investigation Over Personalized Pricing - Simply Wall St
 - [ALTA] WMT · investigación oficial: FTC Drags Walmart (NYSE: WMT), Airlines, And Gig Platforms Into Personalized Pricing Probe With Revenue Stakes As High As 5% - Foreign Policy Journal
 - [MEDIA] energia_ar · El sector energía argentina cae hoy -3.3% mediana (7 papeles; el peor TRAN -4.0%) (afecta: CEPU, EDN, PAMP, TGNO4, TGSU2, TRAN, YPFD)
+- [MEDIA] NVDA · rebaja de analistas: Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha
+- [MEDIA] TSLA · demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io
+- [MEDIA] TSLA · demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan
 - [MEDIA] KO · rebaja de analistas: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
 - [MEDIA] BABA · demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?
 - [MEDIA] BABA · rebaja de analistas: Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade - MarketBeat
@@ -142,10 +142,6 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
 - [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
 - [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
-- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
-- [MEDIA] TSLA · emitió acciones: +19% en circulación
-- [MEDIA] JNJ · margen neto cae 11.1 pp interanual
-- [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -155,12 +151,6 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - **sector que acelera** · Sector bancos: acelera en el último mes (+9%) frente a -14% en 3 meses. Puede ser el comienzo de una tendencia.
 - **corrección en tendencia** · JNJ corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +41% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · NEM corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +26% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · CVX entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · XLE entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · PBR entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · XOM entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · GGAL entró hoy entre los mejores del ranking de momentum del detector.
-- **nuevo en el top** · PAMP entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -201,6 +191,7 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - PBR: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -41% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - TGNO4: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (sector): El sector energía argentina cae hoy -3.3% mediana (7 papeles; el peor TRAN -4.0%)
+- TSLA: alerta alta (noticia): investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto; alerta media (noticia): demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io; alerta media (noticia): demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan
 - VALE: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - WMT: alerta alta (noticia): investigación oficial: Police continue probe after Greensboro Walmart evacuation; threat deemed not credible - WXLV; alerta alta (noticia): investigación oficial: Walmart (WMT) Is Under FTC Investigation Over Personalized Pricing - Simply Wall St; alerta alta (noticia): investigación oficial: FTC Drags Walmart (NYSE: WMT), Airlines, And Gig Platforms Into Personalized Pricing Probe With Revenue Stakes As High As 5% - Foreign Policy Journal
 - YPFD: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
@@ -267,6 +258,6 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 25 con noticias); 4 errores
-- alertas: ok (8 altas, 19 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 27 con noticias)
+- alertas: ok (9 altas, 22 medias, 9 bajas)
 - bcra_badlar_serie: ok
