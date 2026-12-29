@@ -1,290 +1,365 @@
 {
- "actualizado": "2026-12-22T10:58-03:00",
- "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
- "informes": [
-  {
-   "fecha": "2026-12-21",
-   "tipo": "Informes",
-   "titulo": "Análisis Técnico Mercado Argentino y Globales",
-   "autor": "Rubén J. Ullúa (analista técnico)",
-   "resumen": "El Merval en dólares (CCL) se recupera desde un piso de 1.347,7 y ya llegó a la zona de 1.530,7; en pesos sigue el rebote desde 77.027 puntos. El S&P 500 subió con fuerza en la semana y podría extenderse hasta 7.300-7.600, pero el analista espera que desde ahí retome la baja hacia 7.000-6.880 o niveles inferiores. El Nasdaq 100 también avanzó fuerte y quedó frente a una resistencia importante en 28.000-29.000.",
-   "pdf": "Reporte Análisis Técnico IEB+ - 211226.pdf",
-   "vistas": [
+  "actualizado": "2026-12-29T09:45-03:00",
+  "fuente": "IEB+ Research (cuenta del usuario, solo lectura de los resúmenes publicados)",
+  "informes": [
     {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "rebote",
-     "texto": "Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD"
+      "fecha": "2026-12-28",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "El Merval en dólares (CCL) extendió su recuperación desde el piso de 1.232 y en la semana tocó máximos de 1.580; en pesos también siguió el rebote desde 77.027 puntos. El S&P 500 tuvo una fuerte suba semanal que lo deja frente a una resistencia importante en 7.470-7.630, y el Nasdaq 100 quedó otra vez contra la zona de 28.000-29.000.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 281226.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "rebote",
+          "texto": "Recuperación desde 1.232 extendida a máximos de 1.580 USD"
+        },
+        {
+          "activo": "Merval pesos",
+          "sesgo": "rebote",
+          "texto": "Se extiende la recuperación desde el mínimo de 77.027"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "cautela",
+          "texto": "Fuerte suba semanal, pero queda frente a resistencia importante en 7.470-7.630"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "cautela",
+          "texto": "Fuerte avance que lo deja ante resistencia importante en 28.000-29.000"
+        }
+      ]
     },
     {
-     "activo": "Merval pesos",
-     "sesgo": "rebote",
-     "texto": "Frenó en 77.027 y recuperación en curso"
+      "fecha": "2026-12-24",
+      "tipo": "Informes",
+      "titulo": "Argentina Weekly",
+      "autor": "Research Grupo IEB",
+      "resumen": "Bajo el título 'El momentum se sostiene', destaca otra semana de compras del BCRA en el mercado de cambios (USD 145 MM, USD 653 MM en diciembre) con el tipo de cambio estable cerca de ARS 1.630. Con el desembolso del FMI las reservas brutas pasaron los USD 52.000 MM por primera vez desde 2019, y la inyección de pesos ayudó a calmar las tasas cortas.",
+      "pdf": "AW241226_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "Dólar (tipo de cambio)",
+          "sesgo": "neutral",
+          "texto": "Tipo de cambio oficial estable en torno a ARS 1.630 mientras el BCRA compra divisas"
+        },
+        {
+          "activo": "Bonos soberanos",
+          "sesgo": "alcista",
+          "texto": "Compras del BCRA y reservas brutas por encima de USD 52.000 MM sostienen el momentum"
+        },
+        {
+          "activo": "Tasa fija",
+          "sesgo": "alcista",
+          "texto": "Las tasas cortas se calmaron con la inyección de pesos por compras de dólares"
+        }
+      ]
     },
     {
-     "activo": "S&P 500",
-     "sesgo": "cautela",
-     "texto": "Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos"
+      "fecha": "2026-12-23",
+      "tipo": "Informes",
+      "titulo": "Estrategia Internacional",
+      "autor": "Germán Fermo",
+      "resumen": "Con el título sobre el fin del 'short gamma squeeze', plantea la posibilidad de un rally de fin de año acompañado de una baja de la volatilidad. Marca petróleo en 81,9, tasa a 2 años en 4,86%, a 30 años en 5,42%, oro en 3.580 y VIX en 17.",
+      "pdf": "Reporte de Estrategia 23-12-26_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "S&P 500",
+          "sesgo": "alcista",
+          "texto": "Termina el short gamma squeeze y se abre la puerta a un rally de fin de año; VIX bajó a 17"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "alcista",
+          "texto": "Posible rally de fin de año con volatilidad en baja"
+        }
+      ]
     },
     {
-     "activo": "Nasdaq 100",
-     "sesgo": "cautela",
-     "texto": "Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000"
+      "fecha": "2026-12-21",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "El Merval en dólares (CCL) se recupera desde un piso de 1.347,7 y ya llegó a la zona de 1.530,7; en pesos sigue el rebote desde 77.027 puntos. El S&P 500 subió con fuerza en la semana y podría extenderse hasta 7.300-7.600, pero el analista espera que desde ahí retome la baja hacia 7.000-6.880 o niveles inferiores. El Nasdaq 100 también avanzó fuerte y quedó frente a una resistencia importante en 28.000-29.000.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 211226.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "rebote",
+          "texto": "Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD"
+        },
+        {
+          "activo": "Merval pesos",
+          "sesgo": "rebote",
+          "texto": "Frenó en 77.027 y recuperación en curso"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "cautela",
+          "texto": "Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "cautela",
+          "texto": "Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "Informes",
+      "titulo": "Argentina Weekly",
+      "autor": "Research Grupo IEB",
+      "resumen": "Bajo el título 'Un oasis de buenas noticias', repasa una semana de datos favorables: buena inflación, respaldo ratificado del Tesoro de EE. UU., desembolso del FMI por USD 900 MM, compras de dólares del BCRA y avances en el Congreso (suspensión de las PASO, Presupuesto 2027 y Super RIGI en el Senado). Con mejor clima global, el riesgo país bajó a 816 bps y el Merval en CCL subió 3,6% el jueves.",
+      "pdf": "AW181226_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "Bonos soberanos",
+          "sesgo": "alcista",
+          "texto": "Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps"
+        },
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "alcista",
+          "texto": "Jornada muy positiva con suba de 3,6% en CCL apoyada en noticias locales y mejor clima externo"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "Informes",
+      "titulo": "Estrategia Internacional",
+      "autor": "Germán Fermo",
+      "resumen": "Con el título 'Un mercado brutalmente castigado que podría encontrar algo de alivio hacia fin de año', plantea que tras la fuerte corrección podría haber un respiro en las últimas semanas del año. Marca petróleo en 78, tasa a 2 años en 4,66%, a 30 años en 5,27%, oro en 3.646 y VIX en 24,5.",
+      "pdf": "Reporte de Estrategia 16-12-26_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "S&P 500",
+          "sesgo": "rebote",
+          "texto": "Mercado muy castigado que podría encontrar alivio hacia fin de año; VIX en 24,5"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "rebote",
+          "texto": "Posible alivio de fin de año tras la fuerte corrección"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-15",
+      "tipo": "Informes",
+      "titulo": "Alternativas para tu aguinaldo",
+      "autor": "IEB Research",
+      "resumen": "Informe educativo con distintas alternativas de inversión para el aguinaldo de diciembre. El panel no detalla instrumentos puntuales; el contenido está en el PDF adjunto.",
+      "pdf": "Aguinaldo IEB Research_vfinal.pdf",
+      "vistas": []
+    },
+    {
+      "fecha": "2026-12-14",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "Sin cambios en el Merval en dólares (CCL) por la semana corta. El Merval en pesos frenó en 77.027 puntos y sigue recuperándose. El S&P 500 tuvo un fuerte recorte en la última semana, mientras el Nasdaq 100 mantiene el rebote desde 24.910.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 141226.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "neutral",
+          "texto": "Sin modificaciones en el análisis por la semana corta"
+        },
+        {
+          "activo": "Merval pesos",
+          "sesgo": "rebote",
+          "texto": "Frenó en 77.027 y recuperación en curso"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "cautela",
+          "texto": "Fuerte recorte del índice en la última semana"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "rebote",
+          "texto": "Frenó en 24.910 (máximo 31.360) y sigue la recuperación"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "tipo": "Informes",
+      "titulo": "Argentina Weekly",
+      "autor": "Research Grupo IEB",
+      "resumen": "Bajo el título 'Potencial recompra', señala que entre un contexto internacional complejo y la mirada puesta en las elecciones del año próximo la deuda soberana sigue castigada. El riesgo país no bajó con fuerza y quedó lejos de los cerca de 450 bps de septiembre, lo que el informe plantea como oportunidad de recompra.",
+      "pdf": "AW111226_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "Bonos soberanos",
+          "sesgo": "alcista",
+          "texto": "Deuda castigada y lejos de los niveles de septiembre; ven potencial de recompra"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-09",
+      "tipo": "Informes",
+      "titulo": "Estrategia Internacional",
+      "autor": "Germán Fermo",
+      "resumen": "Con el título 'Caos intradiario como escenario base y un Wall Street que sobreactúa todo evento posible', describe un mercado muy volátil que reacciona en exceso a cada noticia. Marca petróleo en 83,15, tasa a 2 años en 4,80%, a 30 años en 5,34%, oro en 3.806 y VIX en 21,9.",
+      "pdf": "Reporte de Estrategia Internacional 09-12-26_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "S&P 500",
+          "sesgo": "cautela",
+          "texto": "Caos intradiario como escenario base; el mercado sobreactúa cada evento"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-09",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "El Merval en dólares (CCL) sigue recuperándose desde 1.232,3 y en pesos desde 77.027, sin cambios relevantes. El S&P 500 frenó la baja en 6.882 (máximo 7.844) y muestra una fuerte recuperación; el Nasdaq 100 rebota desde 24.910.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 091226.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "rebote",
+          "texto": "Frenó en 1.232,3 USD y recuperación en curso"
+        },
+        {
+          "activo": "Merval pesos",
+          "sesgo": "rebote",
+          "texto": "Frenó en 77.027 y se recupera"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "rebote",
+          "texto": "Frenó en 6.882 (máximo 7.844) con fuerte recuperación"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "rebote",
+          "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
+      "tipo": "Informes",
+      "titulo": "Argentina Weekly",
+      "autor": "Research Grupo IEB",
+      "resumen": "Bajo el título 'Reforzando la imagen', retoma la divergencia entre la percepción del mercado (riesgo país y precios de activos argentinos) y la fortaleza de la macro. La encuesta Atlas Intel-Bloomberg de noviembre muestra una mejora en la imagen positiva del presidente y una baja en la negativa, lo que para IEB refuerza la idea de un oficialismo muy competitivo de cara a 2027.",
+      "pdf": "AW041226_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "Bonos soberanos",
+          "sesgo": "alcista",
+          "texto": "Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis"
+        },
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "alcista",
+          "texto": "Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-30",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "El Merval en dólares (CCL) detuvo la caída en 1.232,3 y rebotó la última semana; en pesos frenó en 77.027 puntos. El S&P 500 agudizó la baja desde máximos de 7.844 hasta 6.882 y desde ahí muestra una fuerte recuperación; el Nasdaq 100 frenó en 24.910 (máximo 31.360) y rebota.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 301126.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "rebote",
+          "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "rebote",
+          "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "rebote",
+          "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-27",
+      "tipo": "Informes",
+      "titulo": "Estrategia Internacional",
+      "autor": "Germán Fermo",
+      "resumen": "¿Bear market o bull market? Petróleo 82,46; tasa a 2 años 4,61% y a 30 años 5,26%; breakevens de inflación a 2 años 1,98% y a 30 años 2,10%; oro 3.512; plata 39,80; VIX 30,60.",
+      "pdf": "Reporte de Estrategia 25-11-26_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "S&P 500",
+          "sesgo": "cautela",
+          "texto": "Plantea la duda bear vs bull market con VIX en 30,6"
+        },
+        {
+          "activo": "Petróleo",
+          "sesgo": "neutral",
+          "texto": "WTI en 82,46"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-27",
+      "tipo": "Informes",
+      "titulo": "Argentina Weekly",
+      "autor": "Research Grupo IEB",
+      "resumen": "El Índice de Confianza en el Gobierno (UTDT) subió 4,1% en noviembre y muestra un gobierno competitivo para las presidenciales, pero los mercados lucen menos alentadores: el contexto internacional pegó en la deuda soberana y el tipo de cambio.",
+      "pdf": "AW271126_compressed.pdf",
+      "vistas": [
+        {
+          "activo": "Bonos soberanos",
+          "sesgo": "cautela",
+          "texto": "El contexto internacional golpeó a la deuda soberana"
+        },
+        {
+          "activo": "Dólar (tipo de cambio)",
+          "sesgo": "alcista",
+          "texto": "Presión sobre el tipo de cambio por el contexto internacional"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-25",
+      "tipo": "Informes",
+      "titulo": "Análisis Técnico Mercado Argentino y Globales",
+      "autor": "Rubén J. Ullúa (analista técnico)",
+      "resumen": "El Merval en dólares perforó con claridad el soporte de 1.400 USD (media móvil de 200 semanas), lo que para el analista confirma un escenario correctivo mayor con objetivos en 1.050-1.000 USD o incluso 900-850 USD. En pesos también rompió el soporte de 82.000-80.000 puntos. El S&P 500 y el Nasdaq 100 profundizaron la baja desde máximos (hasta 6.882 y 26.380 puntos) y desde ahí arrancó una recuperación.",
+      "pdf": "Reporte Análisis Técnico IEB+ - 241126.pdf",
+      "vistas": [
+        {
+          "activo": "Merval USD (CCL)",
+          "sesgo": "bajista",
+          "texto": "Perforó el soporte de 1.400 USD (MM200 semanal); escenario correctivo hacia 1.050-1.000 o 900-850 USD"
+        },
+        {
+          "activo": "Merval pesos",
+          "sesgo": "bajista",
+          "texto": "Perforó el soporte de 82.000-80.000 puntos (retroceso del 61,8%)"
+        },
+        {
+          "activo": "S&P 500",
+          "sesgo": "rebote",
+          "texto": "Baja desde 7.844 hasta 6.882; desde ahí recuperación en curso"
+        },
+        {
+          "activo": "Nasdaq 100",
+          "sesgo": "rebote",
+          "texto": "Baja desde 31.360 hasta 26.380; desde ahí recuperación en curso"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "fecha": "2026-12-18",
-   "tipo": "Informes",
-   "titulo": "Argentina Weekly",
-   "autor": "Research Grupo IEB",
-   "resumen": "Bajo el título 'Un oasis de buenas noticias', repasa una semana de datos favorables: buena inflación, respaldo ratificado del Tesoro de EE. UU., desembolso del FMI por USD 900 MM, compras de dólares del BCRA y avances en el Congreso (suspensión de las PASO, Presupuesto 2027 y Super RIGI en el Senado). Con mejor clima global, el riesgo país bajó a 816 bps y el Merval en CCL subió 3,6% el jueves.",
-   "pdf": "AW181226_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "Bonos soberanos",
-     "sesgo": "alcista",
-     "texto": "Seguidilla de buenas noticias locales; riesgo país bajó a 816 bps"
-    },
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "alcista",
-     "texto": "Jornada muy positiva con suba de 3,6% en CCL apoyada en noticias locales y mejor clima externo"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-16",
-   "tipo": "Informes",
-   "titulo": "Estrategia Internacional",
-   "autor": "Germán Fermo",
-   "resumen": "Con el título 'Un mercado brutalmente castigado que podría encontrar algo de alivio hacia fin de año', plantea que tras la fuerte corrección podría haber un respiro en las últimas semanas del año. Marca petróleo en 78, tasa a 2 años en 4,66%, a 30 años en 5,27%, oro en 3.646 y VIX en 24,5.",
-   "pdf": "Reporte de Estrategia 16-12-26_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "S&P 500",
-     "sesgo": "rebote",
-     "texto": "Mercado muy castigado que podría encontrar alivio hacia fin de año; VIX en 24,5"
-    },
-    {
-     "activo": "Nasdaq 100",
-     "sesgo": "rebote",
-     "texto": "Posible alivio de fin de año tras la fuerte corrección"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-15",
-   "tipo": "Informes",
-   "titulo": "Alternativas para tu aguinaldo",
-   "autor": "IEB Research",
-   "resumen": "Informe educativo con distintas alternativas de inversión para el aguinaldo de diciembre. El panel no detalla instrumentos puntuales; el contenido está en el PDF adjunto.",
-   "pdf": "Aguinaldo IEB Research_vfinal.pdf",
-   "vistas": []
-  },
-  {
-   "fecha": "2026-12-14",
-   "tipo": "Informes",
-   "titulo": "Análisis Técnico Mercado Argentino y Globales",
-   "autor": "Rubén J. Ullúa (analista técnico)",
-   "resumen": "Sin cambios en el Merval en dólares (CCL) por la semana corta. El Merval en pesos frenó en 77.027 puntos y sigue recuperándose. El S&P 500 tuvo un fuerte recorte en la última semana, mientras el Nasdaq 100 mantiene el rebote desde 24.910.",
-   "pdf": "Reporte Análisis Técnico IEB+ - 141226.pdf",
-   "vistas": [
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "neutral",
-     "texto": "Sin modificaciones en el análisis por la semana corta"
-    },
-    {
-     "activo": "Merval pesos",
-     "sesgo": "rebote",
-     "texto": "Frenó en 77.027 y recuperación en curso"
-    },
-    {
-     "activo": "S&P 500",
-     "sesgo": "cautela",
-     "texto": "Fuerte recorte del índice en la última semana"
-    },
-    {
-     "activo": "Nasdaq 100",
-     "sesgo": "rebote",
-     "texto": "Frenó en 24.910 (máximo 31.360) y sigue la recuperación"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-11",
-   "tipo": "Informes",
-   "titulo": "Argentina Weekly",
-   "autor": "Research Grupo IEB",
-   "resumen": "Bajo el título 'Potencial recompra', señala que entre un contexto internacional complejo y la mirada puesta en las elecciones del año próximo la deuda soberana sigue castigada. El riesgo país no bajó con fuerza y quedó lejos de los cerca de 450 bps de septiembre, lo que el informe plantea como oportunidad de recompra.",
-   "pdf": "AW111226_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "Bonos soberanos",
-     "sesgo": "alcista",
-     "texto": "Deuda castigada y lejos de los niveles de septiembre; ven potencial de recompra"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-09",
-   "tipo": "Informes",
-   "titulo": "Estrategia Internacional",
-   "autor": "Germán Fermo",
-   "resumen": "Con el título 'Caos intradiario como escenario base y un Wall Street que sobreactúa todo evento posible', describe un mercado muy volátil que reacciona en exceso a cada noticia. Marca petróleo en 83,15, tasa a 2 años en 4,80%, a 30 años en 5,34%, oro en 3.806 y VIX en 21,9.",
-   "pdf": "Reporte de Estrategia Internacional 09-12-26_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "S&P 500",
-     "sesgo": "cautela",
-     "texto": "Caos intradiario como escenario base; el mercado sobreactúa cada evento"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-09",
-   "tipo": "Informes",
-   "titulo": "Análisis Técnico Mercado Argentino y Globales",
-   "autor": "Rubén J. Ullúa (analista técnico)",
-   "resumen": "El Merval en dólares (CCL) sigue recuperándose desde 1.232,3 y en pesos desde 77.027, sin cambios relevantes. El S&P 500 frenó la baja en 6.882 (máximo 7.844) y muestra una fuerte recuperación; el Nasdaq 100 rebota desde 24.910.",
-   "pdf": "Reporte Análisis Técnico IEB+ - 091226.pdf",
-   "vistas": [
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "rebote",
-     "texto": "Frenó en 1.232,3 USD y recuperación en curso"
-    },
-    {
-     "activo": "Merval pesos",
-     "sesgo": "rebote",
-     "texto": "Frenó en 77.027 y se recupera"
-    },
-    {
-     "activo": "S&P 500",
-     "sesgo": "rebote",
-     "texto": "Frenó en 6.882 (máximo 7.844) con fuerte recuperación"
-    },
-    {
-     "activo": "Nasdaq 100",
-     "sesgo": "rebote",
-     "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-04",
-   "tipo": "Informes",
-   "titulo": "Argentina Weekly",
-   "autor": "Research Grupo IEB",
-   "resumen": "Bajo el título 'Reforzando la imagen', retoma la divergencia entre la percepción del mercado (riesgo país y precios de activos argentinos) y la fortaleza de la macro. La encuesta Atlas Intel-Bloomberg de noviembre muestra una mejora en la imagen positiva del presidente y una baja en la negativa, lo que para IEB refuerza la idea de un oficialismo muy competitivo de cara a 2027.",
-   "pdf": "AW041226_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "Bonos soberanos",
-     "sesgo": "alcista",
-     "texto": "Ve divergencia entre el riesgo país y la fortaleza macro; la mejora política refuerza la tesis"
-    },
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "alcista",
-     "texto": "Precios de activos argentinos rezagados frente a la macro, con oficialismo competitivo para 2027"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-30",
-   "tipo": "Informes",
-   "titulo": "Análisis Técnico Mercado Argentino y Globales",
-   "autor": "Rubén J. Ullúa (analista técnico)",
-   "resumen": "El Merval en dólares (CCL) detuvo la caída en 1.232,3 y rebotó la última semana; en pesos frenó en 77.027 puntos. El S&P 500 agudizó la baja desde máximos de 7.844 hasta 6.882 y desde ahí muestra una fuerte recuperación; el Nasdaq 100 frenó en 24.910 (máximo 31.360) y rebota.",
-   "pdf": "Reporte Análisis Técnico IEB+ - 301126.pdf",
-   "vistas": [
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "rebote",
-     "texto": "Frenó la caída en 1.232,3 USD y rebotó en la semana"
-    },
-    {
-     "activo": "S&P 500",
-     "sesgo": "rebote",
-     "texto": "Baja desde 7.844 hasta 6.882; desde ahí fuerte recuperación en curso"
-    },
-    {
-     "activo": "Nasdaq 100",
-     "sesgo": "rebote",
-     "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-27",
-   "tipo": "Informes",
-   "titulo": "Estrategia Internacional",
-   "autor": "Germán Fermo",
-   "resumen": "¿Bear market o bull market? Petróleo 82,46; tasa a 2 años 4,61% y a 30 años 5,26%; breakevens de inflación a 2 años 1,98% y a 30 años 2,10%; oro 3.512; plata 39,80; VIX 30,60.",
-   "pdf": "Reporte de Estrategia 25-11-26_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "S&P 500",
-     "sesgo": "cautela",
-     "texto": "Plantea la duda bear vs bull market con VIX en 30,6"
-    },
-    {
-     "activo": "Petróleo",
-     "sesgo": "neutral",
-     "texto": "WTI en 82,46"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-27",
-   "tipo": "Informes",
-   "titulo": "Argentina Weekly",
-   "autor": "Research Grupo IEB",
-   "resumen": "El Índice de Confianza en el Gobierno (UTDT) subió 4,1% en noviembre y muestra un gobierno competitivo para las presidenciales, pero los mercados lucen menos alentadores: el contexto internacional pegó en la deuda soberana y el tipo de cambio.",
-   "pdf": "AW271126_compressed.pdf",
-   "vistas": [
-    {
-     "activo": "Bonos soberanos",
-     "sesgo": "cautela",
-     "texto": "El contexto internacional golpeó a la deuda soberana"
-    },
-    {
-     "activo": "Dólar (tipo de cambio)",
-     "sesgo": "alcista",
-     "texto": "Presión sobre el tipo de cambio por el contexto internacional"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "Informes",
-   "titulo": "Análisis Técnico Mercado Argentino y Globales",
-   "autor": "Rubén J. Ullúa (analista técnico)",
-   "resumen": "El Merval en dólares perforó con claridad el soporte de 1.400 USD (media móvil de 200 semanas), lo que para el analista confirma un escenario correctivo mayor con objetivos en 1.050-1.000 USD o incluso 900-850 USD. En pesos también rompió el soporte de 82.000-80.000 puntos. El S&P 500 y el Nasdaq 100 profundizaron la baja desde máximos (hasta 6.882 y 26.380 puntos) y desde ahí arrancó una recuperación.",
-   "pdf": "Reporte Análisis Técnico IEB+ - 241126.pdf",
-   "vistas": [
-    {
-     "activo": "Merval USD (CCL)",
-     "sesgo": "bajista",
-     "texto": "Perforó el soporte de 1.400 USD (MM200 semanal); escenario correctivo hacia 1.050-1.000 o 900-850 USD"
-    },
-    {
-     "activo": "Merval pesos",
-     "sesgo": "bajista",
-     "texto": "Perforó el soporte de 82.000-80.000 puntos (retroceso del 61,8%)"
-    },
-    {
-     "activo": "S&P 500",
-     "sesgo": "rebote",
-     "texto": "Baja desde 7.844 hasta 6.882; desde ahí recuperación en curso"
-    },
-    {
-     "activo": "Nasdaq 100",
-     "sesgo": "rebote",
-     "texto": "Baja desde 31.360 hasta 26.380; desde ahí recuperación en curso"
-    }
-   ]
-  }
- ]
+  ]
 }
