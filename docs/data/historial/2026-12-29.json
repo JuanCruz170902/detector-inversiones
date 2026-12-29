@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T04:51:04+00:00",
+ "generado": "2026-12-29T12:50:23+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -18,8 +18,8 @@
   "data912_cedears": "ok",
   "data912_historia": "fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD",
   "data912_usa": "ok",
-  "sec_y_noticias": "ok (30 balances, 27 con noticias)",
-  "alertas": "ok (9 altas, 22 medias, 9 bajas)",
+  "sec_y_noticias": "ok (30 balances, 26 con noticias)",
+  "alertas": "ok (9 altas, 18 medias, 9 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -2414,28 +2414,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+     "titulo": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
      "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+     "titulo": "3 long-term tech stocks to buy and hold through AI uncertainty",
      "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "titulo": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69&.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
+     "titulo": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.fool.com/investing/2026/12/29/alphabet-vs-microsoft-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-10000-right-now/?.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2485,28 +2485,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
+     "titulo": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+     "titulo": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
+     "link": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q&.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+     "titulo": "3 long-term tech stocks to buy and hold through AI uncertainty",
      "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.trefis.com/stock/xlc/articles/639512/meta-or-alphabet-media-fund-xlc-s-biggest-stock-changed-15-times-since-2019/2026-12-29?.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2560,28 +2560,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
+     "titulo": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/?.tsrc=rss",
+     "link": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q&.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+     "titulo": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/29/amazon-vs-alibaba-both-are-pouring-billions-into-ai-but-which-stock-is-the-smarter-buy-for-2027/?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+     "titulo": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "titulo": "The First “Million-Dollar Journeyman Electrician” Could Arrive by 2029, per SemiAnalysis. That’s Why Meta and Amazon Are Building Modular",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7&.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2644,27 +2644,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "titulo": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+     "titulo": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
      "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2026/12/29/nvidia-stock-could-hit-usd400-by-2028-here-s-what-has-to-happen/?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+     "titulo": "Breakfast News: Nvidia’s Road Ahead",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html?.tsrc=rss",
      "fecha": "2026-12-29"
     }
    ]
@@ -2718,28 +2718,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+     "titulo": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q&.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
+     "titulo": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.trefis.com/stock/xlc/articles/639512/meta-or-alphabet-media-fund-xlc-s-biggest-stock-changed-15-times-since-2019/2026-12-29?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+     "titulo": "Meta to Appeal Smart Glasses Ruling on a Unit With Under 1% of Revenue",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
+     "titulo": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx&.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2794,28 +2794,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Should You Buy Tesla Stock Before Earnings?",
+     "titulo": "US dramatically expands Tesla door handle investigation to include all five models",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/?.tsrc=rss",
+     "link": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-five-models-123029006.html?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+     "titulo": "Your $500,000 Of Tesla Stock Is Now $394,000. Sell It, Give It Or Leave It?",
      "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
+     "link": "https://www.trefis.com/stock/tsla/articles/639497/your-500-000-of-tesla-stock-is-now-394-000-sell-it-give-it-or-leave-it/2026-12-29?.tsrc=rss",
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+     "titulo": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8&.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html?.tsrc=rss",
+     "fecha": "2026-12-29"
     },
     {
-     "titulo": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
+     "titulo": "Tesla Stock On Its 47 Delivery-Report Days: $10,000 Became $10,400",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m&.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://www.trefis.com/stock/tsla/articles/637839/tesla-stock-on-its-47-delivery-report-days-10-000-became-10-400/2026-12-29?.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2865,6 +2865,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
+     "fuente": "Yahoo Finance",
+     "link": "https://stocktwits.com/news-articles/markets/equity/trump-power-move-wall-street-fading-analyst-bigger-threats-markets-2027/cNdwjF2RaOP?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html?.tsrc=rss",
@@ -2880,12 +2886,6 @@
      "titulo": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
      "fecha": "2026-12-28"
     }
    ]
@@ -2943,10 +2943,10 @@
      "fecha": "2026-12-28"
     },
     {
-     "titulo": "MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April",
+     "titulo": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/mercadolibre-is-down-22-5-in-2026-brazils-new-5-digital-tax-lands-in-april?ref=yahoofinance&tlnk=yf-261225-249rwfhm&.tsrc=rss",
-     "fecha": "2026-12-25"
+     "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -2994,28 +2994,28 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Boring Won 2026: Coke, Altria, Smucker and Darden All Beat the Magnificent Seven",
+     "fuente": "Yahoo Finance",
+     "link": "https://247wallst.com/investing/2026/12/29/boring-won-2026-coke-altria-smucker-and-darden-all-beat-the-magnificent-seven/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
+     "fuente": "Yahoo Finance",
+     "link": "https://247wallst.com/investing/2026/12/29/warren-buffett-drank-pepsi-for-nearly-50-years-then-a-former-neighbor-got-him-to-try-cherry-coke-a-few-years-after-he-switched-he-started-buying-coca-cola-stock-and-it-now-pays-berkshire-848-mill/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "3 Dividend Stocks Retirees Can Count On in Any Market",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/?.tsrc=rss",
      "fecha": "2026-12-29"
-    },
-    {
-     "titulo": "What Coca-Cola (KO) Holders Bought Into",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-holders-bought-231222714.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
-     "fuente": "Yahoo Finance",
-     "link": "https://stocktwits.com/news-articles/markets/equity/pepsi-co-downgraded-coca-cola-price-target-raised-as-freedom-broker-plays-down-weight-loss-drug-fears/cNdMubiRaaO?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "What Could Coca-Cola Stock Be Worth In Three Years?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/ko/articles/639063/coca-cola-stock-could-reach-117-if-sales-keep-growing/2026-12-28?.tsrc=rss",
-     "fecha": "2026-12-28"
     }
    ]
   },
@@ -3135,27 +3135,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/healthcare/articles/zoetis-participate-45th-annual-j-123000264.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Natera to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/healthcare/articles/natera-participate-45th-annual-j-120000950.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Could Credit Card Rate Cap Derail JPMorgan's NII Growth?",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/could-credit-card-rate-cap-103900067.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/alcon-present-2027-annual-j-213000466.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Zimmer Biomet to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/zimmer-biomet-present-45th-annual-211500756.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "BD to Present at the J.P. Morgan 2027 Healthcare Conference",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/bd-present-j-p-morgan-211500211.html?.tsrc=rss",
      "fecha": "2026-12-28"
     }
    ]
@@ -3194,27 +3194,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Halan taps Modupay to roll out Visa prepaid cards in Egypt",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.electronicpaymentsinternational.com/news/halan-taps-modupay-to-roll-out-visa-prepaid-cards-in-egypt/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Freedom Holding's Bank Receives Five Visa Awards for Card Issuance, Tokenization and Cross-Border Payments",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/currencies/articles/freedom-holdings-bank-receives-five-094200706.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Handwave closes 2026 with its palm payments platform live and Baltic pilots ahead",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/articles/handwave-closes-2026-palm-payments-080000723.html?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "Top Analyst Reports for Apple, Visa & Cisco",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Visa (V) Targets Telehealth Payments With A New Risk And Authentication Suite",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/healthcare/articles/visa-v-targets-telehealth-payments-180543969.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Is Visa Stock Safe For Money You Need Soon?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/v/articles/639076/visa-is-strong-yet-1-million-once-fell-to-481-000/2026-12-28?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-2027-stablecoins-142500135.html?.tsrc=rss",
      "fecha": "2026-12-28"
     }
    ]
@@ -3264,6 +3264,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Walmart Is “Basically Now a Tech Company,” Says Marissa Mayer. Its 3% Net Margin Doesn’t Look Like One Yet",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/walmart-is-basically-now-a-tech-company-says-marissa-mayer-its-3-net-margin-doesnt-look-like-one-yet?ref=yahoofinance&tlnk=yf-261229-jf5q49f2&.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "Diesel Fell $1.74. Does Walmart Stock Gain?",
      "fuente": "Yahoo Finance",
      "link": "https://www.trefis.com/stock/wmt/articles/638497/diesel-fell-1-74-a-gallon-your-grocery-bill-may-level-off-don-t-buy-walmart-stock-for-it/2026-12-28?.tsrc=rss",
@@ -3280,12 +3286,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/walmart-is-up-10-6-in-2026-while-target-soared-57-1-its-cash-flow-is-the-catch?ref=yahoofinance&tlnk=yf-261228-j2j8m5hm&.tsrc=rss",
      "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss",
-     "fecha": "2026-12-27"
     }
    ]
   },
@@ -3561,6 +3561,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/29/amazon-vs-alibaba-both-are-pouring-billions-into-ai-but-which-stock-is-the-smarter-buy-for-2027/?.tsrc=rss",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "Is New Class Action Altering The Investment Case For Alibaba Stock?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
@@ -3576,12 +3582,6 @@
      "titulo": "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-vs-alibaba-ai-cloud-142300812.html?.tsrc=rss",
-     "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "Alibaba Group Holding Limited (BABA) Is a Trending Stock: Facts to Know Before Betting on It",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-limited-baba-130011463.html?.tsrc=rss",
      "fecha": "2026-12-28"
     }
    ]
@@ -3888,12 +3888,6 @@
    ],
    "noticias": [
     {
-     "titulo": "Qué acciones argentinas que eligen ChatGPT, Gemini y Claude para 2027 - iProfesional",
-     "fuente": "iProfesional",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFEtMFNGVmxDUEdyR1dhbTVPc3RsZG9ndkxJWEtiLWtyT1ExZFoyTUxhVGFnSFB2Y0hqWUtIYWRyRGZYaXpSU0JvaG1Ed2xxaWpkQWg1enVJZ2NBaHhVLTlCNzJXQVVhR0tjbVh2TTl6aVRHTnp1TEYyajhjN1o1VzZUbG1kVWt6RmliVlZUaVdRUF8wSUM2QjhPSkxFSFRVeDlHblJaQWFjM3pmQ01vZGtJRdIBuAFBVV95cUxNRFFWR3ZZNnZra1RPdzRQdnNMRDk5MEwyRFhGUWVtelJ5cHlaa3Blck5UWDRKUWtQU3gwS3BtSFlnVUdZTkkteWtRamJkTk9BT3BsUWhGRi1GN0NDaEgydDgtQnJxSm9QNjRpUVk2Nk5lVVRLRGNEdTFNT2xYMXMxcEVFMGhNaV9DS2NsYkphTDZ6YVgxc0N5STNZOHkwRzVrRHdFU2x0ZHBpaWxHa1IyM2l0VlpndGo2?oc=5",
-     "fecha": "2026-12-25"
-    },
-    {
      "titulo": "Semana financiera: los activos argentinos consolidaron una recuperación de fin de año - Infobae",
      "fuente": "Infobae",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjhab29FQWwzMUMzMG1maG96dXNKQS1rSFJsc1ZiWW92cXo5SVJBOGFTMndxU1FMNEhQVjVLQ0RNUlpRZjBIa1ZadzBZU29tRzRVVFhYdWpqaUtUZUMxdGh3Z1NGYlNlNVNxZWF4WDUyb1d6M3M1Y1NfRjh4MF9EaHFnaE1LcXJMQXU0NFFpTmhIbXVJXzVra1JZN0VrS0xzcWExLXlQdUt3TkN0RFc1ZjJpeWJnc3NfWUhmUUVmTlBacHVDaUowRNIB4wFBVV95cUxPdTNtVVZfM19LZGhWcW53eGpNZ1pUUW90QUprVXl2SzlZekI4T0tScEVGQktvekoyTVVIWDhtT25EbEpHcE80aWo2cFNNRVNiNmZrbk9jWUwwUThaVzNMWS05TzhNdk01WGtwUE5aNlBoS0RFeU1WOGNENkZJbEpYdV9taTZvcEVMRU0wMmlzckpLV3lhcnVqc0JnN1dQS01mek9ncFYweWg0eHp0cU04R1NEclRJdnI2VW1QRGN3UXlrV1lsbkJCZl9lNnA2NEhuSE9MaU5COHZYNU1yeUZSLUR4VQ?oc=5",
@@ -4166,14 +4160,7 @@
   },
   "TXAR": {
    "ticker": "TXAR",
-   "noticias": [
-    {
-     "titulo": "Capitalización bursátil de Ternium Argentina SA Class A: BCBA:TXAR.CI - TradingView",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PTWRsX2NkSlVBSE9WMW52QTJsM1ZhLWh2dEdMMDFmblphbHF2bUxnRHpxUzVTeWJUUGJjMGZkbEtJUlpfU0t0ZVhUNnd5ZzZHN2ZCc010Sy1JUElFS2pZeXp3UHRtY2V4alhlU2hoekNQNGFHZTJxNzln?oc=5",
-     "fecha": "2026-12-25"
-    }
-   ]
+   "noticias": []
   },
   "ALUA": {
    "ticker": "ALUA",
@@ -4201,6 +4188,12 @@
      "fecha": "2026-12-28"
     },
     {
+     "titulo": "La Junta General de Accionistas de PTSC eligió al Sr. Tran Ngoc Chuong para que continúe desempeñando sus funciones como miembro del Consejo de Administración. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGxudW92bE51Sm5UdW00cU94ZmUtZzZnZ2dNRmd0S2pka3FTRDlBRHZscEo5dUVoYUpuUEJoQmcxR2tqOWQxejltRDRCYnc3MGxDMGRmRmpNV3Fma3dLT0tHNnlUYmFaYzQyTndudVN3Vzk1dE8xS3R2VDkzckY3WU9nZk9CcWE1WDU0UHdOZE4yekc5cG54dmFXRDNjOUxYNUZDSWZZWFo0RllJSVFv?oc=5",
+     "fecha": "2026-12-29"
+    },
+    {
      "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, afirma: Desarrollar una estrategia integral de IA para mejorar la calidad y la eficacia de las operaciones de la Asamblea Nacional. - Vietnam.vn",
      "fuente": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc1liVjU2aGRSUXFwMldFSG1UTnJDN2tzZG5YU0RVNzBlOGEzU1dzSnNtRVU5NTdibktRUktMNnlOcV9LTmxSMTFtbktpdWxWZWREYkQ4R25ueUwyQmZ5alp4WS1PRm42NEtKRF9pTG5YQkJuVTI4OHVoWHhHRldvbXJzckxLdmhwQmVMekQ0TFFxYXlsR05KMXRZaDJxcUQya2ZkWFl2WlRmWTRaTU5GbkMtd2dOX3VtWVF3TjdkUW4zcEJJQjZWLWtsa0dRQUVUaXRubkNJUFdOQQ?oc=5",
@@ -4211,12 +4204,6 @@
      "fuente": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzAzT0NFQ29KellKLW94enAtSlNuVHE0TU4xQ2tpMWxYRjBKYUhCVmpzMmpTNWk2bzlsXzJEeDJCN3puQ0U2ZVlfR0N5b2VGSlg5M3V6MXUzOGotemVoXzlSVEsxOU1EN1lrZW1vMklRT21odjFGTFpwZUNXMlBYYnVyakhzNVY0YU1TTHRLZnZxbWdWXzZYV2VCYV9EbVVoLVFESmdKUFo4QWl1ZGc?oc=5",
      "fecha": "2026-12-28"
-    },
-    {
-     "titulo": "La dirección de Dong A Hotel (DAH) ha vendido la totalidad de sus 7,5 millones de acciones, dejando al grupo como único accionista mayoritario. - Vietnam.vn",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2ctRzluZnNoTkRuR0lPV1kxbWVSeWpEVkJxanJKSTFVOXhiUGJFamExdDJqdGRnTTk0VklwSDZTLTRaajFabmZxX1l3SmsyYXA5RHV1MjRZU2NrdHNNTjJubGQ4Yi13SWczSy1nVzNCaG9wTFpXZjdIX0NRQ1E2Q2ZGc0pUN210WkVZb3licVM5VTN6MjZuVEQzQTdxOXo3bkZVcmxCY0hRSlp6RkE?oc=5",
-     "fecha": "2026-12-26"
     }
    ]
   },
@@ -4230,6 +4217,20 @@
   }
  },
  "alertas": [
+  {
+   "id": "4422506a4407",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-29",
+   "link": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html?.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-29T09:50-03:00"
+  },
   {
    "id": "28b6dd77b8c6",
    "tipo": "noticia",
@@ -4273,20 +4274,6 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "bb3acc31dd50",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWVZYSHBsbVFPY3VfSkpQUW5QZk5sV2c3VGRXNkhaYjA2cjFiYk9iV2J5aVpIR3BKSXRfNHlRQTVUZnlzTm5ZTWhxQ3RpdU05eXl4TjZSYW96MHVVWTRLUlRNbUhodndqU1Y2RVVmZTlMdERpNS1mS05vellpaUxmY0JMR2xIbFNTX3VSaW82YW4xX3duc3B2Z2FYQjg4SUNPRmVKTjUxOUNtb29Bb09OcW9aNVhXT3NqLWVjcXk3Z0ROcmpBbTUyWUtmQ3VTanFaWXkyYkZ3bm1EYnhL?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
    "id": "6b06b677a9ee",
    "tipo": "noticia",
    "nivel": "alta",
@@ -4297,20 +4284,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
    "afecta": [
     "NVDA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "2e5a44ca22d0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto",
-   "fuente": "HT Auto",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2x5dUpfem5qNDdndGxyTERDdW9SWGlUUzR6bjQ3NUJybVNfdUVoS1Z5Rk9oWnhBMG5hMzdpajZqalE2ZE1uQzhRZVRPbDdJVFMzTVlnQ3FjaTdfVmtMX1hGQ19NeFltVDVPQ01ubW1TSzQwQjRZUUtpX3JhSktVN2NnTVRQSXFMa0Q0UE5OcnVobnI4TFcxVkc1aHhRN2lMV3RCX1VjQ08yc2dQR1dBeW5SMUEwT0ZxTnRtaE5NQ3lwSTBjR212UDBXRHdLM3daM0pzVWFjRG5QUmplZDlxYVU5R1BRTmV1OHRKadIB8gFBVV95cUxNYVVqRFoyeTQyNjdkaFB2dTJsVG9kcXRtdW84RnJxRlktMTBrbFNjYUNMUm5lcXhmWThrRXJUQUpUNEg1X2NBSGQ5Q285cnhWNEFWSzdFOVp2X21rRy0tQ2RDVjBCVnhydzd2VlpyNVJMcU5mX2p2QTVIMmpVU0Y3aC1VTUk3VWJmeTRIc2xORVZFaWNyYXNqYWl3OE1VM253RXRDenpEaktoWHkyMGd5TXB3ZHZnamtfTVVVQmN0VVZCb1gtQnFvRXhIaVBzVTZTWWxsLVVYR0g0cHpRMTBsV095TXd1NUlvLXp0S3NJd05RQQ?oc=5",
-   "afecta": [
-    "TSLA"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
   },
@@ -4339,6 +4312,20 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2RfazZlV21Oam9vMHJTWlJVOFJjUm5yX3loeDZUanhXR1JOV2xsUE85dllhUFY1Ym44WmVKbUZBaGFhRm9Malc0TU1LMzA0bFA3cjFoSWtKa3h3aWtLbzRlTTliZm14Smo5cUU1RE1IeU9HZGhVWE04SG5DeFI3Q2NPb1JyQW1sZjNrV0lXM2thS3R0em5HTklCVy05dUdvQ2Y5emk3MTZDSU5obEFmRHdsSmZTdDA0ZndzcWh6bkZEUWx0TUdaVTBvV0lGdnYy0gHWAUFVX3lxTFBMY19XMW1mbkVNTUVvc0tFVmk5Z3AzcHFfZDNKTVE5TUhOSjBubjIzN0FqOTByNmh1bTd3bTZXZFY0NU03MVdib2w1SnFHa1drb0hGVm9WelNFMUJOQUJIZjhZYU1BbHU1TFlZd3Y4bl9mOEZ3Y0VoaXZsZDdLQkdzaVlzT25IOHBobVRDelFIYUNneWtZWHZqTUhyRmlkbER3Y1ZKM01TYkZGOVlWSFRjeGxQdVVZNGJGS1NIMWEtRk5pUEZycDMtM21jR1cwNGxwRllkNkE?oc=5",
    "afecta": [
     "WMT"
+   ],
+   "vista_desde": "2026-12-28T20:21-03:00"
+  },
+  {
+   "id": "7a17cd2b4f9d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkJIb3Vfei1BLW1UOTRxcGZEb2JvTmhhdFF6M1hwTG95U1pHazdYX216OWhEQ18xZk1EamxHZVBqRlk3Qm5GZXZKSm5GZXpmd0tLODlEU0ZLZVQ0MVVJc2tMdDhEQUx1Tlh4VXRGSVFVb3FrRnNOV2o0cUNQamRzemg5YWJ6QjlUUksxR3A0SXhJNWlYcWhSN2dwZzlfdFdHbEVqbGVMcHdiS1lWQlh3ZnJmbEhBWEJYejNCOEVyb3R5alQzVnVrN0RUb043UVQ1SmVkeGlKNGZieDJoMTF3ejUtYzdtMS1NelIyYVB4d0NZR1dsQVhBUHM3RG9ZUzBOZkpydUFYYU9VZjg?oc=5",
+   "afecta": [
+    "BABA"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
   },
@@ -4377,62 +4364,6 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "99732baba25d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "rebaja de analistas: Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha",
-   "fuente": "Seeking Alpha",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUjIxWnktZjRJWkxYemMzWmxqNWdqdlY4Y28xTzFJbElKNXpuLXlDdms3REhkSUtWU0xfN09sOWo2VkZhNEVwWmhyWjZuZGszbWtYeXBpSzcwN1g0SS1VNEhRZjZIRDE4MXhRMzdmM29jVHVpbW1ielg5dXBGR1dnTklOTXc5T2lOSUhVcXNHVFdQU2IxMF9KdGNrRU4yXy03TkNkWS1ZZVhaZDlCOHRHUms0dFF3VGZuZlhHeGhTQWdZTXJSUTlJVE1R?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-29T01:51-03:00"
-  },
-  {
-   "id": "2269d6dd4b2a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io",
-   "fuente": "shattered.io",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejRRLVRzSG5XZ0lDVktBQXpPOFQxLVBHbjRHamYzc3B6YXp6bHJzSXluMngydmpxeGU4ek0wSVZTN0VPQ2ljNHdiVXpHWUxHNHNDYW5KTVN0MGItdEVjVG9mRllkV2dSQVBqV082amRmX2g0VGFNTzc4QkllRXhrVDM3c1lld28?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "207bbdb335e5",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan",
-   "fuente": "Sowetan",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "9315c3b81bd6",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "KO",
-   "texto": "rebaja de analistas: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-28",
-   "link": "https://stocktwits.com/news-articles/markets/equity/pepsi-co-downgraded-coca-cola-price-target-raised-as-freedom-broker-plays-down-weight-loss-drug-fears/cNdMubiRaaO?.tsrc=rss",
-   "afecta": [
-    "KO"
-   ],
-   "vista_desde": "2026-12-29T00:16-03:00"
-  },
-  {
    "id": "483d6b426a71",
    "tipo": "noticia",
    "nivel": "media",
@@ -4445,6 +4376,20 @@
     "BABA"
    ],
    "vista_desde": "2026-12-29T00:16-03:00"
+  },
+  {
+   "id": "fa9bf03e42ef",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Alibaba Group Faces Securities Class Action Lawsuit Over AI Chips - Smartkarma",
+   "fuente": "Smartkarma",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejhZX0pDNFkzRFpGTkxEY1l1M2VnZEJVSFM1eThoMElvSDgxUjJNUk5oMEo1dkEtVkVXZ1JQWUVYM2NKc2RUdEpwQ056NzYyZ180MGdnT2F5cnJCUTZyTUN6N0x6NlMxWXhrWksyVGxFeVBseDlWMU5zRE9UMno0Mzl5SUJteWN5Mkh5eUtjNC1POG5QLU9JcmtEUEZIbnRtRDZWUkhaYzQ3d1NXcGlJZjJudTdRSkpuVFM5SlZBeEZFQkFu?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-29T09:50-03:00"
   },
   {
    "id": "03dab71bd59f",
@@ -4473,20 +4418,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "54784214b72a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "XOM",
-   "texto": "demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com",
-   "fuente": "EnergyNow.com",
-   "fecha": "2026-12-27",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRUxia1I0TnVPNTBvR09iT2U1R2tKekY1Ui1NWHN2N1hzUi1jWWQ1cDBLamNCSWlseHhsaVk3MC1WNk0weVM3ZWZucmtfYlY5SkNhUk5JX3FmQ2hUdC1PdlF2UlNrNm1QSDJWd0VmOFBWYjkzaVpGS0ZTUWNGYzJnRENmSk5EMThBcUVZZFdfVV8tNkExN2tqNVlxR0hlMUk4Y05od2QyMkw2VG4yTHFGY1hWSExNVS1RTW9nNGZKYzZ1Y1RVZTBwQ1pUeWt0emFLdE14STZTVHR1OWo5cFMybXhtX0paemM?oc=5",
-   "afecta": [
-    "XOM"
-   ],
-   "vista_desde": "2026-12-29T00:16-03:00"
   },
   {
    "id": "d1cc7d0a4a7b",
@@ -4994,10 +4925,8 @@
      "está -36% debajo de su máximo de 6 meses y perdió la tendencia",
      "alerta alta (noticia): investigación oficial: Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
      "alerta alta (noticia): investigación oficial: Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion - Bloomberg.com",
-     "alerta alta (noticia): investigación oficial: Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress - Yahoo Finance",
      "alerta alta (noticia): investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom",
      "debajo de su media de 200 ruedas (tendencia bajista)",
-     "alerta media (noticia): rebaja de analistas: Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha",
      "alerta media (contable): Piotroski F 3/8: fundamentos en deterioro",
      "alerta media (contable): ganancias con poca caja (accruals 18% del activo)",
      "alerta media (contable): créditos por ventas crecen 49 pp más que las ventas"
@@ -5032,9 +4961,7 @@
    "TSLA": {
     "estado": "revisar",
     "motivos": [
-     "alerta alta (noticia): investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto",
-     "alerta media (noticia): demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io",
-     "alerta media (noticia): demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan",
+     "alerta alta (noticia): investigación oficial: Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
      "alerta media (contable): emitió acciones: +19% en circulación"
     ],
     "precio": 44800.0,
@@ -5083,10 +5010,8 @@
     "dist_max_6m": -0.1723
    },
    "KO": {
-    "estado": "vigilar",
-    "motivos": [
-     "alerta media (noticia): rebaja de analistas: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
-    ],
+    "estado": "ok",
+    "motivos": [],
     "precio": 33000.0,
     "fecha": "2026-12-28",
     "ret_1m": -0.0517,
@@ -5163,10 +5088,8 @@
     "dist_max_6m": -0.0854
    },
    "XOM": {
-    "estado": "vigilar",
-    "motivos": [
-     "alerta media (noticia): demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com"
-    ],
+    "estado": "ok",
+    "motivos": [],
     "precio": 27940.0,
     "fecha": "2026-12-28",
     "ret_1m": -0.0113,
@@ -5230,8 +5153,10 @@
     "estado": "revisar",
     "motivos": [
      "está -31% debajo de su máximo de 6 meses y perdió la tendencia",
+     "alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
      "debajo de su media de 200 ruedas (tendencia bajista)",
      "alerta media (noticia): demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?",
+     "alerta media (noticia): demandas: Alibaba Group Faces Securities Class Action Lawsuit Over AI Chips - Smartkarma",
      "alerta media (noticia): rebaja de analistas: Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade - MarketBeat",
      "alerta media (noticia): demandas: UC Browser promised privacy. A lawsuit says it sent Alibaba a copy - PPC Land",
      "alerta media (contable): Piotroski F 3/7: fundamentos en deterioro"
@@ -12128,8 +12053,83 @@
   }
  },
  "ieb": {
-  "actualizado": "2026-12-22T10:58-03:00",
+  "actualizado": "2026-12-29T09:45-03:00",
   "informes": [
+   {
+    "fecha": "2026-12-28",
+    "tipo": "Informes",
+    "titulo": "Análisis Técnico Mercado Argentino y Globales",
+    "autor": "Rubén J. Ullúa (analista técnico)",
+    "resumen": "El Merval en dólares (CCL) extendió su recuperación desde el piso de 1.232 y en la semana tocó máximos de 1.580; en pesos también siguió el rebote desde 77.027 puntos. El S&P 500 tuvo una fuerte suba semanal que lo deja frente a una resistencia importante en 7.470-7.630, y el Nasdaq 100 quedó otra vez contra la zona de 28.000-29.000.",
+    "pdf": "Reporte Análisis Técnico IEB+ - 281226.pdf",
+    "vistas": [
+     {
+      "activo": "Merval USD (CCL)",
+      "sesgo": "rebote",
+      "texto": "Recuperación desde 1.232 extendida a máximos de 1.580 USD"
+     },
+     {
+      "activo": "Merval pesos",
+      "sesgo": "rebote",
+      "texto": "Se extiende la recuperación desde el mínimo de 77.027"
+     },
+     {
+      "activo": "S&P 500",
+      "sesgo": "cautela",
+      "texto": "Fuerte suba semanal, pero queda frente a resistencia importante en 7.470-7.630"
+     },
+     {
+      "activo": "Nasdaq 100",
+      "sesgo": "cautela",
+      "texto": "Fuerte avance que lo deja ante resistencia importante en 28.000-29.000"
+     }
+    ]
+   },
+   {
+    "fecha": "2026-12-24",
+    "tipo": "Informes",
+    "titulo": "Argentina Weekly",
+    "autor": "Research Grupo IEB",
+    "resumen": "Bajo el título 'El momentum se sostiene', destaca otra semana de compras del BCRA en el mercado de cambios (USD 145 MM, USD 653 MM en diciembre) con el tipo de cambio estable cerca de ARS 1.630. Con el desembolso del FMI las reservas brutas pasaron los USD 52.000 MM por primera vez desde 2019, y la inyección de pesos ayudó a calmar las tasas cortas.",
+    "pdf": "AW241226_compressed.pdf",
+    "vistas": [
+     {
+      "activo": "Dólar (tipo de cambio)",
+      "sesgo": "neutral",
+      "texto": "Tipo de cambio oficial estable en torno a ARS 1.630 mientras el BCRA compra divisas"
+     },
+     {
+      "activo": "Bonos soberanos",
+      "sesgo": "alcista",
+      "texto": "Compras del BCRA y reservas brutas por encima de USD 52.000 MM sostienen el momentum"
+     },
+     {
+      "activo": "Tasa fija",
+      "sesgo": "alcista",
+      "texto": "Las tasas cortas se calmaron con la inyección de pesos por compras de dólares"
+     }
+    ]
+   },
+   {
+    "fecha": "2026-12-23",
+    "tipo": "Informes",
+    "titulo": "Estrategia Internacional",
+    "autor": "Germán Fermo",
+    "resumen": "Con el título sobre el fin del 'short gamma squeeze', plantea la posibilidad de un rally de fin de año acompañado de una baja de la volatilidad. Marca petróleo en 81,9, tasa a 2 años en 4,86%, a 30 años en 5,42%, oro en 3.580 y VIX en 17.",
+    "pdf": "Reporte de Estrategia 23-12-26_compressed.pdf",
+    "vistas": [
+     {
+      "activo": "S&P 500",
+      "sesgo": "alcista",
+      "texto": "Termina el short gamma squeeze y se abre la puerta a un rally de fin de año; VIX bajó a 17"
+     },
+     {
+      "activo": "Nasdaq 100",
+      "sesgo": "alcista",
+      "texto": "Posible rally de fin de año con volatilidad en baja"
+     }
+    ]
+   },
    {
     "fecha": "2026-12-21",
     "tipo": "Informes",
@@ -12238,74 +12238,14 @@
       "texto": "Frenó en 24.910 (máximo 31.360) y sigue la recuperación"
      }
     ]
-   },
-   {
-    "fecha": "2026-12-11",
-    "tipo": "Informes",
-    "titulo": "Argentina Weekly",
-    "autor": "Research Grupo IEB",
-    "resumen": "Bajo el título 'Potencial recompra', señala que entre un contexto internacional complejo y la mirada puesta en las elecciones del año próximo la deuda soberana sigue castigada. El riesgo país no bajó con fuerza y quedó lejos de los cerca de 450 bps de septiembre, lo que el informe plantea como oportunidad de recompra.",
-    "pdf": "AW111226_compressed.pdf",
-    "vistas": [
-     {
-      "activo": "Bonos soberanos",
-      "sesgo": "alcista",
-      "texto": "Deuda castigada y lejos de los niveles de septiembre; ven potencial de recompra"
-     }
-    ]
-   },
-   {
-    "fecha": "2026-12-09",
-    "tipo": "Informes",
-    "titulo": "Estrategia Internacional",
-    "autor": "Germán Fermo",
-    "resumen": "Con el título 'Caos intradiario como escenario base y un Wall Street que sobreactúa todo evento posible', describe un mercado muy volátil que reacciona en exceso a cada noticia. Marca petróleo en 83,15, tasa a 2 años en 4,80%, a 30 años en 5,34%, oro en 3.806 y VIX en 21,9.",
-    "pdf": "Reporte de Estrategia Internacional 09-12-26_compressed.pdf",
-    "vistas": [
-     {
-      "activo": "S&P 500",
-      "sesgo": "cautela",
-      "texto": "Caos intradiario como escenario base; el mercado sobreactúa cada evento"
-     }
-    ]
-   },
-   {
-    "fecha": "2026-12-09",
-    "tipo": "Informes",
-    "titulo": "Análisis Técnico Mercado Argentino y Globales",
-    "autor": "Rubén J. Ullúa (analista técnico)",
-    "resumen": "El Merval en dólares (CCL) sigue recuperándose desde 1.232,3 y en pesos desde 77.027, sin cambios relevantes. El S&P 500 frenó la baja en 6.882 (máximo 7.844) y muestra una fuerte recuperación; el Nasdaq 100 rebota desde 24.910.",
-    "pdf": "Reporte Análisis Técnico IEB+ - 091226.pdf",
-    "vistas": [
-     {
-      "activo": "Merval USD (CCL)",
-      "sesgo": "rebote",
-      "texto": "Frenó en 1.232,3 USD y recuperación en curso"
-     },
-     {
-      "activo": "Merval pesos",
-      "sesgo": "rebote",
-      "texto": "Frenó en 77.027 y se recupera"
-     },
-     {
-      "activo": "S&P 500",
-      "sesgo": "rebote",
-      "texto": "Frenó en 6.882 (máximo 7.844) con fuerte recuperación"
-     },
-     {
-      "activo": "Nasdaq 100",
-      "sesgo": "rebote",
-      "texto": "Frenó en 24.910 (máximo 31.360) y rebota"
-     }
-    ]
    }
   ],
   "comparacion": [
    {
     "activo": "Merval USD (CCL)",
     "sesgo": "rebote",
-    "texto": "Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD",
-    "fecha": "2026-12-21",
+    "texto": "Recuperación desde 1.232 extendida a máximos de 1.580 USD",
+    "fecha": "2026-12-28",
     "informe": "Análisis Técnico Mercado Argentino y Globales",
     "detector": "en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN)",
     "coincide": "sí"
@@ -12313,8 +12253,8 @@
    {
     "activo": "Merval pesos",
     "sesgo": "rebote",
-    "texto": "Frenó en 77.027 y recuperación en curso",
-    "fecha": "2026-12-21",
+    "texto": "Se extiende la recuperación desde el mínimo de 77.027",
+    "fecha": "2026-12-28",
     "informe": "Análisis Técnico Mercado Argentino y Globales",
     "detector": "en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN)",
     "coincide": "sí"
@@ -12322,8 +12262,8 @@
    {
     "activo": "S&P 500",
     "sesgo": "cautela",
-    "texto": "Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos",
-    "fecha": "2026-12-21",
+    "texto": "Fuerte suba semanal, pero queda frente a resistencia importante en 7.470-7.630",
+    "fecha": "2026-12-28",
     "informe": "Análisis Técnico Mercado Argentino y Globales",
     "detector": "en la propuesta (SPY); momentum 12m +24%",
     "coincide": "no"
@@ -12331,11 +12271,38 @@
    {
     "activo": "Nasdaq 100",
     "sesgo": "cautela",
-    "texto": "Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000",
-    "fecha": "2026-12-21",
+    "texto": "Fuerte avance que lo deja ante resistencia importante en 28.000-29.000",
+    "fecha": "2026-12-28",
     "informe": "Análisis Técnico Mercado Argentino y Globales",
     "detector": "apto pero no propuesto; momentum 12m +27%",
     "coincide": "no"
+   },
+   {
+    "activo": "Dólar (tipo de cambio)",
+    "sesgo": "neutral",
+    "texto": "Tipo de cambio oficial estable en torno a ARS 1.630 mientras el BCRA compra divisas",
+    "fecha": "2026-12-24",
+    "informe": "Argentina Weekly",
+    "detector": "cobertura en precio neutral",
+    "coincide": "parcial"
+   },
+   {
+    "activo": "Bonos soberanos",
+    "sesgo": "alcista",
+    "texto": "Compras del BCRA y reservas brutas por encima de USD 52.000 MM sostienen el momentum",
+    "fecha": "2026-12-24",
+    "informe": "Argentina Weekly",
+    "detector": "en la propuesta moderada (AL30, TIR 13.55%)",
+    "coincide": "sí"
+   },
+   {
+    "activo": "Tasa fija",
+    "sesgo": "alcista",
+    "texto": "Las tasas cortas se calmaron con la inyección de pesos por compras de dólares",
+    "fecha": "2026-12-24",
+    "informe": "Argentina Weekly",
+    "detector": "breakeven neutral",
+    "coincide": "parcial"
    }
   ]
  },

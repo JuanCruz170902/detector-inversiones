@@ -110,31 +110,30 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 
 | Activo | IEB | Detector | ¿Coinciden? |
 |---|---|---|---|
-| Merval USD (CCL) | rebote: Recuperación en curso desde 1.347,7 hacia la zona de 1.530,7 USD (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
-| Merval pesos | rebote: Frenó en 77.027 y recuperación en curso (2026-12-21) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
-| S&P 500 | cautela: Podría subir hasta 7.300-7.600, pero desde ahí espera que retome la baja hacia 7.000-6.880 o menos (2026-12-21) | en la propuesta (SPY); momentum 12m +24% | **no** |
-| Nasdaq 100 | cautela: Fuerte avance semanal, pero enfrenta una resistencia importante en 28.000-29.000 (2026-12-21) | apto pero no propuesto; momentum 12m +27% | **no** |
+| Merval USD (CCL) | rebote: Recuperación desde 1.232 extendida a máximos de 1.580 USD (2026-12-28) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
+| Merval pesos | rebote: Se extiende la recuperación desde el mínimo de 77.027 (2026-12-28) | en la propuesta del perfil riesgoso (GGAL, PAMP, TRAN) | sí |
+| S&P 500 | cautela: Fuerte suba semanal, pero queda frente a resistencia importante en 7.470-7.630 (2026-12-28) | en la propuesta (SPY); momentum 12m +24% | **no** |
+| Nasdaq 100 | cautela: Fuerte avance que lo deja ante resistencia importante en 28.000-29.000 (2026-12-28) | apto pero no propuesto; momentum 12m +27% | **no** |
+| Dólar (tipo de cambio) | neutral: Tipo de cambio oficial estable en torno a ARS 1.630 mientras el BCRA compra divisas (2026-12-24) | cobertura en precio neutral | parcial |
+| Bonos soberanos | alcista: Compras del BCRA y reservas brutas por encima de USD 52.000 MM sostienen el momentum (2026-12-24) | en la propuesta moderada (AL30, TIR 13.55%) | sí |
+| Tasa fija | alcista: Las tasas cortas se calmaron con la inyección de pesos por compras de dólares (2026-12-24) | breakeven neutral | parcial |
 
 ## Alertas
 
+- [ALTA] TSLA · investigación oficial: Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles
 - [ALTA] AAPL · investigación oficial: Japanese vehicle exporter Apple International orders probe into Thai sales - Tokyo Brief
 - [ALTA] NVDA · investigación oficial: Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos
 - [ALTA] NVDA · investigación oficial: Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion - Bloomberg.com
-- [ALTA] NVDA · investigación oficial: Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress - Yahoo Finance
 - [ALTA] NVDA · investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom
-- [ALTA] TSLA · investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto
 - [ALTA] WMT · investigación oficial: Police continue probe after Greensboro Walmart evacuation; threat deemed not credible - WXLV
 - [ALTA] WMT · investigación oficial: Walmart (WMT) Is Under FTC Investigation Over Personalized Pricing - Simply Wall St
+- [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
 - [ALTA] WMT · investigación oficial: FTC Drags Walmart (NYSE: WMT), Airlines, And Gig Platforms Into Personalized Pricing Probe With Revenue Stakes As High As 5% - Foreign Policy Journal
 - [MEDIA] energia_ar · El sector energía argentina cae hoy -3.3% mediana (7 papeles; el peor TRAN -4.0%) (afecta: CEPU, EDN, PAMP, TGNO4, TGSU2, TRAN, YPFD)
-- [MEDIA] NVDA · rebaja de analistas: Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha
-- [MEDIA] TSLA · demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io
-- [MEDIA] TSLA · demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan
-- [MEDIA] KO · rebaja de analistas: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
 - [MEDIA] BABA · demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?
+- [MEDIA] BABA · demandas: Alibaba Group Faces Securities Class Action Lawsuit Over AI Chips - Smartkarma
 - [MEDIA] BABA · rebaja de analistas: Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade - MarketBeat
 - [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang
-- [MEDIA] XOM · demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com
 - [MEDIA] BABA · demandas: UC Browser promised privacy. A lawsuit says it sent Alibaba a copy - PPC Land
 - [MEDIA] GOOGL · demandas: GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit - PR Newswire
 - [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
@@ -142,6 +141,10 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
 - [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
 - [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
+- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
+- [MEDIA] TSLA · emitió acciones: +19% en circulación
+- [MEDIA] JNJ · margen neto cae 11.1 pp interanual
+- [MEDIA] BABA · Piotroski F 3/7: fundamentos en deterioro
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -178,7 +181,7 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 ### Papeles a revisar (semáforo rojo)
 
 - AAPL: alerta alta (noticia): investigación oficial: Japanese vehicle exporter Apple International orders probe into Thai sales - Tokyo Brief
-- BABA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (noticia): demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?
+- BABA: está -31% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire; debajo de su media de 200 ruedas (tendencia bajista)
 - BBAR: está -48% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BYMA: está -23% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -191,7 +194,7 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - PBR: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -41% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - TGNO4: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); alerta media (sector): El sector energía argentina cae hoy -3.3% mediana (7 papeles; el peor TRAN -4.0%)
-- TSLA: alerta alta (noticia): investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto; alerta media (noticia): demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io; alerta media (noticia): demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan
+- TSLA: alerta alta (noticia): investigación oficial: Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles; alerta media (contable): emitió acciones: +19% en circulación
 - VALE: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - WMT: alerta alta (noticia): investigación oficial: Police continue probe after Greensboro Walmart evacuation; threat deemed not credible - WXLV; alerta alta (noticia): investigación oficial: Walmart (WMT) Is Under FTC Investigation Over Personalized Pricing - Simply Wall St; alerta alta (noticia): investigación oficial: FTC Drags Walmart (NYSE: WMT), Airlines, And Gig Platforms Into Personalized Pricing Probe With Revenue Stakes As High As 5% - Foreign Policy Journal
 - YPFD: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
@@ -204,12 +207,12 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 | GGAL (Grupo Financiero Galicia Sa) | 2025-03-31 6-K | – | 23% | – | último dato en la SEC: 2025-03-31 |
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
 | TRAN () | –  | – | – | – | – |
-- AMZN: Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom. (Yahoo Finance, 2026-12-29)
-- AMZN: What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace? (Yahoo Finance, 2026-12-28)
-- AMZN: Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open (Yahoo Finance, 2026-12-28)
+- AMZN: Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex (Yahoo Finance, 2026-12-29)
+- AMZN: Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027? (Yahoo Finance, 2026-12-29)
+- AMZN: Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027 (Yahoo Finance, 2026-12-29)
 - TRAN: Phan Tran Tuan Anh – rating FIDE, torneos y resultados - World Chess (World Chess, 2026-12-28)
+- TRAN: La Junta General de Accionistas de PTSC eligió al Sr. Tran Ngoc Chuong para que continúe desempeñando sus funciones como miembro del Consejo de Administración. - Vietnam.vn (Vietnam.vn, 2026-12-29)
 - TRAN: El presidente de la Asamblea Nacional, Tran Thanh Man, afirma: Desarrollar una estrategia integral de IA para mejorar la calidad y la eficacia de las operaciones de la Asamblea Nacional. - Vietnam.vn (Vietnam.vn, 2026-12-28)
-- TRAN: El presidente de la Asamblea Nacional, Tran Thanh Man, afirmó: La transformación digital debe estar vinculada a resultados y productos concretos. - Vietnam.vn (Vietnam.vn, 2026-12-28)
 
 ## Backtest de la regla de renta variable
 
@@ -258,6 +261,6 @@ Paper trading: valor $ 399.074 sobre $ 400.000 aportados (-0.23%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (9 altas, 22 medias, 9 bajas)
+- sec_y_noticias: ok (30 balances, 26 con noticias)
+- alertas: ok (9 altas, 18 medias, 9 bajas)
 - bcra_badlar_serie: ok

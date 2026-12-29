@@ -587,9 +587,25 @@
   "9315c3b81bd6": "2026-12-29T00:16-03:00",
   "54784214b72a": "2026-12-29T00:16-03:00",
   "483d6b426a71": "2026-12-29T00:16-03:00",
-  "99732baba25d": "2026-12-29T01:51-03:00"
+  "99732baba25d": "2026-12-29T01:51-03:00",
+  "4422506a4407": "2026-12-29T09:50-03:00",
+  "fa9bf03e42ef": "2026-12-29T09:50-03:00"
  },
  "actuales": [
+  {
+   "id": "4422506a4407",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-29",
+   "link": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html?.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-29T09:50-03:00"
+  },
   {
    "id": "28b6dd77b8c6",
    "tipo": "noticia",
@@ -633,20 +649,6 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "bb3acc31dd50",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress - Yahoo Finance",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWVZYSHBsbVFPY3VfSkpQUW5QZk5sV2c3VGRXNkhaYjA2cjFiYk9iV2J5aVpIR3BKSXRfNHlRQTVUZnlzTm5ZTWhxQ3RpdU05eXl4TjZSYW96MHVVWTRLUlRNbUhodndqU1Y2RVVmZTlMdERpNS1mS05vellpaUxmY0JMR2xIbFNTX3VSaW82YW4xX3duc3B2Z2FYQjg4SUNPRmVKTjUxOUNtb29Bb09OcW9aNVhXT3NqLWVjcXk3Z0ROcmpBbTUyWUtmQ3VTanFaWXkyYkZ3bm1EYnhL?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
    "id": "6b06b677a9ee",
    "tipo": "noticia",
    "nivel": "alta",
@@ -657,20 +659,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
    "afecta": [
     "NVDA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "2e5a44ca22d0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla delivers first Cybercab to private customer while US safety probe continues - HT Auto",
-   "fuente": "HT Auto",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2x5dUpfem5qNDdndGxyTERDdW9SWGlUUzR6bjQ3NUJybVNfdUVoS1Z5Rk9oWnhBMG5hMzdpajZqalE2ZE1uQzhRZVRPbDdJVFMzTVlnQ3FjaTdfVmtMX1hGQ19NeFltVDVPQ01ubW1TSzQwQjRZUUtpX3JhSktVN2NnTVRQSXFMa0Q0UE5OcnVobnI4TFcxVkc1aHhRN2lMV3RCX1VjQ08yc2dQR1dBeW5SMUEwT0ZxTnRtaE5NQ3lwSTBjR212UDBXRHdLM3daM0pzVWFjRG5QUmplZDlxYVU5R1BRTmV1OHRKadIB8gFBVV95cUxNYVVqRFoyeTQyNjdkaFB2dTJsVG9kcXRtdW84RnJxRlktMTBrbFNjYUNMUm5lcXhmWThrRXJUQUpUNEg1X2NBSGQ5Q285cnhWNEFWSzdFOVp2X21rRy0tQ2RDVjBCVnhydzd2VlpyNVJMcU5mX2p2QTVIMmpVU0Y3aC1VTUk3VWJmeTRIc2xORVZFaWNyYXNqYWl3OE1VM253RXRDenpEaktoWHkyMGd5TXB3ZHZnamtfTVVVQmN0VVZCb1gtQnFvRXhIaVBzVTZTWWxsLVVYR0g0cHpRMTBsV095TXd1NUlvLXp0S3NJd05RQQ?oc=5",
-   "afecta": [
-    "TSLA"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
   },
@@ -699,6 +687,20 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2RfazZlV21Oam9vMHJTWlJVOFJjUm5yX3loeDZUanhXR1JOV2xsUE85dllhUFY1Ym44WmVKbUZBaGFhRm9Malc0TU1LMzA0bFA3cjFoSWtKa3h3aWtLbzRlTTliZm14Smo5cUU1RE1IeU9HZGhVWE04SG5DeFI3Q2NPb1JyQW1sZjNrV0lXM2thS3R0em5HTklCVy05dUdvQ2Y5emk3MTZDSU5obEFmRHdsSmZTdDA0ZndzcWh6bkZEUWx0TUdaVTBvV0lGdnYy0gHWAUFVX3lxTFBMY19XMW1mbkVNTUVvc0tFVmk5Z3AzcHFfZDNKTVE5TUhOSjBubjIzN0FqOTByNmh1bTd3bTZXZFY0NU03MVdib2w1SnFHa1drb0hGVm9WelNFMUJOQUJIZjhZYU1BbHU1TFlZd3Y4bl9mOEZ3Y0VoaXZsZDdLQkdzaVlzT25IOHBobVRDelFIYUNneWtZWHZqTUhyRmlkbER3Y1ZKM01TYkZGOVlWSFRjeGxQdVVZNGJGS1NIMWEtRk5pUEZycDMtM21jR1cwNGxwRllkNkE?oc=5",
    "afecta": [
     "WMT"
+   ],
+   "vista_desde": "2026-12-28T20:21-03:00"
+  },
+  {
+   "id": "7a17cd2b4f9d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkJIb3Vfei1BLW1UOTRxcGZEb2JvTmhhdFF6M1hwTG95U1pHazdYX216OWhEQ18xZk1EamxHZVBqRlk3Qm5GZXZKSm5GZXpmd0tLODlEU0ZLZVQ0MVVJc2tMdDhEQUx1Tlh4VXRGSVFVb3FrRnNOV2o0cUNQamRzemg5YWJ6QjlUUksxR3A0SXhJNWlYcWhSN2dwZzlfdFdHbEVqbGVMcHdiS1lWQlh3ZnJmbEhBWEJYejNCOEVyb3R5alQzVnVrN0RUb043UVQ1SmVkeGlKNGZieDJoMTF3ejUtYzdtMS1NelIyYVB4d0NZR1dsQVhBUHM3RG9ZUzBOZkpydUFYYU9VZjg?oc=5",
+   "afecta": [
+    "BABA"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
   },
@@ -737,62 +739,6 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "99732baba25d",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "rebaja de analistas: Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade - Seeking Alpha",
-   "fuente": "Seeking Alpha",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUjIxWnktZjRJWkxYemMzWmxqNWdqdlY4Y28xTzFJbElKNXpuLXlDdms3REhkSUtWU0xfN09sOWo2VkZhNEVwWmhyWjZuZGszbWtYeXBpSzcwN1g0SS1VNEhRZjZIRDE4MXhRMzdmM29jVHVpbW1ielg5dXBGR1dnTklOTXc5T2lOSUhVcXNHVFdQU2IxMF9KdGNrRU4yXy03TkNkWS1ZZVhaZDlCOHRHUms0dFF3VGZuZlhHeGhTQWdZTXJSUTlJVE1R?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-29T01:51-03:00"
-  },
-  {
-   "id": "2269d6dd4b2a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla Autopilot Lawsuit: Semi Seen 11.2 Seconds Out - shattered.io",
-   "fuente": "shattered.io",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejRRLVRzSG5XZ0lDVktBQXpPOFQxLVBHbjRHamYzc3B6YXp6bHJzSXluMngydmpxeGU4ek0wSVZTN0VPQ2ljNHdiVXpHWUxHNHNDYW5KTVN0MGItdEVjVG9mRllkV2dSQVBqV082amRmX2g0VGFNTzc4QkllRXhrVDM3c1lld28?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "207bbdb335e5",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "TSLA",
-   "texto": "demandas: Tesla sued over fatal 2025 crash tied to driver-assistance tech - Sowetan",
-   "fuente": "Sowetan",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "9315c3b81bd6",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "KO",
-   "texto": "rebaja de analistas: PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-28",
-   "link": "https://stocktwits.com/news-articles/markets/equity/pepsi-co-downgraded-coca-cola-price-target-raised-as-freedom-broker-plays-down-weight-loss-drug-fears/cNdMubiRaaO?.tsrc=rss",
-   "afecta": [
-    "KO"
-   ],
-   "vista_desde": "2026-12-29T00:16-03:00"
-  },
-  {
    "id": "483d6b426a71",
    "tipo": "noticia",
    "nivel": "media",
@@ -805,6 +751,20 @@
     "BABA"
    ],
    "vista_desde": "2026-12-29T00:16-03:00"
+  },
+  {
+   "id": "fa9bf03e42ef",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Alibaba Group Faces Securities Class Action Lawsuit Over AI Chips - Smartkarma",
+   "fuente": "Smartkarma",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejhZX0pDNFkzRFpGTkxEY1l1M2VnZEJVSFM1eThoMElvSDgxUjJNUk5oMEo1dkEtVkVXZ1JQWUVYM2NKc2RUdEpwQ056NzYyZ180MGdnT2F5cnJCUTZyTUN6N0x6NlMxWXhrWksyVGxFeVBseDlWMU5zRE9UMno0Mzl5SUJteWN5Mkh5eUtjNC1POG5QLU9JcmtEUEZIbnRtRDZWUkhaYzQ3d1NXcGlJZjJudTdRSkpuVFM5SlZBeEZFQkFu?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-29T09:50-03:00"
   },
   {
    "id": "03dab71bd59f",
@@ -833,20 +793,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
-   "id": "54784214b72a",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "XOM",
-   "texto": "demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com",
-   "fuente": "EnergyNow.com",
-   "fecha": "2026-12-27",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRUxia1I0TnVPNTBvR09iT2U1R2tKekY1Ui1NWHN2N1hzUi1jWWQ1cDBLamNCSWlseHhsaVk3MC1WNk0weVM3ZWZucmtfYlY5SkNhUk5JX3FmQ2hUdC1PdlF2UlNrNm1QSDJWd0VmOFBWYjkzaVpGS0ZTUWNGYzJnRENmSk5EMThBcUVZZFdfVV8tNkExN2tqNVlxR0hlMUk4Y05od2QyMkw2VG4yTHFGY1hWSExNVS1RTW9nNGZKYzZ1Y1RVZTBwQ1pUeWt0emFLdE14STZTVHR1OWo5cFMybXhtX0paemM?oc=5",
-   "afecta": [
-    "XOM"
-   ],
-   "vista_desde": "2026-12-29T00:16-03:00"
   },
   {
    "id": "d1cc7d0a4a7b",
@@ -1157,7 +1103,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-29T01:51-03:00",
+ "actualizado": "2026-12-29T09:50-03:00",
  "precios_dia": {
   "hora": "2026-12-28T20:21-03:00",
   "precios": {
