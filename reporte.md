@@ -5,11 +5,11 @@
 ## Contexto macro
 
 - Inflación último mes (%): 1.5
-- TNA plazo fijo prom. (%): 21.01
+- TNA plazo fijo prom. (%): 21.03
 - Dólar oficial: 1655.0
-- Dólar MEP: 1652.0
-- Dólar CCL: 1743.5
-- Riesgo país (pb): 791.0
+- Dólar MEP: 1652.7
+- Dólar CCL: 1741.1
+- Riesgo país (pb): 803.0
 - Inflación esperada mensual (%): 1.77
 - Devaluación A3500 último mes (%): 1.38
 
@@ -17,12 +17,9 @@
 
 | Tasa fija | TEA | CER | TIR real | Inflación implícita mensual |
 |---|---|---|---|---|
-| S16F7 | 28.87% | TZXM7 | 6.76% | 1.58% |
-| S26F7 | 28.56% | TZXM7 | 6.76% | 1.56% |
-| S16A7 | 29.56% | TZXA7 | 6.19% | 1.67% |
-| T30A7 | 29.76% | TZXA7 | 6.19% | 1.68% |
-| T31Y7 | 29.27% | TZXA7 | 6.19% | 1.65% |
-| S31G7 | 32.61% | TZXS7 | 7.75% | 1.75% |
+| S29E7 | 28.87% | X29E7 | 28.88% | 0.0% |
+| S16F7 | 29.12% | X29E7 | 28.88% | 0.02% |
+| S26F7 | 29.31% | X29E7 | 28.88% | 0.03% |
 
 ## Soberanos en dólares
 
@@ -42,53 +39,53 @@
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
-- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.69% mensual vs 1.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial -0.2%.
-- Riesgo país 791 pb.
+- Inflación implícita 0.02% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.71% mensual vs 1.38% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.1%.
+- Riesgo país 803 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | TZXM7 | 21717 VN | $ 52.457 | $ 42 |
+| cer | X29E7 | 55265 VN | $ 59.951 | $ 48 |
 | dollar_linked | D12M7 | 18 VN | $ 28.998 | $ 23 |
-| liquidez | CAUCION/FCI MM |  | $ 68.479 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 60.979 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.396 sobre $ 400.000 aportados (+1.85%); mismos aportes en MEP: $ 388.356.
+Paper trading: valor $ 407.396 sobre $ 400.000 aportados (+1.85%); mismos aportes en MEP: $ 388.521.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
-- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.69% mensual vs 1.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial -0.2%.
-- Riesgo país 791 pb.
+- Inflación implícita 0.02% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.71% mensual vs 1.38% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.1%.
+- Riesgo país 803 pb.
 
 Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
+| cer | X29E7 | 41449 VN | $ 44.964 | $ 36 |
 | cedears_etf | SPY | 2 acciones | $ 42.620 | $ 34 |
-| cer | TZXM7 | 12409 VN | $ 29.974 | $ 24 |
 | hard_dollar | AL30 | 34 VN | $ 29.937 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 47.387 | $ 0 |
+| liquidez | CAUCION/FCI MM |  | $ 32.385 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 407.132 sobre $ 400.000 aportados (+1.78%); mismos aportes en MEP: $ 388.356.
+Paper trading: valor $ 407.132 sobre $ 400.000 aportados (+1.78%); mismos aportes en MEP: $ 388.521.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
-- Inflación implícita 1.63% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.69% mensual vs 1.38% del último mes → cobertura neutral.
-- Brecha MEP/oficial -0.2%.
-- Riesgo país 791 pb.
+- Inflación implícita 0.02% mensual vs esperada 1.77%: el mercado descuenta MENOS inflación de la esperada → conviene CER.
+- Dollar linked: devaluación implícita 1.71% mensual vs 1.38% del último mes → cobertura neutral.
+- Brecha MEP/oficial -0.1%.
+- Riesgo país 803 pb.
 
 Propuesta para $ 150.000:
 
@@ -104,7 +101,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aportes en MEP: $ 388.356.
+Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aportes en MEP: $ 388.521.
 
 ## Especialistas de IEB vs detector
 
@@ -116,7 +113,7 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 | Nasdaq 100 | cautela: Fuerte avance que lo deja ante resistencia importante en 28.000-29.000 (2026-12-28) | apto pero no propuesto; momentum 12m +25% | **no** |
 | Dólar (tipo de cambio) | neutral: Tipo de cambio oficial estable en torno a ARS 1.630 mientras el BCRA compra divisas (2026-12-24) | cobertura en precio neutral | parcial |
 | Bonos soberanos | alcista: Compras del BCRA y reservas brutas por encima de USD 52.000 MM sostienen el momentum (2026-12-24) | en la propuesta moderada (AL30, TIR 13.08%) | sí |
-| Tasa fija | alcista: Las tasas cortas se calmaron con la inyección de pesos por compras de dólares (2026-12-24) | breakeven neutral | parcial |
+| Tasa fija | alcista: Las tasas cortas se calmaron con la inyección de pesos por compras de dólares (2026-12-24) | el detector prefiere cer | **no** |
 
 ## Alertas
 
@@ -126,25 +123,25 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 - [ALTA] TSLA · investigación oficial: NHTSA expands probe of Tesla door handles to 3.7M vehicles - Transport Topics
 - [ALTA] TSLA · investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's
 - [ALTA] TSLA · investigación oficial: US expands Tesla door handle safety probe to 3.7 million vehicles - Anadolu Ajansı
-- [ALTA] AAPL · investigación oficial: Japanese vehicle exporter Apple International orders probe into Thai sales - Tokyo Brief
 - [ALTA] NVDA · investigación oficial: Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion - Bloomberg.com
 - [ALTA] NVDA · investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom
 - [ALTA] WMT · investigación oficial: Police continue probe after Greensboro Walmart evacuation; threat deemed not credible - WXLV
 - [ALTA] WMT · investigación oficial: Walmart (WMT) Is Under FTC Investigation Over Personalized Pricing - Simply Wall St
-- [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
 - [MEDIA] AMZN · aranceles / sanciones: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’
 - [MEDIA] GOOGL · Incidente de ciberseguridad relevante (8-K ítem 1.05)
 - [MEDIA] AMZN · demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com
 - [MEDIA] AMZN · demandas: Amazon Sued Over Disability Discrimination as Complaint Alleges Nationwide Workplace Violations - USA Herald
 - [MEDIA] AMD · demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Simply Wall St
 - [MEDIA] V · rebaja de analistas: Visa: The Upside Is Already Priced In (Rating Downgrade) (V) - Seeking Alpha
-- [MEDIA] BABA · demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - Morningstar
+- [MEDIA] BABA · demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - PR Newswire
 - [MEDIA] BABA · demandas: Alibaba securities lawsuit expands its class pe... - Pluang
-- [MEDIA] GOOGL · demandas: Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Webull
 - [MEDIA] WMT · demandas: Garfield v. Wang: Delaware Court Dismisses VIZIO and Walmart Merger Lawsuit - Legal Desire
 - [MEDIA] BABA · demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?
 - [MEDIA] BABA · demandas: Alibaba Group Faces Securities Class Action Lawsuit Over AI Chips - Smartkarma
-- [MEDIA] GOOGL · demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang
+- [MEDIA] XOM · demandas: U.S. Supreme Court to Hear Landmark Climate Lawsuit Against ExxonMobil and Suncor – Billions in Potential Liability at Stake - EnergyNow.com
+- [MEDIA] BABA · demandas: UC Browser promised privacy. A lawsuit says it sent Alibaba a copy - PPC Land
+- [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -155,7 +152,6 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 - **corrección en tendencia** · KO corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +52% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · JNJ corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +38% en 12 meses: posible punto de entrada.
 - **corrección en tendencia** · NEM corrige (RSI 37) pero sigue sobre su media de 200 ruedas y sube +21% en 12 meses: posible punto de entrada.
-- **nuevo en el top** · TGSU2 entró hoy entre los mejores del ranking de momentum del detector.
 
 ### Sectores (mediana, en pesos)
 
@@ -182,8 +178,7 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- AAPL: alerta alta (noticia): investigación oficial: Japanese vehicle exporter Apple International orders probe into Thai sales - Tokyo Brief
-- BABA: está -32% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire; debajo de su media de 200 ruedas (tendencia bajista)
+- BABA: está -32% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -9% en el último mes
 - BBAR: está -48% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BYMA: está -23% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -213,8 +208,8 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 | PAMP (Pampa Energy Inc.) | 2024-12-31 20-F | 33.0% | 19% | – | último dato en la SEC: 2024-12-31 |
 | TGSU2 (Gas Transporter Of The South Inc) | 2024-12-31 20-F | 30.3% | 17% | – | último dato en la SEC: 2024-12-31 |
 - AMZN: The AI trade has swallowed the stock market. Investors are barely noticing — yet. (Yahoo Finance, 2026-12-29)
-- AMZN: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’ (Yahoo Finance, 2026-12-30)
-- AMZN: One AI Stock to Buy in 2027 and Hold for Five Years (Yahoo Finance, 2026-12-30)
+- AMZN: Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi (Yahoo Finance, 2026-12-30)
+- AMZN: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes (Yahoo Finance, 2026-12-30)
 - PAMP: Pampa Energía cerró la compra de las acciones de AES en tres centrales termoeléctricas - eolomedia (eolomedia, 2026-12-30)
 - PAMP: Pampa Energía cerró la compra a AES y se queda con el 30% de la central Guillermo Brown - Shale24 (Shale24, 2026-12-29)
 - PAMP: Pampa Energía cerró a la baja y terminó sus operaciones en 4932.50 pesos - 재경일보 (재경일보, 2026-12-29)
@@ -268,6 +263,6 @@ Paper trading: valor $ 399.180 sobre $ 400.000 aportados (-0.20%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias); 1 errores
-- alertas: ok (12 altas, 26 medias, 10 bajas)
+- sec_y_noticias: ok (30 balances, 27 con noticias)
+- alertas: ok (10 altas, 24 medias, 10 bajas)
 - bcra_badlar_serie: ok

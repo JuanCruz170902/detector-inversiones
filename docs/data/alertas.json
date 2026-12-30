@@ -694,20 +694,6 @@
    "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
-   "id": "28b6dd77b8c6",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "AAPL",
-   "texto": "investigación oficial: Japanese vehicle exporter Apple International orders probe into Thai sales - Tokyo Brief",
-   "fuente": "Tokyo Brief",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWndzZHVqS1V0YmVNWkRKa2pJcVVNTlE5VlM3NTd4b2FOa3Y2RWhnZDRDc3ZkLW9UV1JQaGJlWUtBUXMwTlpkRHBhOEpRZFMxRkdfRGluZmpmWWZkcXNXRGVKdWZYdGJIVjA5eWlSTDh2ZjB2Z3QxekFrZnlxMFNhb2NLZm40a1NmOFg3V1ZFa2JOOEFYOE5z?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
    "id": "e6ee9ec6386c",
    "tipo": "noticia",
    "nivel": "alta",
@@ -764,18 +750,18 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "7a17cd2b4f9d",
+   "id": "ebefdc471271",
    "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "BABA",
-   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkJIb3Vfei1BLW1UOTRxcGZEb2JvTmhhdFF6M1hwTG95U1pHazdYX216OWhEQ18xZk1EamxHZVBqRlk3Qm5GZXZKSm5GZXpmd0tLODlEU0ZLZVQ0MVVJc2tMdDhEQUx1Tlh4VXRGSVFVb3FrRnNOV2o0cUNQamRzemg5YWJ6QjlUUksxR3A0SXhJNWlYcWhSN2dwZzlfdFdHbEVqbGVMcHdiS1lWQlh3ZnJmbEhBWEJYejNCOEVyb3R5alQzVnVrN0RUb043UVQ1SmVkeGlKNGZieDJoMTF3ejUtYzdtMS1NelIyYVB4d0NZR1dsQVhBUHM3RG9ZUzBOZkpydUFYYU9VZjg?oc=5",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "aranceles / sanciones: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-30",
+   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
    "afecta": [
-    "BABA"
+    "AMZN"
    ],
-   "vista_desde": "2026-12-28T20:21-03:00"
+   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "fe704142be76",
@@ -852,10 +838,10 @@
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "BABA",
-   "texto": "demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - Morningstar",
-   "fuente": "Morningstar",
+   "texto": "demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - PR Newswire",
+   "fuente": "PR Newswire",
    "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLTRCMHh3aXVGSWpkc3ZRRGlZWHJBVjdRMndCUFh1d1JjYW9SbnhCalFLN3o0OGM0cHpZNk1MNjhRc3BiOU03dnIzcnp2ZmVJRUNRenI3QlRMc0twaUVBdUNkZ1paUHFHazFsalY1cWpnWVh4Q0NLakVJaGptWVNSdWcwdHFpV0lvcEV2TjdHZXpOWXhHdWtqM25WOWNvczBvYW0wUmtESk8zaGVpNW1DSUtROHVETEJfckFqd09lZURkTGU5eTB3bHVZa2NxTGJOTGpCeVdfT0xXV3JRaGUteW9wYjFCbnlyNTlvS2ViTWNrMHlMMlV2UWhKNW1FOW1OcFN4TTZyUk9Ja2xQOXlJQ3ZMTmU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNmJQSmFDTTFDZ20tQ1FpUlRVcGVBOWg3WndNazZRQWRHWnp1bndFcFBqQ1V2RC02eXhSbmxWTjRmbHd6bU5zcnhFSVJlVDgzei05M0Q5bWRuN21KS3lOQnZ4MEEycm52ZjE2NGVDdF9YbUJFSmhBSVFUTDFTMmFzSkVZSEhxUUtWUEstQ05pNk1JOUJzTVNJUmRwczdPMDZ1ZFBfZVF5RnN6QUdDVW5nMDlNbDU0d0g4Q19CTzZfMjN0dFFaN2FtLWlISGxPRUU3dmxiWlRMbWZNeEhGSUh5LVdqWHJzQ2diNHY0cUw4UEFQaVExMlVtdHBMWVdlVUtuaGpUWGpiem03WHRzSlE?oc=5",
    "afecta": [
     "BABA"
    ],
@@ -890,6 +876,20 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
+   "id": "483d6b426a71",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-29T00:16-03:00"
+  },
+  {
    "id": "fa9bf03e42ef",
    "tipo": "noticia",
    "nivel": "media",
@@ -902,20 +902,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-29T09:50-03:00"
-  },
-  {
-   "id": "e0e4b0ec88b4",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "demandas: A lawsuit alleges Alphabet’s June 2026 offering... - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-12-27",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVNRaEtTbEdnZHFLdmdqaF9JTkpacDFWTjZ3bXd6Sk5qbklJQ2ktT2RHb3VpZDJfNjJPWEh5S2g4Xy04QzZ3WC1xLVRSd0I4RFpud3N4SUtocExhejlJSE0yTHNFSVFuem93bC03SDhLMXktQXNVRmZWY0stSWRkb01zNXM?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
    "id": "54784214b72a",
@@ -1240,7 +1226,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-29T22:52-03:00",
+ "actualizado": "2026-12-30T00:40-03:00",
  "precios_dia": {
   "hora": "2026-12-29T22:52-03:00",
   "precios": {
