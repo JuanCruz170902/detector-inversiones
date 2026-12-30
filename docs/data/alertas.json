@@ -778,20 +778,6 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "ebefdc471271",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "aranceles / sanciones: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-30",
-   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-29T22:40-03:00"
-  },
-  {
    "id": "fe704142be76",
    "tipo": "evento",
    "nivel": "media",
@@ -890,20 +876,6 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "3b4b63878cf6",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "GOOGL",
-   "texto": "demandas: Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Webull",
-   "fuente": "Webull",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zbVgwRnkxS0YzM3BtOTAzQ205dE4zY1hmUHVLNnV4cWx6MGtPUk9uZFdySnltcEFuRlRVSGNoVk9oUVc5TEd1M0w1ZzFnZ0FuU3VhOXlPeFk?oc=5",
-   "afecta": [
-    "GOOGL"
-   ],
-   "vista_desde": "2026-12-29T22:40-03:00"
-  },
-  {
    "id": "03bb0adfb012",
    "tipo": "noticia",
    "nivel": "media",
@@ -916,20 +888,6 @@
     "WMT"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "483d6b426a71",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-29T00:16-03:00"
   },
   {
    "id": "fa9bf03e42ef",
@@ -1282,253 +1240,253 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-29T22:40-03:00",
+ "actualizado": "2026-12-29T22:52-03:00",
  "precios_dia": {
-  "hora": "2026-12-29T17:46-03:00",
+  "hora": "2026-12-29T22:52-03:00",
   "precios": {
    "AAPL": {
-    "precio": 29820.0,
-    "var_dia": -0.4
+    "precio": 29600.0,
+    "var_dia": -1.13
    },
    "AMD": {
-    "precio": 83000.0,
-    "var_dia": -0.77
+    "precio": 82250.0,
+    "var_dia": -1.67
    },
    "AMZN": {
-    "precio": 3290.0,
-    "var_dia": -0.37
+    "precio": 3287.5,
+    "var_dia": -0.45
    },
    "BABA": {
-    "precio": 15710.0,
-    "var_dia": -2.36
+    "precio": 15750.0,
+    "var_dia": -2.11
    },
    "BHP": {
     "precio": 65500.0,
     "var_dia": -1.5
    },
    "BRKB": {
-    "precio": 46600.0,
-    "var_dia": -0.04
+    "precio": 46440.0,
+    "var_dia": -0.38
    },
    "CVX": {
-    "precio": 23360.0,
-    "var_dia": 0.86
+    "precio": 23390.0,
+    "var_dia": 0.99
    },
    "DIA": {
-    "precio": 43760.0,
-    "var_dia": -0.36
+    "precio": 41260.0,
+    "var_dia": -6.05
    },
    "EEM": {
-    "precio": 19670.0,
-    "var_dia": -0.5
+    "precio": 19660.0,
+    "var_dia": -0.55
    },
    "EWJ": {
     "precio": 11080.0,
     "var_dia": -0.09
    },
    "EWZ": {
-    "precio": 26340.0,
-    "var_dia": 0.61
+    "precio": 26240.0,
+    "var_dia": 0.22
    },
    "FCX": {
-    "precio": 29500.0,
-    "var_dia": -1.0
+    "precio": 29480.0,
+    "var_dia": -1.07
    },
    "FXI": {
-    "precio": 10790.0,
-    "var_dia": -1.28
+    "precio": 10770.0,
+    "var_dia": -1.46
    },
    "GLD": {
-    "precio": 11280.0,
-    "var_dia": -1.65
+    "precio": 11260.0,
+    "var_dia": -1.83
    },
    "GOOGL": {
-    "precio": 8560.0,
-    "var_dia": -1.83
+    "precio": 8530.0,
+    "var_dia": -2.17
    },
    "INDA": {
     "precio": 8930.0,
     "var_dia": -0.94
    },
    "IWM": {
-    "precio": 46300.0,
-    "var_dia": -0.21
+    "precio": 46380.0,
+    "var_dia": -0.04
    },
    "JNJ": {
-    "precio": 30080.0,
-    "var_dia": -0.06
+    "precio": 30020.0,
+    "var_dia": -0.26
    },
    "JPM": {
-    "precio": 36080.0,
-    "var_dia": 0.16
+    "precio": 36120.0,
+    "var_dia": 0.27
    },
    "KO": {
     "precio": 32860.0,
     "var_dia": -0.6
    },
    "MELI": {
-    "precio": 21590.0,
-    "var_dia": -1.72
+    "precio": 21570.0,
+    "var_dia": -1.82
    },
    "META": {
-    "precio": 52125.0,
-    "var_dia": -1.23
+    "precio": 52175.0,
+    "var_dia": -1.13
    },
    "MSFT": {
-    "precio": 26740.0,
-    "var_dia": -0.81
+    "precio": 26660.0,
+    "var_dia": -1.11
    },
    "NEM": {
-    "precio": 61625.0,
-    "var_dia": -1.91
+    "precio": 61550.0,
+    "var_dia": -2.02
    },
    "NVDA": {
-    "precio": 10120.0,
-    "var_dia": -1.74
+    "precio": 10090.0,
+    "var_dia": -2.03
    },
    "PBR": {
-    "precio": 29080.0,
-    "var_dia": 0.9
+    "precio": 29060.0,
+    "var_dia": 0.83
    },
    "QQQ": {
-    "precio": 58625.0,
-    "var_dia": -0.84
+    "precio": 58500.0,
+    "var_dia": -1.05
    },
    "SPY": {
     "precio": 21310.0,
     "var_dia": -0.69
    },
    "TSLA": {
-    "precio": 44500.0,
-    "var_dia": -0.53
+    "precio": 44320.0,
+    "var_dia": -0.93
    },
    "V": {
-    "precio": 43040.0,
-    "var_dia": -0.27
+    "precio": 42760.0,
+    "var_dia": -0.92
    },
    "VALE": {
-    "precio": 8325.0,
-    "var_dia": -1.42
+    "precio": 8365.0,
+    "var_dia": -0.94
    },
    "WMT": {
-    "precio": 11970.0,
-    "var_dia": -0.25
+    "precio": 12010.0,
+    "var_dia": 0.08
    },
    "XLB": {
-    "precio": 4830.0,
-    "var_dia": 0.0
+    "precio": 4785.0,
+    "var_dia": -0.93
    },
    "XLE": {
-    "precio": 54825.0,
-    "var_dia": 1.05
+    "precio": 54725.0,
+    "var_dia": 0.87
    },
    "XLF": {
-    "precio": 48640.0,
-    "var_dia": -0.12
+    "precio": 48540.0,
+    "var_dia": -0.32
    },
    "XLI": {
-    "precio": 10510.0,
-    "var_dia": 0.09
+    "precio": 10440.0,
+    "var_dia": -0.57
    },
    "XLK": {
-    "precio": 6260.0,
-    "var_dia": -1.41
+    "precio": 6270.0,
+    "var_dia": -1.25
    },
    "XLP": {
-    "precio": 9670.0,
-    "var_dia": -0.46
+    "precio": 9635.0,
+    "var_dia": -0.82
    },
    "XLU": {
-    "precio": 5040.0,
-    "var_dia": -0.29
+    "precio": 5030.0,
+    "var_dia": -0.49
    },
    "XLV": {
-    "precio": 10900.0,
-    "var_dia": -0.09
+    "precio": 10920.0,
+    "var_dia": 0.09
    },
    "XLY": {
-    "precio": 4792.5,
-    "var_dia": -0.05
+    "precio": 4747.5,
+    "var_dia": -0.99
    },
    "XOM": {
-    "precio": 28280.0,
-    "var_dia": 1.07
+    "precio": 28200.0,
+    "var_dia": 0.78
    },
    "ALUA": {
-    "precio": 877.0,
-    "var_dia": -1.57
+    "precio": 876.5,
+    "var_dia": -1.62
    },
    "BBAR": {
-    "precio": 5700.0,
-    "var_dia": -0.86
+    "precio": 5690.0,
+    "var_dia": -1.04
    },
    "BMA": {
-    "precio": 10230.0,
-    "var_dia": -0.96
+    "precio": 10270.0,
+    "var_dia": -0.58
    },
    "BYMA": {
-    "precio": 240.0,
-    "var_dia": -1.43
+    "precio": 244.0,
+    "var_dia": 0.2
    },
    "CEPU": {
     "precio": 1918.0,
     "var_dia": -0.52
    },
    "COME": {
-    "precio": 36.2,
-    "var_dia": -2.92
+    "precio": 36.0,
+    "var_dia": -3.45
    },
    "CRES": {
-    "precio": 1465.0,
-    "var_dia": 0.41
+    "precio": 1464.0,
+    "var_dia": 0.34
    },
    "EDN": {
     "precio": 1250.0,
     "var_dia": -1.26
    },
    "GGAL": {
-    "precio": 5495.0,
-    "var_dia": -0.99
+    "precio": 5470.0,
+    "var_dia": -1.44
    },
    "LOMA": {
-    "precio": 3375.0,
-    "var_dia": -0.29
+    "precio": 3387.5,
+    "var_dia": 0.07
    },
    "MIRG": {
-    "precio": 1680.0,
-    "var_dia": -0.88
+    "precio": 1690.0,
+    "var_dia": -0.29
    },
    "PAMP": {
-    "precio": 4967.5,
-    "var_dia": 0.7
+    "precio": 4987.5,
+    "var_dia": 1.11
    },
    "SUPV": {
-    "precio": 1892.0,
-    "var_dia": -0.68
+    "precio": 1897.0,
+    "var_dia": -0.41
    },
    "TGNO4": {
-    "precio": 2855.0,
-    "var_dia": -2.14
+    "precio": 2872.5,
+    "var_dia": -1.54
    },
    "TGSU2": {
-    "precio": 8285.0,
-    "var_dia": -0.12
+    "precio": 8310.0,
+    "var_dia": 0.18
    },
    "TRAN": {
-    "precio": 3075.0,
-    "var_dia": -4.35
+    "precio": 3060.0,
+    "var_dia": -4.82
    },
    "TXAR": {
-    "precio": 693.5,
-    "var_dia": 0.5
+    "precio": 700.0,
+    "var_dia": 1.44
    },
    "VALO": {
-    "precio": 531.0,
-    "var_dia": -1.57
+    "precio": 532.0,
+    "var_dia": -1.39
    },
    "YPFD": {
-    "precio": 6625.0,
-    "var_dia": 0.76
+    "precio": 6640.0,
+    "var_dia": 0.98
    },
    "BAS27": {
     "precio": 98.0,
