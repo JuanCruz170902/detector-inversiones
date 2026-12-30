@@ -606,9 +606,50 @@
   "3b4b63878cf6": "2026-12-29T22:40-03:00",
   "ebefdc471271": "2026-12-29T22:40-03:00",
   "5d4a61032199": "2026-12-29T22:40-03:00",
-  "37ca99a13c29": "2026-12-29T22:40-03:00"
+  "37ca99a13c29": "2026-12-29T22:40-03:00",
+  "276decacf912": "2026-12-30T11:23-03:00",
+  "869e89470c13": "2026-12-30T11:23-03:00",
+  "c4fb2175e313": "2026-12-30T11:23-03:00",
+  "6499e72f4381": "2026-12-30T11:23-03:00",
+  "c9bfb77bbd38": "2026-12-30T11:23-03:00",
+  "dd1d437a4fc6": "2026-12-30T11:23-03:00",
+  "4c8e474a692e": "2026-12-30T11:23-03:00",
+  "56aa626f1f07": "2026-12-30T11:23-03:00",
+  "55f41437329c": "2026-12-30T11:23-03:00",
+  "aea9b763e607": "2026-12-30T11:23-03:00",
+  "8e19ebac364d": "2026-12-30T11:23-03:00",
+  "04482bf0faed": "2026-12-30T11:23-03:00",
+  "b5e089b6ad42": "2026-12-30T11:23-03:00"
  },
  "actuales": [
+  {
+   "id": "4c8e474a692e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Is The Megaspeed Probe Nvidia’s Biggest Risk Heading Into 2027? - Coinpedia",
+   "fuente": "Coinpedia",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1JEa1pITjBBc25LX2FOZENjMkMzOGNVaFlNVVI5WjhRT0VhYnE3VnhFcFJQQVRUT3hBdzJ3QzZaTFo1S2FyckpNbUpjVzFwT293UU5XVGI4MG1Kb2xDcnl2c3VmdGxyVlloazdPWkNsbnRkQ2EzWXMyWWlIM2JhQ3VST2dRQ182dXJTNGplQVZrVUdQWnNjNklOYjVLOXpUR2gw0gGoAUFVX3lxTE9WTzdKWGJBaURXeC1MZWZlTGxYX2RaRk5DSGZxX2ttT2lEcUNReTNKQjBwU1pLdXk4UlZVbXhERWNnTnVHRzJ0c1FoSzhIN3RIZkx1ZWZVamdDSXdHbWt1X3RWc1RMM25tRDg2TzFuOUZRcmlMZFVDbUN0SjVfbFBFbFBuV1VKamJzZi1CdGdtSEllT1JSeEdEU2daMERoS0pPRmNnZlJLNA?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "8e19ebac364d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com",
+   "fuente": "Motor1.com",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pVFZaU3VXclh0a0plNUw2TENwT1F5eFozU1FrRVJURkpjRUF2cWptVnhqbVJETlNTWHJMZGFfMkJSTGhhaGZMVjN4MUpVa3hZMHdGRFo0WkFFSG5kcGxkUVpRRnlzYkFlT1dlZ25HbVNyMHpn?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
   {
    "id": "733617fc47d7",
    "tipo": "noticia",
@@ -638,20 +679,6 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "13c8e2b772b0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
-   "fuente": "WSJ",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVJlN2ZTRnJ6MFJsNEZ6VURBUGIyOFJUTDFHejRrSFB1NXVtWWtTVE9NaUgtNDROYk5QNGtIOF9SWnhxd2FpTnJjaWYybXA3X1VQTGh6TGNQRzZCUlhuTHEzRW1KZzJNaUxUckFBLXYyRUlWRVVJUFlKQ056dUZCSUR2R3U3MTBB?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
    "id": "8d3bf02ee43f",
    "tipo": "noticia",
    "nivel": "alta",
@@ -666,32 +693,18 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "105297b7d158",
+   "id": "13c8e2b772b0",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's",
-   "fuente": "Barron's",
+   "texto": "investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
+   "fuente": "WSJ",
    "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1saWt5VGgwVXAxeW1QTEFqSkpUeHd3c1ExNjRHdXJUMkhxMGdHY0t6NWFwT3h3ZnFrOE14WVljc2RjUzRXR0J5a0pjYW5HZGs5QXhkbnFtOHhnOEU1Nl9NcE9UQnVEc0dTT0pmRlZwdVVMYzR6cWJ0TnBwdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVJlN2ZTRnJ6MFJsNEZ6VURBUGIyOFJUTDFHejRrSFB1NXVtWWtTVE9NaUgtNDROYk5QNGtIOF9SWnhxd2FpTnJjaWYybXA3X1VQTGh6TGNQRzZCUlhuTHEzRW1KZzJNaUxUckFBLXYyRUlWRVVJUFlKQ056dUZCSUR2R3U3MTBB?oc=5",
    "afecta": [
     "TSLA"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "5d4a61032199",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: US expands Tesla door handle safety probe to 3.7 million vehicles - Anadolu Ajansı",
-   "fuente": "Anadolu Ajansı",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3hZNnBiRWlMQ3JMd2VNUUJGS0g5dG9UQkU2b1ZRYjFDLWRrcDFCb2FNQjFzb3lVR2VWbGxHMEJjUFFsUVpqd0hJa3dtUEJtY0hQUnNhVDRKOUw0dHNxa2x6ZkRQbnQ5Z043d0RrSzNIeWRzamVDYU1mYnlkMmo5RlZEQ0pHN1pDb0x4NnNmeHdfbHppZjl3Nml6VWNXMGVpMUJ6ZkREM3g4UQ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "e6ee9ec6386c",
@@ -708,18 +721,32 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "6b06b677a9ee",
+   "id": "56aa626f1f07",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom",
-   "fuente": "Israel Hayom",
+   "texto": "investigación oficial: Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
    "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dIdHpneVRFTzFicmNCNHNhQ09uZDJSR3RHeXBuOFJQcTJTaVlUY1NPN3dZeGtLM0c4Um9CY2lDb1ZrSW9qSkJoaGhuVDhSeHowQlMzd1ZLNWlONXlrN3JwZEZBWHNXT1pZYXNnYVBwZWNKdUxOc0hmaFJHZlBGby1pcDB0T0RHRktPMVpvZmc3Y1FNR0VNWV9CWEw?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-28T20:21-03:00"
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "55f41437329c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia Chip Probe Widens Over $162 Million Server Transfers - Yahoo Finance",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGJMa1ZGZkZKUXVxRFRycExSM29nVXA4aFctanp1N1VPNWNDd1ZmekFvWm9Gbm43aFYwOG5UZE9VRTZqdWRrMHlFRl93OURtSEdyTlA0RWhaOGdUSVRDMlRBa25tT1RnRWQtMURfbHlOMXJSeF9BY0R0YjY5ZFZUc1lFcDhpcjJjc1BlN2FZd1NvUk9o?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "30bc4d6e3520",
@@ -750,18 +777,88 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
-   "id": "ebefdc471271",
+   "id": "7a17cd2b4f9d",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "BABA",
+   "texto": "fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
+   "fuente": "GlobeNewswire",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkJIb3Vfei1BLW1UOTRxcGZEb2JvTmhhdFF6M1hwTG95U1pHazdYX216OWhEQ18xZk1EamxHZVBqRlk3Qm5GZXZKSm5GZXpmd0tLODlEU0ZLZVQ0MVVJc2tMdDhEQUx1Tlh4VXRGSVFVb3FrRnNOV2o0cUNQamRzemg5YWJ6QjlUUksxR3A0SXhJNWlYcWhSN2dwZzlfdFdHbEVqbGVMcHdiS1lWQlh3ZnJmbEhBWEJYejNCOEVyb3R5alQzVnVrN0RUb043UVQ1SmVkeGlKNGZieDJoMTF3ejUtYzdtMS1NelIyYVB4d0NZR1dsQVhBUHM3RG9ZUzBOZkpydUFYYU9VZjg?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-28T20:21-03:00"
+  },
+  {
+   "id": "276decacf912",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: DB HiTek Image Sensor Patent Targets Apple in U.S. Lawsuit - Businesskorea",
+   "fuente": "Businesskorea",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UTjhWMGlJMUN2TGVrTHBOWFB5cjVaWTBwLS1SU0Z6azNqSzJkMGdPM0plNHhmcHMzOVBDMTNsc2dkdS1WeHUzZF91MHNnNEFMY1pjbDlDeHZJcHNiYTc2QmRXOXVubnUwdGlveEpfR01MYkRq?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "869e89470c13",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer",
+   "fuente": "The Mac Observer",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblMxVWVzbUVwRmlKLWhwdWFrakRmdlZTOS1Pek1mNFMxVmEzaWhkN3c2d3B4OV9xWTkzVE1FMUhmTGVtYU1aS0REaWx4bU5SSHV2NlM3V1NGb2VNZkhzOHctc2JyZjV4UFg4N0NQVFNqNlQ5Q20wTFdRSC1mOHVIZF9mNUY4OGpESnpUaXZqTENWcElPWndSNk1nczI4cTU5cmY3ckt5Vmp2QQ?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "6499e72f4381",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "rebaja de analistas: Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha",
+   "fuente": "Seeking Alpha",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXpIUzJKd3AybTlZSHE3WDlfX19ORXViX3dkdkFnV2RJVkpxdE5Pbm9Xa1Y2QUN6UHpCUGYwdWw0eXctRks3UktVSDh6b1BmaHlsSEdSamQxWXBhTXpsbVJoZll2d1JtY1dJR1d1aVFDSy1ENFhaNUlFd3hxdjBRN0xIa0RMczNKTWpLMnJGMThEbjM0YnBJUk1WOTVsVWpJNUlkM0tIYW5lek1Nek5oellFbGpkUDk2T2c?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "c9bfb77bbd38",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "AMZN",
-   "texto": "aranceles / sanciones: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-   "fuente": "Yahoo Finance",
+   "texto": "demandas: Amazon iHeat Heated Insole Lawsuit Claims Battery Fire Caused Third-Degree Burns and Permanent Injuries - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
    "fecha": "2026-12-30",
-   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0pUWUFSVVh2d2tEUlROSkNqcUs1clJpSVJfeEE4SFJ5THlhTnR4VVJQaERUeWUwOXlXd1BLZXRkVlc1a3FUYzdHRks4bkNnb2h3OENvSnRDLUhTTV95NjJMWWk3SWRYMVAzSHNDaEZJWHlxUC1UaG5pdXVXcm5LQk9YcWZOdWhfQlJNNkstcUFONlg4d1NmRFpJSDVMaGtXMllqTTlQcno0dVNUY0pJTmFzTEdjY19yRWlMcGI2WXNtcGdQX3BvTVo5a0VsaDdDVEs4Qw?oc=5",
    "afecta": [
     "AMZN"
    ],
-   "vista_desde": "2026-12-29T22:40-03:00"
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "aea9b763e607",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "TSLA",
+   "texto": "retiro de productos: Tesla Faces Potential Recall of 3.7 Million Vehicles",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-30",
+   "link": "https://finance.yahoo.com/technology/articles/tesla-faces-potential-recall-3-133936454.html?.tsrc=rss",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "fe704142be76",
@@ -778,20 +875,6 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "c848e24008a9",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com",
-   "fuente": "AboutLawsuits.com",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTBTR3BQTlVRcnBmT0VQOWtPQXFXRE1tRkhoeE9vQThxNVYxZHJyWDFHeF95cm15Zy1LNVJxQkFxQlBMUk1WMFYtMTFqcGZRUUUwWjBERWtYZjhvdVhLS2lETjNyNGxpZlo4X1dOU1pSZVpBd1RaRThNSjhybWNNYXhGTnk1TUlyTHZKeEUxaS14Tl9iSTREZURWcVBJd2doTGdBVw?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
    "id": "804a92e3da3c",
    "tipo": "noticia",
    "nivel": "media",
@@ -800,6 +883,20 @@
    "fuente": "USA Herald",
    "fecha": "2026-12-29",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenlvQkFHRFR2ZTRCWERqZ1QtMk8zMWNfV05kNTVJUWl3WnpqS05UODdlVmJYMFc2S2ZYaU4xNGswSXEzR1FaWWxoQ2VKNW14MW1iMEUtUUs5OFhTWFZMMS1iVFRVWTlTZHFERGpDMGlFZDhEa0dxYjlabm1kdVVxNWxrenRlR1lxUjVmVkRzR2llOEtocWUtdjhuV3U?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-29T17:46-03:00"
+  },
+  {
+   "id": "c848e24008a9",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com",
+   "fuente": "AboutLawsuits.com",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTBTR3BQTlVRcnBmT0VQOWtPQXFXRE1tRkhoeE9vQThxNVYxZHJyWDFHeF95cm15Zy1LNVJxQkFxQlBMUk1WMFYtMTFqcGZRUUUwWjBERWtYZjhvdVhLS2lETjNyNGxpZlo4X1dOU1pSZVpBd1RaRThNSjhybWNNYXhGTnk1TUlyTHZKeEUxaS14Tl9iSTREZURWcVBJd2doTGdBVw?oc=5",
    "afecta": [
     "AMZN"
    ],
@@ -820,18 +917,18 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "ea21b4ce35a5",
+   "id": "b5e089b6ad42",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "V",
-   "texto": "rebaja de analistas: Visa: The Upside Is Already Priced In (Rating Downgrade) (V) - Seeking Alpha",
-   "fuente": "Seeking Alpha",
+   "sujeto": "WMT",
+   "texto": "demandas: Garfield v. Wang: Delaware Court Dismisses VIZIO and Walmart Merger Lawsuit - Legal Desire",
+   "fuente": "Legal Desire",
    "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVJkdEc4QjNyaDA0Vndqcjg2blRMZnlmSlduRkZjNFBSU09iRktZczZWZTRBUDhhSFB2THk2eFUyQzlXcjgwMVdiQVgtbTVSeUhjYVNWbnNkcUI1ZjZkVm80ZFNOdXE2UmxURmpGaThjeGF4UGgwdVlhNHh0ZHR1cmJmUUJxQ29KUURyU0tpbmM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbThoMnYzU0tvQU9iNjlmNUFoTndyS1kxazQ1OFdsLWZuUnhmRl8xRTNXckRFZk9MMU1MNFltclVnOGFZQWp6bUhyNG9xY1h2aWZUTUlpejlMNTdnSy1fT3VyRUxrYkpsUFZscUpiaUI1eWl5TDBOZkFzV3UwTlUzbg?oc=5",
    "afecta": [
-    "V"
+    "WMT"
    ],
-   "vista_desde": "2026-12-29T17:46-03:00"
+   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "37ca99a13c29",
@@ -862,32 +959,46 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
-   "id": "03bb0adfb012",
+   "id": "c4fb2175e313",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "WMT",
-   "texto": "demandas: Garfield v. Wang: Delaware Court Dismisses VIZIO and Walmart Merger Lawsuit - Legal Desire",
-   "fuente": "Legal Desire",
+   "sujeto": "AAPL",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
    "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbThoMnYzU0tvQU9iNjlmNUFoTndyS1kxazQ1OFdsLWZuUnhmRl8xRTNXckRFZk9MMU1MNFltclVnOGFZQWp6bUhyNG9xY1h2aWZUTUlpejlMNTdnSy1fT3VyRUxrYkpsUFZscUpiaUI1eWl5TDBOZkFzV3UwTlUzbg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
    "afecta": [
-    "WMT"
+    "AAPL"
    ],
-   "vista_desde": "2026-12-29T17:46-03:00"
+   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
-   "id": "483d6b426a71",
+   "id": "3b4b63878cf6",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?",
-   "fuente": "Yahoo Finance",
+   "sujeto": "GOOGL",
+   "texto": "demandas: Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Webull",
+   "fuente": "Webull",
    "fecha": "2026-12-28",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zbVgwRnkxS0YzM3BtOTAzQ205dE4zY1hmUHVLNnV4cWx6MGtPUk9uZFdySnltcEFuRlRVSGNoVk9oUVc5TEd1M0w1ZzFnZ0FuU3VhOXlPeFk?oc=5",
    "afecta": [
-    "BABA"
+    "GOOGL"
    ],
-   "vista_desde": "2026-12-29T00:16-03:00"
+   "vista_desde": "2026-12-29T22:40-03:00"
+  },
+  {
+   "id": "dd1d437a4fc6",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "fa9bf03e42ef",
@@ -916,20 +1027,6 @@
     "XOM"
    ],
    "vista_desde": "2026-12-29T00:16-03:00"
-  },
-  {
-   "id": "d1cc7d0a4a7b",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: UC Browser promised privacy. A lawsuit says it sent Alibaba a copy - PPC Land",
-   "fuente": "PPC Land",
-   "fecha": "2026-12-27",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3VNckN6WlRIQk9fSVN4ZHRSU3R2ZUhCZkxVWkJFajYwMldUMk13emRMdmxoZndkRnBMWmExck90UjA5Z3RlUmE4cEhmMlF3eWNlOEUtTHR4Ymh3bUJfV2RpaGU3SUxDWnlxN1JTeHlFd1RnMl84bnJWdjVoN0tVNWFOck9UZ2hJbzRZ?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
    "id": "78f83f876315",
@@ -1086,6 +1183,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "04482bf0faed",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "AMD",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Rosen Law Firm Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - PR Newswire",
+   "fuente": "PR Newswire",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMU5leHJzWHphaUJNUlFRVGx4bWVCM0lLZFBKVUVrSlFQbWFkWHhYazVlcUo0eFJmRmZ2Ym9uMWp4Z28xMGN2SWNxT2x1ejVYYl8waWlteG5ZN0dkQ2M1LUpnR1plc2dMcl92Qld5Tlh0NGRteDVHVWEtZFN1UmJfWHVLNnZJdnJSN1Y3REI5eWhmaTItOV9XeUZZWGhmMWdqYXpDajRKRmJzZTBFcFNuTVB3TWRtMDg3OTRfUGx5cFB6aEQ5NEVBUGpVTjhrNzVlTEFYMWk2NHppamhyOG1ObzZLWUJRZG1XYjVZeUFyOGxLMjh3bjBVQU44MXRoTmJ2R0lF?oc=5",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
    "id": "e8e222cba76e",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1226,7 +1337,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-30T00:40-03:00",
+ "actualizado": "2026-12-30T11:23-03:00",
  "precios_dia": {
   "hora": "2026-12-29T22:52-03:00",
   "precios": {
