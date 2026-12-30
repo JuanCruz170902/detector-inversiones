@@ -602,7 +602,11 @@
   "ea21b4ce35a5": "2026-12-29T17:46-03:00",
   "03bb0adfb012": "2026-12-29T17:46-03:00",
   "422d399b5aff": "2026-12-29T17:46-03:00",
-  "e8e222cba76e": "2026-12-29T17:46-03:00"
+  "e8e222cba76e": "2026-12-29T17:46-03:00",
+  "3b4b63878cf6": "2026-12-29T22:40-03:00",
+  "ebefdc471271": "2026-12-29T22:40-03:00",
+  "5d4a61032199": "2026-12-29T22:40-03:00",
+  "37ca99a13c29": "2026-12-29T22:40-03:00"
  },
  "actuales": [
   {
@@ -674,6 +678,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
+  },
+  {
+   "id": "5d4a61032199",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: US expands Tesla door handle safety probe to 3.7 million vehicles - Anadolu Ajansı",
+   "fuente": "Anadolu Ajansı",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3hZNnBiRWlMQ3JMd2VNUUJGS0g5dG9UQkU2b1ZRYjFDLWRrcDFCb2FNQjFzb3lVR2VWbGxHMEJjUFFsUVpqd0hJa3dtUEJtY0hQUnNhVDRKOUw0dHNxa2x6ZkRQbnQ5Z043d0RrSzNIeWRzamVDYU1mYnlkMmo5RlZEQ0pHN1pDb0x4NnNmeHdfbHppZjl3Nml6VWNXMGVpMUJ6ZkREM3g4UQ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "28b6dd77b8c6",
@@ -760,6 +778,20 @@
    "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
+   "id": "ebefdc471271",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "aranceles / sanciones: Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-30",
+   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-29T22:40-03:00"
+  },
+  {
    "id": "fe704142be76",
    "tipo": "evento",
    "nivel": "media",
@@ -830,6 +862,20 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
+   "id": "37ca99a13c29",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - Morningstar",
+   "fuente": "Morningstar",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLTRCMHh3aXVGSWpkc3ZRRGlZWHJBVjdRMndCUFh1d1JjYW9SbnhCalFLN3o0OGM0cHpZNk1MNjhRc3BiOU03dnIzcnp2ZmVJRUNRenI3QlRMc0twaUVBdUNkZ1paUHFHazFsalY1cWpnWVh4Q0NLakVJaGptWVNSdWcwdHFpV0lvcEV2TjdHZXpOWXhHdWtqM25WOWNvczBvYW0wUmtESk8zaGVpNW1DSUtROHVETEJfckFqd09lZURkTGU5eTB3bHVZa2NxTGJOTGpCeVdfT0xXV3JRaGUteW9wYjFCbnlyNTlvS2ViTWNrMHlMMlV2UWhKNW1FOW1OcFN4TTZyUk9Ja2xQOXlJQ3ZMTmU?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-29T22:40-03:00"
+  },
+  {
    "id": "422d399b5aff",
    "tipo": "noticia",
    "nivel": "media",
@@ -842,6 +888,20 @@
     "BABA"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
+  },
+  {
+   "id": "3b4b63878cf6",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "GOOGL",
+   "texto": "demandas: Alphabet (GOOGL) Draws New Class Action Over June 2026 Stock Offerings - Webull",
+   "fuente": "Webull",
+   "fecha": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zbVgwRnkxS0YzM3BtOTAzQ205dE4zY1hmUHVLNnV4cWx6MGtPUk9uZFdySnltcEFuRlRVSGNoVk9oUVc5TEd1M0w1ZzFnZ0FuU3VhOXlPeFk?oc=5",
+   "afecta": [
+    "GOOGL"
+   ],
+   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "03bb0adfb012",
@@ -858,6 +918,20 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
+   "id": "483d6b426a71",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "BABA",
+   "texto": "demandas: Is New Class Action Altering The Investment Case For Alibaba Stock?",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-28",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-29T00:16-03:00"
+  },
+  {
    "id": "fa9bf03e42ef",
    "tipo": "noticia",
    "nivel": "media",
@@ -870,20 +944,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-29T09:50-03:00"
-  },
-  {
-   "id": "03dab71bd59f",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "rebaja de analistas: Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade - MarketBeat",
-   "fuente": "MarketBeat",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVZjYzdVVFpnUWtGZ01na0JkQU5vcnFGYVhYM1lQOWh0M1RpM25zYTVheWRnVzI5VF83TmgtN2ZIUGktbHM3UUxwRk16dkJEMmRDVjVWaWdIc253ZzZ5Q1pyWXdmNGwxM1VyRTBwRVRiQld0aGdaN1hxLTF5NE55QVU3SkMycXIzZnI4dTBGeDdfQTBwZGI2cjFWRlJxa3pqaE9ubXEwSHJCdVFDd25YZjVaalFubTRNc2c0NDBmNA?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
   },
   {
    "id": "e0e4b0ec88b4",
@@ -1222,7 +1282,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-29T17:46-03:00",
+ "actualizado": "2026-12-29T22:40-03:00",
  "precios_dia": {
   "hora": "2026-12-29T17:46-03:00",
   "precios": {
