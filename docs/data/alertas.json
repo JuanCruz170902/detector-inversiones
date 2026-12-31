@@ -633,9 +633,27 @@
   "135c3ecab1be": "2026-12-30T22:23-03:00",
   "781b4c0f5064": "2026-12-30T22:23-03:00",
   "30c1d79e4f0e": "2026-12-30T22:23-03:00",
-  "db4d1bdf5757": "2026-12-30T22:23-03:00"
+  "db4d1bdf5757": "2026-12-30T22:23-03:00",
+  "e9738275a222": "2026-12-31T00:50-03:00",
+  "7f3246d2b33f": "2026-12-31T00:50-03:00",
+  "6e3d5a69583c": "2026-12-31T00:50-03:00",
+  "7c6df49a9bee": "2026-12-31T00:50-03:00"
  },
  "actuales": [
+  {
+   "id": "6e3d5a69583c",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla Door Handle Probe: 3.7M Cars Under Federal Scrutiny - shattered.io",
+   "fuente": "shattered.io",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhZcm1nVlRZN1BhYzlMZ0lDTDRRaDg5T1hTYXpET3daRnRkTng5ZDJVTU5xeDBWY1R2VWdJSXlhbzRwc0hNQW5GYWVXSThoSlF0YjdOT2FKZk0zNFJ3SERUOFFiLTR1bmdGd0ZIV3BJM1JlQXhvRnZTWlRCZTdfdktKZktIaWVyX1lOclNIRzNBWU5HME5TV0drVDVhdkdYVTB3b1RlZTdleTg?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-31T00:50-03:00"
+  },
   {
    "id": "4c8e474a692e",
    "tipo": "noticia",
@@ -677,6 +695,20 @@
     "TSLA"
    ],
    "vista_desde": "2026-12-30T22:23-03:00"
+  },
+  {
+   "id": "7f3246d2b33f",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders - Yahoo Finance",
+   "fuente": "Yahoo Finance",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmtwM0VldUthaDUxM0tjc0lHWGk1TEdWS29Xb2ZRRnRndGlaa0FxcHZEdnUxemxKUXBzd0V5d0lHeTk0WEQ2NWNVN0k5d2FCbUhZX1RuU29KSTN5aXBtWVd1M0tySlJKMTcxVDk4ZGxIUExVN3lUaGpNRUF4aS1TdjlTYmYzVzFlRDloNTNHUmJUVUtLUUhLX0J3?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-31T00:50-03:00"
   },
   {
    "id": "30c1d79e4f0e",
@@ -721,20 +753,6 @@
    "vista_desde": "2026-12-30T22:23-03:00"
   },
   {
-   "id": "13c8e2b772b0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
-   "fuente": "WSJ",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVJlN2ZTRnJ6MFJsNEZ6VURBUGIyOFJUTDFHejRrSFB1NXVtWWtTVE9NaUgtNDROYk5QNGtIOF9SWnhxd2FpTnJjaWYybXA3X1VQTGh6TGNQRzZCUlhuTHEzRW1KZzJNaUxUckFBLXYyRUlWRVVJUFlKQ056dUZCSUR2R3U3MTBB?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
    "id": "4c79ef7e428a",
    "tipo": "noticia",
    "nivel": "alta",
@@ -749,20 +767,6 @@
    "vista_desde": "2026-12-30T17:13-03:00"
   },
   {
-   "id": "6b06b677a9ee",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom",
-   "fuente": "Israel Hayom",
-   "fecha": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-28T20:21-03:00"
-  },
-  {
    "id": "30bc4d6e3520",
    "tipo": "noticia",
    "nivel": "alta",
@@ -775,6 +779,20 @@
     "WMT"
    ],
    "vista_desde": "2026-12-28T20:21-03:00"
+  },
+  {
+   "id": "e9738275a222",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "NVDA",
+   "texto": "demandas: 'Paid off' Nvidia inspector let $2.5 billion chip smuggling into China pass, lawsuit claims - The Times of India",
+   "fuente": "The Times of India",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR1BqdVVZUEwzSE5QZDRnMWdkVlYzbTFDdHllbC1pblFZaHRXX0VWcXFtOEZQR1Nqd0ljZ1JUTWQtQVFGQ3JIWjNyQkRkZE1WT1V0UEhRSHdwd2xZc3dia2p2NHk1ZUNxSEVWZWVDamJGbDNoNFpXWUNncmJEQV9DVFVHTEZSRE9fWWY5dVVET2FqVkpCeFVYZlRDMG11MDFEcWYta1FXZm0tRGQwaFVKSzFFbXZuOS1PR29JZlJMc29QWTVOSzRfc1BXQzNzZGx0WlFFd3pyYlNNU1MwOHdYb0EyRjZjRWw4dlZ1aERTd9IB9AFBVV95cUxOWDdxWkxaUmlNa0ZmZS1ySHdGU05LcXZ4cERlaC1nNWpxc1ZjZ0g5Tl9yWDN5QkMyNWg0bzRSNWwzNXluTjlTZGZsVkV4VllObksySlZhSnZTblRZaVpDZGQzTjFsXzZ6b19yVEgtVm94Q0pZMFNjczNSalVsSEMwYU92LS05dWRXbGoxY0F2RFBjaDFyT0VWOWIySlNJWG53U0tZZ3FOLVpiN0VUaTFacEpfYUtQNGFXZEdqSFdkWjh3TkNGcmFpQ3Y0cnZ2c0gzWmV6MlhmbzlsSUNVS1V3TzluanFwMURMcVV6LUJXWVBUajFQ?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T00:50-03:00"
   },
   {
    "id": "276decacf912",
@@ -957,20 +975,6 @@
     "WMT"
    ],
    "vista_desde": "2026-12-30T11:23-03:00"
-  },
-  {
-   "id": "422d399b5aff",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Alibaba securities lawsuit expands its class pe... - Pluang",
-   "fuente": "Pluang",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelpVZnlLS0FteVIyblpFMzdUMXI1bmEtQzhUSkxSdmRibm1pNW5MaTNENkpacnVSTmswMWROWDRnWlNKNnJBRWlxYTNaSWlJTE9obHN6M0tNdU94ZEJ0RWNaZXE4cmlQaEVPMlRPam1ZcDNaSzNYYWNXS21NcVFMaQ?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
    "id": "37ca99a13c29",
@@ -1197,6 +1201,20 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "7c6df49a9bee",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - StreetInsider",
+   "fuente": "StreetInsider",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVXg3R2ZZNVE4bWQ4ejQwS3BGdU5wTi00Zi0wSmN5U2NmMzNxOU16ZV94cFRGSFl5enJsT1hQU1o0VzJ3b2w2NDJ6dHl1WEVOQUNtTThwSGcxaVY4NDFTQVloaHh3VkZScjhPOUpJcnV2bTdnYVMzdkZjZHJnU0xWaVQ2Q01xX3JySlVRaHV3SnVsd2ktMXVGTlBMbG5UdkFpUnVIUVgzc0RzVTBSVS1QR2tWOEVWM1VTUXVaWGdQdU0tNGJyVlRJNVFuV2VicFNTUU1OenB5NXRfekxPSWhFYU1sekNJaXJiemVmQVZHZm9xQThWOTBxMmZQSFlSZVVPUHd6Zk9seHlGV3QxYTdJTk5LNVZFS3VKR29XRmtTOW5rcWhLZUZ0NlRaM1RsdkY3VEhMa2JtNkJOV3VpQmxhTFpLOGFYM3dORTJ3YW1xc3V0QkVLbmJRQlMtVlI4V19rYWNQYklJYXJwclE4UmhvSnVaTQ?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2026-12-31T00:50-03:00"
+  },
+  {
    "id": "e38c1f391192",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1365,7 +1383,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-30T22:23-03:00",
+ "actualizado": "2026-12-31T00:50-03:00",
  "precios_dia": {
   "hora": "2026-12-30T22:05-03:00",
   "precios": {
