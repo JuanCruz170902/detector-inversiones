@@ -652,7 +652,8 @@
   "17a10c4ea87e": "2026-12-31T22:43-03:00",
   "278d4a495eb8": "2026-12-31T22:43-03:00",
   "f3c2255b41f0": "2026-12-31T22:43-03:00",
-  "ecc70c58a840": "2026-12-31T22:43-03:00"
+  "ecc70c58a840": "2026-12-31T22:43-03:00",
+  "7aeafcb37a81": "2026-12-31T22:54-03:00"
  },
  "actuales": [
   {
@@ -670,20 +671,6 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "893bf0056610",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-31",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:43-03:00"
-  },
-  {
    "id": "b6666f214837",
    "tipo": "noticia",
    "nivel": "alta",
@@ -698,6 +685,20 @@
    "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
+   "id": "7aeafcb37a81",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
+   "fuente": "The Motley Fool",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T22:54-03:00"
+  },
+  {
    "id": "278d4a495eb8",
    "tipo": "noticia",
    "nivel": "alta",
@@ -710,6 +711,20 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-31T22:43-03:00"
+  },
+  {
+   "id": "d25133149ec6",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
+   "fuente": "The Globe and Mail",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOXzF0QVdfV1NkQWZMR3VXcmhmUk9NR0JGZk9oeGtpRnJEbG9SSUlEVG5keklMUDl6U0wwd0dNUFZoVVVpRnpnMzNMaVREMGlYd1lZaU1XTThuVXFCZ01HUHlZWFdKZWxJNzRRRFBXbnFUdm9qN1NuRUVsSk1CajVEUFJzZVlQaDY2ckZjUThucVdYblNjRnFDSXVuaEJ2eklhS0tJWTRGaklRTHRSWDJCWWlWUTd5NFdzcDFQazJncVBjMHhZLU9qYi0tUHNtcHMzUWJiZDh1QURBNFBtTGRtTjh0cmZsRFhDcHhRZlJsclNmWF94T1RnbThTUVQzejdITXc5Y3docXZVSTIwMjFLNXBRRHhJOVNYbTZlQUttdGZpRmNTTmJhWEtUVjVkckd4Q2c?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
    "id": "0d118c493cfb",
@@ -1356,9 +1371,9 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-31T22:43-03:00",
+ "actualizado": "2026-12-31T22:54-03:00",
  "precios_dia": {
-  "hora": "2026-12-31T17:31-03:00",
+  "hora": "2026-12-31T22:54-03:00",
   "precios": {
    "AAPL": {
     "precio": 29640.0,
