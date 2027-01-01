@@ -646,7 +646,13 @@
   "61e96a98272d": "2026-12-31T17:31-03:00",
   "a17359149d72": "2026-12-31T17:31-03:00",
   "dc45887c5095": "2026-12-31T17:31-03:00",
-  "0d118c493cfb": "2026-12-31T17:31-03:00"
+  "0d118c493cfb": "2026-12-31T17:31-03:00",
+  "893bf0056610": "2026-12-31T22:43-03:00",
+  "b6666f214837": "2026-12-31T22:43-03:00",
+  "17a10c4ea87e": "2026-12-31T22:43-03:00",
+  "278d4a495eb8": "2026-12-31T22:43-03:00",
+  "f3c2255b41f0": "2026-12-31T22:43-03:00",
+  "ecc70c58a840": "2026-12-31T22:43-03:00"
  },
  "actuales": [
   {
@@ -664,32 +670,46 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "d25133149ec6",
+   "id": "893bf0056610",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "NVDA",
-   "texto": "investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - 24/7 Wall St.",
-   "fuente": "24/7 Wall St.",
+   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+   "fuente": "Yahoo Finance",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaUJpVVl6Z3RWbVpvajhhdG1oUlRsdTJIRVl5djVia2V0WnZ6RDdyTlZ4MGlNd2ZHa0ZaX0RybmhFN1l6dXA2dU5YMHNQX2JSdDBUWi1vUUgxS1B5aWl4aUxWMTM5WTNjUzJiTGljZWdNeGdqaElPOHc3YkRHOG5sOXJ6aGhrazl2TGZoVTJYZmxJZ2JCazZpMTRtMlVmN0RkLUdkelVuZ3pHRmk4Q1pXanBudG0wSE1QclZTN29MMm1oazN5X3hBUDE1eVlUWk9pdlZPelFkTEZtd2VUUDhBWlBvdzFaS25PX2ZWN2N2VGxoU3JZWmFwcnFn?oc=5",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-31T17:31-03:00"
+   "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
-   "id": "6e3d5a69583c",
+   "id": "b6666f214837",
    "tipo": "noticia",
    "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla Door Handle Probe: 3.7M Cars Under Federal Scrutiny - shattered.io",
-   "fuente": "shattered.io",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com",
+   "fuente": "AFP.com",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhZcm1nVlRZN1BhYzlMZ0lDTDRRaDg5T1hTYXpET3daRnRkTng5ZDJVTU5xeDBWY1R2VWdJSXlhbzRwc0hNQW5GYWVXSThoSlF0YjdOT2FKZk0zNFJ3SERUOFFiLTR1bmdGd0ZIV3BJM1JlQXhvRnZTWlRCZTdfdktKZktIaWVyX1lOclNIRzNBWU5HME5TV0drVDVhdkdYVTB3b1RlZTdleTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wTFFwU2FtUENPMDdYMGtJcG5Kc0xoLUlINUtwVGlwRzU5S0V0dlo2MWJYdUpkd2pJY3ZqLWZuMVozMHJlNUt1VnBCZw?oc=5",
    "afecta": [
-    "TSLA"
+    "NVDA"
    ],
-   "vista_desde": "2026-12-31T00:50-03:00"
+   "vista_desde": "2026-12-31T22:43-03:00"
+  },
+  {
+   "id": "278d4a495eb8",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT",
+   "fuente": "PrimeXBT",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWNzUnhqQlBpQnQzRlNDakttdzBWQVZMY3lWTGdMWjhoMGl6cmNGZVZSN21uSTFJVmxFczhCVlhka0VvajFwVXZ1VVo1cGJuS1kwS0VzTXlpR3VUNkI5WVdEQkxDXzVIVkhQejVXR2lsQ1E2X295LXo5TnMzREtxUW5WUkN2TWtVN1pVbEYyeVh2M0VabVJDc2lRN2NPZkducVE?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
    "id": "0d118c493cfb",
@@ -762,6 +782,34 @@
    "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
+   "id": "8d3bf02ee43f",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: NHTSA expands probe of Tesla door handles to 3.7M vehicles - Transport Topics",
+   "fuente": "Transport Topics",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6R0xoTXRyM2pCSU84NVJMUGhnbzZKeDNTNkQ3d2dmSFhEMXpLYTM1dTJha3RMM09QbHhhbjRoaHdUSG1uczBtSmFndW0xeVZsZkxKWE1wQkxVd3czUVgzdHNOejU5RlU?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-29T17:46-03:00"
+  },
+  {
+   "id": "ecc70c58a840",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "WMT",
+   "texto": "demandas: Lawsuit claim: Carthage Walmart employee ran over Webb City woman twice with motorized cart pusher - The Turner Report",
+   "fuente": "The Turner Report",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlpvSFpiMS1uZHJmaDZvRmZkRHFzU3FuRElkMHNuQ2RqOFFDSHZnb2Z2bzVSMUswVlBDQWJSVlh1NWtjanZzMmdlc056dDRXT3NWRzUtbVV2LXZsc0lBN25GSGtXaUU3YnpzR0s2QUltYUJQTmhRZExCbnd1Y2dNejMwZWQwSnlZSVliOQ?oc=5",
+   "afecta": [
+    "WMT"
+   ],
+   "vista_desde": "2026-12-31T22:43-03:00"
+  },
+  {
    "id": "42622e56d502",
    "tipo": "noticia",
    "nivel": "media",
@@ -790,46 +838,32 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "61f64002b4f2",
+   "id": "17a10c4ea87e",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "NVDA",
-   "texto": "demandas: Nvidia Chip Smuggling Lawsuit Alleges Inspector Payoff - remio",
-   "fuente": "remio",
+   "texto": "demandas: Groq asks a Delaware court to toss the lawsuit over its $20 billion Nvidia deal - Startup Fortune",
+   "fuente": "Startup Fortune",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREJqcFUtRXpuZWoxQ2dYZjIzUjZmdDhfcU43T2NFUk9EdFBaWVU2R1FWMnZUNl8wZVU5Q3p6dEozR2ZXZjNCa2xNd2d1dG1MVVRnRzVUWnVsLVRtdUFYX3Q4S1NSTVRRZVEzYklJRHdoVDUtWWMzV2FGT3Y0bW8yeGVmTFBTQ2tGeUUxcA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVgzSmhPc2RXUnZGVnlpQWhRRkVkVnlNZmVVb09odUxEVzMyZjBHTHN1NXpZdUNILVdWN3FkU0p1UFZZLVlwN3c0eTZkRmFqY09kUUU1YURwTFZhdHQ3QzJWWlVqcGdwT2hFOFFIS3FHMkZhS2hyLU1zNk5Kb2h2UWY5WWVBUUhBN2ZfaGE0WWtBZWwteVhSZkh4RGVDSEZaN3NiYTlwRk9BUQ?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2026-12-31T17:31-03:00"
+   "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
-   "id": "61e96a98272d",
+   "id": "f3c2255b41f0",
    "tipo": "noticia",
    "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Supermicro faces new lawsuit claims over bribery in Nvidia chip smuggling - A 90s Kid",
-   "fuente": "A 90s Kid",
+   "sujeto": "WMT",
+   "texto": "demandas: Wife of man shot, killed outside Staunton Walmart files $30M lawsuit against city, officer - WHSV",
+   "fuente": "WHSV",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFNLQml4WlNBUzRHcUZaRkFIa21mNVJiTV95Z0xvZ0g3dDhrcmtrY1hLNzRZcXRNLUtOX3U3bTdLOHp6SEYwVUx6VnZ1cld2NG4xbUZsSUt6UXZ5TGI4S1E3NV9FSWEwMDB6T1JKMHNVTlpmY3Q1M00zbEpOV3RrSi0yYVpKZUIzdVJ6UF9TMVFVUGFKenRlYW1qMmRuVU0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3k1V1J0MG1QTXF0OWlqc2pNMUxuRVBkME82RHZCZTN3MFlFTFR4NUdvRjFwWGNPSnE3Tm9HcDM2MG9DTFJhV1RvV2JFMXBWcVBqUS1DekZwSEQ2WWFQVGd1eGhSOGU3UlM0QmsxenVMQWpKRGFNbFFBOVNEUHR3SE9pYW5RbzhYdjB6MmhUM1ZfYW1LcEw4VmVUaVlaY2VyVWFBd3liUlBKWEZ4bkpWY3YtRUQzak410gHMAUFVX3lxTFAxMHdJRTNVY1BvNFpxS0hwNWxaeE0yZHVXbVN0V0FNb0J2TEpseG5TUFdMamZqZDBjeVFRTHhkRWlYUlVQTlMtT3laay1lbkNXQ0c1aU5SZERuQWk4NDRZaHVVR2VGX2t1Mk13b2RvcXlaNWlVU2hkX1Z5ZjJHY3N2TkFCRUM0SFljU1B1ZHU1Z3B1eFdPVEZQcm1vMHVQSm5yczJQcFNONFllai1FQmhic29WX3A1dU4ybWR6Und2RVVSeVZpdTFadVVTVA?oc=5",
    "afecta": [
-    "NVDA"
+    "WMT"
    ],
-   "vista_desde": "2026-12-31T17:31-03:00"
-  },
-  {
-   "id": "276decacf912",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: DB HiTek Image Sensor Patent Targets Apple in U.S. Lawsuit - Businesskorea",
-   "fuente": "Businesskorea",
-   "fecha": "2026-12-30",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UTjhWMGlJMUN2TGVrTHBOWFB5cjVaWTBwLS1SU0Z6azNqSzJkMGdPM0plNHhmcHMzOVBDMTNsc2dkdS1WeHUzZF91MHNnNEFMY1pjbDlDeHZJcHNiYTc2QmRXOXVubnUwdGlveEpfR01MYkRq?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2026-12-30T11:23-03:00"
+   "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
    "id": "869e89470c13",
@@ -1130,10 +1164,10 @@
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): SueWallSt Reminds ALIBABA GROUP HOLDING LIMITED Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - BABA - Morningstar",
-   "fuente": "Morningstar",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): SueWallSt Reminds ALIBABA GROUP HOLDING LIMITED Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - BABA - PR Newswire",
+   "fuente": "PR Newswire",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSHVzSGxBNlhwb1BXMW84LTM2UTZUMWo0ckh2VmlOYnFLY3BXR2FLN24xWnNRckxVRFBFVVRsX3VCeFVSUDlwMTczamozY1o0NksxaVRabzAyVV9KdF82UmFGTDdtSnV3UkFUVWJxdTNoM1Q3TjhWNnRqd2ZMSS05dk1JblFOMW1HWHFzUnJMOFNhNlc5MjZqdzBwckFzV2tDTzBhM3VCMm1ZX0lZTHdIeUUyOTBxdXlBWVBkQmZJMlBpQUNzY0lxMnhZU0k5OFQ4SDI5cEg1RG5SWW9Xc3U3TFFrWlEyLUVVLXBYRTR2Y3p4MmUwOW9FX245c1duYmNnakFhd3ZzSmwtcXBmSnhTVUtJSGJzMFNITC1aZHFVVnhVVDNCMVRrMVBuLWRJR0FiNVBv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVTdOUkgtQ1h0X3pEUHhSdGNsX2VYaEtHQTlITlNNSGxIOFN0ZktkSG1tclk5WTdhVjFtTU9Ibk1ZbV9mbENHbVM5SzRMYl9SdEZVUFVIdlhFTHBuamxlajZoaTNyOVNUOHAyMjZBMHFUT1ZFWDBmbkhMWFRxNk0yRkgya1ljSVdNQk1TSU5yU24zaGZVb0UtT3NkcnR0R0c3UVVMclhnNEsxNlJfU0U5eHdYWDRjVDZaTmlhNUl0eXYydi1qTzNXS0c2UkM1S09uX0dGdWlxdmhDMm9lQzBWWmdodEY2TXg3cTZNU011MDlWUllVeVJLREZwV0VzNnp6SThMWkFKc3hlclpGemQ1dmM1OGhWTDl2ejZnZ2tDQVZRM09EVHZOaTl4dElvd0E?oc=5",
    "afecta": [
     "BABA"
    ],
@@ -1144,10 +1178,10 @@
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - StreetInsider",
-   "fuente": "StreetInsider",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA - GlobeNewswire",
+   "fuente": "GlobeNewswire",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVXg3R2ZZNVE4bWQ4ejQwS3BGdU5wTi00Zi0wSmN5U2NmMzNxOU16ZV94cFRGSFl5enJsT1hQU1o0VzJ3b2w2NDJ6dHl1WEVOQUNtTThwSGcxaVY4NDFTQVloaHh3VkZScjhPOUpJcnV2bTdnYVMzdkZjZHJnU0xWaVQ2Q01xX3JySlVRaHV3SnVsd2ktMXVGTlBMbG5UdkFpUnVIUVgzc0RzVTBSVS1QR2tWOEVWM1VTUXVaWGdQdU0tNGJyVlRJNVFuV2VicFNTUU1OenB5NXRfekxPSWhFYU1sekNJaXJiemVmQVZHZm9xQThWOTBxMmZQSFlSZVVPUHd6Zk9seHlGV3QxYTdJTk5LNVZFS3VKR29XRmtTOW5rcWhLZUZ0NlRaM1RsdkY3VEhMa2JtNkJOV3VpQmxhTFpLOGFYM3dORTJ3YW1xc3V0QkVLbmJRQlMtVlI4V19rYWNQYklJYXJwclE4UmhvSnVaTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNaDhfZExYSG9VRTczZk4wYzF0NV9Galh5bFduYkp2d1IxWGxnYWFzQTc1MUR0VUhCbkJnZGstMmQzeVlXdFdlUThKWXNiMjY4QlZfOGdvMnZvdlRqX3NhRFJOZ1laN0NHTG16ZDdwWlFnMmFRTmhoWWVJdEpYT096dnhFQmVWZlFoX3ItZWdkMlhVWTdoMl9rdzRhT0VVS2F0T3FiQVkwdWxIZ3dfV094UWZlVHVxNXFOcDVvUU5mSi10M0tUTFFNZUFmS200OVJRWXU0dThOX25Qem9YRm5lZk1vRmlpU1NtVGZVUDA4UFA5RXBKS2E5Z2JYdXRZeU1tWGdUTDAyVDVyNHEwS19ZX21nTHVDRlNqR0ZiZWdyUGZxMUVWWXd5b0lINUxtVnZiZjlndjJyeWdJOTJIYjhDb09RVHE2YUtIM2NYM1JGQ2E0V3pNc21iRUljZW5IQkNSc3RiQnQzcHllMWY4U1dPTHB3?oc=5",
    "afecta": [
     "BABA"
    ],
@@ -1322,7 +1356,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2026-12-31T17:31-03:00",
+ "actualizado": "2026-12-31T22:43-03:00",
  "precios_dia": {
   "hora": "2026-12-31T17:31-03:00",
   "precios": {
