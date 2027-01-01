@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T01:43:39+00:00",
+ "generado": "2027-01-01T03:57:16+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -19,7 +19,7 @@
   "data912_historia": "fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD",
   "data912_usa": "ok",
   "sec_y_noticias": "ok (30 balances, 27 con noticias)",
-  "alertas": "ok (10 altas, 26 medias, 14 bajas)",
+  "alertas": "ok (11 altas, 28 medias, 14 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -36,7 +36,7 @@
   "bcra_badlar": 24.5,
   "bcra_inflacion_mensual": 1.5,
   "bcra_rem_12m": 23.5,
-  "bcra_cer": 896.71291548901,
+  "bcra_cer": 897.14369025286,
   "bcra_tamar": 25.5,
   "inflacion_esperada_fuente": "REM BCRA (mediana 12 meses)",
   "inflacion_esperada_mensual": 1.77,
@@ -1701,8 +1701,8 @@
     "ticker": "TXMJ9",
     "tipo": "cer",
     "precio": 98.0,
-    "volumen": 13397229,
-    "vol_ars": 13129284.42,
+    "volumen": 13397729,
+    "vol_ars": 13129774.42,
     "vencimiento": "2029-06-29",
     "dias": 910,
     "tir": 8.21,
@@ -1727,8 +1727,8 @@
     "ticker": "TXMJ0",
     "tipo": "cer",
     "precio": 89.9,
-    "volumen": 5000000,
-    "vol_ars": 4495000.0,
+    "volumen": 0,
+    "vol_ars": 0.0,
     "vencimiento": "2030-06-28",
     "dias": 1274,
     "tir": 7.09,
@@ -2312,6 +2312,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
@@ -2327,12 +2333,6 @@
      "titulo": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "3 Tech Giants to Buy in January and Hold for 20 Years",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -2471,6 +2471,18 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
@@ -2481,18 +2493,6 @@
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
      "fecha": "2027-01-01"
-    },
-    {
-     "titulo": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
-     "fecha": "2026-12-31"
     }
    ]
   },
@@ -3033,6 +3033,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Visa (V) Wins Even When You Don’t Pay with Visa",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-wins-even-don-200700968.html?.tsrc=rss",
@@ -3048,12 +3054,6 @@
      "titulo": "‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Visa Or JPMorgan Stock: Which Should You Buy?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/v/articles/631684/visa-or-jpmorgan-stock-visa-turns-51-cents-of-each-1-in-sales-into-profit-jpmorgan-31/2026-12-31?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -3115,15 +3115,15 @@
      "fecha": "2026-12-31"
     },
     {
-     "titulo": "The cost-of-living problem retail can solve: Fmr Walmart Intl CEO",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
      "titulo": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html?.tsrc=rss",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "High-Probability Walmart Iron Condor with 14% Return Potential",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.barchart.com/story/news/9491588/high-probability-walmart-iron-condor-with-14-return-potential?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -3954,15 +3954,15 @@
      "fecha": "2026-12-31"
     },
     {
-     "titulo": "Edenor le compró el 70% de Metrogas a YPF por US$780 millones - Radio del Plata",
-     "fuente": "Radio del Plata",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbExxZjd5cDJhd1N2UDVubHJtaVY4Ym9NU2VVLXppVHp3anJPR2hCbkZoSzlIcEhuQzNXdWhOa3ZacDE4SXc4Yi11bi01MEhMR0YwYVJpaC0ta2tCd0NsR3RVTEdTS0phZkFDVG1TdWtTR3RyRTlOWjB3eEFEZWNkWlpBZGd2S1VGeGpz?oc=5",
-     "fecha": "2026-12-31"
-    },
-    {
      "titulo": "Milei autorizó la compra de acciones de Metrogas por parte de Edenor - Mendoza Today",
      "fuente": "Mendoza Today",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3hqOW5JOHc0XzVwY2s4SGtDUnV4SXpZR1RRWGtDcGpaaVlSZEpDYkhXMHZCdjBuX2JWcXd0TU5BMERyT0lDNkNUSGZVTnVFOGZhTUVlM2JmYkF6ZXNlenVCUjdSaTZrUFM5aDhvYy16OXFrelZxNWFRQ2VHb004TGprNWZ6WnhtYnBDTms4STRFaTJSLU9lbWk2Y2duZk1sV3hNaUZDdG9kd9IBowFBVV95cUxNYlF3a0ZiMTJuLUZWV1RpdzU4YUNUS1YxQ2gtd3duOW95N242V205elczN21hSXFhVnR6X2NHbFF5X1NhaV9nRnRtdi1DQTdLU1o2MWZUVWdvTVBKX3h2S01aSzd0UzZaT01GamdTbFFRZmxrZXhvUTBiTW1xcEtGXzlWNXF0UU5YTXoybzJIQTJNTks4Tnl6c2FYdnBNeTlpVnhR?oc=5",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "Edenor le compró el 70% de Metrogas a YPF por US$780 millones - Radio del Plata",
+     "fuente": "Radio del Plata",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbExxZjd5cDJhd1N2UDVubHJtaVY4Ym9NU2VVLXppVHp3anJPR2hCbkZoSzlIcEhuQzNXdWhOa3ZacDE4SXc4Yi11bi01MEhMR0YwYVJpaC0ta2tCd0NsR3RVTEdTS0phZkFDVG1TdWtTR3RyRTlOWjB3eEFEZWNkWlpBZGd2S1VGeGpz?oc=5",
      "fecha": "2026-12-31"
     },
     {
@@ -4100,15 +4100,15 @@
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Transformación digital debe estar vinculada a resultados concretos y productos - Thông tấn xã Việt Nam (TTXVN)",
-     "fuente": "Thông tấn xã Việt Nam (TTXVN)",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnYwb2xnaHpnWUZYMmdKU3NoSUQtcXdKWkZ4cFlITS02Slg0dHpCQUtaUmhIVVk5RkpwM3FSQ0xYV3d0VjVrWWJkekVyRy1GYkd0SVlmSFBCX25GTFpNRWJXOEFxbTVISUJxZDNNXzA0cWxrY3ZWR1J5S0RFbzVSSnkxUXo3UGRMUzJYaWx3ZFJpT1BZVXJBOHVMMDF2VUk5dng3cDNVQ2pTSjRYX0hTQWcwUVhESEVielY3aGo2Q0xtdDRsSFRYNUE2cmU?oc=5",
-     "fecha": "2026-12-28"
-    },
-    {
      "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, afirma: Desarrollar una estrategia integral de IA para mejorar la calidad y la eficacia de las operaciones de la Asamblea Nacional. - Vietnam.vn",
      "fuente": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc1liVjU2aGRSUXFwMldFSG1UTnJDN2tzZG5YU0RVNzBlOGEzU1dzSnNtRVU5NTdibktRUktMNnlOcV9LTmxSMTFtbktpdWxWZWREYkQ4R25ueUwyQmZ5alp4WS1PRm42NEtKRF9pTG5YQkJuVTI4OHVoWHhHRldvbXJzckxLdmhwQmVMekQ0TFFxYXlsR05KMXRZaDJxcUQya2ZkWFl2WlRmWTRaTU5GbkMtd2dOX3VtWVF3TjdkUW4zcEJJQjZWLWtsa0dRQUVUaXRubkNJUFdOQQ?oc=5",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, afirmó: La transformación digital debe estar vinculada a resultados y productos concretos. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzAzT0NFQ29KellKLW94enAtSlNuVHE0TU4xQ2tpMWxYRjBKYUhCVmpzMmpTNWk2bzlsXzJEeDJCN3puQ0U2ZVlfR0N5b2VGSlg5M3V6MXUzOGotemVoXzlSVEsxOU1EN1lrZW1vMklRT21odjFGTFpwZUNXMlBYYnVyakhzNVY0YU1TTHRLZnZxbWdWXzZYV2VCYV9EbVVoLVFESmdKUFo4QWl1ZGc?oc=5",
      "fecha": "2026-12-28"
     }
    ]
@@ -4138,20 +4138,6 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "893bf0056610",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-   "fuente": "Yahoo Finance",
-   "fecha": "2026-12-31",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:43-03:00"
-  },
-  {
    "id": "b6666f214837",
    "tipo": "noticia",
    "nivel": "alta",
@@ -4166,6 +4152,20 @@
    "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
+   "id": "7aeafcb37a81",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
+   "fuente": "The Motley Fool",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T22:54-03:00"
+  },
+  {
    "id": "278d4a495eb8",
    "tipo": "noticia",
    "nivel": "alta",
@@ -4178,6 +4178,20 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-31T22:43-03:00"
+  },
+  {
+   "id": "d25133149ec6",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
+   "fuente": "The Globe and Mail",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOXzF0QVdfV1NkQWZMR3VXcmhmUk9NR0JGZk9oeGtpRnJEbG9SSUlEVG5keklMUDl6U0wwd0dNUFZoVVVpRnpnMzNMaVREMGlYd1lZaU1XTThuVXFCZ01HUHlZWFdKZWxJNzRRRFBXbnFUdm9qN1NuRUVsSk1CajVEUFJzZVlQaDY2ckZjUThucVdYblNjRnFDSXVuaEJ2eklhS0tJWTRGaklRTHRSWDJCWWlWUTd5NFdzcDFQazJncVBjMHhZLU9qYi0tUHNtcHMzUWJiZDh1QURBNFBtTGRtTjh0cmZsRFhDcHhRZlJsclNmWF94T1RnbThTUVQzejdITXc5Y3docXZVSTIwMjFLNXBRRHhJOVNYbTZlQUttdGZpRmNTTmJhWEtUVjVkckd4Q2c?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
    "id": "0d118c493cfb",
@@ -4236,6 +4250,20 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
+   "id": "db4d1bdf5757",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla - Electrek",
+   "fuente": "Electrek",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHFfSWMtRGp6OTJKczRYcnVzXzk5N2JWNHFnQk1iXzIwenJvMl9zc3pYLVl0enF2THlTWFMwZ2pTSWs0NXZkeU1uZWRzX0tBZ2RDR1ZVcWxBVjJOOXA4TGNfX2x1c1B2cl91RkVwNnAzUkg3dmVmQUhUbnpOQjg3anRFXzc?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-30T22:23-03:00"
+  },
+  {
    "id": "105297b7d158",
    "tipo": "noticia",
    "nivel": "alta",
@@ -4244,20 +4272,6 @@
    "fuente": "Barron's",
    "fecha": "2026-12-29",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1saWt5VGgwVXAxeW1QTEFqSkpUeHd3c1ExNjRHdXJUMkhxMGdHY0t6NWFwT3h3ZnFrOE14WVljc2RjUzRXR0J5a0pjYW5HZGs5QXhkbnFtOHhnOEU1Nl9NcE9UQnVEc0dTT0pmRlZwdVVMYzR6cWJ0TnBwdw?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "8d3bf02ee43f",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: NHTSA expands probe of Tesla door handles to 3.7M vehicles - Transport Topics",
-   "fuente": "Transport Topics",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6R0xoTXRyM2pCSU84NVJMUGhnbzZKeDNTNkQ3d2dmSFhEMXpLYTM1dTJha3RMM09QbHhhbjRoaHdUSG1uczBtSmFndW0xeVZsZkxKWE1wQkxVd3czUVgzdHNOejU5RlU?oc=5",
    "afecta": [
     "TSLA"
    ],
@@ -4276,6 +4290,20 @@
     "WMT"
    ],
    "vista_desde": "2026-12-31T22:43-03:00"
+  },
+  {
+   "id": "2fa2229220d9",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2027-01-01T00:57-03:00"
   },
   {
    "id": "42622e56d502",
@@ -4440,6 +4468,20 @@
    "fuente": "AboutLawsuits.com",
    "fecha": "2026-12-29",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTBTR3BQTlVRcnBmT0VQOWtPQXFXRE1tRkhoeE9vQThxNVYxZHJyWDFHeF95cm15Zy1LNVJxQkFxQlBMUk1WMFYtMTFqcGZRUUUwWjBERWtYZjhvdVhLS2lETjNyNGxpZlo4X1dOU1pSZVpBd1RaRThNSjhybWNNYXhGTnk1TUlyTHZKeEUxaS14Tl9iSTREZURWcVBJd2doTGdBVw?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2026-12-29T17:46-03:00"
+  },
+  {
+   "id": "804a92e3da3c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon Sued Over Disability Discrimination as Complaint Alleges Nationwide Workplace Violations - USA Herald",
+   "fuente": "USA Herald",
+   "fecha": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenlvQkFHRFR2ZTRCWERqZ1QtMk8zMWNfV05kNTVJUWl3WnpqS05UODdlVmJYMFc2S2ZYaU4xNGswSXEzR1FaWWxoQ2VKNW14MW1iMEUtUUs5OFhTWFZMMS1iVFRVWTlTZHFERGpDMGlFZDhEa0dxYjlabm1kdVVxNWxrenRlR1lxUjVmVkRzR2llOEtocWUtdjhuV3U?oc=5",
    "afecta": [
     "AMZN"
    ],
@@ -4642,6 +4684,20 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
+   "id": "75176786c9a8",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Holding Limited (BABA) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 19, 2027 Lead Plaintiff Deadline - ACCESS Newswire",
+   "fuente": "ACCESS Newswire",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXRhSW1MMVNkUXc1cTFKNEJNX2dXM3h5d1c4ckM1X0J6M3VNb2VkYWFpQWFkR1BQNHYzOEJVdWxyZ1VmWGJUREZwTnVXUEowWHpUWDFPUUd3a1owd2wwTHQ4TFY4WjdGZXFtWFg5T3hQMUpBWUM2OXNDN1MyR1FZYWlnUkJSZi16cS02ekpFNEVkSjJFYXlTZHh4eC1HcDQ2NllJbGx6a09PX2tBTnBheDJoalJjcXNtSEgtUF9ZdEdiQ3lYVEd2MVZXVXl2ZThsRnVmVzctdUc4akYyNEhlWmU2Ui0?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2027-01-01T00:57-03:00"
+  },
+  {
    "id": "7c6df49a9bee",
    "tipo": "noticia",
    "nivel": "baja",
@@ -4682,20 +4738,6 @@
     "AMD"
    ],
    "vista_desde": "2026-12-30T11:23-03:00"
-  },
-  {
-   "id": "e8e222cba76e",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT - GlobeNewswire",
-   "fuente": "GlobeNewswire",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeFhnY2R4MjZPVGZERWRZZk1GbGpENWl5bldWTGt6QmZZWXg0WG9GclNkTTM1dVRDR1VlYWhoSXlwNU0tVDN3bzVfYUhaaVNGRHhKR0xDbXFsRVF2V0ZZelA2Wl9qTk9rWFhobVozcDJTTUxxSHZxUnZTZUFvUnAzcVpyMnhtVWplRWJlVjVzV0xZWlZ4b1BLTmVmLUZhNS1jX1R1S2xLcDZuMmlINS1zaUMyclVSUE9mR284Y2pzcWtYenJzbHlaM3RXZEJrUzNfOG90VVA2ckZiRk50RC1qR2UtazRqRGxmZzk0Q20zS3B0QUt2ZFZ3U0lzUXBocG5MLU5JQ081THRwdVQ2RDdheDJWRGFmc2NvYUxvTE1sbkJUVXRzRlkwX2h2Rkdrdl9mQUNpM3ZremxGUXBO?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
   },
   {
    "id": "74ce31695b62",
@@ -5004,8 +5046,10 @@
    "AMZN": {
     "estado": "vigilar",
     "motivos": [
+     "alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
      "alerta media (noticia): demandas: Amazon iHeat Heated Insole Lawsuit Claims Battery Fire Caused Third-Degree Burns and Permanent Injuries - AboutLawsuits.com",
      "alerta media (noticia): demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com",
+     "alerta media (noticia): demandas: Amazon Sued Over Disability Discrimination as Complaint Alleges Nationwide Workplace Violations - USA Herald",
      "alerta media (contable): créditos por ventas crecen 45 pp más que las ventas"
     ],
     "precio": 3285.0,
@@ -5023,9 +5067,10 @@
     "estado": "revisar",
     "motivos": [
      "está -38% debajo de su máximo de 6 meses y perdió la tendencia",
-     "alerta alta (noticia): investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
      "alerta alta (noticia): investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com",
+     "alerta alta (noticia): investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
      "alerta alta (noticia): investigación oficial: Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT",
+     "alerta alta (noticia): investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
      "debajo de su media de 200 ruedas (tendencia bajista)",
      "bajó -9% en el último mes",
      "alerta media (noticia): demandas: Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times",
@@ -5071,8 +5116,8 @@
      "alerta alta (noticia): investigación oficial: US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters",
      "alerta alta (noticia): investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
      "alerta alta (noticia): investigación oficial: Feds Expand Tesla Probe, Now Investigating 3.7 Million Vehicles for Potentially Unsafe Door Handles - Road & Track",
+     "alerta alta (noticia): investigación oficial: NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla - Electrek",
      "alerta alta (noticia): investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's",
-     "alerta alta (noticia): investigación oficial: NHTSA expands probe of Tesla door handles to 3.7M vehicles - Transport Topics",
      "alerta media (contable): emitió acciones: +19% en circulación"
     ],
     "precio": 45140.0,
