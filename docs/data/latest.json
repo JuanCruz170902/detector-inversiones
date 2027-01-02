@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T03:57:16+00:00",
+ "generado": "2027-01-02T01:43:54+00:00",
  "fuentes": {
   "argdatos_inflacion": "ok",
   "argdatos_plazo_fijo": "ok",
@@ -18,8 +18,8 @@
   "data912_cedears": "ok",
   "data912_historia": "fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD",
   "data912_usa": "ok",
-  "sec_y_noticias": "ok (30 balances, 27 con noticias)",
-  "alertas": "ok (11 altas, 28 medias, 14 bajas)",
+  "sec_y_noticias": "ok (30 balances, 28 con noticias); 1 errores",
+  "alertas": "ok (8 altas, 26 medias, 14 bajas)",
   "bcra_badlar_serie": "ok"
  },
  "macro": {
@@ -40,7 +40,7 @@
   "bcra_tamar": 25.5,
   "inflacion_esperada_fuente": "REM BCRA (mediana 12 meses)",
   "inflacion_esperada_mensual": 1.77,
-  "devaluacion_reciente_mensual": 0.61
+  "devaluacion_reciente_mensual": 0.74
  },
  "perfiles": {
   "conservador": {
@@ -48,7 +48,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.",
+     "Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.",
      "Brecha MEP/oficial 0.8%.",
      "Riesgo país 801 pb."
     ],
@@ -102,10 +102,10 @@
       "precio": 104.05,
       "vol_ars": null,
       "vencimiento": "2027-02-26",
-      "dias": 56,
+      "dias": 55,
       "tea": 32.31,
       "tem": 2.36,
-      "ajuste": 30.1730367877,
+      "ajuste": 30.1737610852,
       "residuo_pb": 214.0,
       "liquido": false,
       "apto": false,
@@ -117,10 +117,10 @@
       "precio": 101.9,
       "vol_ars": null,
       "vencimiento": "2027-04-16",
-      "dias": 105,
+      "dias": 104,
       "tea": 30.91,
       "tem": 2.27,
-      "ajuste": 30.3228814349,
+      "ajuste": 30.3238249532,
       "residuo_pb": 59.0,
       "liquido": false,
       "apto": false,
@@ -132,10 +132,10 @@
       "precio": 137.0,
       "vol_ars": null,
       "vencimiento": "2027-06-30",
-      "dias": 180,
+      "dias": 179,
       "tea": 30.78,
       "tem": 2.26,
-      "ajuste": 30.4513647754,
+      "ajuste": 30.4517316001,
       "residuo_pb": 33.0,
       "liquido": false,
       "apto": false,
@@ -147,10 +147,10 @@
       "precio": 102.5,
       "vol_ars": null,
       "vencimiento": "2027-02-16",
-      "dias": 46,
+      "dias": 45,
       "tea": 29.48,
       "tem": 2.18,
-      "ajuste": 30.1261459532,
+      "ajuste": 30.1264915519,
       "residuo_pb": -65.0,
       "liquido": false,
       "apto": false,
@@ -162,10 +162,10 @@
       "precio": 144.9,
       "vol_ars": null,
       "vencimiento": "2027-04-30",
-      "dias": 119,
+      "dias": 118,
       "tea": 29.59,
       "tem": 2.18,
-      "ajuste": 30.3527172106,
+      "ajuste": 30.3535744163,
       "residuo_pb": -76.0,
       "liquido": false,
       "apto": false,
@@ -177,10 +177,10 @@
       "precio": 137.22,
       "vol_ars": null,
       "vencimiento": "2027-05-31",
-      "dias": 150,
+      "dias": 149,
       "tea": 28.0,
       "tem": 2.08,
-      "ajuste": 30.4079038575,
+      "ajuste": 30.4085210082,
       "residuo_pb": -241.0,
       "liquido": false,
       "apto": false,
@@ -192,10 +192,10 @@
       "precio": 104.0,
       "vol_ars": null,
       "vencimiento": "2027-08-31",
-      "dias": 242,
+      "dias": 241,
       "tea": 31.6,
       "tem": 2.31,
-      "ajuste": 30.5219192438,
+      "ajuste": 30.5217890898,
       "residuo_pb": 108.0,
       "liquido": false,
       "apto": false,
@@ -207,10 +207,10 @@
       "precio": 103.2,
       "vol_ars": null,
       "vencimiento": "2030-05-30",
-      "dias": 1245,
+      "dias": 1244,
       "tea": 31.39,
       "tem": 2.3,
-      "ajuste": 30.9123664609,
+      "ajuste": 30.9084077142,
       "residuo_pb": 48.0,
       "liquido": false,
       "apto": false,
@@ -225,9 +225,9 @@
       "volumen": 50000000,
       "vol_ars": 121475000.0,
       "vencimiento": "2027-03-31",
-      "dias": 89,
+      "dias": 88,
       "tir": 5.95,
-      "ajuste": 5.352901886,
+      "ajuste": 5.3498497086,
       "residuo_pb": 60.0,
       "liquido": true,
       "apto": true,
@@ -240,9 +240,9 @@
       "volumen": 222128119,
       "vol_ars": 291654220.247,
       "vencimiento": "2027-05-31",
-      "dias": 150,
+      "dias": 149,
       "tir": 6.93,
-      "ajuste": 7.2811046348,
+      "ajuste": 7.2845967994,
       "residuo_pb": -35.0,
       "liquido": true,
       "apto": true,
@@ -255,9 +255,9 @@
       "volumen": 3143186987,
       "vol_ars": 4211870562.58,
       "vencimiento": "2027-04-30",
-      "dias": 119,
+      "dias": 118,
       "tir": 5.99,
-      "ajuste": 6.4259272193,
+      "ajuste": 6.427600549,
       "residuo_pb": -44.0,
       "liquido": true,
       "apto": true,
@@ -270,9 +270,9 @@
       "volumen": 29822365,
       "vol_ars": 31954664.0975,
       "vencimiento": "2028-03-31",
-      "dias": 455,
+      "dias": 454,
       "tir": 11.57,
-      "ajuste": 11.3800662599,
+      "ajuste": 11.377952943,
       "residuo_pb": 19.0,
       "liquido": true,
       "apto": true,
@@ -285,10 +285,10 @@
       "volumen": 232477,
       "vol_ars": 999999.8155,
       "vencimiento": "2027-06-30",
-      "dias": 180,
+      "dias": 179,
       "tir": 6.78,
-      "ajuste": 7.9545790627,
-      "residuo_pb": -117.0,
+      "ajuste": 7.9585478856,
+      "residuo_pb": -118.0,
       "liquido": false,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -300,9 +300,9 @@
       "volumen": 0,
       "vol_ars": 0.0,
       "vencimiento": "2027-12-15",
-      "dias": 348,
+      "dias": 347,
       "tir": 11.04,
-      "ajuste": 10.3897550265,
+      "ajuste": 10.3904913374,
       "residuo_pb": 65.0,
       "liquido": false,
       "apto": false,
@@ -315,9 +315,9 @@
       "volumen": 323859,
       "vol_ars": 1210099.1535,
       "vencimiento": "2028-06-30",
-      "dias": 546,
+      "dias": 545,
       "tir": 12.31,
-      "ajuste": 12.0535406878,
+      "ajuste": 12.0491452336,
       "residuo_pb": 26.0,
       "liquido": false,
       "apto": false,
@@ -330,10 +330,10 @@
       "volumen": 486,
       "vol_ars": 491.832,
       "vencimiento": "2028-09-30",
-      "dias": 638,
+      "dias": 637,
       "tir": 11.9,
-      "ajuste": 12.6287495301,
-      "residuo_pb": -73.0,
+      "ajuste": 12.6222251458,
+      "residuo_pb": -72.0,
       "liquido": false,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -348,11 +348,11 @@
       "volumen": 0.0,
       "vol_ars": 0.0,
       "vencimiento": "2027-05-10",
-      "dias": 129.0,
+      "dias": 128.0,
       "liquido": false,
       "tea_fija_equiv": 29.04,
-      "a3500_breakeven": 1760.69,
-      "devaluacion_be_mensual": 1.83,
+      "a3500_breakeven": 1759.46,
+      "devaluacion_be_mensual": 1.82,
       "apto": false,
       "motivo_descarte": "poca liquidez"
      },
@@ -364,10 +364,10 @@
       "volumen": 0.0,
       "vol_ars": 0.0,
       "vencimiento": "2027-03-31",
-      "dias": 89.0,
+      "dias": 88.0,
       "liquido": false,
       "tea_fija_equiv": 31.28,
-      "a3500_breakeven": 1727.94,
+      "a3500_breakeven": 1726.65,
       "devaluacion_be_mensual": 2.01,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -380,10 +380,10 @@
       "volumen": 0.0,
       "vol_ars": 0.0,
       "vencimiento": "2027-03-12",
-      "dias": 70.0,
+      "dias": 69.0,
       "liquido": false,
       "tea_fija_equiv": 31.81,
-      "a3500_breakeven": 1708.13,
+      "a3500_breakeven": 1706.83,
       "devaluacion_be_mensual": 2.06,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -396,10 +396,10 @@
       "volumen": 0.0,
       "vol_ars": 0.0,
       "vencimiento": "2027-11-30",
-      "dias": 333.0,
+      "dias": 332.0,
       "liquido": false,
       "tea_fija_equiv": 31.56,
-      "a3500_breakeven": 1988.15,
+      "a3500_breakeven": 1986.65,
       "devaluacion_be_mensual": 1.81,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -412,7 +412,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.",
+     "Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.",
      "Brecha MEP/oficial 0.8%.",
      "Riesgo país 801 pb."
     ],
@@ -467,10 +467,10 @@
       "precio": 104.05,
       "vol_ars": null,
       "vencimiento": "2027-02-26",
-      "dias": 56,
+      "dias": 55,
       "tea": 32.31,
       "tem": 2.36,
-      "ajuste": 30.1730367877,
+      "ajuste": 30.1737610852,
       "residuo_pb": 214.0,
       "liquido": false,
       "apto": false,
@@ -482,10 +482,10 @@
       "precio": 101.9,
       "vol_ars": null,
       "vencimiento": "2027-04-16",
-      "dias": 105,
+      "dias": 104,
       "tea": 30.91,
       "tem": 2.27,
-      "ajuste": 30.3228814349,
+      "ajuste": 30.3238249532,
       "residuo_pb": 59.0,
       "liquido": false,
       "apto": false,
@@ -497,10 +497,10 @@
       "precio": 137.0,
       "vol_ars": null,
       "vencimiento": "2027-06-30",
-      "dias": 180,
+      "dias": 179,
       "tea": 30.78,
       "tem": 2.26,
-      "ajuste": 30.4513647754,
+      "ajuste": 30.4517316001,
       "residuo_pb": 33.0,
       "liquido": false,
       "apto": false,
@@ -512,10 +512,10 @@
       "precio": 102.5,
       "vol_ars": null,
       "vencimiento": "2027-02-16",
-      "dias": 46,
+      "dias": 45,
       "tea": 29.48,
       "tem": 2.18,
-      "ajuste": 30.1261459532,
+      "ajuste": 30.1264915519,
       "residuo_pb": -65.0,
       "liquido": false,
       "apto": false,
@@ -527,10 +527,10 @@
       "precio": 144.9,
       "vol_ars": null,
       "vencimiento": "2027-04-30",
-      "dias": 119,
+      "dias": 118,
       "tea": 29.59,
       "tem": 2.18,
-      "ajuste": 30.3527172106,
+      "ajuste": 30.3535744163,
       "residuo_pb": -76.0,
       "liquido": false,
       "apto": false,
@@ -542,10 +542,10 @@
       "precio": 137.22,
       "vol_ars": null,
       "vencimiento": "2027-05-31",
-      "dias": 150,
+      "dias": 149,
       "tea": 28.0,
       "tem": 2.08,
-      "ajuste": 30.4079038575,
+      "ajuste": 30.4085210082,
       "residuo_pb": -241.0,
       "liquido": false,
       "apto": false,
@@ -557,10 +557,10 @@
       "precio": 104.0,
       "vol_ars": null,
       "vencimiento": "2027-08-31",
-      "dias": 242,
+      "dias": 241,
       "tea": 31.6,
       "tem": 2.31,
-      "ajuste": 30.5219192438,
+      "ajuste": 30.5217890898,
       "residuo_pb": 108.0,
       "liquido": false,
       "apto": false,
@@ -572,10 +572,10 @@
       "precio": 103.2,
       "vol_ars": null,
       "vencimiento": "2030-05-30",
-      "dias": 1245,
+      "dias": 1244,
       "tea": 31.39,
       "tem": 2.3,
-      "ajuste": 30.9123664609,
+      "ajuste": 30.9084077142,
       "residuo_pb": 48.0,
       "liquido": false,
       "apto": false,
@@ -590,9 +590,9 @@
       "volumen": 50000000,
       "vol_ars": 121475000.0,
       "vencimiento": "2027-03-31",
-      "dias": 89,
+      "dias": 88,
       "tir": 5.95,
-      "ajuste": 5.352901886,
+      "ajuste": 5.3498497086,
       "residuo_pb": 60.0,
       "liquido": true,
       "apto": true,
@@ -605,9 +605,9 @@
       "volumen": 222128119,
       "vol_ars": 291654220.247,
       "vencimiento": "2027-05-31",
-      "dias": 150,
+      "dias": 149,
       "tir": 6.93,
-      "ajuste": 7.2811046348,
+      "ajuste": 7.2845967994,
       "residuo_pb": -35.0,
       "liquido": true,
       "apto": true,
@@ -620,9 +620,9 @@
       "volumen": 3143186987,
       "vol_ars": 4211870562.58,
       "vencimiento": "2027-04-30",
-      "dias": 119,
+      "dias": 118,
       "tir": 5.99,
-      "ajuste": 6.4259272193,
+      "ajuste": 6.427600549,
       "residuo_pb": -44.0,
       "liquido": true,
       "apto": true,
@@ -635,9 +635,9 @@
       "volumen": 29822365,
       "vol_ars": 31954664.0975,
       "vencimiento": "2028-03-31",
-      "dias": 455,
+      "dias": 454,
       "tir": 11.57,
-      "ajuste": 11.3800662599,
+      "ajuste": 11.377952943,
       "residuo_pb": 19.0,
       "liquido": true,
       "apto": true,
@@ -650,10 +650,10 @@
       "volumen": 232477,
       "vol_ars": 999999.8155,
       "vencimiento": "2027-06-30",
-      "dias": 180,
+      "dias": 179,
       "tir": 6.78,
-      "ajuste": 7.9545790627,
-      "residuo_pb": -117.0,
+      "ajuste": 7.9585478856,
+      "residuo_pb": -118.0,
       "liquido": false,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -665,9 +665,9 @@
       "volumen": 0,
       "vol_ars": 0.0,
       "vencimiento": "2027-12-15",
-      "dias": 348,
+      "dias": 347,
       "tir": 11.04,
-      "ajuste": 10.3897550265,
+      "ajuste": 10.3904913374,
       "residuo_pb": 65.0,
       "liquido": false,
       "apto": false,
@@ -680,9 +680,9 @@
       "volumen": 323859,
       "vol_ars": 1210099.1535,
       "vencimiento": "2028-06-30",
-      "dias": 546,
+      "dias": 545,
       "tir": 12.31,
-      "ajuste": 12.0535406878,
+      "ajuste": 12.0491452336,
       "residuo_pb": 26.0,
       "liquido": false,
       "apto": false,
@@ -695,10 +695,10 @@
       "volumen": 486,
       "vol_ars": 491.832,
       "vencimiento": "2028-09-30",
-      "dias": 638,
+      "dias": 637,
       "tir": 11.9,
-      "ajuste": 12.6287495301,
-      "residuo_pb": -73.0,
+      "ajuste": 12.6222251458,
+      "residuo_pb": -72.0,
       "liquido": false,
       "apto": false,
       "motivo_descarte": "poca liquidez"
@@ -709,7 +709,7 @@
       "ticker": "AE38",
       "precio": 120800.0,
       "vol_ars": 0.0,
-      "tir": 13.43,
+      "tir": 13.44,
       "precio_usd": 73.0,
       "duration": 4.06,
       "proximo_pago": "2027-01-09",
@@ -724,9 +724,9 @@
       "ticker": "AL35",
       "precio": 114730.0,
       "vol_ars": 0.0,
-      "tir": 13.02,
+      "tir": 13.03,
       "precio_usd": 69.39,
-      "duration": 5.01,
+      "duration": 5.0,
       "proximo_pago": "2027-01-09",
       "md": 4.43,
       "residual": 100.0,
@@ -739,7 +739,7 @@
       "ticker": "AL30",
       "precio": 89200.0,
       "vol_ars": 0.0,
-      "tir": 13.0,
+      "tir": 13.02,
       "precio_usd": 53.66,
       "duration": 1.6,
       "proximo_pago": "2027-01-09",
@@ -756,9 +756,9 @@
       "vol_ars": 0.0,
       "tir": 12.81,
       "precio_usd": 64.85,
-      "duration": 5.27,
+      "duration": 5.26,
       "proximo_pago": "2027-01-09",
-      "md": 4.67,
+      "md": 4.66,
       "residual": 100.0,
       "paridad": 64.8,
       "monto_proximo_pago": 1.75,
@@ -769,7 +769,7 @@
       "ticker": "GD35",
       "precio": 119100.0,
       "vol_ars": 0.0,
-      "tir": 12.19,
+      "tir": 12.2,
       "precio_usd": 72.0,
       "duration": 5.04,
       "proximo_pago": "2027-01-09",
@@ -784,11 +784,11 @@
       "ticker": "GD38",
       "precio": 127630.0,
       "vol_ars": 0.0,
-      "tir": 12.18,
+      "tir": 12.19,
       "precio_usd": 76.4,
       "duration": 4.16,
       "proximo_pago": "2027-01-09",
-      "md": 3.71,
+      "md": 3.7,
       "residual": 100.0,
       "paridad": 76.4,
       "monto_proximo_pago": 2.5,
@@ -801,9 +801,9 @@
       "vol_ars": 0.0,
       "tir": 11.83,
       "precio_usd": 67.93,
-      "duration": 5.39,
+      "duration": 5.38,
       "proximo_pago": "2027-01-09",
-      "md": 4.82,
+      "md": 4.81,
       "residual": 100.0,
       "paridad": 67.9,
       "monto_proximo_pago": 1.75,
@@ -814,11 +814,11 @@
       "ticker": "GD30",
       "precio": 91600.0,
       "vol_ars": 0.0,
-      "tir": 11.41,
+      "tir": 11.43,
       "precio_usd": 54.9,
       "duration": 1.62,
       "proximo_pago": "2027-01-09",
-      "md": 1.46,
+      "md": 1.45,
       "residual": 64.0,
       "paridad": 85.8,
       "monto_proximo_pago": 8.24,
@@ -937,7 +937,7 @@
    "senales": {
     "notas": [
      "Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.",
-     "Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.",
+     "Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.",
      "Brecha MEP/oficial 0.8%.",
      "Riesgo país 801 pb."
     ],
@@ -977,10 +977,10 @@
       "precio": 104.05,
       "vol_ars": null,
       "vencimiento": "2027-02-26",
-      "dias": 56,
+      "dias": 55,
       "tea": 32.31,
       "tem": 2.36,
-      "ajuste": 30.1730367877,
+      "ajuste": 30.1737610852,
       "residuo_pb": 214.0,
       "liquido": false,
       "apto": false,
@@ -992,10 +992,10 @@
       "precio": 101.9,
       "vol_ars": null,
       "vencimiento": "2027-04-16",
-      "dias": 105,
+      "dias": 104,
       "tea": 30.91,
       "tem": 2.27,
-      "ajuste": 30.3228814349,
+      "ajuste": 30.3238249532,
       "residuo_pb": 59.0,
       "liquido": false,
       "apto": false,
@@ -1007,10 +1007,10 @@
       "precio": 137.0,
       "vol_ars": null,
       "vencimiento": "2027-06-30",
-      "dias": 180,
+      "dias": 179,
       "tea": 30.78,
       "tem": 2.26,
-      "ajuste": 30.4513647754,
+      "ajuste": 30.4517316001,
       "residuo_pb": 33.0,
       "liquido": false,
       "apto": false,
@@ -1022,10 +1022,10 @@
       "precio": 102.5,
       "vol_ars": null,
       "vencimiento": "2027-02-16",
-      "dias": 46,
+      "dias": 45,
       "tea": 29.48,
       "tem": 2.18,
-      "ajuste": 30.1261459532,
+      "ajuste": 30.1264915519,
       "residuo_pb": -65.0,
       "liquido": false,
       "apto": false,
@@ -1037,10 +1037,10 @@
       "precio": 144.9,
       "vol_ars": null,
       "vencimiento": "2027-04-30",
-      "dias": 119,
+      "dias": 118,
       "tea": 29.59,
       "tem": 2.18,
-      "ajuste": 30.3527172106,
+      "ajuste": 30.3535744163,
       "residuo_pb": -76.0,
       "liquido": false,
       "apto": false,
@@ -1052,10 +1052,10 @@
       "precio": 137.22,
       "vol_ars": null,
       "vencimiento": "2027-05-31",
-      "dias": 150,
+      "dias": 149,
       "tea": 28.0,
       "tem": 2.08,
-      "ajuste": 30.4079038575,
+      "ajuste": 30.4085210082,
       "residuo_pb": -241.0,
       "liquido": false,
       "apto": false,
@@ -1067,10 +1067,10 @@
       "precio": 104.0,
       "vol_ars": null,
       "vencimiento": "2027-08-31",
-      "dias": 242,
+      "dias": 241,
       "tea": 31.6,
       "tem": 2.31,
-      "ajuste": 30.5219192438,
+      "ajuste": 30.5217890898,
       "residuo_pb": 108.0,
       "liquido": false,
       "apto": false,
@@ -1082,10 +1082,10 @@
       "precio": 103.2,
       "vol_ars": null,
       "vencimiento": "2030-05-30",
-      "dias": 1245,
+      "dias": 1244,
       "tea": 31.39,
       "tem": 2.3,
-      "ajuste": 30.9123664609,
+      "ajuste": 30.9084077142,
       "residuo_pb": 48.0,
       "liquido": false,
       "apto": false,
@@ -1389,10 +1389,10 @@
     "precio": 102.5,
     "vol_ars": null,
     "vencimiento": "2027-02-16",
-    "dias": 46,
+    "dias": 45,
     "tea": 29.48,
     "tem": 2.18,
-    "ajuste": 30.1261459532,
+    "ajuste": 30.1264915519,
     "residuo_pb": -65.0,
     "liquido": false
    },
@@ -1402,10 +1402,10 @@
     "precio": 104.05,
     "vol_ars": null,
     "vencimiento": "2027-02-26",
-    "dias": 56,
+    "dias": 55,
     "tea": 32.31,
     "tem": 2.36,
-    "ajuste": 30.1730367877,
+    "ajuste": 30.1737610852,
     "residuo_pb": 214.0,
     "liquido": false
    },
@@ -1415,10 +1415,10 @@
     "precio": 101.9,
     "vol_ars": null,
     "vencimiento": "2027-04-16",
-    "dias": 105,
+    "dias": 104,
     "tea": 30.91,
     "tem": 2.27,
-    "ajuste": 30.3228814349,
+    "ajuste": 30.3238249532,
     "residuo_pb": 59.0,
     "liquido": false
    },
@@ -1428,10 +1428,10 @@
     "precio": 144.9,
     "vol_ars": null,
     "vencimiento": "2027-04-30",
-    "dias": 119,
+    "dias": 118,
     "tea": 29.59,
     "tem": 2.18,
-    "ajuste": 30.3527172106,
+    "ajuste": 30.3535744163,
     "residuo_pb": -76.0,
     "liquido": false
    },
@@ -1441,10 +1441,10 @@
     "precio": 137.22,
     "vol_ars": null,
     "vencimiento": "2027-05-31",
-    "dias": 150,
+    "dias": 149,
     "tea": 28.0,
     "tem": 2.08,
-    "ajuste": 30.4079038575,
+    "ajuste": 30.4085210082,
     "residuo_pb": -241.0,
     "liquido": false
    },
@@ -1454,10 +1454,10 @@
     "precio": 137.0,
     "vol_ars": null,
     "vencimiento": "2027-06-30",
-    "dias": 180,
+    "dias": 179,
     "tea": 30.78,
     "tem": 2.26,
-    "ajuste": 30.4513647754,
+    "ajuste": 30.4517316001,
     "residuo_pb": 33.0,
     "liquido": false
    },
@@ -1467,10 +1467,10 @@
     "precio": 104.98,
     "vol_ars": null,
     "vencimiento": "2027-07-16",
-    "dias": 196,
+    "dias": 195,
     "tea": 29.68,
     "tem": 2.19,
-    "ajuste": 30.4716642758,
+    "ajuste": 30.4718985812,
     "residuo_pb": -79.0,
     "liquido": false
    },
@@ -1480,10 +1480,10 @@
     "precio": 104.0,
     "vol_ars": null,
     "vencimiento": "2027-08-31",
-    "dias": 242,
+    "dias": 241,
     "tea": 31.6,
     "tem": 2.31,
-    "ajuste": 30.5219192438,
+    "ajuste": 30.5217890898,
     "residuo_pb": 108.0,
     "liquido": false
    },
@@ -1493,10 +1493,10 @@
     "precio": 103.2,
     "vol_ars": null,
     "vencimiento": "2030-05-30",
-    "dias": 1245,
+    "dias": 1244,
     "tea": 31.39,
     "tem": 2.3,
-    "ajuste": 30.9123664609,
+    "ajuste": 30.9084077142,
     "residuo_pb": 48.0,
     "liquido": false
    }
@@ -1509,9 +1509,9 @@
     "volumen": 50000000,
     "vol_ars": 121475000.0,
     "vencimiento": "2027-03-31",
-    "dias": 89,
+    "dias": 88,
     "tir": 5.95,
-    "ajuste": 5.352901886,
+    "ajuste": 5.3498497086,
     "residuo_pb": 60.0,
     "liquido": true
    },
@@ -1522,9 +1522,9 @@
     "volumen": 3143186987,
     "vol_ars": 4211870562.58,
     "vencimiento": "2027-04-30",
-    "dias": 119,
+    "dias": 118,
     "tir": 5.99,
-    "ajuste": 6.4259272193,
+    "ajuste": 6.427600549,
     "residuo_pb": -44.0,
     "liquido": true
    },
@@ -1535,9 +1535,9 @@
     "volumen": 222128119,
     "vol_ars": 291654220.247,
     "vencimiento": "2027-05-31",
-    "dias": 150,
+    "dias": 149,
     "tir": 6.93,
-    "ajuste": 7.2811046348,
+    "ajuste": 7.2845967994,
     "residuo_pb": -35.0,
     "liquido": true
    },
@@ -1548,10 +1548,10 @@
     "volumen": 232477,
     "vol_ars": 999999.8155,
     "vencimiento": "2027-06-30",
-    "dias": 180,
+    "dias": 179,
     "tir": 6.78,
-    "ajuste": 7.9545790627,
-    "residuo_pb": -117.0,
+    "ajuste": 7.9585478856,
+    "residuo_pb": -118.0,
     "liquido": false
    },
    {
@@ -1561,9 +1561,9 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2027-09-30",
-    "dias": 272,
+    "dias": 271,
     "tir": 6.54,
-    "ajuste": 9.4795808242,
+    "ajuste": 9.4822642395,
     "residuo_pb": -294.0,
     "liquido": false
    },
@@ -1574,10 +1574,10 @@
     "volumen": 15000000,
     "vol_ars": 15772500.0,
     "vencimiento": "2027-10-29",
-    "dias": 301,
+    "dias": 300,
     "tir": 8.54,
-    "ajuste": 9.8538014166,
-    "residuo_pb": -131.0,
+    "ajuste": 9.8557733797,
+    "residuo_pb": -132.0,
     "liquido": false
    },
    {
@@ -1587,9 +1587,9 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2027-12-15",
-    "dias": 348,
+    "dias": 347,
     "tir": 11.04,
-    "ajuste": 10.3897550265,
+    "ajuste": 10.3904913374,
     "residuo_pb": 65.0,
     "liquido": false
    },
@@ -1600,9 +1600,9 @@
     "volumen": 29822365,
     "vol_ars": 31954664.0975,
     "vencimiento": "2028-03-31",
-    "dias": 455,
+    "dias": 454,
     "tir": 11.57,
-    "ajuste": 11.3800662599,
+    "ajuste": 11.377952943,
     "residuo_pb": 19.0,
     "liquido": true
    },
@@ -1613,9 +1613,9 @@
     "volumen": 52135,
     "vol_ars": 56305.8,
     "vencimiento": "2028-06-30",
-    "dias": 546,
+    "dias": 545,
     "tir": 5.76,
-    "ajuste": 12.0535406878,
+    "ajuste": 12.0491452336,
     "residuo_pb": -629.0,
     "liquido": false
    },
@@ -1626,9 +1626,9 @@
     "volumen": 323859,
     "vol_ars": 1210099.1535,
     "vencimiento": "2028-06-30",
-    "dias": 546,
+    "dias": 545,
     "tir": 12.31,
-    "ajuste": 12.0535406878,
+    "ajuste": 12.0491452336,
     "residuo_pb": 26.0,
     "liquido": false
    },
@@ -1639,10 +1639,10 @@
     "volumen": 486,
     "vol_ars": 491.832,
     "vencimiento": "2028-09-30",
-    "dias": 638,
+    "dias": 637,
     "tir": 11.9,
-    "ajuste": 12.6287495301,
-    "residuo_pb": -73.0,
+    "ajuste": 12.6222251458,
+    "residuo_pb": -72.0,
     "liquido": false
    },
    {
@@ -1652,9 +1652,9 @@
     "volumen": 85963,
     "vol_ars": 1255059.8,
     "vencimiento": "2028-11-09",
-    "dias": 678,
+    "dias": 677,
     "tir": 10.37,
-    "ajuste": 12.8533708547,
+    "ajuste": 12.8459758166,
     "residuo_pb": -248.0,
     "liquido": false
    },
@@ -1665,9 +1665,9 @@
     "volumen": 4038040,
     "vol_ars": 3706920.72,
     "vencimiento": "2028-12-15",
-    "dias": 714,
+    "dias": 713,
     "tir": 10.97,
-    "ajuste": 13.0444763626,
+    "ajuste": 13.0363247065,
     "residuo_pb": -207.0,
     "liquido": false
    },
@@ -1678,9 +1678,9 @@
     "volumen": 14461031,
     "vol_ars": 14338112.2365,
     "vencimiento": "2028-12-15",
-    "dias": 714,
+    "dias": 713,
     "tir": 7.48,
-    "ajuste": 13.0444763626,
+    "ajuste": 13.0363247065,
     "residuo_pb": -556.0,
     "liquido": false
    },
@@ -1691,10 +1691,10 @@
     "volumen": 1442531,
     "vol_ars": 1410795.3179999997,
     "vencimiento": "2029-03-28",
-    "dias": 817,
+    "dias": 816,
     "tir": 10.66,
-    "ajuste": 13.542249697,
-    "residuo_pb": -288.0,
+    "ajuste": 13.5320641621,
+    "residuo_pb": -287.0,
     "liquido": false
    },
    {
@@ -1704,10 +1704,10 @@
     "volumen": 13397729,
     "vol_ars": 13129774.42,
     "vencimiento": "2029-06-29",
-    "dias": 910,
+    "dias": 909,
     "tir": 8.21,
-    "ajuste": 13.9404705758,
-    "residuo_pb": -573.0,
+    "ajuste": 13.9285983816,
+    "residuo_pb": -572.0,
     "liquido": false
    },
    {
@@ -1717,10 +1717,10 @@
     "volumen": 877707,
     "vol_ars": 811440.1215,
     "vencimiento": "2029-12-14",
-    "dias": 1078,
+    "dias": 1077,
     "tir": 7.41,
-    "ajuste": 14.566281341,
-    "residuo_pb": -716.0,
+    "ajuste": 14.5516652986,
+    "residuo_pb": -714.0,
     "liquido": false
    },
    {
@@ -1730,10 +1730,10 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2030-06-28",
-    "dias": 1274,
+    "dias": 1273,
     "tir": 7.09,
-    "ajuste": 15.1833595192,
-    "residuo_pb": -809.0,
+    "ajuste": 15.1659416504,
+    "residuo_pb": -808.0,
     "liquido": false
    },
    {
@@ -1743,10 +1743,10 @@
     "volumen": 97821,
     "vol_ars": 1437479.595,
     "vencimiento": "2031-12-01",
-    "dias": 1795,
+    "dias": 1794,
     "tir": 13.89,
-    "ajuste": 16.4497830315,
-    "residuo_pb": -256.0,
+    "ajuste": 16.4263755945,
+    "residuo_pb": -254.0,
     "liquido": false
    },
    {
@@ -1756,10 +1756,10 @@
     "volumen": 10339,
     "vol_ars": 4508837.9,
     "vencimiento": "2034-01-02",
-    "dias": 2558,
+    "dias": 2557,
     "tir": 13.53,
-    "ajuste": 17.7582326456,
-    "residuo_pb": -423.0,
+    "ajuste": 17.7283822961,
+    "residuo_pb": -420.0,
     "liquido": false
    },
    {
@@ -1769,10 +1769,10 @@
     "volumen": 61,
     "vol_ars": 27023.0,
     "vencimiento": "2034-01-02",
-    "dias": 2558,
+    "dias": 2557,
     "tir": 12.95,
-    "ajuste": 17.7582326456,
-    "residuo_pb": -481.0,
+    "ajuste": 17.7283822961,
+    "residuo_pb": -478.0,
     "liquido": false
    },
    {
@@ -1782,10 +1782,10 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2034-01-02",
-    "dias": 2558,
+    "dias": 2557,
     "tir": 0.0,
-    "ajuste": 17.7582326456,
-    "residuo_pb": -1776.0,
+    "ajuste": 17.7283822961,
+    "residuo_pb": -1773.0,
     "liquido": false
    },
    {
@@ -1795,10 +1795,10 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2038-12-31",
-    "dias": 4382,
+    "dias": 4381,
     "tir": 13.02,
-    "ajuste": 19.74657407,
-    "residuo_pb": -673.0,
+    "ajuste": 19.7066028078,
+    "residuo_pb": -669.0,
     "liquido": false
    },
    {
@@ -1808,10 +1808,10 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2038-12-31",
-    "dias": 4382,
+    "dias": 4381,
     "tir": 12.97,
-    "ajuste": 19.74657407,
-    "residuo_pb": -678.0,
+    "ajuste": 19.7066028078,
+    "residuo_pb": -674.0,
     "liquido": false
    },
    {
@@ -1821,10 +1821,10 @@
     "volumen": 0,
     "vol_ars": 0.0,
     "vencimiento": "2046-01-02",
-    "dias": 6941,
+    "dias": 6940,
     "tir": 11.07,
-    "ajuste": 21.4455407098,
-    "residuo_pb": -1038.0,
+    "ajuste": 21.396719662,
+    "residuo_pb": -1033.0,
     "liquido": false
    }
   ],
@@ -1837,10 +1837,10 @@
     "volumen": 0.0,
     "vol_ars": 0.0,
     "vencimiento": "2027-03-12",
-    "dias": 70.0,
+    "dias": 69.0,
     "liquido": false,
     "tea_fija_equiv": 31.81,
-    "a3500_breakeven": 1708.13,
+    "a3500_breakeven": 1706.83,
     "devaluacion_be_mensual": 2.06
    },
    {
@@ -1851,10 +1851,10 @@
     "volumen": 0.0,
     "vol_ars": 0.0,
     "vencimiento": "2027-03-31",
-    "dias": 89.0,
+    "dias": 88.0,
     "liquido": false,
     "tea_fija_equiv": 31.28,
-    "a3500_breakeven": 1727.94,
+    "a3500_breakeven": 1726.65,
     "devaluacion_be_mensual": 2.01
    },
    {
@@ -1865,11 +1865,11 @@
     "volumen": 0.0,
     "vol_ars": 0.0,
     "vencimiento": "2027-05-10",
-    "dias": 129.0,
+    "dias": 128.0,
     "liquido": false,
     "tea_fija_equiv": 29.04,
-    "a3500_breakeven": 1760.69,
-    "devaluacion_be_mensual": 1.83
+    "a3500_breakeven": 1759.46,
+    "devaluacion_be_mensual": 1.82
    },
    {
     "ticker": "D30N7",
@@ -1879,10 +1879,10 @@
     "volumen": 0.0,
     "vol_ars": 0.0,
     "vencimiento": "2027-11-30",
-    "dias": 333.0,
+    "dias": 332.0,
     "liquido": false,
     "tea_fija_equiv": 31.56,
-    "a3500_breakeven": 1988.15,
+    "a3500_breakeven": 1986.65,
     "devaluacion_be_mensual": 1.81
    }
   ],
@@ -1891,7 +1891,7 @@
     "ticker": "AE38",
     "precio": 120800.0,
     "vol_ars": 0.0,
-    "tir": 13.43,
+    "tir": 13.44,
     "precio_usd": 73.0,
     "duration": 4.06,
     "proximo_pago": "2027-01-09",
@@ -1906,9 +1906,9 @@
     "ticker": "AL35",
     "precio": 114730.0,
     "vol_ars": 0.0,
-    "tir": 13.02,
+    "tir": 13.03,
     "precio_usd": 69.39,
-    "duration": 5.01,
+    "duration": 5.0,
     "proximo_pago": "2027-01-09",
     "md": 4.43,
     "residual": 100.0,
@@ -1921,7 +1921,7 @@
     "ticker": "AL30",
     "precio": 89200.0,
     "vol_ars": 0.0,
-    "tir": 13.0,
+    "tir": 13.02,
     "precio_usd": 53.66,
     "duration": 1.6,
     "proximo_pago": "2027-01-09",
@@ -1938,9 +1938,9 @@
     "vol_ars": 0.0,
     "tir": 12.81,
     "precio_usd": 64.85,
-    "duration": 5.27,
+    "duration": 5.26,
     "proximo_pago": "2027-01-09",
-    "md": 4.67,
+    "md": 4.66,
     "residual": 100.0,
     "paridad": 64.8,
     "monto_proximo_pago": 1.75,
@@ -1951,7 +1951,7 @@
     "ticker": "GD35",
     "precio": 119100.0,
     "vol_ars": 0.0,
-    "tir": 12.19,
+    "tir": 12.2,
     "precio_usd": 72.0,
     "duration": 5.04,
     "proximo_pago": "2027-01-09",
@@ -1966,11 +1966,11 @@
     "ticker": "GD38",
     "precio": 127630.0,
     "vol_ars": 0.0,
-    "tir": 12.18,
+    "tir": 12.19,
     "precio_usd": 76.4,
     "duration": 4.16,
     "proximo_pago": "2027-01-09",
-    "md": 3.71,
+    "md": 3.7,
     "residual": 100.0,
     "paridad": 76.4,
     "monto_proximo_pago": 2.5,
@@ -1983,9 +1983,9 @@
     "vol_ars": 0.0,
     "tir": 11.83,
     "precio_usd": 67.93,
-    "duration": 5.39,
+    "duration": 5.38,
     "proximo_pago": "2027-01-09",
-    "md": 4.82,
+    "md": 4.81,
     "residual": 100.0,
     "paridad": 67.9,
     "monto_proximo_pago": 1.75,
@@ -1996,11 +1996,11 @@
     "ticker": "GD30",
     "precio": 91600.0,
     "vol_ars": 0.0,
-    "tir": 11.41,
+    "tir": 11.43,
     "precio_usd": 54.9,
     "duration": 1.62,
     "proximo_pago": "2027-01-09",
-    "md": 1.46,
+    "md": 1.45,
     "residual": 64.0,
     "paridad": 85.8,
     "monto_proximo_pago": 8.24,
@@ -2011,11 +2011,11 @@
     "ticker": "GD46",
     "precio": 105370.0,
     "vol_ars": 0.0,
-    "tir": 11.17,
+    "tir": 11.18,
     "precio_usd": 63.62,
-    "duration": 5.78,
+    "duration": 5.77,
     "proximo_pago": "2027-01-09",
-    "md": 5.2,
+    "md": 5.19,
     "residual": 90.91,
     "paridad": 70.0,
     "monto_proximo_pago": 4.1477,
@@ -2026,7 +2026,7 @@
     "ticker": "AL29",
     "precio": 90500.0,
     "vol_ars": 0.0,
-    "tir": 9.0,
+    "tir": 9.02,
     "precio_usd": 54.9,
     "duration": 1.2,
     "proximo_pago": "2027-01-09",
@@ -2041,7 +2041,7 @@
     "ticker": "GD29",
     "precio": 90850.0,
     "vol_ars": 0.0,
-    "tir": 8.83,
+    "tir": 8.85,
     "precio_usd": 55.0,
     "duration": 1.2,
     "proximo_pago": "2027-01-09",
@@ -2055,7 +2055,7 @@
   ],
   "breakevens": [
    {
-    "dias": 46,
+    "dias": 45,
     "fija": "S16F7",
     "cer": "TZXM7",
     "tea_fija": 29.48,
@@ -2064,7 +2064,7 @@
     "inflacion_be_mensual": 1.69
    },
    {
-    "dias": 56,
+    "dias": 55,
     "fija": "S26F7",
     "cer": "TZXM7",
     "tea_fija": 32.31,
@@ -2073,7 +2073,7 @@
     "inflacion_be_mensual": 1.87
    },
    {
-    "dias": 105,
+    "dias": 104,
     "fija": "S16A7",
     "cer": "TZXA7",
     "tea_fija": 30.91,
@@ -2082,7 +2082,7 @@
     "inflacion_be_mensual": 1.78
    },
    {
-    "dias": 119,
+    "dias": 118,
     "fija": "T30A7",
     "cer": "TZXA7",
     "tea_fija": 29.59,
@@ -2091,7 +2091,7 @@
     "inflacion_be_mensual": 1.69
    },
    {
-    "dias": 150,
+    "dias": 149,
     "fija": "T31Y7",
     "cer": "TZXY7",
     "tea_fija": 28.0,
@@ -2100,7 +2100,7 @@
     "inflacion_be_mensual": 1.51
    },
    {
-    "dias": 180,
+    "dias": 179,
     "fija": "T30J7",
     "cer": "TZXY7",
     "tea_fija": 30.78,
@@ -2117,8 +2117,8 @@
     "prefiere": "neutral"
    },
    "dl": {
-    "implicita_mensual": 1.97,
-    "reciente_mensual": 0.61,
+    "implicita_mensual": 1.96,
+    "reciente_mensual": 0.74,
     "estado": "cara"
    }
   }
@@ -2153,8 +2153,8 @@
    "roe": 1.1792,
    "deuda_patrimonio": 2.61,
    "fcf_ttm": 136056000000.0,
-   "precio_usd": 337.26,
-   "pe": 37.6,
+   "precio_usd": 336.79,
+   "pe": 37.5,
    "salud": {
     "altman_z": 3.2,
     "altman_zona": "segura",
@@ -2170,28 +2170,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+     "titulo": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "What Apple needs to do — and not just say — about AI in 2027",
+     "titulo": "How Much Risk is AI Market Concentration Posing?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
+     "titulo": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
      "fuente": "Yahoo Finance",
-     "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "titulo": "Apple Stock Is Treading Water",
+     "fuente": "But This AAPL Play Has Made Serious Money",
+     "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2224,7 +2224,7 @@
    "roe": 0.3031,
    "deuda_patrimonio": 0.66,
    "fcf_ttm": 59957000000.0,
-   "precio_usd": 457.03,
+   "precio_usd": 456.95,
    "pe": 23.9,
    "salud": {
     "altman_z": 4.78,
@@ -2241,28 +2241,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+     "titulo": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+     "titulo": "$6K/month teaching Microsoft Excel",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+     "titulo": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/snowflake-vs-microsoft-45-data-growth-vs-a-457b-capex-hangover-the-safe-giant-might-crack-first/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+     "titulo": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?ref=yahoofinance&tlnk=yf-261231-97v8c6pc&.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2312,28 +2312,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+     "titulo": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+     "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+     "titulo": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
+     "link": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+     "titulo": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+     "titulo": "Gemini Predicts Where Solana Could Be by the End of January",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2365,7 +2365,7 @@
    "roe": 0.2197,
    "deuda_patrimonio": 1.03,
    "fcf_ttm": 160883000000.0,
-   "precio_usd": 269.68,
+   "precio_usd": 269.52,
    "pe": 21.8,
    "salud": {
     "altman_z": 2.53,
@@ -2387,28 +2387,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+     "titulo": "1 Reason to Buy Amazon Stock for the New Year",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+     "titulo": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "3 Tech Giants to Buy in January and Hold for 20 Years",
+     "titulo": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
+     "titulo": "Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",
      "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/12/31/billionaire-chase-colemans-fund-cut-its-stake-in-one-amazon-rival-by-43-and-increased-another-by-nearly-60/?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2441,8 +2441,8 @@
    "roe": 0.8485,
    "deuda_patrimonio": 0.4,
    "fcf_ttm": 158593265000.0,
-   "precio_usd": 134.49,
-   "pe": 14.4,
+   "precio_usd": 134.53,
+   "pe": 14.5,
    "salud": {
     "altman_z": 12.17,
     "altman_zona": "segura",
@@ -2471,27 +2471,27 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+     "titulo": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+     "titulo": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+     "link": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+     "titulo": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+     "titulo": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+     "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
      "fecha": "2027-01-01"
     }
    ]
@@ -2525,8 +2525,8 @@
    "roe": 0.2763,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 28649000000.0,
-   "precio_usd": 697.69,
-   "pe": 23.8,
+   "precio_usd": 701.655,
+   "pe": 23.9,
    "salud": {
     "altman_z": 4.4,
     "altman_zona": "segura",
@@ -2545,28 +2545,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "The 2027 AI trade: Buy intelligence, question infrastructure",
+     "titulo": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp&.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+     "titulo": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+     "titulo": "Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+     "titulo": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don’t Have",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/jim-cramer-warns-that-passive-investing-can-punish-great-companies-for-problems-they-dont-have/?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2599,8 +2599,8 @@
    "roe": 0.0367,
    "deuda_patrimonio": 0.76,
    "fcf_ttm": 3303000000.0,
-   "precio_usd": 390.69,
-   "pe": 429.3,
+   "precio_usd": 389.96,
+   "pe": 428.5,
    "salud": {
     "altman_z": 3.64,
     "altman_zona": "segura",
@@ -2621,28 +2621,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Tesla debuts Optimus V3 in action",
+     "titulo": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
+     "titulo": "8 bold AI predictions for 2027",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+     "titulo": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "Lucid Has Its Challenges, But LCID Stock Looks Too Cheap to Ignore Now",
+     "titulo": "Tesla faces a looming test that could redefine its future",
      "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9497876/lucid-has-its-challenges-but-lcid-stock-looks-too-cheap-to-ignore-now?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2674,8 +2674,8 @@
    "roe": 0.1114,
    "deuda_patrimonio": 0.39,
    "fcf_ttm": 7056000000.0,
-   "precio_usd": 463.13,
-   "pe": 100.5,
+   "precio_usd": 465.5,
+   "pe": 101.0,
    "salud": {
     "altman_z": 5.25,
     "altman_zona": "segura",
@@ -2692,28 +2692,28 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+     "titulo": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+     "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
      "fecha": "2027-01-01"
     },
     {
-     "titulo": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+     "titulo": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+     "titulo": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
      "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
-     "titulo": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+     "titulo": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher",
      "fuente": "Yahoo Finance",
-     "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/?.tsrc=rss",
+     "fecha": "2027-01-01"
     }
    ]
   },
@@ -2746,7 +2746,7 @@
    "roe": 0.2305,
    "deuda_patrimonio": 5.98,
    "fcf_ttm": 13165000000.0,
-   "precio_usd": 1475.23,
+   "precio_usd": 1477.94,
    "pe": 39.6,
    "salud": {
     "altman_z": 1.68,
@@ -2817,7 +2817,7 @@
    "roe": 0.3914,
    "deuda_patrimonio": 1.89,
    "fcf_ttm": 14282000000.0,
-   "precio_usd": 93.385,
+   "precio_usd": 93.21,
    "pe": 27.5,
    "salud": {
     "altman_z": 4.66,
@@ -2833,27 +2833,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
+     "fuente": "Yahoo Finance",
+     "link": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
+     "fuente": "Yahoo Finance",
+     "link": "https://247wallst.com/investing/2027/01/01/i-talked-when-i-should-have-walked-warren-buffett-wrote-after-holding-coca-cola-through-its-last-run-like-this-the-stock-just-had-its-best-year-since-1996-and-greg-abels-berkshire-holds-the-s/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Better Dividend Stock: Clorox vs. Coca-Cola",
      "fuente": "Yahoo Finance",
      "link": "https://www.tikr.com/blog/better-dividend-stock-clorox-vs-coca-cola?ref=yahoofinancedividend&tlnk=yf-261231-2wvx8694&.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-     "fuente": "Yahoo Finance",
-     "link": "https://247wallst.com/investing/2026/12/31/stagflation-fears-are-creeping-back-in-2027-5-unstoppable-dividend-kings-built-for-it/?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/if-you-invest-200-per-month-in-coca-cola-heres-the-dividend-income-it-could-generate-over-10-years/?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/investing/2026/12/31/heres-how-many-shares-of-pepsico-youd-need-for-10000-in-yearly-dividends/?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -2887,7 +2887,7 @@
    "roe": 0.1974,
    "deuda_patrimonio": 1.42,
    "fcf_ttm": 20590000000.0,
-   "precio_usd": 256.83,
+   "precio_usd": 256.89,
    "pe": 39.0,
    "salud": {
     "altman_z": 4.29,
@@ -2961,7 +2961,7 @@
    "margen_neto": 0.3245,
    "roe": 0.1771,
    "fcf_ttm": -84159000000.0,
-   "precio_usd": 304.97,
+   "precio_usd": 305.14,
    "pe": 12.8,
    "salud": {
     "piotroski_f": 5,
@@ -2973,6 +2973,12 @@
    },
    "alertas": [],
    "noticias": [
+    {
+     "titulo": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.trefis.com/stock/jepq/articles/640841/will-jpmorgan-s-jepq-hold-up-when-stocks-fall/2026-12-31?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
     {
      "titulo": "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
      "fuente": "Yahoo Finance",
@@ -2989,12 +2995,6 @@
      "titulo": "Visa Or JPMorgan Stock: Which Should You Buy?",
      "fuente": "Yahoo Finance",
      "link": "https://www.trefis.com/stock/v/articles/631684/visa-or-jpmorgan-stock-visa-turns-51-cents-of-each-1-in-sales-into-profit-jpmorgan-31/2026-12-31?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Dear JPMorgan Stock Fans, Mark Your Calendars for January 14",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.barchart.com/story/news/9493642/dear-jpmorgan-stock-fans-mark-your-calendars-for-january-14?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -3033,6 +3033,12 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2027/01/01/visa-stock-has-soared-27-this-year-is-there-more-room-to-run-in-2027/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html?.tsrc=rss",
@@ -3048,12 +3054,6 @@
      "titulo": "Visa (V) Unveils Stablecoin Platform to Co-Opt Emerging Cross-Border Payment Rails",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-unveils-stablecoin-platform-170126381.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -3086,7 +3086,7 @@
    "roe": 0.2083,
    "deuda_patrimonio": 2.11,
    "fcf_ttm": 12913000000.0,
-   "precio_usd": 123.26,
+   "precio_usd": 123.04,
    "pe": 47.0,
    "salud": {
     "altman_z": 1.84,
@@ -3103,21 +3103,21 @@
    "alertas": [],
    "noticias": [
     {
-     "titulo": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
+     "titulo": "Costco adds a new offer that's actually bad for members",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "AI knows what to buy for you before you do: Fmr Walmart Intl CEO",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/video/ai-knows-buy-fmr-walmart-120000799.html?.tsrc=rss",
-     "fecha": "2026-12-31"
+     "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings?.tsrc=rss",
+     "fecha": "2027-01-01"
     },
     {
      "titulo": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html?.tsrc=rss",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html?.tsrc=rss",
      "fecha": "2026-12-31"
     },
     {
@@ -3157,7 +3157,7 @@
    "roe": 0.1528,
    "deuda_patrimonio": 0.75,
    "fcf_ttm": 42964000000.0,
-   "precio_usd": 163.01,
+   "precio_usd": 163.5,
    "pe": 16.8,
    "salud": {
     "piotroski_f": 8,
@@ -3171,28 +3171,28 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+     "fuente": "Yahoo Finance",
+     "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv&.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
      "fuente": "Yahoo Finance",
      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
      "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/xom/articles/637776/exxon-stock-at-159-america-s-oil-reserve-is-at-a-record-low-buy/2026-12-31?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Exxon Mobil’s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/exxon-mobil-xom-guyana-expansion-202200630.html?.tsrc=rss",
-     "fecha": "2026-12-30"
     }
    ]
   },
@@ -3223,7 +3223,7 @@
    "roe": 0.1388,
    "deuda_patrimonio": 0.69,
    "fcf_ttm": 51950000000.0,
-   "precio_usd": 214.99,
+   "precio_usd": 215.65,
    "pe": 15.8,
    "salud": {
     "piotroski_f": 8,
@@ -3242,27 +3242,27 @@
    "alertas": [],
    "noticias": [
     {
+     "titulo": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?",
+     "fuente": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
+     "titulo": "Chevron or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.tikr.com/blog/chevron-or-energy-transfer-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-36mj4q4m&.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Chevron (CVX) Gains As Market Dips: What You Should Know",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Chevron's Inflation Edge Is Smaller Than It Looks",
-     "fuente": "Yahoo Finance",
-     "link": "https://www.trefis.com/stock/cvx/articles/640703/chevron-s-inflation-edge-is-smaller-than-it-looks/2026-12-31?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -3362,10 +3362,10 @@
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio",
+     "titulo": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/petrobras-taps-wind-power-lower-154200664.html?.tsrc=rss",
-     "fecha": "2026-12-28"
+     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142018222.html?.tsrc=rss",
+     "fecha": "2026-12-31"
     }
    ]
   },
@@ -3418,9 +3418,9 @@
      "fecha": "2026-12-31"
     },
     {
-     "titulo": "'We Live in Nanjing' Premieres Dec. 31 on Youku and Netflix",
+     "titulo": "Alibaba vs. Dick's Sporting Goods: Which Retailer Stock Is a Better Buy for 2027?",
      "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/media-advertising/articles/live-nanjing-premieres-dec-31-052900852.html?.tsrc=rss",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/30/alibaba-vs-dick-s-sporting-goods-which-retailer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
      "fecha": "2026-12-31"
     },
     {
@@ -3515,6 +3515,12 @@
    ],
    "noticias": [
     {
+     "titulo": "Gráfico interactivo de acciones de YPF Jul 2027 33.000 put (YPF270716P00033000) - Yahoo Finanzas",
+     "fuente": "Yahoo Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GMzcySEhjUWdva0dGTXhyeUx1cktxREEtRGdRNzlQY3QzSzBrc1h6TGl2Szc1WlY2TXlMRUNhMU94YWExbzJlazhFOU43LTNXYjBENjkwVzlweEtldkdWNWMzTEZXSDJCSWdrOGF5SHJmUQ?oc=5",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "¿Cómo comprar acciones de YPF en 2027? - Rankia",
      "fuente": "Rankia",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWJKX0k5NE54S3ZEc2kxVm9UdS0xaE9oLWRSVTN5c0VmUW9Yc0M3VnV0UDNCN3U4Tzd6SXEtT0N3ODdfUUFvT0RPamVSaGUwak1HSFRSbllYeFV4dEdmRUVZTU5Oc1dSMndrQlQtSVFoX1N0NU8tRnd1RUFEZGw0YnZIYzc?oc=5",
@@ -3525,12 +3531,6 @@
      "fuente": "Urgente24",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenZ1YXJvZmJMdVlTaVJLa0NvRnBSdS1XYWlMeUxkNWNPNVF3UmowRzJ6SFZaWWhVdG5KVmdZcVZvZUVSMzk5M0RlemZtd2hZSktmZVBIWm83bmxYZ3dwTEVLZXA2cGg5dWR3dVFkWHdRdjV6bGw5T1p0SU9CbV9xdjBDb1FRSGhra011NWdBZnhBUHVZOWN1aVJCOU7SAaIBQVVfeXFMTm1aRWtncXJVejBOWFJvSnBJaUdDbnNsQUtJbndNcFZMX0dxeW5KUmdYZlZsQnU5V3VMd2d3dHc5MVlockNKTUVpN0RsTnlQVDd4VVU1NXY5c3lFN3hZVzB2R2FCdFlzbFA0VGJ2ZWNIVmZiZzExeWRwV3dVa3V1N2c4RnBBUkw3LVBSWXRfNmdwSWNvNGpnYUhSZkI5QWtxaVNB?oc=5",
      "fecha": "2026-12-30"
-    },
-    {
-     "titulo": "El balance de YPF: inversiones millonarias y el lugar de Mendoza en sus planes de crecimiento - Sitio Andino",
-     "fuente": "Sitio Andino",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMTJGRTZwdkM3SW9PTzVRRGRzRm5lOUVicFVlSVNsQ3FldGJwc1FpdjB0MzdCZHc3WVZiaUxKbEpfVUFfRy0tY0hZcVVXZXJyMHEyeDVyWHV0NHprUjZSRjZ4TDJrbjZXNFpnZjd3cXFzOEFFS2VBd095eHpGTllTZnFOX1FZZjh2UTRxMi1ZZXdrZlVhb3BjQ19SMU5tYm84cWdEbldjUzZCMmxGXzNUcnBBWTlzbGRhbU11cm0ySUYxT0lSbGk00gHMAUFVX3lxTE1mNzNHcTFnalY2T2k2TjM4X3J4MGd6NU9CWjliSGVRTkplVlMyUE9Mck9aRW51enRqSmxEMWhMQmI5Y2FzTmRaU1BXa0wxdFJCZ0tjUHdtV0szSndLb2NlWFRQRmc5QS11cnp6SnNPRmE2NW14MklDbEdyM093bkRmOHZGRk5RcWRkWTlHM0FlUTMzdmFRNmxNajUzblM3NkppQzZEVnMxT2pCRWlIQ0NLRVJOTFBRYldpN1VmbjQ4WVdCUzJwd3Z5T0RRVA?oc=5",
-     "fecha": "2026-12-28"
     },
     {
      "titulo": "Precio de las acciones, noticias, cotización e historial de YPF Apr 2027 26.000 put (YPF270416P00026000) - Yahoo Finanzas",
@@ -3644,12 +3644,6 @@
      "fuente": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3c295VG1hTThSRjBFLXFfTVRFZjJvSWV6YkhQZkpNVHZvUmVITVpSUGI1Z3pXMHYyQTlURDN1VzN2OXZnTU5qaEF5OUFLSlY4WXNwSUlZRTk0X05GdmpNYWl3?oc=5",
      "fecha": "2026-12-30"
-    },
-    {
-     "titulo": "Las acciones de Banco Macro cayeron un 1,52% en la plaza local - 재경일보",
-     "fuente": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NMzlYRFFheXUzWGRyNUtqUW9CNk50T2VjaDVGRlZhblhRMTF4Yy1MbjNtdWdlXzVGZTNKX2VRRmVBNkxTWmVZTTNfVUdIa3Vld3VkaHhUUldhZXpQcWtYeXJ3?oc=5",
-     "fecha": "2026-12-28"
     }
    ]
   },
@@ -3680,14 +3674,6 @@
    },
    "alertas": [
     "último dato en la SEC: 2024-12-31"
-   ],
-   "noticias": [
-    {
-     "titulo": "Banco BBVA Argentina cerró con un alza del 1,67% a 5775 pesos - 재경일보",
-     "fuente": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56M2VVZUZJTlkzRlNmcDNNSDRnbmtKZkM5Q2FCSkh0aXBER25jNDhnUVRBeEFxbjhZek1odWdyekVUT25jaktiT3VieGZoZDl0YVNRMC1OZi1PWnZaenFnVEJn?oc=5",
-     "fecha": "2026-12-31"
-    }
    ]
   },
   "CEPU": {
@@ -3780,7 +3766,14 @@
    "alertas": [
     "último dato en la SEC: 2024-12-31"
    ],
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Acciones argentinas volátiles en Wall Street cierran un año de bajas, con la mira en 2027 - Rosario Finanzas",
+     "fuente": "Rosario Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEZZOTFCNXU1Mk1GaVVFd2c4WFVBTTBFempUUW04NERINl83d1dwS1pIcXdIWVhyNzBvY0hrdndsLWNua2tadEdWRVRjT0xDX2RPbE1DSWtRNVM2RVZfSDV6al9SdTVvY0N2b3pjSmQzamU4SWt2SVZTdlRKbFN2bG44enhXVk9Yekl6bzM3bUNQODY0TDk1c3JkN2hTdGQ3Q0I0MlFUWFp2WExGZGtDVW11QmFxTnFqUmFqd2pGQnROUQ?oc=5",
+     "fecha": "2026-12-31"
+    }
+   ]
   },
   "LOMA": {
    "ticker": "LOMA",
@@ -3832,14 +3825,7 @@
    "alertas": [
     "último dato en la SEC: 2024-12-31"
    ],
-   "noticias": [
-    {
-     "titulo": "Por qué Allaria ya no recomienda comprar la acción de Loma Negra - iProfesional",
-     "fuente": "iProfesional",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDNwTXVLVklmQzBTNTRmR2FzUzNVc0h6Ynh3U05qX25mT0lUbVUyS0U0U0hmZGg4Z1E4X2xyLWtUUmhwT2JHbEcxdWN2TllxZWxONnB2Z0VqOFFBeENOcVlGbWpnbVp3YVNLVEUyNXVybG9jSm42dUtqbkNFcGVKUktWSEt5WHNxejZMZmFKV1pqSG5EaEVtelBJem9sMFVTbGt1SmdRUWVGRzAwMGfSAbMBQVVfeXFMTUhZZFMyQVA3SEpuRzVaYVVXU2c5b3hVNUdFWnRMS0R0c2NiODhBakZUaHNGNDJiQThFZjRHWTVSVl84YXBuUkl6clU2VXdkWVVSSzhRLWUyMEhmQnlCODRJSWxNNGlrd2Yxa2FYRVcyTzdoRzRHLTVqS29HRG1zNFh2M0JQUnZPczE5dHNNbFZESmZVM0VFMWVXcXFPMUhBOEI0eFpvbUE1alpQODZJZ0FIc2s?oc=5",
-     "fecha": "2026-12-28"
-    }
-   ]
+   "noticias": []
   },
   "CRES": {
    "ticker": "CRES",
@@ -3948,12 +3934,6 @@
    ],
    "noticias": [
     {
-     "titulo": "El Gobierno autorizó a Edenor la compra del 70% de Metrogas por USD 780 millones - Perfil",
-     "fuente": "Perfil",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlhlcEJEcU53bUlHSVdZUWhCLUlFZXF4MVRVbDAxZmlyWUtXSHNqb2dKQnZjYkdodEcyZ3lXOGxObEtxMlZ4R2xpdmlMNkJjdmpVeEtZRzI1VVpMS2pjWUhiTHAtQ0JYMWtIM0w0NlFiclNvckF4Yjd0NzIzcVZkQXk5TjV3QU9TQWhuZlV6andHMmFac2ZTbExRVmx0Q05femhIUzZvSkRUcUplcV9jb1NKX1VLNGVJNjBLUnBaWGpSUQ?oc=5",
-     "fecha": "2026-12-31"
-    },
-    {
      "titulo": "Milei autorizó la compra de acciones de Metrogas por parte de Edenor - Mendoza Today",
      "fuente": "Mendoza Today",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3hqOW5JOHc0XzVwY2s4SGtDUnV4SXpZR1RRWGtDcGpaaVlSZEpDYkhXMHZCdjBuX2JWcXd0TU5BMERyT0lDNkNUSGZVTnVFOGZhTUVlM2JmYkF6ZXNlenVCUjdSaTZrUFM5aDhvYy16OXFrelZxNWFRQ2VHb004TGprNWZ6WnhtYnBDTms4STRFaTJSLU9lbWk2Y2duZk1sV3hNaUZDdG9kd9IBowFBVV95cUxNYlF3a0ZiMTJuLUZWV1RpdzU4YUNUS1YxQ2gtd3duOW95N242V205elczN21hSXFhVnR6X2NHbFF5X1NhaV9nRnRtdi1DQTdLU1o2MWZUVWdvTVBKX3h2S01aSzd0UzZaT01GamdTbFFRZmxrZXhvUTBiTW1xcEtGXzlWNXF0UU5YTXoybzJIQTJNTks4Tnl6c2FYdnBNeTlpVnhR?oc=5",
@@ -3966,9 +3946,15 @@
      "fecha": "2026-12-31"
     },
     {
-     "titulo": "Edenor se queda con Metrogas: el Gobierno autoriza la compra por US$780 millones - Diario de Cuyo",
-     "fuente": "Diario de Cuyo",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTg3OFZTTzczb0FWeUlka29XcXoteGxTMXFiNlFBTzFETlRXQzgwOFdkbXdVMU5jaFJHOUd0Z0VWSHRQOUMzUkRiYm5SUmlNMWYtalNDdzF6Vjd6ME84b1c5YzRGV3dQM3dvMkgwYzJKOXVOS01JenRndUNFb3Q5U1N1WkpEUFFLR2JISlJHOEZvYXJ3R2dMN3FtVVNBYnVVbThELW1PQ1k2cXVfendHUVZUNkwzZ2Q4dGwzTw?oc=5",
+     "titulo": "El Gobierno autorizó a Edenor la compra del 70% de Metrogas por USD 780 millones - Perfil",
+     "fuente": "Perfil",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlhlcEJEcU53bUlHSVdZUWhCLUlFZXF4MVRVbDAxZmlyWUtXSHNqb2dKQnZjYkdodEcyZ3lXOGxObEtxMlZ4R2xpdmlMNkJjdmpVeEtZRzI1VVpMS2pjWUhiTHAtQ0JYMWtIM0w0NlFiclNvckF4Yjd0NzIzcVZkQXk5TjV3QU9TQWhuZlV6andHMmFac2ZTbExRVmx0Q05femhIUzZvSkRUcUplcV9jb1NKX1VLNGVJNjBLUnBaWGpSUQ?oc=5",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "Oficial: Edenor compró el 70% de Metrogas por US$780 millones - Agencia Noticias Argentinas",
+     "fuente": "Agencia Noticias Argentinas",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjZWRWc2RUFTa0FiWVItMVRYZTUyRkZzcDVNTWJ2Q1JZWG9NNzd0M2YwdmFwdnZoNkdXeUxYRVpfVjZXb1Joak9XUkxSRXVDc3J5dVBwYWgwd1RpQ3NtMW1qRHVtbjFPUF9OV095QWJ5OEpKcExFVlFKVkplb2w5Qk5nbkZkOF9rbXhlQ0xXNENzUEZXS1RSYzh4SUttczBRbnhqOHJOVGJuNzAtNkdsRF9KVnRmcVpxemsyZUQ1R3FhcjFIMFHSAdQBQVVfeXFMT3FvblRSU1poTDhGa0hMY1p0VFJFR1RBYmVieTM5SWc1WHhsNi1BaTV6Q1hHZnVlRndSeTB0dE02RjJzcVgxSG5oMEV2eVFEWXBEU1FTNkRteXRVVVJYUGNyZW1laEE1OG1DR1RTZFVyYlFWSUg3bklULWw3N0kya1hHOURNZWxISXVVdklSZEd4X0Z3MXoySmZTZU5LdVpkWWtNUkViV3JVUkhFQmpCZzVIbTJ6MnZBVUdUZmRLOVdFUndaNjZsSzNqeC0yTzFudUlBcHA?oc=5",
      "fecha": "2026-12-31"
     }
    ]
@@ -4016,6 +4002,12 @@
      "fecha": "2026-12-30"
     },
     {
+     "titulo": "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?",
+     "fuente": "Yahoo Finance",
+     "link": "https://www.fool.com/investing/2027/01/01/oil-whipsawed-in-2026-is-it-time-to-buy-energy-stocks-for-2027/?.tsrc=rss",
+     "fecha": "2027-01-01"
+    },
+    {
      "titulo": "Sector Update: Energy Stocks Mixed Late Afternoon",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
@@ -4025,12 +4017,6 @@
      "titulo": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
      "fuente": "Yahoo Finance",
      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html?.tsrc=rss",
-     "fecha": "2026-12-31"
-    },
-    {
-     "titulo": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
-     "fuente": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142018222.html?.tsrc=rss",
      "fecha": "2026-12-31"
     }
    ]
@@ -4066,7 +4052,14 @@
   },
   "TXAR": {
    "ticker": "TXAR",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Precio de acciones, noticias, cotización e historial de Ternium Argentina S.A. (TXAR.BA) - Yahoo",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWUR6c0lab3R5d1dzS3RxaERHS0xiRXZXbmM0QlZPVU84T1F1VW15YjRhLWQzTTlyc2FKckxFWHJtRUp2Wi1IQV9kbjV2YS1PSXVMZzB3?oc=5",
+     "fecha": "2026-12-30"
+    }
+   ]
   },
   "ALUA": {
    "ticker": "ALUA",
@@ -4082,17 +4075,18 @@
   },
   "COME": {
    "ticker": "COME",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Precio de acciones, noticias, cotización e historial de Sociedad Comercial del Plata S.A. (COME.BA) - Yahoo",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FcTE4TG9RdmJ6bWctckVFb3pSaW54dTN2MG80MG5UTHF4bHhGSFVnN3BmRXdlU3RwbmUxTVBWM1NyUldnVml0cFh0bnEtQ3laRVctVHln?oc=5",
+     "fecha": "2026-12-30"
+    }
+   ]
   },
   "TRAN": {
    "ticker": "TRAN",
    "noticias": [
-    {
-     "titulo": "Phan Tran Tuan Anh – rating FIDE, torneos y resultados - World Chess",
-     "fuente": "World Chess",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2NENCMXdCaGEwMFNzeUFvcXpwb3QxdUw1cjdiT1VTSThrOVUxSGpXaktmMXNpSW0tQnFNbVp3TlIzMVVqOElmVVBTRkgwTW5hVnFOLXI4SVZLTTJMdENtZktn?oc=5",
-     "fecha": "2026-12-28"
-    },
     {
      "titulo": "Titular del Legislativo vietnamita exige disciplina y resultados de calidad en el Parlamento - Vietnam+ (VietnamPlus)",
      "fuente": "Vietnam+ (VietnamPlus)",
@@ -4100,16 +4094,22 @@
      "fecha": "2026-12-29"
     },
     {
-     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, afirma: Desarrollar una estrategia integral de IA para mejorar la calidad y la eficacia de las operaciones de la Asamblea Nacional. - Vietnam.vn",
+     "titulo": "La miembro permanente de la Secretaría, Tran Cam Tu, presidió la reunión para revisar el trabajo realizado en el cuarto trimestre de 2026 e implementar las tareas para 2027. - Vietnam.vn",
      "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc1liVjU2aGRSUXFwMldFSG1UTnJDN2tzZG5YU0RVNzBlOGEzU1dzSnNtRVU5NTdibktRUktMNnlOcV9LTmxSMTFtbktpdWxWZWREYkQ4R25ueUwyQmZ5alp4WS1PRm42NEtKRF9pTG5YQkJuVTI4OHVoWHhHRldvbXJzckxLdmhwQmVMekQ0TFFxYXlsR05KMXRZaDJxcUQya2ZkWFl2WlRmWTRaTU5GbkMtd2dOX3VtWVF3TjdkUW4zcEJJQjZWLWtsa0dRQUVUaXRubkNJUFdOQQ?oc=5",
-     "fecha": "2026-12-28"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEJhRnA4RkxDNEdPWnZMYVlydDhEa2t1VW1fU1NiNjRETkR4eVNGc3RPRnVYSmdHWDJxRS05bmJLUk5pYXpZNi1PX1JjLWNIQlFSTTd5eUlza184T3ZwTGZiN2Npa18xdnhJdTA5ZTBsLWFxRGY0WXFDcld3T1g1MmQ3MlV6Rkw3cGVtWEY3UElmeTRGNVJoeWZzYlNzZ21pWmRrUzdOVUxnY3NuQk8xNDNxWUVGUi1pdTR3NzVNQkpVSzdJRExMOV92cW1nQjc4Z1RzX3RB?oc=5",
+     "fecha": "2026-12-31"
     },
     {
-     "titulo": "El presidente de la Asamblea Nacional, Tran Thanh Man, afirmó: La transformación digital debe estar vinculada a resultados y productos concretos. - Vietnam.vn",
+     "titulo": "La Junta General de Accionistas de PTSC eligió al Sr. Tran Ngoc Chuong para que continúe desempeñando sus funciones como miembro del Consejo de Administración. - Vietnam.vn",
      "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzAzT0NFQ29KellKLW94enAtSlNuVHE0TU4xQ2tpMWxYRjBKYUhCVmpzMmpTNWk2bzlsXzJEeDJCN3puQ0U2ZVlfR0N5b2VGSlg5M3V6MXUzOGotemVoXzlSVEsxOU1EN1lrZW1vMklRT21odjFGTFpwZUNXMlBYYnVyakhzNVY0YU1TTHRLZnZxbWdWXzZYV2VCYV9EbVVoLVFESmdKUFo4QWl1ZGc?oc=5",
-     "fecha": "2026-12-28"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGxudW92bE51Sm5UdW00cU94ZmUtZzZnZ2dNRmd0S2pka3FTRDlBRHZscEo5dUVoYUpuUEJoQmcxR2tqOWQxejltRDRCYnc3MGxDMGRmRmpNV3Fma3dLT0tHNnlUYmFaYzQyTndudVN3Vzk1dE8xS3R2VDkzckY3WU9nZk9CcWE1WDU0UHdOZE4yekc5cG54dmFXRDNjOUxYNUZDSWZZWFo0RllJSVFv?oc=5",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Se ha propuesto que el distrito de Tran Yen sea reconocido como una zona rural de nuevo estilo en 2026. - Vietnam.vn",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkNibzlObDVzV3JFZDNuN0VVOWVYYUpIcGhjN2NNVlJuTE9VelFpSXhxNWpjc2J5VHlXbWtYRnFaR2k2RFp5bmd0SUZVVF9XV2VfSngxYi1kUDQwTUt2RzdETWdWa2tDLXh1Z1diaDhMMi1tVFBpcFBDYUpuSnBaNXV4eVNDVHJ2YWpud2gxWmhXYkVO?oc=5",
+     "fecha": "2026-12-29"
     }
    ]
   },
@@ -4123,6 +4123,20 @@
   }
  },
  "alertas": [
+  {
+   "id": "10da84d3c244",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "NVDA",
+   "texto": "investigación oficial: Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers - Buttondown",
+   "fuente": "Buttondown",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xWGJvVmxydGVQX1lWQXlnZUZ3Mks5TlZkRzJuZUZ4RDZZb3BSUG1xbjdWdjhDRDRTd1ZyVUlnc2RIRlZ4WEZQWTQ0eHFrczVNZHFSd2ltbG1MWXhqdnlxNW12MXlIeE00NVRHLVN4UmJjOWs?oc=5",
+   "afecta": [
+    "NVDA"
+   ],
+   "vista_desde": "2027-01-01T17:51-03:00"
+  },
   {
    "id": "b9d0706218c8",
    "tipo": "noticia",
@@ -4152,48 +4166,6 @@
    "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
-   "id": "7aeafcb37a81",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
-   "fuente": "The Motley Fool",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:54-03:00"
-  },
-  {
-   "id": "278d4a495eb8",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT",
-   "fuente": "PrimeXBT",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWNzUnhqQlBpQnQzRlNDakttdzBWQVZMY3lWTGdMWjhoMGl6cmNGZVZSN21uSTFJVmxFczhCVlhka0VvajFwVXZ1VVo1cGJuS1kwS0VzTXlpR3VUNkI5WVdEQkxDXzVIVkhQejVXR2lsQ1E2X295LXo5TnMzREtxUW5WUkN2TWtVN1pVbEYyeVh2M0VabVJDc2lRN2NPZkducVE?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:43-03:00"
-  },
-  {
-   "id": "d25133149ec6",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
-   "fuente": "The Globe and Mail",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOXzF0QVdfV1NkQWZMR3VXcmhmUk9NR0JGZk9oeGtpRnJEbG9SSUlEVG5keklMUDl6U0wwd0dNUFZoVVVpRnpnMzNMaVREMGlYd1lZaU1XTThuVXFCZ01HUHlZWFdKZWxJNzRRRFBXbnFUdm9qN1NuRUVsSk1CajVEUFJzZVlQaDY2ckZjUThucVdYblNjRnFDSXVuaEJ2eklhS0tJWTRGaklRTHRSWDJCWWlWUTd5NFdzcDFQazJncVBjMHhZLU9qYi0tUHNtcHMzUWJiZDh1QURBNFBtTGRtTjh0cmZsRFhDcHhRZlJsclNmWF94T1RnbThTUVQzejdITXc5Y3docXZVSTIwMjFLNXBRRHhJOVNYbTZlQUttdGZpRmNTTmJhWEtUVjVkckd4Q2c?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T17:31-03:00"
-  },
-  {
    "id": "0d118c493cfb",
    "tipo": "noticia",
    "nivel": "alta",
@@ -4208,74 +4180,102 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "733617fc47d7",
+   "id": "781b4c0f5064",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "TSLA",
-   "texto": "investigación oficial: US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters",
-   "fuente": "Reuters",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "13c8e2b772b0",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
-   "fuente": "WSJ",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVJlN2ZTRnJ6MFJsNEZ6VURBUGIyOFJUTDFHejRrSFB1NXVtWWtTVE9NaUgtNDROYk5QNGtIOF9SWnhxd2FpTnJjaWYybXA3X1VQTGh6TGNQRzZCUlhuTHEzRW1KZzJNaUxUckFBLXYyRUlWRVVJUFlKQ056dUZCSUR2R3U3MTBB?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "a17359149d72",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Feds Expand Tesla Probe, Now Investigating 3.7 Million Vehicles for Potentially Unsafe Door Handles - Road & Track",
-   "fuente": "Road & Track",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEdMNVdVQ25YSWFXY2RSSlFkZlRMMWZOemJyOUxZcE5pRW1uQmZCcjNvTDkxREVWbDF3aDl5V2NwQWdzVmpJVXVpQk9oVUZjT2pheHdxY2Y2QjNHWW93RnNsYW1vYVlXX0tESnIzOVVNN1F1YzJfQjRyanBpRUVQUmphcHJWTEk0dXFXN1B1Q014ZkstVHBBY0ZBbnY4VmxueGJHaFphZUhsTS1NeFRGclhTMC1jVmxDaXpCYUZnWDJlbGtjVENvTS1VMA?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-31T17:31-03:00"
-  },
-  {
-   "id": "db4d1bdf5757",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla - Electrek",
-   "fuente": "Electrek",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHFfSWMtRGp6OTJKczRYcnVzXzk5N2JWNHFnQk1iXzIwenJvMl9zc3pYLVl0enF2THlTWFMwZ2pTSWs0NXZkeU1uZWRzX0tBZ2RDR1ZVcWxBVjJOOXA4TGNfX2x1c1B2cl91RkVwNnAzUkg3dmVmQUhUbnpOQjg3anRFXzc?oc=5",
+   "texto": "investigación oficial: Federal regulator expands Tesla door handle probe to nearly 3.7 million vehicles - 9News",
+   "fuente": "9News",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbGZwRHEyVlB6UlY3MzViV1l6ekFnRkZrcEszWFFUcmNGaWVRM0c5VUFYd0hEWmVPYWZJbXZ3Z2x3Q183V0REc0ZGRXBCZjZWd1N5dXNDTFRkZkpadS1jUjF3OHFEcHZxLVl3RDh1ckExLTNIUnZhYVhCdG01dzNZUXdxQnhYT09vRGhERDVsTUx1WGVGX0pQWXZfTXNseDl3Mk1RM29pTmZBbXBZaGdpLXBkSUtCcDlEVGZqSHJHTjBIRjJRU1o4Q0NnRHdQT21TbnBWZ0JfQVkxWnhLbGpva1JXdVBEcHBXeFNUSGhjTGR3Zw?oc=5",
    "afecta": [
     "TSLA"
    ],
    "vista_desde": "2026-12-30T22:23-03:00"
   },
   {
-   "id": "105297b7d158",
+   "id": "8e19ebac364d",
    "tipo": "noticia",
    "nivel": "alta",
    "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's",
-   "fuente": "Barron's",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1saWt5VGgwVXAxeW1QTEFqSkpUeHd3c1ExNjRHdXJUMkhxMGdHY0t6NWFwT3h3ZnFrOE14WVljc2RjUzRXR0J5a0pjYW5HZGs5QXhkbnFtOHhnOEU1Nl9NcE9UQnVEc0dTT0pmRlZwdVVMYzR6cWJ0TnBwdw?oc=5",
+   "texto": "investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com",
+   "fuente": "Motor1.com",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pVFZaU3VXclh0a0plNUw2TENwT1F5eFozU1FrRVJURkpjRUF2cWptVnhqbVJETlNTWHJMZGFfMkJSTGhhaGZMVjN4MUpVa3hZMHdGRFo0WkFFSG5kcGxkUVpRRnlzYkFlT1dlZ25HbVNyMHpn?oc=5",
    "afecta": [
     "TSLA"
    ],
-   "vista_desde": "2026-12-29T17:46-03:00"
+   "vista_desde": "2026-12-30T11:23-03:00"
+  },
+  {
+   "id": "30c1d79e4f0e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI",
+   "fuente": "The Rundown AI",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa05oMGNINmNUWTQ3bHhGRVNDc1FiTkZWZkk2U0ZLRmR0XzhxYkUyQUlkR0R3VlBYdVcyQThsSm9pdGhOZFNYdExyX1hZdjZ5TVZ2SnlOY0hycUM5R3VYOVl5c1ZBNHFxazJUOVZ3MGNnakl5cHVxZmpMY04tdkdYUVVpZUxVWXg3NWNJ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-30T22:23-03:00"
+  },
+  {
+   "id": "da6aa83d86a0",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla Door Probe Hits 3.7 Million EVs, 33 of 34 Complaints on Model Y - eletric-vehicles.com",
+   "fuente": "eletric-vehicles.com",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTFKVTJCRzU2ampSTWFuNWREcTBlaE1NalVaSW9MQTRWMk16N3kyTzd0cXRPRFNWM05mUjd6aUhPRHRpcTRyNjZoTGZzWnV6TTNfZnJrV3ZJZTZZUVhCR1BuX201UXRRT01tZWt4YjRjVzd2MW9OaloyLS1POHEzZmpNODRiZHhRcWhHSHJaTVF0SUtIMkM1Z1F4ZFh5bVowR056X0dCbw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "02d942b471a7",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "b0d9409bf86c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "fa0620f61951",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "META",
+   "texto": "demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+   "fuente": "Yahoo Finance",
+   "fecha": "2027-01-01",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss",
+   "afecta": [
+    "META"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
   },
   {
    "id": "ecc70c58a840",
@@ -4290,20 +4290,6 @@
     "WMT"
    ],
    "vista_desde": "2026-12-31T22:43-03:00"
-  },
-  {
-   "id": "2fa2229220d9",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
-   "fuente": "Top Class Actions",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2027-01-01T00:57-03:00"
   },
   {
    "id": "42622e56d502",
@@ -4332,20 +4318,6 @@
     "NVDA"
    ],
    "vista_desde": "2026-12-31T17:31-03:00"
-  },
-  {
-   "id": "17a10c4ea87e",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "NVDA",
-   "texto": "demandas: Groq asks a Delaware court to toss the lawsuit over its $20 billion Nvidia deal - Startup Fortune",
-   "fuente": "Startup Fortune",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVgzSmhPc2RXUnZGVnlpQWhRRkVkVnlNZmVVb09odUxEVzMyZjBHTHN1NXpZdUNILVdWN3FkU0p1UFZZLVlwN3c0eTZkRmFqY09kUUU1YURwTFZhdHQ3QzJWWlVqcGdwT2hFOFFIS3FHMkZhS2hyLU1zNk5Kb2h2UWY5WWVBUUhBN2ZfaGE0WWtBZWwteVhSZkh4RGVDSEZaN3NiYTlwRk9BUQ?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
    "id": "f3c2255b41f0",
@@ -4432,6 +4404,20 @@
    "vista_desde": "2026-12-30T22:23-03:00"
   },
   {
+   "id": "70510b493ab9",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMD",
+   "texto": "demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Webull",
+   "fuente": "Webull",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTT3FaLWZpdmVFcDdteC1FRVRBYTJZa0Voc2VET3ZyMzEwbjRlUUNtbmVDRTBtVzdMaTJPT2JWamRIOTlnYVY0T2pJQzdPejNoX2RReHNxTWY?oc=5",
+   "afecta": [
+    "AMD"
+   ],
+   "vista_desde": "2027-01-01T17:51-03:00"
+  },
+  {
    "id": "9c7244ef135a",
    "tipo": "noticia",
    "nivel": "media",
@@ -4458,62 +4444,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "c848e24008a9",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com",
-   "fuente": "AboutLawsuits.com",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTBTR3BQTlVRcnBmT0VQOWtPQXFXRE1tRkhoeE9vQThxNVYxZHJyWDFHeF95cm15Zy1LNVJxQkFxQlBMUk1WMFYtMTFqcGZRUUUwWjBERWtYZjhvdVhLS2lETjNyNGxpZlo4X1dOU1pSZVpBd1RaRThNSjhybWNNYXhGTnk1TUlyTHZKeEUxaS14Tl9iSTREZURWcVBJd2doTGdBVw?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "804a92e3da3c",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon Sued Over Disability Discrimination as Complaint Alleges Nationwide Workplace Violations - USA Herald",
-   "fuente": "USA Herald",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenlvQkFHRFR2ZTRCWERqZ1QtMk8zMWNfV05kNTVJUWl3WnpqS05UODdlVmJYMFc2S2ZYaU4xNGswSXEzR1FaWWxoQ2VKNW14MW1iMEUtUUs5OFhTWFZMMS1iVFRVWTlTZHFERGpDMGlFZDhEa0dxYjlabm1kdVVxNWxrenRlR1lxUjVmVkRzR2llOEtocWUtdjhuV3U?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "5ec3f4056693",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMD",
-   "texto": "demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Simply Wall St",
-   "fuente": "Simply Wall St",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS1didU1zVjRuQ1FzVDRLemhFQzVfVjc0WVhKT2ZqYUxyVW9HVzVDNmx1cksxQ1c5ZGpPS2FRSkg2bVpIX29Uemt5MlRBVW1yLWtJNVpadzk0V0tPNTJWYU9tWm4tbi1EZXlmLXVIMXF2bzJYN1ZxdWhJeklnN0kyR3gxeS1YcXVlc3NPUnBPRnUybEJYaUFpLXRjUHVHWDFHTTgtNGI4MWxLUEZOOVQ1clU4QklBQWlCSjJtNV9oSjM4NldleEtTd0FFTlhuS1Nsbl9tLXJGVWdPdzhJQVVn0gHkAUFVX3lxTE5OVFZzcXE2eHk5Mkdjald3SmVwZ3pvaHJIV3RKRi1nc2xzazVpS1FOWG43ZjJYNGZIbnJqZmM1a1dFR0JiNmZnWFJXSWI2RzMzaU13R0RVWUctY3FaOEZTWGtNWG9RTDNNYlVwREhqNGtoRVQ3aEdRTXQ1UzJ0QTZZTEpIeF95V2E3bXpmV0pVNDdSdGt1b1I1OUJYdUFaWFcyTXJFRmpuY1NEeDVncVNMcjg1NEJWMTUzbU1felRUMUZlM3FxbEtWaF9nRVhTUXhLbXlfQTVsSWJ4ejl0M0pLZGVweg?oc=5",
-   "afecta": [
-    "AMD"
-   ],
-   "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "37ca99a13c29",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNmJQSmFDTTFDZ20tQ1FpUlRVcGVBOWg3WndNazZRQWRHWnp1bndFcFBqQ1V2RC02eXhSbmxWTjRmbHd6bU5zcnhFSVJlVDgzei05M0Q5bWRuN21KS3lOQnZ4MEEycm52ZjE2NGVDdF9YbUJFSmhBSVFUTDFTMmFzSkVZSEhxUUtWUEstQ05pNk1JOUJzTVNJUmRwczdPMDZ1ZFBfZVF5RnN6QUdDVW5nMDlNbDU0d0g4Q19CTzZfMjN0dFFaN2FtLWlISGxPRUU3dmxiWlRMbWZNeEhGSUh5LVdqWHJzQ2diNHY0cUw4UEFQaVExMlVtdHBMWVdlVUtuaGpUWGpiem03WHRzSlE?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "78f83f876315",
@@ -4670,32 +4600,32 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   },
   {
+   "id": "bf1dd8de6ef1",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Class Action Lawsuit Filed: Alibaba Group Holding Limited (BABA) - Join by October 5, 2026 - Contact Levi & Korsinsky - ACCESS Newswire",
+   "fuente": "ACCESS Newswire",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWGNKanFFcWVsNXpoUmlBS2JMRllUOG00NzZ3OVNuQmg4aldkREpyYm9NVF95UWFnN3VTcXdHSmpSZnB1ZDY4NXFHRFhmcXJ4R09QRkRNMlZSbXE2U3BTYURkbXZpUnhyblU5T0RESUxJbHpjMU5Bb1BpZmdkaUJsZExVLUNFZ1BmeXN2bDI5MjhwOFE1VWtBOWFYbnpBVmFwS3RzVDkyVkdqYWJ0ZUdnNDRBX3FaN3NsQzlfcG1sSjE1TzdaZEV6b2FYY3RYN3VYNkVDQkJjVTVTVlduY2YxeFZQdmk?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2027-01-01T17:51-03:00"
+  },
+  {
    "id": "dc45887c5095",
    "tipo": "noticia",
    "nivel": "baja",
    "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): SueWallSt Reminds ALIBABA GROUP HOLDING LIMITED Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - BABA - PR Newswire",
-   "fuente": "PR Newswire",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): SueWallSt Reminds ALIBABA GROUP HOLDING LIMITED Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - BABA - Laurel Leader-Call",
+   "fuente": "Laurel Leader-Call",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVTdOUkgtQ1h0X3pEUHhSdGNsX2VYaEtHQTlITlNNSGxIOFN0ZktkSG1tclk5WTdhVjFtTU9Ibk1ZbV9mbENHbVM5SzRMYl9SdEZVUFVIdlhFTHBuamxlajZoaTNyOVNUOHAyMjZBMHFUT1ZFWDBmbkhMWFRxNk0yRkgya1ljSVdNQk1TSU5yU24zaGZVb0UtT3NkcnR0R0c3UVVMclhnNEsxNlJfU0U5eHdYWDRjVDZaTmlhNUl0eXYydi1qTzNXS0c2UkM1S09uX0dGdWlxdmhDMm9lQzBWWmdodEY2TXg3cTZNU011MDlWUllVeVJLREZwV0VzNnp6SThMWkFKc3hlclpGemQ1dmM1OGhWTDl2ejZnZ2tDQVZRM09EVHZOaTl4dElvd0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVGhUYjNUNG1DTkJidUNDYTNNWVRubEpuTXFETW9LWUs0TTEzVTM0bTZ3VlUzWGdHZWNiZWtFM0hIS0RsQWZzWjlqM0hINTVOYmFMMzV5ZW4tcllEMEVHUUJfNWZFdnhnWEtXSHdLS0p1TFNiNmtFQV9kWHl0aE9JWnBJYllxd1hhTi1MZzdocXBTT1VjMUF6Qk83YU5DeGo5RUV4UUltQzhZWmpfTkdLZTB4Q2FLZzNqVlEwd3I1Zlk1bUxjNHdxeWZlRGhyS2NnYzRtQnBZUTlKRmNhSkFnOGVfZ1NheUtObWI5TGIxY2RubkVkRFM4NC1ySTFCUkpKNDhLS2xocmNpQ09UVVM5MThoT1FVTTFHVDFaUDJUOUlaV3hzZzdyR2lKNm4tRHlpQ293?oc=5",
    "afecta": [
     "BABA"
    ],
    "vista_desde": "2026-12-31T17:31-03:00"
-  },
-  {
-   "id": "75176786c9a8",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "BABA",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Holding Limited (BABA) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 19, 2027 Lead Plaintiff Deadline - ACCESS Newswire",
-   "fuente": "ACCESS Newswire",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXRhSW1MMVNkUXc1cTFKNEJNX2dXM3h5d1c4ckM1X0J6M3VNb2VkYWFpQWFkR1BQNHYzOEJVdWxyZ1VmWGJUREZwTnVXUEowWHpUWDFPUUd3a1owd2wwTHQ4TFY4WjdGZXFtWFg5T3hQMUpBWUM2OXNDN1MyR1FZYWlnUkJSZi16cS02ekpFNEVkSjJFYXlTZHh4eC1HcDQ2NllJbGx6a09PX2tBTnBheDJoalJjcXNtSEgtUF9ZdEdiQ3lYVEd2MVZXVXl2ZThsRnVmVzctdUc4akYyNEhlWmU2Ui0?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2027-01-01T00:57-03:00"
   },
   {
    "id": "7c6df49a9bee",
@@ -4712,6 +4642,20 @@
    "vista_desde": "2026-12-31T00:50-03:00"
   },
   {
+   "id": "75176786c9a8",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Holding Limited (BABA) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 19, 2027 Lead Plaintiff Deadline - ACCESS Newswire",
+   "fuente": "ACCESS Newswire",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXRhSW1MMVNkUXc1cTFKNEJNX2dXM3h5d1c4ckM1X0J6M3VNb2VkYWFpQWFkR1BQNHYzOEJVdWxyZ1VmWGJUREZwTnVXUEowWHpUWDFPUUd3a1owd2wwTHQ4TFY4WjdGZXFtWFg5T3hQMUpBWUM2OXNDN1MyR1FZYWlnUkJSZi16cS02ekpFNEVkSjJFYXlTZHh4eC1HcDQ2NllJbGx6a09PX2tBTnBheDJoalJjcXNtSEgtUF9ZdEdiQ3lYVEd2MVZXVXl2ZThsRnVmVzctdUc4akYyNEhlWmU2Ui0?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2027-01-01T00:57-03:00"
+  },
+  {
    "id": "e38c1f391192",
    "tipo": "noticia",
    "nivel": "baja",
@@ -4724,20 +4668,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-30T17:13-03:00"
-  },
-  {
-   "id": "04482bf0faed",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "AMD",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Rosen Law Firm Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMU5leHJzWHphaUJNUlFRVGx4bWVCM0lLZFBKVUVrSlFQbWFkWHhYazVlcUo0eFJmRmZ2Ym9uMWp4Z28xMGN2SWNxT2x1ejVYYl8waWlteG5ZN0dkQ2M1LUpnR1plc2dMcl92Qld5Tlh0NGRteDVHVWEtZFN1UmJfWHVLNnZJdnJSN1Y3REI5eWhmaTItOV9XeUZZWGhmMWdqYXpDajRKRmJzZTBFcFNuTVB3TWRtMDg3OTRfUGx5cFB6aEQ5NEVBUGpVTjhrNzVlTEFYMWk2NHppamhyOG1ObzZLWUJRZG1XYjVZeUFyOGxLMjh3bjBVQU44MXRoTmJ2R0lF?oc=5",
-   "afecta": [
-    "AMD"
-   ],
-   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "74ce31695b62",
@@ -4994,6 +4924,7 @@
     "estado": "revisar",
     "motivos": [
      "alerta alta (noticia): investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18",
+     "alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
      "alerta media (noticia): demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer"
     ],
     "precio": 29640.0,
@@ -5048,8 +4979,6 @@
     "motivos": [
      "alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
      "alerta media (noticia): demandas: Amazon iHeat Heated Insole Lawsuit Claims Battery Fire Caused Third-Degree Burns and Permanent Injuries - AboutLawsuits.com",
-     "alerta media (noticia): demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com",
-     "alerta media (noticia): demandas: Amazon Sued Over Disability Discrimination as Complaint Alleges Nationwide Workplace Violations - USA Herald",
      "alerta media (contable): créditos por ventas crecen 45 pp más que las ventas"
     ],
     "precio": 3285.0,
@@ -5067,15 +4996,12 @@
     "estado": "revisar",
     "motivos": [
      "está -38% debajo de su máximo de 6 meses y perdió la tendencia",
+     "alerta alta (noticia): investigación oficial: Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers - Buttondown",
      "alerta alta (noticia): investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com",
-     "alerta alta (noticia): investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
-     "alerta alta (noticia): investigación oficial: Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT",
-     "alerta alta (noticia): investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
      "debajo de su media de 200 ruedas (tendencia bajista)",
      "bajó -9% en el último mes",
      "alerta media (noticia): demandas: Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times",
      "alerta media (noticia): demandas: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers - 24/7 Wall St.",
-     "alerta media (noticia): demandas: Groq asks a Delaware court to toss the lawsuit over its $20 billion Nvidia deal - Startup Fortune",
      "alerta media (noticia): demandas: Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News",
      "alerta media (contable): Piotroski F 3/8: fundamentos en deterioro",
      "alerta media (contable): ganancias con poca caja (accruals 18% del activo)",
@@ -5096,6 +5022,7 @@
     "estado": "vigilar",
     "motivos": [
      "el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo",
+     "alerta media (noticia): demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
      "alerta media (noticia): demandas: Facebook Owner Meta Hit With Trademark Lawsuit By MetaX - NDTV Profit",
      "alerta media (contable): Piotroski F 3/7: fundamentos en deterioro"
     ],
@@ -5113,11 +5040,10 @@
    "TSLA": {
     "estado": "revisar",
     "motivos": [
-     "alerta alta (noticia): investigación oficial: US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters",
-     "alerta alta (noticia): investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ",
-     "alerta alta (noticia): investigación oficial: Feds Expand Tesla Probe, Now Investigating 3.7 Million Vehicles for Potentially Unsafe Door Handles - Road & Track",
-     "alerta alta (noticia): investigación oficial: NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla - Electrek",
-     "alerta alta (noticia): investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's",
+     "alerta alta (noticia): investigación oficial: Federal regulator expands Tesla door handle probe to nearly 3.7 million vehicles - 9News",
+     "alerta alta (noticia): investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com",
+     "alerta alta (noticia): investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI",
+     "alerta alta (noticia): investigación oficial: Tesla Door Probe Hits 3.7 Million EVs, 33 of 34 Complaints on Model Y - eletric-vehicles.com",
      "alerta media (contable): emitió acciones: +19% en circulación"
     ],
     "precio": 45140.0,
@@ -5136,7 +5062,7 @@
     "motivos": [
      "está -21% debajo de su máximo de 6 meses",
      "el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo",
-     "alerta media (noticia): demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Simply Wall St"
+     "alerta media (noticia): demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Webull"
     ],
     "precio": 82200.0,
     "fecha": "2026-12-30",
@@ -5314,7 +5240,6 @@
      "alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire",
      "debajo de su media de 200 ruedas (tendencia bajista)",
      "bajó -11% en el último mes",
-     "alerta media (noticia): demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - PR Newswire",
      "alerta media (contable): Piotroski F 3/7: fundamentos en deterioro"
     ],
     "precio": 15700.0,
@@ -6692,10 +6617,6 @@
     "precio": 165510.0,
     "var_dia": -0.02
    },
-   "GN42O": {
-    "precio": 100000.0,
-    "var_dia": 0.0
-   },
    "GN43O": {
     "precio": 165020.0,
     "var_dia": 0.12
@@ -7383,10 +7304,6 @@
    "TTCEO": {
     "precio": 166000.0,
     "var_dia": 1.84
-   },
-   "TY40O": {
-    "precio": 103.6,
-    "var_dia": 2.57
    },
    "UES1L": {
     "precio": 106.35,
@@ -10871,10 +10788,6 @@
    "RIOT": {
     "precio": 9820.0,
     "var_dia": -4.66
-   },
-   "RIOTC": {
-    "precio": 6.14,
-    "var_dia": -2.07
    },
    "RIOTD": {
     "precio": 5.95,

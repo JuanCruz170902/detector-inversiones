@@ -1,4 +1,4 @@
-# Detector de oportunidades — 2027-01-01
+# Detector de oportunidades — 2027-01-02
 
 > Herramienta personal de análisis. No es asesoramiento financiero.
 
@@ -11,7 +11,7 @@
 - Dólar CCL: 1750.6
 - Riesgo país (pb): 801.0
 - Inflación esperada mensual (%): 1.77
-- Devaluación A3500 último mes (%): 0.61
+- Devaluación A3500 último mes (%): 0.74
 
 ## Curva en pesos: inflación implícita
 
@@ -26,24 +26,24 @@
 
 ## Soberanos en dólares
 
-- AE38: TIR 13.43% · duration 4.06 · paridad 73.0% · precio USD 73.0
-- AL35: TIR 13.02% · duration 5.01 · paridad 69.4% · precio USD 69.39
-- AL30: TIR 13.0% · duration 1.6 · paridad 83.8% · precio USD 53.66
-- AL41: TIR 12.81% · duration 5.27 · paridad 64.8% · precio USD 64.85
-- GD35: TIR 12.19% · duration 5.04 · paridad 72.0% · precio USD 72.0
-- GD38: TIR 12.18% · duration 4.16 · paridad 76.4% · precio USD 76.4
-- GD41: TIR 11.83% · duration 5.39 · paridad 67.9% · precio USD 67.93
-- GD30: TIR 11.41% · duration 1.62 · paridad 85.8% · precio USD 54.9
-- GD46: TIR 11.17% · duration 5.78 · paridad 70.0% · precio USD 63.62
-- AL29: TIR 9.0% · duration 1.2 · paridad 91.5% · precio USD 54.9
-- GD29: TIR 8.83% · duration 1.2 · paridad 91.7% · precio USD 55.0
+- AE38: TIR 13.44% · duration 4.06 · paridad 73.0% · precio USD 73.0
+- AL35: TIR 13.03% · duration 5.0 · paridad 69.4% · precio USD 69.39
+- AL30: TIR 13.02% · duration 1.6 · paridad 83.8% · precio USD 53.66
+- AL41: TIR 12.81% · duration 5.26 · paridad 64.8% · precio USD 64.85
+- GD35: TIR 12.2% · duration 5.04 · paridad 72.0% · precio USD 72.0
+- GD38: TIR 12.19% · duration 4.16 · paridad 76.4% · precio USD 76.4
+- GD41: TIR 11.83% · duration 5.38 · paridad 67.9% · precio USD 67.93
+- GD30: TIR 11.43% · duration 1.62 · paridad 85.8% · precio USD 54.9
+- GD46: TIR 11.18% · duration 5.77 · paridad 70.0% · precio USD 63.62
+- AL29: TIR 9.02% · duration 1.2 · paridad 91.5% · precio USD 54.9
+- GD29: TIR 8.85% · duration 1.2 · paridad 91.7% · precio USD 55.0
 
 ## Perfil conservador
 
 Preservar poder de compra en pesos con riesgo bajo. Sin acciones.
 
 - Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.
+- Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.
 - Brecha MEP/oficial 0.8%.
 - Riesgo país 801 pb.
 
@@ -56,14 +56,14 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 558.843 sobre $ 550.000 aportados (+1.61%); mismos aportes en MEP: $ 542.000.
+Paper trading: valor $ 558.930 sobre $ 550.000 aportados (+1.62%); mismos aportes en MEP: $ 542.000.
 
 ## Perfil moderado
 
 Mayormente renta fija, con una parte en dólares y CEDEARs de índices.
 
 - Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.
+- Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.
 - Brecha MEP/oficial 0.8%.
 - Riesgo país 801 pb.
 
@@ -76,14 +76,14 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 558.962 sobre $ 550.000 aportados (+1.63%); mismos aportes en MEP: $ 542.000.
+Paper trading: valor $ 559.072 sobre $ 550.000 aportados (+1.65%); mismos aportes en MEP: $ 542.000.
 
 ## Perfil riesgoso
 
 Busca retorno en renta variable; acepta caídas fuertes.
 
 - Inflación implícita 1.70% mensual vs esperada 1.77%: breakeven alineado con lo esperado → reparto neutral.
-- Dollar linked: devaluación implícita 1.97% mensual vs 0.61% del último mes → cobertura cara.
+- Dollar linked: devaluación implícita 1.96% mensual vs 0.74% del último mes → cobertura cara.
 - Brecha MEP/oficial 0.8%.
 - Riesgo país 801 pb.
 
@@ -95,7 +95,7 @@ Propuesta para $ 150.000:
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
-Paper trading: valor $ 549.418 sobre $ 550.000 aportados (-0.11%); mismos aportes en MEP: $ 542.000.
+Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aportes en MEP: $ 542.000.
 
 ## Especialistas de IEB vs detector
 
@@ -111,31 +111,31 @@ Paper trading: valor $ 549.418 sobre $ 550.000 aportados (-0.11%); mismos aporte
 
 ## Alertas
 
+- [ALTA] NVDA · investigación oficial: Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers - Buttondown
 - [ALTA] AAPL · investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18
 - [ALTA] NVDA · investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com
-- [ALTA] NVDA · investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool
-- [ALTA] NVDA · investigación oficial: Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT
-- [ALTA] NVDA · investigación oficial: NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail
 - [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
-- [ALTA] TSLA · investigación oficial: US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters
-- [ALTA] TSLA · investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ
-- [ALTA] TSLA · investigación oficial: Feds Expand Tesla Probe, Now Investigating 3.7 Million Vehicles for Potentially Unsafe Door Handles - Road & Track
-- [ALTA] TSLA · investigación oficial: NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla - Electrek
-- [ALTA] TSLA · investigación oficial: Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe - Barron's
-- [MEDIA] WMT · demandas: Lawsuit claim: Carthage Walmart employee ran over Webb City woman twice with motorized cart pusher - The Turner Report
+- [ALTA] TSLA · investigación oficial: Federal regulator expands Tesla door handle probe to nearly 3.7 million vehicles - 9News
+- [ALTA] TSLA · investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com
+- [ALTA] TSLA · investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI
+- [ALTA] TSLA · investigación oficial: Tesla Door Probe Hits 3.7 Million EVs, 33 of 34 Complaints on Model Y - eletric-vehicles.com
+- [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- [MEDIA] META · demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
+- [MEDIA] WMT · demandas: Lawsuit claim: Carthage Walmart employee ran over Webb City woman twice with motorized cart pusher - The Turner Report
 - [MEDIA] NVDA · demandas: Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times
 - [MEDIA] NVDA · demandas: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers - 24/7 Wall St.
-- [MEDIA] NVDA · demandas: Groq asks a Delaware court to toss the lawsuit over its $20 billion Nvidia deal - Startup Fortune
 - [MEDIA] WMT · demandas: Wife of man shot, killed outside Staunton Walmart files $30M lawsuit against city, officer - WHSV
 - [MEDIA] AAPL · demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer
 - [MEDIA] GOOGL · rebaja de analistas: Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha
 - [MEDIA] AMZN · demandas: Amazon iHeat Heated Insole Lawsuit Claims Battery Fire Caused Third-Degree Burns and Permanent Injuries - AboutLawsuits.com
 - [MEDIA] NVDA · demandas: Smugglers "paid off" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News
 - [MEDIA] META · demandas: Facebook Owner Meta Hit With Trademark Lawsuit By MetaX - NDTV Profit
+- [MEDIA] AMD · demandas: Advanced Micro Devices (AMD) Draws Class Action Scrutiny After China Disclosure Claims - Webull
 - [MEDIA] JNJ · demandas: Johnson & Johnson agrees to $5.5 billion talc lawsuit settlement - cbs19.tv
 - [MEDIA] GOOGL · Incidente de ciberseguridad relevante (8-K ítem 1.05)
-- [MEDIA] AMZN · demandas: Amazon Walking Pad Lawsuit Claims Defective Safety Features Caused Neck and Back Injuries - AboutLawsuits.com
+- [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
+- [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -173,7 +173,7 @@ Paper trading: valor $ 549.418 sobre $ 550.000 aportados (-0.11%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- AAPL: alerta alta (noticia): investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18; alerta media (noticia): demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer
+- AAPL: alerta alta (noticia): investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18; alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions; alerta media (noticia): demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer
 - BABA: está -32% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire; debajo de su media de 200 ruedas (tendencia bajista)
 - BBAR: está -47% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -186,11 +186,11 @@ Paper trading: valor $ 549.418 sobre $ 550.000 aportados (-0.11%); mismos aporte
 - FCX: está -31% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - GGAL: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - MELI: está -20% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- NVDA: está -38% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com; alerta alta (noticia): investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool
+- NVDA: está -38% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): investigación oficial: Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers - Buttondown; alerta alta (noticia): investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com
 - PBR: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 - SUPV: está -41% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - TGNO4: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
-- TSLA: alerta alta (noticia): investigación oficial: US regulator expands Tesla door handle probe to 3.7 million vehicles - Reuters; alerta alta (noticia): investigación oficial: NHTSA Expands Tesla Door-Handle Probe - WSJ; alerta alta (noticia): investigación oficial: Feds Expand Tesla Probe, Now Investigating 3.7 Million Vehicles for Potentially Unsafe Door Handles - Road & Track
+- TSLA: alerta alta (noticia): investigación oficial: Federal regulator expands Tesla door handle probe to nearly 3.7 million vehicles - 9News; alerta alta (noticia): investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com; alerta alta (noticia): investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI
 - VALE: está -34% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -8% en el último mes
 - YPFD: está -28% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); el momentum de 3 meses se dio vuelta (negativo) aunque el de 12 sigue positivo
 
@@ -241,6 +241,6 @@ Paper trading: valor $ 549.418 sobre $ 550.000 aportados (-0.11%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 27 con noticias)
-- alertas: ok (11 altas, 28 medias, 14 bajas)
+- sec_y_noticias: ok (30 balances, 28 con noticias); 1 errores
+- alertas: ok (8 altas, 26 medias, 14 bajas)
 - bcra_badlar_serie: ok

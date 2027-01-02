@@ -661,7 +661,11 @@
   "10da84d3c244": "2027-01-01T17:51-03:00",
   "84aeae496eb6": "2027-01-01T17:51-03:00",
   "70510b493ab9": "2027-01-01T17:51-03:00",
-  "bf1dd8de6ef1": "2027-01-01T17:51-03:00"
+  "bf1dd8de6ef1": "2027-01-01T17:51-03:00",
+  "02d942b471a7": "2027-01-01T22:43-03:00",
+  "b0d9409bf86c": "2027-01-01T22:43-03:00",
+  "fa0620f61951": "2027-01-01T22:43-03:00",
+  "da6aa83d86a0": "2027-01-01T22:43-03:00"
  },
  "actuales": [
   {
@@ -707,20 +711,6 @@
    "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
-   "id": "7aeafcb37a81",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "NVDA",
-   "texto": "investigación oficial: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
-   "fuente": "The Motley Fool",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
-   "afecta": [
-    "NVDA"
-   ],
-   "vista_desde": "2026-12-31T22:54-03:00"
-  },
-  {
    "id": "0d118c493cfb",
    "tipo": "noticia",
    "nivel": "alta",
@@ -749,20 +739,6 @@
    "vista_desde": "2026-12-30T22:23-03:00"
   },
   {
-   "id": "30c1d79e4f0e",
-   "tipo": "noticia",
-   "nivel": "alta",
-   "sujeto": "TSLA",
-   "texto": "investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI",
-   "fuente": "The Rundown AI",
-   "fecha": "2026-12-30",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa05oMGNINmNUWTQ3bHhGRVNDc1FiTkZWZkk2U0ZLRmR0XzhxYkUyQUlkR0R3VlBYdVcyQThsSm9pdGhOZFNYdExyX1hZdjZ5TVZ2SnlOY0hycUM5R3VYOVl5c1ZBNHFxazJUOVZ3MGNnakl5cHVxZmpMY04tdkdYUVVpZUxVWXg3NWNJ?oc=5",
-   "afecta": [
-    "TSLA"
-   ],
-   "vista_desde": "2026-12-30T22:23-03:00"
-  },
-  {
    "id": "8e19ebac364d",
    "tipo": "noticia",
    "nivel": "alta",
@@ -777,18 +753,74 @@
    "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
-   "id": "84aeae496eb6",
+   "id": "30c1d79e4f0e",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI",
+   "fuente": "The Rundown AI",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa05oMGNINmNUWTQ3bHhGRVNDc1FiTkZWZkk2U0ZLRmR0XzhxYkUyQUlkR0R3VlBYdVcyQThsSm9pdGhOZFNYdExyX1hZdjZ5TVZ2SnlOY0hycUM5R3VYOVl5c1ZBNHFxazJUOVZ3MGNnakl5cHVxZmpMY04tdkdYUVVpZUxVWXg3NWNJ?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2026-12-30T22:23-03:00"
+  },
+  {
+   "id": "da6aa83d86a0",
+   "tipo": "noticia",
+   "nivel": "alta",
+   "sujeto": "TSLA",
+   "texto": "investigación oficial: Tesla Door Probe Hits 3.7 Million EVs, 33 of 34 Complaints on Model Y - eletric-vehicles.com",
+   "fuente": "eletric-vehicles.com",
+   "fecha": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTFKVTJCRzU2ampSTWFuNWREcTBlaE1NalVaSW9MQTRWMk16N3kyTzd0cXRPRFNWM05mUjd6aUhPRHRpcTRyNjZoTGZzWnV6TTNfZnJrV3ZJZTZZUVhCR1BuX201UXRRT01tZWt4YjRjVzd2MW9OaloyLS1POHEzZmpNODRiZHhRcWhHSHJaTVF0SUtIMkM1Z1F4ZFh5bVowR056X0dCbw?oc=5",
+   "afecta": [
+    "TSLA"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "02d942b471a7",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AAPL",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AAPL"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "b0d9409bf86c",
+   "tipo": "noticia",
+   "nivel": "media",
+   "sujeto": "AMZN",
+   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
+   "fuente": "Top Class Actions",
+   "fecha": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
+   "afecta": [
+    "AMZN"
+   ],
+   "vista_desde": "2027-01-01T22:43-03:00"
+  },
+  {
+   "id": "fa0620f61951",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "META",
-   "texto": "demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal? - Yahoo Finance",
+   "texto": "demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
    "fuente": "Yahoo Finance",
    "fecha": "2027-01-01",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS3c0QzRGMUlFMFpPbnBtbHA1TmRxQThwMkdtLU9mUGRFTGlJelI2ZGw3UV9JMmk2alJJQVc1anV1SGl3R2FQZVBrck5SZ1cwQTZrN2JtR01FVkppV0FpU1JQbVg5LUJNOEpXQjZrV2RZZGgxV05VcG1MQjhnTnRGYzQtU1JpUjI2WUY0S29sSlZvaW1tam9sSENvdzUzZ0dySEE?oc=5",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss",
    "afecta": [
     "META"
    ],
-   "vista_desde": "2027-01-01T17:51-03:00"
+   "vista_desde": "2027-01-01T22:43-03:00"
   },
   {
    "id": "ecc70c58a840",
@@ -805,34 +837,6 @@
    "vista_desde": "2026-12-31T22:43-03:00"
   },
   {
-   "id": "96924aefa917",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AAPL",
-   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
-   "fuente": "Top Class Actions",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
-   "afecta": [
-    "AAPL"
-   ],
-   "vista_desde": "2027-01-01T17:51-03:00"
-  },
-  {
-   "id": "2fa2229220d9",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "AMZN",
-   "texto": "demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions",
-   "fuente": "Top Class Actions",
-   "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzNOREtKQzB3SmF4NlJmTGVhdWt4MEwybmhVajNVcU5MdFhvVHFZTnVaRld3Zi1rZndrTjJxY3VjZnpnVXF2N0s4VUJmSThzbjhqZ0VRc1BVVEJnVzgxV2xWMlg5TEtFU0RQSDJsYzBVSGN3d0VZTUJPM3Njd2pnVEhjemRqSEd3c3BwUkZBZmJYM1Bwa0lrd2d0RF9SSjMwNU1jVURfYUVyU3cwZnY3MWNNQnBFSUwxTjZwa2FPMDF0SnJvc080QVhBdHZwTG8zZVE?oc=5",
-   "afecta": [
-    "AMZN"
-   ],
-   "vista_desde": "2027-01-01T00:57-03:00"
-  },
-  {
    "id": "42622e56d502",
    "tipo": "noticia",
    "nivel": "media",
@@ -847,18 +851,18 @@
    "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
-   "id": "c5b0a06d5ba8",
+   "id": "ce6da279b03b",
    "tipo": "noticia",
    "nivel": "media",
    "sujeto": "NVDA",
-   "texto": "demandas: Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme - Yahoo Finance Singapore",
-   "fuente": "Yahoo Finance Singapore",
+   "texto": "demandas: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers - 24/7 Wall St.",
+   "fuente": "24/7 Wall St.",
    "fecha": "2026-12-31",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXg3NEtvekdSTWJ4NU0yNzBFRF9QNkVCeGtDMlNZcGx2cWRNSi1tZ2l3QUhKSzk2eVB1T1NRWlVKMUFsYWpnZjRPamt4bUphVFYxeWQ0ek0xcHEyVDRmellZbDN4NEZVbTZlSVlqOEV2eksydkJvaHMxNWRRUEM2cGE5SWxaa19TdkpERWp0Nm1XX05FVTZaYmxNWjRwMGExRURLQWFuQl9iMmFwN0t6ajlnbkdKZEtaMzBJanJWRDhxZw?oc=5",
    "afecta": [
     "NVDA"
    ],
-   "vista_desde": "2027-01-01T17:51-03:00"
+   "vista_desde": "2026-12-31T17:31-03:00"
   },
   {
    "id": "f3c2255b41f0",
@@ -985,20 +989,6 @@
     "GOOGL"
    ],
    "vista_desde": "2026-12-29T17:46-03:00"
-  },
-  {
-   "id": "37ca99a13c29",
-   "tipo": "noticia",
-   "nivel": "media",
-   "sujeto": "BABA",
-   "texto": "demandas: Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNmJQSmFDTTFDZ20tQ1FpUlRVcGVBOWg3WndNazZRQWRHWnp1bndFcFBqQ1V2RC02eXhSbmxWTjRmbHd6bU5zcnhFSVJlVDgzei05M0Q5bWRuN21KS3lOQnZ4MEEycm52ZjE2NGVDdF9YbUJFSmhBSVFUTDFTMmFzSkVZSEhxUUtWUEstQ05pNk1JOUJzTVNJUmRwczdPMDZ1ZFBfZVF5RnN6QUdDVW5nMDlNbDU0d0g4Q19CTzZfMjN0dFFaN2FtLWlISGxPRUU3dmxiWlRMbWZNeEhGSUh5LVdqWHJzQ2diNHY0cUw4UEFQaVExMlVtdHBMWVdlVUtuaGpUWGpiem03WHRzSlE?oc=5",
-   "afecta": [
-    "BABA"
-   ],
-   "vista_desde": "2026-12-29T22:40-03:00"
   },
   {
    "id": "78f83f876315",
@@ -1197,6 +1187,20 @@
    "vista_desde": "2026-12-31T00:50-03:00"
   },
   {
+   "id": "75176786c9a8",
+   "tipo": "noticia",
+   "nivel": "baja",
+   "sujeto": "BABA",
+   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Alibaba Group Holding Limited (BABA) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 19, 2027 Lead Plaintiff Deadline - ACCESS Newswire",
+   "fuente": "ACCESS Newswire",
+   "fecha": "2026-12-31",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcXRhSW1MMVNkUXc1cTFKNEJNX2dXM3h5d1c4ckM1X0J6M3VNb2VkYWFpQWFkR1BQNHYzOEJVdWxyZ1VmWGJUREZwTnVXUEowWHpUWDFPUUd3a1owd2wwTHQ4TFY4WjdGZXFtWFg5T3hQMUpBWUM2OXNDN1MyR1FZYWlnUkJSZi16cS02ekpFNEVkSjJFYXlTZHh4eC1HcDQ2NllJbGx6a09PX2tBTnBheDJoalJjcXNtSEgtUF9ZdEdiQ3lYVEd2MVZXVXl2ZThsRnVmVzctdUc4akYyNEhlWmU2Ui0?oc=5",
+   "afecta": [
+    "BABA"
+   ],
+   "vista_desde": "2027-01-01T00:57-03:00"
+  },
+  {
    "id": "e38c1f391192",
    "tipo": "noticia",
    "nivel": "baja",
@@ -1209,20 +1213,6 @@
     "BABA"
    ],
    "vista_desde": "2026-12-30T17:13-03:00"
-  },
-  {
-   "id": "04482bf0faed",
-   "tipo": "noticia",
-   "nivel": "baja",
-   "sujeto": "AMD",
-   "texto": "estudios jurídicos buscan demandantes (suele seguir a una caída): Rosen Law Firm Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - PR Newswire",
-   "fuente": "PR Newswire",
-   "fecha": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMU5leHJzWHphaUJNUlFRVGx4bWVCM0lLZFBKVUVrSlFQbWFkWHhYazVlcUo0eFJmRmZ2Ym9uMWp4Z28xMGN2SWNxT2x1ejVYYl8waWlteG5ZN0dkQ2M1LUpnR1plc2dMcl92Qld5Tlh0NGRteDVHVWEtZFN1UmJfWHVLNnZJdnJSN1Y3REI5eWhmaTItOV9XeUZZWGhmMWdqYXpDajRKRmJzZTBFcFNuTVB3TWRtMDg3OTRfUGx5cFB6aEQ5NEVBUGpVTjhrNzVlTEFYMWk2NHppamhyOG1ObzZLWUJRZG1XYjVZeUFyOGxLMjh3bjBVQU44MXRoTmJ2R0lF?oc=5",
-   "afecta": [
-    "AMD"
-   ],
-   "vista_desde": "2026-12-30T11:23-03:00"
   },
   {
    "id": "74ce31695b62",
@@ -1351,7 +1341,7 @@
    "vista_desde": "2026-11-30T11:19-03:00"
   }
  ],
- "actualizado": "2027-01-01T17:51-03:00",
+ "actualizado": "2027-01-01T22:43-03:00",
  "precios_dia": {
   "hora": "2027-01-01T17:51-03:00",
   "precios": {

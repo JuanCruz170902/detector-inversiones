@@ -24,7 +24,7 @@
      "bucket": "cer"
     }
    },
-   "liquidez": 149500.61453093548,
+   "liquidez": 149587.2572832845,
    "aportes": [
     {
      "mes": "2026-11",
@@ -279,6 +279,13 @@
      "aportado": 550000,
      "rend": 0.0161,
      "bench_mep": 541999.73
+    },
+    {
+     "fecha": "2027-01-02",
+     "valor": 558929.94,
+     "aportado": 550000,
+     "rend": 0.0162,
+     "bench_mep": 541999.73
     }
    ],
    "ultimo_precio": {
@@ -328,7 +335,7 @@
      "bucket": "cer"
     }
    },
-   "liquidez": 189547.3850623935,
+   "liquidez": 189657.23683252765,
    "aportes": [
     {
      "mes": "2026-11",
@@ -583,6 +590,13 @@
      "aportado": 550000,
      "rend": 0.0163,
      "bench_mep": 541999.73
+    },
+    {
+     "fecha": "2027-01-02",
+     "valor": 559071.52,
+     "aportado": 550000,
+     "rend": 0.0165,
+     "bench_mep": 541999.73
     }
    ],
    "ultimo_precio": {
@@ -640,7 +654,7 @@
      "bucket": "acciones_arg"
     }
    },
-   "liquidez": 199780.57220285293,
+   "liquidez": 199896.3545940881,
    "aportes": [
     {
      "mes": "2026-11",
@@ -894,6 +908,13 @@
      "valor": 549418.14,
      "aportado": 550000,
      "rend": -0.0011,
+     "bench_mep": 541999.73
+    },
+    {
+     "fecha": "2027-01-02",
+     "valor": 549533.92,
+     "aportado": 550000,
+     "rend": -0.0008,
      "bench_mep": 541999.73
     }
    ],
