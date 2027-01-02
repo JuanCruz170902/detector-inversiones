@@ -51,8 +51,8 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | TZXM7 | 21592 VN | $ 52.458 | $ 42 |
-| liquidez | CAUCION/FCI MM |  | $ 97.500 | $ 0 |
+| cer | TZXY7 | 39952 VN | $ 52.457 | $ 42 |
+| liquidez | CAUCION/FCI MM |  | $ 97.501 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
@@ -71,8 +71,8 @@ Propuesta para $ 150.000:
 
 | Bucket | Instrumento | Cantidad | Monto | Costo |
 |---|---|---|---|---|
-| cer | TZXM7 | 12338 VN | $ 29.975 | $ 24 |
-| liquidez | CAUCION/FCI MM |  | $ 120.001 | $ 0 |
+| cer | TZXY7 | 22830 VN | $ 29.976 | $ 24 |
+| liquidez | CAUCION/FCI MM |  | $ 120.000 | $ 0 |
 
 Abono mensual del broker (IEB+ (suscripción, sin comisión por operación)): $ 6.050 (≈4.0% del aporte), aparte de la propuesta.
 
@@ -114,7 +114,6 @@ Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aporte
 - [ALTA] NVDA · investigación oficial: Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers - Buttondown
 - [ALTA] AAPL · investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18
 - [ALTA] NVDA · investigación oficial: Foxconn cooperating with probe after report of Nvidia chip theft - AFP.com
-- [ALTA] BABA · fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire
 - [ALTA] TSLA · investigación oficial: Federal regulator expands Tesla door handle probe to nearly 3.7 million vehicles - 9News
 - [ALTA] TSLA · investigación oficial: Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model - Motor1.com
 - [ALTA] TSLA · investigación oficial: Tesla door handle probe expands to 3.7M vehicles after 15 months of review - The Rundown AI
@@ -122,11 +121,8 @@ Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aporte
 - [MEDIA] AAPL · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] AMZN · demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
 - [MEDIA] META · demandas: What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
-- [MEDIA] WMT · demandas: Lawsuit claim: Carthage Walmart employee ran over Webb City woman twice with motorized cart pusher - The Turner Report
 - [MEDIA] NVDA · demandas: Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times
 - [MEDIA] NVDA · demandas: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers - 24/7 Wall St.
-- [MEDIA] WMT · demandas: Wife of man shot, killed outside Staunton Walmart files $30M lawsuit against city, officer - WHSV
-- [MEDIA] AAPL · demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer
 - [MEDIA] GOOGL · rebaja de analistas: Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold) - Seeking Alpha
 - [MEDIA] AMZN · demandas: Amazon iHeat Heated Insole Lawsuit Claims Battery Fire Caused Third-Degree Burns and Permanent Injuries - AboutLawsuits.com
 - [MEDIA] NVDA · demandas: Smugglers "paid off" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News
@@ -136,6 +132,10 @@ Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aporte
 - [MEDIA] GOOGL · Incidente de ciberseguridad relevante (8-K ítem 1.05)
 - [MEDIA] NVDA · Piotroski F 3/8: fundamentos en deterioro
 - [MEDIA] NVDA · ganancias con poca caja (accruals 18% del activo)
+- [MEDIA] NVDA · créditos por ventas crecen 49 pp más que las ventas
+- [MEDIA] CVX · créditos por ventas crecen 26 pp más que las ventas
+- [MEDIA] AMZN · créditos por ventas crecen 45 pp más que las ventas
+- [MEDIA] META · Piotroski F 3/7: fundamentos en deterioro
 
 ## Oportunidades (sectores, mercados y papeles)
 
@@ -173,8 +173,8 @@ Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aporte
 
 ### Papeles a revisar (semáforo rojo)
 
-- AAPL: alerta alta (noticia): investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18; alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions; alerta media (noticia): demandas: Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer
-- BABA: está -32% debajo de su máximo de 6 meses y perdió la tendencia; alerta alta (noticia): fraude / irregularidades contables: BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law - GlobeNewswire; debajo de su media de 200 ruedas (tendencia bajista)
+- AAPL: alerta alta (noticia): investigación oficial: Apple may cover iPhone screen repairs linked to iOS 18 glitches under warranty amid CCPA probe - Storyboard18; alerta media (noticia): demandas: Amazon class action lawsuit claims Apple deal inflated iPad buy box prices - Top Class Actions
+- BABA: está -32% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista); bajó -11% en el último mes
 - BBAR: está -47% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BMA: está -33% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
 - BYMA: está -22% debajo de su máximo de 6 meses y perdió la tendencia; debajo de su media de 200 ruedas (tendencia bajista)
@@ -241,6 +241,6 @@ Paper trading: valor $ 549.534 sobre $ 550.000 aportados (-0.08%); mismos aporte
 - data912_cedears: ok
 - data912_historia: fallaron 13: XLK, XLV, XLI, XLU, XLP, XLY, XLB, GLD
 - data912_usa: ok
-- sec_y_noticias: ok (30 balances, 28 con noticias); 1 errores
-- alertas: ok (8 altas, 26 medias, 14 bajas)
+- sec_y_noticias: ok (30 balances, 29 con noticias)
+- alertas: ok (7 altas, 23 medias, 14 bajas)
 - bcra_badlar_serie: ok
